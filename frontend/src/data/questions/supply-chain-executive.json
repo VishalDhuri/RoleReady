@@ -1,0 +1,1362 @@
+
+{
+  "role": "Supply Chain Executive",
+  "sets": {
+    "1": [
+      {
+        "q": "Tell me about yourself.",
+        "a": "Give a short, structured introduction covering your education or background, relevant skills or projects, and why supply chain interests you.",
+        "explain": "Interviewers use this question to judge your communication and how well your profile fits the role.",
+        "example": "I have a commerce degree, I tracked stock levels in Excel during an internship, and I enjoy making sure the right product reaches the right place on time.",
+        "keywords": "self introduction, background, skills, motivation",
+        "tip": "Keep it to 60 to 90 seconds and practise it aloud.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is supply chain management?",
+        "a": "Supply chain management is the planning and control of the flow of goods, information and money from suppliers to manufacturers, distributors and finally customers.",
+        "explain": "Its goal is to deliver the right product, in the right quantity, at the right time and at the lowest total cost.",
+        "example": "A mobile phone moves from component suppliers to an assembly plant, then to warehouses, retail stores and the customer.",
+        "keywords": "supply chain, flow of goods, suppliers, customers",
+        "tip": "Mention the three flows: material, information and cash.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Why do you want to work as a Supply Chain Executive?",
+        "a": "Explain that you enjoy problem solving, coordination and seeing products reach customers on time, and link your skills to what the company needs.",
+        "explain": "The interviewer wants to see genuine interest and a clear understanding of the role.",
+        "example": "I like roles where planning and coordination directly affect customer satisfaction and cost, and supply chain gives me that every day.",
+        "keywords": "motivation, role fit, interest, coordination",
+        "tip": "Give one real reason and one example instead of a generic answer.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main stages of a supply chain?",
+        "a": "The main stages are sourcing or procurement, manufacturing, warehousing, transportation and distribution, and customer delivery, supported by planning and returns.",
+        "explain": "Each stage adds value and depends on the others, so a delay in one affects all the rest.",
+        "example": "Raw cotton is sourced, made into fabric, stitched into shirts, stored in a warehouse and shipped to stores.",
+        "keywords": "sourcing, manufacturing, warehousing, distribution, delivery",
+        "tip": "Walk through the stages using a simple product you know.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between supply chain and logistics?",
+        "a": "Logistics is the part of the supply chain that handles the movement and storage of goods, while supply chain management covers the whole network including sourcing, production, planning and logistics.",
+        "explain": "Logistics is a subset of supply chain management.",
+        "example": "Transporting goods from a warehouse to a store is logistics; choosing suppliers and planning production is wider supply chain management.",
+        "keywords": "supply chain, logistics, transportation, storage",
+        "tip": "Say that logistics is part of the supply chain, not a separate thing.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is procurement?",
+        "a": "Procurement is the process of finding, evaluating and buying the goods and services a company needs from suppliers.",
+        "explain": "Good procurement balances price, quality, delivery and supplier reliability.",
+        "example": "A factory buys steel sheets from an approved supplier using a purchase order.",
+        "keywords": "procurement, buying, suppliers, purchase order",
+        "tip": "Mention that procurement is about value, not just the lowest price.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is inventory?",
+        "a": "Inventory is the stock of raw materials, work-in-progress and finished goods that a company holds to meet demand.",
+        "explain": "Inventory protects against uncertainty in demand and supply, but holding too much ties up cash.",
+        "example": "A grocery store keeps rice, oil and sugar in stock so customers can buy them any day.",
+        "keywords": "inventory, stock, raw material, finished goods",
+        "tip": "Always mention the balance between too little and too much stock.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the types of inventory?",
+        "a": "The main types are raw materials, work-in-progress (WIP), finished goods, and maintenance, repair and operating (MRO) supplies.",
+        "explain": "Each type sits at a different stage of the production process.",
+        "example": "In a bicycle factory: steel tubes are raw material, half-built frames are WIP and complete bicycles are finished goods.",
+        "keywords": "raw material, WIP, finished goods, MRO",
+        "tip": "Use a simple factory example to explain all three.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a warehouse and what are its main functions?",
+        "a": "A warehouse is a facility used to store goods, and its main functions are receiving, put-away, storage, picking, packing and dispatch.",
+        "explain": "A well-run warehouse keeps stock safe, organised and ready for fast, accurate delivery.",
+        "example": "Goods arrive from a supplier, are checked and stored, then picked and packed when a customer order arrives.",
+        "keywords": "warehouse, receiving, storage, picking, dispatch",
+        "tip": "List the functions in the order that goods flow through the warehouse.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is order fulfilment?",
+        "a": "Order fulfilment is the complete process of receiving a customer order, picking and packing the items, shipping them and delivering them to the customer.",
+        "explain": "It directly affects customer satisfaction because speed and accuracy matter.",
+        "example": "A customer orders a shirt online, the warehouse packs it the same day and a courier delivers it in two days.",
+        "keywords": "order fulfilment, picking, packing, delivery",
+        "tip": "Mention accuracy and speed as the two key measures.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Purchase Order (PO)?",
+        "a": "A Purchase Order is a formal document sent by a buyer to a supplier that lists the items, quantities, prices and delivery terms the buyer agrees to purchase.",
+        "explain": "It becomes a legal commitment once the supplier accepts it.",
+        "example": "A company sends a PO for 500 cartons at a fixed price with delivery in 10 days.",
+        "keywords": "purchase order, PO, buyer, supplier, terms",
+        "tip": "Mention that a PO is the basis for receiving goods and paying invoices.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an invoice?",
+        "a": "An invoice is a document issued by a supplier asking the buyer for payment for goods or services delivered.",
+        "explain": "It lists what was supplied, the quantity, the price, taxes and the payment terms.",
+        "example": "After delivering 500 cartons, the supplier sends an invoice for the agreed amount plus tax.",
+        "keywords": "invoice, payment, supplier, billing",
+        "tip": "Say that invoices are checked against the PO and goods receipt before payment.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Bill of Lading?",
+        "a": "A Bill of Lading is a document issued by a carrier that acts as a receipt for goods, a contract of carriage and, in many cases, a document of title.",
+        "explain": "It is needed to ship and claim goods, especially in sea freight.",
+        "example": "The shipping line issues a Bill of Lading when the container is loaded on the ship.",
+        "keywords": "bill of lading, carrier, shipping document, title",
+        "tip": "Remember its three roles: receipt, contract and title.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are Incoterms?",
+        "a": "Incoterms are international trade terms published by the ICC that define who is responsible for transport, insurance, duties and risk between a buyer and a seller.",
+        "explain": "They avoid confusion about who pays for what and at which point the risk passes.",
+        "example": "Under FOB the seller is responsible until the goods are loaded on the ship.",
+        "keywords": "Incoterms, FOB, CIF, risk, responsibility",
+        "tip": "Be ready to explain one or two terms such as FOB and EXW.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is lead time?",
+        "a": "Lead time is the total time between placing an order and receiving the goods.",
+        "explain": "Shorter and more predictable lead times let a company hold less inventory.",
+        "example": "If you order on Monday and the goods arrive on Friday, the lead time is four days.",
+        "keywords": "lead time, order, delivery, delay",
+        "tip": "Mention both the length and the variability of lead times.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is demand forecasting?",
+        "a": "Demand forecasting is estimating how much customers will buy in the future using past sales, trends and market information.",
+        "explain": "Accurate forecasts help plan purchases, production and inventory.",
+        "example": "A retailer uses last year's festival sales to estimate how many items to stock this year.",
+        "keywords": "forecasting, demand, sales history, planning",
+        "tip": "Say that forecasts are never perfect and should be reviewed regularly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What factors do you consider when selecting a supplier?",
+        "a": "Consider price, quality, delivery reliability, capacity, financial stability, location, communication, certifications and ethical practices.",
+        "explain": "The cheapest supplier is not always the best because poor quality or late deliveries create hidden costs.",
+        "example": "Choosing a supplier with a slightly higher price but a 98 percent on-time record over a cheaper but unreliable one.",
+        "keywords": "supplier selection, quality, price, reliability",
+        "tip": "Mention total cost, not just unit price.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main modes of transportation?",
+        "a": "The main modes are road, rail, sea, air and pipeline.",
+        "explain": "Each mode differs in cost, speed, capacity and reliability, so the choice depends on the shipment.",
+        "example": "Air freight for urgent medicines and sea freight for bulk machinery.",
+        "keywords": "road, rail, sea, air, transportation modes",
+        "tip": "Compare modes using cost versus speed.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is last-mile delivery?",
+        "a": "Last-mile delivery is the final step of the delivery process where the product moves from a local hub or warehouse to the customer's doorstep.",
+        "explain": "It is often the most expensive and most visible part of delivery.",
+        "example": "A courier delivering a parcel from the local depot to a customer's home.",
+        "keywords": "last mile, delivery, courier, customer",
+        "tip": "Mention that it is costly because of many small stops.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a 3PL?",
+        "a": "A 3PL (third-party logistics provider) is an outside company that manages logistics services such as warehousing, transportation and distribution for another business.",
+        "explain": "Companies use 3PLs to reduce cost, gain expertise and focus on their core business.",
+        "example": "An apparel brand hires a 3PL to store and ship its online orders.",
+        "keywords": "3PL, outsourcing, warehousing, transportation",
+        "tip": "Mention one benefit and one risk of outsourcing.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an SKU?",
+        "a": "An SKU (Stock Keeping Unit) is a unique code assigned to each product variant so it can be tracked in inventory.",
+        "explain": "Different sizes, colours or packs of the same product have different SKUs.",
+        "example": "A blue shirt in size medium has a different SKU from the same shirt in size large.",
+        "keywords": "SKU, stock keeping unit, product code, inventory",
+        "tip": "Say that SKUs make tracking and reporting accurate.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are stock-out and overstock?",
+        "a": "A stock-out happens when an item is unavailable when customers want it, and overstock happens when you hold more inventory than needed.",
+        "explain": "Stock-outs lose sales and customers, while overstock ties up cash and storage space.",
+        "example": "A shop running out of rice during a festival is a stock-out; a warehouse full of unsold seasonal items is overstock.",
+        "keywords": "stock-out, overstock, inventory balance, cost",
+        "tip": "Say that supply chain work is about finding the right balance.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are FIFO and FEFO?",
+        "a": "FIFO (First In, First Out) means the oldest stock is used or sold first, while FEFO (First Expired, First Out) means the stock that expires first is used first.",
+        "explain": "FEFO is important for products with expiry dates to reduce wastage.",
+        "example": "A medicine warehouse ships batches with the nearest expiry date first.",
+        "keywords": "FIFO, FEFO, expiry, stock rotation",
+        "tip": "Mention that FEFO is used for food and pharma.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is ERP?",
+        "a": "ERP (Enterprise Resource Planning) is integrated software that manages core business functions such as purchasing, inventory, production, sales and finance in one system.",
+        "explain": "It gives all departments a single, up-to-date view of data.",
+        "example": "When goods are received, the ERP updates inventory and triggers the supplier payment process.",
+        "keywords": "ERP, SAP, integrated system, data",
+        "tip": "Name an ERP you know, such as SAP, Oracle or Tally.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a WMS?",
+        "a": "A WMS (Warehouse Management System) is software that controls warehouse operations such as receiving, storing, picking and shipping, and tracks stock locations.",
+        "explain": "It improves accuracy and speed by directing workers and updating inventory in real time.",
+        "example": "A WMS tells a picker which bin to go to and which item to pick.",
+        "keywords": "WMS, warehouse, tracking, picking",
+        "tip": "Say that it improves inventory accuracy.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a KPI in supply chain?",
+        "a": "A KPI (Key Performance Indicator) is a measurable value that shows how well a supply chain process is performing against its targets.",
+        "explain": "KPIs help teams spot problems and track improvement.",
+        "example": "On-time delivery percentage, inventory turnover and order accuracy.",
+        "keywords": "KPI, performance, measurement, targets",
+        "tip": "Name three KPIs and say what each tells you.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is On-Time Delivery (OTD)?",
+        "a": "On-Time Delivery is the percentage of orders delivered on or before the promised date.",
+        "explain": "It shows how reliable the supply chain is for customers.",
+        "example": "If 95 of 100 orders arrive on time, OTD is 95 percent.",
+        "keywords": "on-time delivery, OTD, reliability, percentage",
+        "tip": "Give the formula: on-time orders divided by total orders, times 100.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Just-In-Time (JIT)?",
+        "a": "Just-In-Time is a strategy where materials arrive only when they are needed in production, which keeps inventory low.",
+        "explain": "It cuts holding cost but needs reliable suppliers because there is little buffer stock.",
+        "example": "A car plant receives seats from a nearby supplier just hours before they are fitted.",
+        "keywords": "JIT, low inventory, lean, suppliers",
+        "tip": "Mention the risk: it is sensitive to delays.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is lean in supply chain?",
+        "a": "Lean is an approach that focuses on removing waste and non-value-adding activities while delivering value to the customer.",
+        "explain": "It improves efficiency, reduces cost and shortens lead times.",
+        "example": "Reorganising a warehouse layout to cut unnecessary walking for pickers.",
+        "keywords": "lean, waste, efficiency, value",
+        "tip": "Mention waste examples such as waiting, over-processing and excess stock.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is cross-docking?",
+        "a": "Cross-docking is a practice where incoming goods are moved directly to outgoing vehicles with little or no storage in between.",
+        "explain": "It reduces handling, storage cost and delivery time.",
+        "example": "Fresh produce arriving at a hub is immediately loaded onto trucks for stores.",
+        "keywords": "cross-docking, direct transfer, no storage, speed",
+        "tip": "Say that it works best with predictable, fast-moving goods.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is reverse logistics?",
+        "a": "Reverse logistics is the process of moving goods from the customer back to the seller or manufacturer for returns, repair, recycling or disposal.",
+        "explain": "Handling returns efficiently saves cost and keeps customers happy.",
+        "example": "A customer returns a defective phone, which is inspected, repaired and resold.",
+        "keywords": "reverse logistics, returns, repair, recycling",
+        "tip": "Mention that returns are growing with e-commerce.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is customs clearance?",
+        "a": "Customs clearance is the process of getting imported or exported goods approved by customs authorities by submitting documents and paying applicable duties and taxes.",
+        "explain": "Goods cannot enter or leave a country legally until they are cleared.",
+        "example": "An importer submits the invoice, packing list and bill of lading to clear goods at the port.",
+        "keywords": "customs, clearance, duties, import, export",
+        "tip": "Mention that wrong documents cause delays and penalties.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How is Excel used in supply chain work?",
+        "a": "Excel is used to track inventory, analyse orders and suppliers, calculate KPIs, create reports and build simple forecasts using formulas, pivot tables and charts.",
+        "explain": "It is a flexible tool that most supply chain teams use daily.",
+        "example": "Using a pivot table to see monthly purchases by supplier and VLOOKUP to match item prices.",
+        "keywords": "Excel, pivot table, VLOOKUP, reports",
+        "tip": "Mention the specific functions you are comfortable with.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are barcodes and RFID used for in supply chain?",
+        "a": "Barcodes and RFID tags are used to identify and track products automatically as they move through receiving, storage and shipping.",
+        "explain": "Barcodes need line-of-sight scanning, while RFID tags can be read from a distance without scanning each item.",
+        "example": "Scanning a barcode when goods are received updates stock instantly in the system.",
+        "keywords": "barcode, RFID, tracking, scanning",
+        "tip": "Say that both reduce manual errors.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is safety stock?",
+        "a": "Safety stock is extra inventory held as a buffer against uncertainty in demand or supplier delivery times.",
+        "explain": "It prevents stock-outs but too much of it increases holding costs.",
+        "example": "A shop keeps 20 extra units of a popular item in case a delivery is late.",
+        "keywords": "safety stock, buffer, uncertainty, stock-out",
+        "tip": "Mention that the level depends on variability and the target service level.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a cold chain?",
+        "a": "A cold chain is a temperature-controlled supply chain used to store and transport products such as vaccines, dairy and frozen food.",
+        "explain": "Keeping the right temperature at every step protects quality and safety.",
+        "example": "Vaccines moved in refrigerated trucks and cold storage rooms.",
+        "keywords": "cold chain, temperature control, refrigerated, perishables",
+        "tip": "Mention monitoring temperature with data loggers.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a supply chain disruption? Give examples.",
+        "a": "A supply chain disruption is an unexpected event that interrupts the normal flow of goods, such as a natural disaster, strike, supplier failure, port congestion or pandemic.",
+        "explain": "Disruptions can cause delays, shortages and higher costs.",
+        "example": "A port strike delaying imported components by two weeks.",
+        "keywords": "disruption, risk, delay, shortage",
+        "tip": "Add one action you would take, such as alternate suppliers or routes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a cycle count?",
+        "a": "A cycle count is the regular counting of a small section of inventory to check that physical stock matches system records, without stopping operations.",
+        "explain": "It finds errors early and improves inventory accuracy during the year.",
+        "example": "Counting fast-moving items every week and slow-moving items every quarter.",
+        "keywords": "cycle count, stock audit, accuracy, records",
+        "tip": "Contrast it with a full annual physical stock-take.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How do you communicate effectively with suppliers and internal teams?",
+        "a": "Be clear, concise and polite, confirm key details in writing, follow up on deadlines and keep everyone updated on changes.",
+        "explain": "Clear communication prevents misunderstandings that cause delays and errors.",
+        "example": "Sending a confirmation email with quantities and dates after a phone call with a supplier.",
+        "keywords": "communication, email, follow-up, clarity",
+        "tip": "Give a real example of how clear communication solved a problem.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How would you tell a customer their order is delayed?",
+        "a": "Inform the customer as early as possible, apologise, explain the reason briefly, give a revised delivery date and offer a solution where possible.",
+        "explain": "Customers accept delays better when they are informed honestly and early.",
+        "example": "Calling the customer the same day, giving a new date and offering partial shipment.",
+        "keywords": "customer communication, delay, honesty, solution",
+        "tip": "Never hide a delay or promise a date you cannot meet.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What does professional ethics mean in supply chain?",
+        "a": "It means acting honestly, fairly and responsibly, such as avoiding bribes, treating suppliers equally, keeping accurate records and protecting company information.",
+        "explain": "Ethical behaviour builds trust and protects the company from legal and reputational harm.",
+        "example": "Refusing a personal gift from a supplier who is bidding for a contract.",
+        "keywords": "ethics, honesty, fairness, integrity",
+        "tip": "Give a short example showing you would choose integrity over convenience.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a conflict of interest in procurement?",
+        "a": "A conflict of interest occurs when personal interests, such as a relationship or financial stake, could influence or appear to influence a buying decision.",
+        "explain": "Such conflicts must be declared so decisions remain fair and transparent.",
+        "example": "Awarding a contract to a company owned by a relative without telling the company.",
+        "keywords": "conflict of interest, procurement, transparency, fairness",
+        "tip": "Say that you would disclose it and step away from the decision.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Why is accurate documentation important in supply chain?",
+        "a": "Accurate documents such as POs, invoices, delivery notes and shipping papers prevent payment errors, customs delays, disputes and compliance problems.",
+        "explain": "Documents are the proof of what was ordered, shipped and received.",
+        "example": "A wrong quantity on an invoice can delay payment and cause a dispute.",
+        "keywords": "documentation, accuracy, compliance, records",
+        "tip": "Mention checking documents twice before sending them.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How do you prioritise when you have many urgent orders?",
+        "a": "Check deadlines, customer importance, order value and penalties, then plan the sequence, communicate with the teams involved and update stakeholders on progress.",
+        "explain": "Clear prioritisation avoids confusion and ensures the most critical orders are handled first.",
+        "example": "Dispatching a hospital order before a routine retail order that has a later due date.",
+        "keywords": "prioritisation, urgency, deadlines, planning",
+        "tip": "Show that you use a method instead of just working harder.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Goods Receipt Note (GRN)?",
+        "a": "A GRN is a document that records goods received from a supplier, confirming the items, quantity and condition on arrival.",
+        "explain": "It is compared with the PO and invoice before payment is approved.",
+        "example": "The warehouse issues a GRN after counting and checking 500 cartons against the PO.",
+        "keywords": "GRN, goods receipt, receiving, verification",
+        "tip": "Mention that damages or shortages are noted on the GRN.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is dead stock or obsolete inventory?",
+        "a": "Dead stock is inventory that has not sold or been used for a long time and is unlikely to be, often because it is outdated, damaged or no longer in demand.",
+        "explain": "It wastes space and cash and may have to be discounted or written off.",
+        "example": "Old model phone covers that no one buys after a new phone is launched.",
+        "keywords": "dead stock, obsolete, slow-moving, write-off",
+        "tip": "Say that regular stock reviews help prevent it.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a sustainable or green supply chain?",
+        "a": "A sustainable supply chain reduces environmental and social harm by using less energy, cutting waste, using eco-friendly packaging and sourcing responsibly.",
+        "explain": "Customers, regulators and investors increasingly expect sustainable practices.",
+        "example": "Combining shipments to reduce the number of trucks on the road.",
+        "keywords": "sustainability, green, carbon, waste reduction",
+        "tip": "Mention one practical action you could take in this role.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How do you stay updated on supply chain trends?",
+        "a": "Follow industry news, professional bodies and LinkedIn groups, take online courses and certifications, and learn from colleagues and practical projects.",
+        "explain": "The field changes quickly with new technologies and global events.",
+        "example": "Reading about warehouse automation and taking a short course on inventory management.",
+        "keywords": "learning, trends, certification, growth",
+        "tip": "Mention one specific source or course you actually use.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are your strengths and weaknesses for this role?",
+        "a": "Share genuine strengths such as organisation, attention to detail and communication, and a real weakness that you are actively improving.",
+        "explain": "The interviewer wants honesty and self-awareness.",
+        "example": "My weakness was delegating tasks, so I now use checklists and clear handovers.",
+        "keywords": "strengths, weakness, self-awareness, improvement",
+        "tip": "Always say what you are doing to improve the weakness.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Describe a small supply chain project you have done or would like to do.",
+        "a": "Describe a simple project, such as tracking inventory in Excel, analysing supplier delivery performance or mapping a product's supply chain, with the steps and the result.",
+        "explain": "A small project shows practical skills and initiative even without long experience.",
+        "example": "I built an Excel sheet to track stock levels and reorder points for a small shop and reduced stock-outs.",
+        "keywords": "project, Excel, inventory tracking, initiative",
+        "tip": "Explain the problem, what you did and the result in three sentences.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is EOQ and how is it calculated?",
+        "a": "Economic Order Quantity (EOQ) is the order size that minimises the total of ordering and holding costs, calculated as the square root of (2 x annual demand x ordering cost per order / holding cost per unit per year).",
+        "explain": "Ordering too often raises ordering cost, while ordering too much raises holding cost, and EOQ finds the balance.",
+        "example": "Annual demand 1,200 units, ordering cost 50, holding cost 6 per unit gives EOQ = square root of (2 x 1200 x 50 / 6) = about 141 units.",
+        "keywords": "EOQ, ordering cost, holding cost, order quantity",
+        "tip": "Mention its assumptions: constant demand and fixed costs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the Reorder Point and how do you calculate it?",
+        "a": "The reorder point is the stock level at which a new order should be placed, calculated as average daily demand x lead time in days + safety stock.",
+        "explain": "It ensures new stock arrives before existing stock runs out.",
+        "example": "Daily demand 20 units, lead time 5 days and safety stock 30 gives a reorder point of 130 units.",
+        "keywords": "reorder point, lead time demand, safety stock, replenishment",
+        "tip": "Show the formula and one worked example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you calculate safety stock?",
+        "a": "A common formula is safety stock = Z x standard deviation of demand during lead time, where Z is the factor for the target service level.",
+        "explain": "Higher demand or lead time variability and higher service targets need more safety stock.",
+        "example": "For a 95 percent service level Z is about 1.65, so with a lead time demand standard deviation of 20 units, safety stock is about 33 units.",
+        "keywords": "safety stock, Z-score, service level, variability",
+        "tip": "Mention both demand variability and lead time variability.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ABC analysis?",
+        "a": "ABC analysis classifies inventory into A items (high value, few items), B items (medium) and C items (low value, many items) based on their annual consumption value.",
+        "explain": "It helps focus control and attention on the items that matter most financially.",
+        "example": "About 20 percent of items (A) may account for around 70 to 80 percent of the annual usage value.",
+        "keywords": "ABC analysis, Pareto, classification, inventory control",
+        "tip": "Explain how you would manage A, B and C items differently.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ABC-XYZ analysis?",
+        "a": "ABC-XYZ combines value-based ABC classification with XYZ classification, which groups items by demand variability: X is stable, Y is moderately variable and Z is highly variable.",
+        "explain": "It helps decide how much safety stock and what forecasting method each item needs.",
+        "example": "An AX item is high value with steady demand and can run on tight, lean replenishment, while a CZ item is low value with erratic demand.",
+        "keywords": "ABC, XYZ, demand variability, segmentation",
+        "tip": "Say that ABC looks at value while XYZ looks at predictability.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is inventory turnover and how is it calculated?",
+        "a": "Inventory turnover is how many times inventory is sold and replaced in a period, calculated as cost of goods sold divided by average inventory.",
+        "explain": "A higher turnover generally means efficient inventory use, but too high can mean frequent stock-outs.",
+        "example": "COGS of 12 million and average inventory of 3 million gives a turnover of 4 times per year.",
+        "keywords": "inventory turnover, COGS, average inventory, efficiency",
+        "tip": "Also mention days of inventory as 365 divided by turnover.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Days of Inventory (DIO) or Days of Supply?",
+        "a": "Days of inventory shows how many days current stock will last at the current usage rate, calculated as average inventory divided by daily COGS or daily demand.",
+        "explain": "It helps judge whether stock levels are too high or too low.",
+        "example": "If you hold 600 units and sell 30 units a day, you have 20 days of supply.",
+        "keywords": "days of inventory, DIO, days of supply, stock cover",
+        "tip": "Relate it to your target stock cover for each item class.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between fill rate and service level?",
+        "a": "Fill rate is the percentage of demand quantity that is delivered from stock, while service level (cycle service level) is the probability of not having a stock-out during a replenishment cycle.",
+        "explain": "A product can have a high service level but still a lower fill rate if shortages are large when they happen.",
+        "example": "If customers order 1,000 units and 970 are shipped from stock, the fill rate is 97 percent.",
+        "keywords": "fill rate, service level, stock-out, demand",
+        "tip": "Clearly define both before comparing them.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is OTIF and why is it important?",
+        "a": "OTIF (On-Time In-Full) is the percentage of orders delivered both on time and in the complete requested quantity.",
+        "explain": "It is a stricter measure than on-time delivery alone because late or short deliveries both count as failures.",
+        "example": "If 85 of 100 orders are both on time and complete, OTIF is 85 percent.",
+        "keywords": "OTIF, on-time, in-full, customer service",
+        "tip": "Mention that many retailers penalise suppliers for low OTIF.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are common demand forecasting methods?",
+        "a": "Common methods include moving average, weighted moving average, exponential smoothing, trend and seasonality models, regression and, for advanced cases, machine learning.",
+        "explain": "The right method depends on the demand pattern and the data available.",
+        "example": "A 3-month moving average for stable items and exponential smoothing with seasonality for festival items.",
+        "keywords": "forecasting, moving average, exponential smoothing, seasonality",
+        "tip": "Say that qualitative input from sales also matters.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you measure forecast accuracy?",
+        "a": "Use metrics such as MAPE (mean absolute percentage error), MAD or MAE and bias, which compare forecasts with actual demand.",
+        "explain": "Accuracy shows how reliable the forecast is, and bias shows whether you consistently over or under forecast.",
+        "example": "If forecast was 100 and actual was 80, the absolute percentage error is 25 percent of actual.",
+        "keywords": "forecast accuracy, MAPE, MAD, bias",
+        "tip": "Mention tracking bias because it shows systematic over or under forecasting.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is MRP and how does it work?",
+        "a": "Material Requirements Planning (MRP) calculates what materials are needed, in what quantity and when, using the production plan, bill of materials and current inventory.",
+        "explain": "It makes sure components are available for production without holding excess stock.",
+        "example": "To make 100 chairs, MRP works out the wood, screws and fabric needed and suggests purchase orders with dates.",
+        "keywords": "MRP, bill of materials, planning, requirements",
+        "tip": "List the three inputs: master schedule, BOM and inventory records.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is S&OP?",
+        "a": "Sales and Operations Planning (S&OP) is a regular cross-functional process that aligns demand, supply, finance and strategy into one agreed plan.",
+        "explain": "It reduces conflict between sales, production and finance and improves planning accuracy.",
+        "example": "A monthly meeting where sales, supply chain and finance agree on the production plan for the next quarter.",
+        "keywords": "S&OP, demand plan, supply plan, alignment",
+        "tip": "Say that its value is in one shared plan and one set of numbers.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a Bill of Materials (BOM)?",
+        "a": "A BOM is a structured list of all raw materials, components and quantities needed to produce one unit of a finished product.",
+        "explain": "It is the basis for material planning, costing and purchasing.",
+        "example": "The BOM of a table lists one top, four legs, 16 screws and one packaging box.",
+        "keywords": "BOM, components, quantities, production",
+        "tip": "Mention that an inaccurate BOM causes shortages or excess stock.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is three-way matching?",
+        "a": "Three-way matching compares the purchase order, the goods receipt note and the supplier invoice, and payment is released only if all three agree.",
+        "explain": "It prevents overpayment, duplicate payments and payment for goods not received.",
+        "example": "The PO says 100 units, the GRN shows 95 received and the invoice says 100, so the mismatch is resolved before payment.",
+        "keywords": "three-way match, PO, GRN, invoice, control",
+        "tip": "Describe it as a key financial control in procure-to-pay.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between RFI, RFQ and RFP?",
+        "a": "An RFI requests general information about suppliers, an RFQ requests prices for clearly defined items, and an RFP requests detailed proposals for complex needs.",
+        "explain": "Each is used at a different stage of supplier selection depending on how well defined the requirement is.",
+        "example": "Use an RFQ to buy standard packaging cartons and an RFP to select a 3PL partner.",
+        "keywords": "RFI, RFQ, RFP, sourcing, tender",
+        "tip": "Give one example of when you would use each.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the Procure-to-Pay (P2P) process?",
+        "a": "Procure-to-Pay covers the steps from identifying a need and raising a purchase requisition to approval, PO, goods receipt, invoice verification and payment.",
+        "explain": "A controlled P2P process ensures proper approvals, accurate records and timely payments.",
+        "example": "Requisition, approval, PO to supplier, goods received, invoice matched, payment made.",
+        "keywords": "procure to pay, P2P, requisition, PO, payment",
+        "tip": "Walk through the steps in order and name the control at each step.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the Order-to-Cash (O2C) process?",
+        "a": "Order-to-Cash covers receiving a customer order, credit check, order processing, picking and shipping, invoicing and collecting payment.",
+        "explain": "A smooth O2C cycle speeds up delivery and improves cash flow.",
+        "example": "Customer order, credit approval, dispatch, invoice, payment received.",
+        "keywords": "order to cash, O2C, invoicing, collection",
+        "tip": "Contrast it with P2P: one is buying, the other is selling.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain EXW, FOB, CIF and DDP.",
+        "a": "EXW means the buyer takes responsibility from the seller's premises, FOB means the seller is responsible until goods are loaded on the ship, CIF means the seller pays freight and insurance to the destination port, and DDP means the seller delivers with all duties paid to the buyer's location.",
+        "explain": "These terms show how responsibility, cost and risk shift between seller and buyer.",
+        "example": "Under DDP the seller bears almost all cost and risk, while under EXW the buyer bears nearly all of it.",
+        "keywords": "Incoterms, EXW, FOB, CIF, DDP",
+        "tip": "Mention that the risk transfer point is different from the cost responsibility point in some terms.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between FTL and LTL?",
+        "a": "FTL (Full Truckload) uses an entire truck for one shipper's goods, while LTL (Less Than Truckload) shares truck space between several shippers' smaller shipments.",
+        "explain": "FTL is faster and has less handling, while LTL is more cost-effective for small volumes.",
+        "example": "Shipping 20 pallets by FTL, but 3 pallets by LTL.",
+        "keywords": "FTL, LTL, truckload, freight cost",
+        "tip": "Say that choice depends on shipment size, urgency and cost.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you calculate transportation cost per unit?",
+        "a": "Divide the total transportation cost, including freight, fuel, tolls, handling and any surcharges, by the number of units shipped.",
+        "explain": "It lets you compare carriers, routes and modes on a like-for-like basis.",
+        "example": "A truck costing 30,000 and carrying 1,500 units has a transport cost of 20 per unit.",
+        "keywords": "transport cost, cost per unit, freight, comparison",
+        "tip": "Mention that higher truck utilisation lowers the cost per unit.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What does a Transportation Management System (TMS) do?",
+        "a": "A TMS plans, executes and tracks shipments by selecting carriers, optimising routes, managing freight rates and providing shipment visibility.",
+        "explain": "It reduces freight cost and improves delivery reliability.",
+        "example": "A TMS compares carrier quotes and recommends the cheapest option that meets the delivery date.",
+        "keywords": "TMS, carrier selection, route optimisation, tracking",
+        "tip": "Mention freight audit and payment as a common TMS feature.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the common order picking methods in a warehouse?",
+        "a": "Common methods are discrete picking (one order at a time), batch picking (several orders together), zone picking (pickers assigned to zones) and wave picking (orders released in scheduled groups).",
+        "explain": "The best method depends on order volume, order size and warehouse layout.",
+        "example": "Batch picking is efficient for many small orders with similar items.",
+        "keywords": "picking, batch, zone, wave, warehouse",
+        "tip": "Mention how WMS supports these methods.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is slotting and how does warehouse layout affect efficiency?",
+        "a": "Slotting is deciding where each product is stored, placing fast-moving items closest to the dispatch area and heavy items at lower levels to cut travel time and effort.",
+        "explain": "A good layout reduces picking time, errors and congestion.",
+        "example": "Moving the top 50 selling SKUs to the front aisles reduced walking distance for pickers.",
+        "keywords": "slotting, layout, travel time, fast-moving",
+        "tip": "Mention using ABC analysis to guide slotting.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you improve inventory record accuracy?",
+        "a": "Use regular cycle counts, barcode scanning, clear location labelling, proper receiving and issue procedures, and investigate and correct every discrepancy at its root cause.",
+        "explain": "Accurate records prevent stock-outs, wrong promises to customers and financial errors.",
+        "example": "Introducing daily cycle counts for A items raised inventory accuracy from 90 to 98 percent.",
+        "keywords": "inventory accuracy, cycle count, discrepancy, scanning",
+        "tip": "Say that fixing the root cause matters more than just correcting numbers.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the inventory valuation methods?",
+        "a": "The main methods are FIFO (oldest cost first), weighted average cost and, where allowed, LIFO (latest cost first).",
+        "explain": "The method affects reported cost of goods sold, profit and the value of closing stock.",
+        "example": "When prices rise, FIFO shows lower COGS and higher profit than weighted average.",
+        "keywords": "FIFO, LIFO, weighted average, valuation",
+        "tip": "Mention that accounting rules differ by country.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is landed cost?",
+        "a": "Landed cost is the total cost of getting a product to your location, including purchase price, freight, insurance, customs duty, taxes, handling and other charges.",
+        "explain": "It gives the true cost of a product and helps compare local and imported options fairly.",
+        "example": "A product priced at 100 abroad may cost 135 after freight, duty and clearance charges.",
+        "keywords": "landed cost, freight, duty, total cost",
+        "tip": "Always say you compare suppliers on landed cost, not just unit price.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you build and use a supplier scorecard?",
+        "a": "Define measures such as quality, on-time delivery, price competitiveness, responsiveness and compliance, give each a weight, score the supplier regularly and share the results.",
+        "explain": "A scorecard gives objective evidence for supplier reviews, improvement plans and sourcing decisions.",
+        "example": "A supplier scoring 70 percent overall is placed on an improvement plan with monthly reviews.",
+        "keywords": "supplier scorecard, performance, weights, review",
+        "tip": "Mention sharing feedback with the supplier so they can improve.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the cash-to-cash cycle time?",
+        "a": "Cash-to-cash cycle time is the number of days between paying suppliers for materials and receiving cash from customers, calculated as days of inventory + days of receivables - days of payables.",
+        "explain": "A shorter cycle means less cash is tied up in the business.",
+        "example": "45 days of inventory + 30 days of receivables - 40 days of payables = 35 days.",
+        "keywords": "cash to cash, working capital, DIO, DSO, DPO",
+        "tip": "Link it to working capital improvement.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Which Excel functions and features do you use for supply chain analysis?",
+        "a": "I use VLOOKUP or XLOOKUP, INDEX-MATCH, SUMIFS, COUNTIFS, IF statements, pivot tables, conditional formatting, charts and basic what-if analysis.",
+        "explain": "These help match data, summarise orders and stock, flag exceptions and report KPIs quickly.",
+        "example": "A pivot table showing monthly purchase value by supplier with conditional formatting for late deliveries.",
+        "keywords": "Excel, XLOOKUP, pivot table, SUMIFS, reporting",
+        "tip": "Be ready to demonstrate one or two of these live.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How can SQL help in supply chain work?",
+        "a": "SQL lets you pull and summarise data from databases such as orders, inventory and shipments, for example with SELECT, JOIN, GROUP BY and WHERE.",
+        "explain": "It allows faster and larger-scale analysis than manual spreadsheet work.",
+        "example": "SELECT supplier, COUNT(*) AS late_orders FROM orders WHERE delivery_date > promised_date GROUP BY supplier;",
+        "keywords": "SQL, JOIN, GROUP BY, data analysis",
+        "tip": "Say you can at least write basic queries and read results.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you build a supply chain KPI dashboard in Power BI or Tableau?",
+        "a": "Connect to clean data, define KPIs such as OTIF, inventory turnover and stock-outs, build clear visuals with filters by date, region and product, and review it with users.",
+        "explain": "A good dashboard turns data into quick, actionable insight for managers.",
+        "example": "A one-page dashboard showing OTIF trend, top delayed suppliers and inventory by category.",
+        "keywords": "dashboard, Power BI, Tableau, KPIs, visualisation",
+        "tip": "Keep it simple and focused on decisions, not decoration.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the main SAP modules used in supply chain?",
+        "a": "The main modules are MM (Materials Management) for procurement and inventory, SD (Sales and Distribution) for orders and billing, WM or EWM for warehouse management and PP for production planning.",
+        "explain": "They work together so that a sales order, stock movement and invoice are connected.",
+        "example": "A sales order in SD triggers a stock check in MM and a pick task in warehouse management.",
+        "keywords": "SAP, MM, SD, WM, PP",
+        "tip": "Talk only about the modules you have actually used or studied.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are EDI and ASN?",
+        "a": "EDI (Electronic Data Interchange) is the automated exchange of business documents between systems, and an ASN (Advance Shipping Notice) is an electronic notice from a supplier that tells you what is being shipped and when it will arrive.",
+        "explain": "They reduce manual entry and let the receiving warehouse prepare in advance.",
+        "example": "A supplier sends an ASN with carton details, and the warehouse plans labour and dock space accordingly.",
+        "keywords": "EDI, ASN, electronic documents, receiving",
+        "tip": "Mention faster, error-free receiving as the main benefit.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Kanban?",
+        "a": "Kanban is a pull-based signalling system where a card or signal triggers replenishment only when stock is consumed.",
+        "explain": "It keeps inventory low and prevents overproduction.",
+        "example": "When an empty bin of screws is returned, it signals the supplier or stores to refill it.",
+        "keywords": "Kanban, pull system, replenishment, signal",
+        "tip": "Link Kanban to lean and JIT.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the eight wastes of lean?",
+        "a": "The eight wastes are defects, overproduction, waiting, non-utilised talent, transportation, inventory, motion and extra processing (often remembered as DOWNTIME).",
+        "explain": "Identifying these wastes shows where to improve efficiency and cut cost.",
+        "example": "Workers waiting for forklifts is waiting waste; extra stock beyond demand is inventory waste.",
+        "keywords": "lean, eight wastes, DOWNTIME, waste reduction",
+        "tip": "Give one supply chain example for at least three wastes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 5S?",
+        "a": "5S is a workplace organisation method with five steps: Sort, Set in order, Shine, Standardise and Sustain.",
+        "explain": "It creates a clean, organised, safe workplace and reduces time wasted searching for items.",
+        "example": "Labelling shelves and removing unused items in a store room so items are found in seconds.",
+        "keywords": "5S, sort, set in order, shine, standardise, sustain",
+        "tip": "Say that sustaining the habit is the hardest step.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is DMAIC?",
+        "a": "DMAIC is the Six Sigma problem-solving method: Define, Measure, Analyse, Improve and Control.",
+        "explain": "It gives a data-driven structure for finding root causes and fixing process problems.",
+        "example": "Reducing late dispatches by measuring delays, finding the cause in picking, fixing the process and monitoring results.",
+        "keywords": "DMAIC, Six Sigma, root cause, improvement",
+        "tip": "Describe a problem you would solve using these five steps.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between hub-and-spoke and direct shipping?",
+        "a": "Hub-and-spoke routes goods through a central hub before they go to destinations, while direct shipping sends goods straight from origin to destination.",
+        "explain": "Hub-and-spoke consolidates volumes and lowers cost on many routes, while direct shipping is faster for large or urgent shipments.",
+        "example": "A courier moves parcels from many cities to a central hub for sorting, then onwards to destination cities.",
+        "keywords": "hub and spoke, direct shipping, consolidation, network",
+        "tip": "Explain with a cost versus speed trade-off.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What documents are required for import and export, and what is an HS code?",
+        "a": "Typical documents are the commercial invoice, packing list, bill of lading or airway bill, certificate of origin and customs declaration, while an HS code is a standard code that classifies a product for customs duty and statistics.",
+        "explain": "A wrong HS code or missing document can cause delays, penalties and wrong duty payment.",
+        "example": "The HS code of a product determines which duty rate applies when it is imported.",
+        "keywords": "import, export, documents, HS code, customs",
+        "tip": "Say that you always double-check HS codes and documents before filing.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does a reverse logistics and RMA process work?",
+        "a": "The customer requests a return, the return is authorised with an RMA (Return Merchandise Authorisation) number, goods are collected and inspected, and then restocked, repaired, refurbished, recycled or scrapped, with a refund or replacement issued.",
+        "explain": "A clear process recovers value from returns and keeps customers satisfied.",
+        "example": "A defective headphone is collected, tested, repaired and sold as refurbished.",
+        "keywords": "reverse logistics, RMA, returns, inspection",
+        "tip": "Mention tracking return reasons to fix root causes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you decide between make or buy?",
+        "a": "Compare total cost, quality, capacity, expertise, strategic importance, risk and flexibility of making the item in-house versus buying from a supplier.",
+        "explain": "Core, high-value capabilities are often kept in-house, while non-core items are bought from specialists.",
+        "example": "A company buys standard packaging but makes its own proprietary component.",
+        "keywords": "make or buy, outsourcing, cost, core competence",
+        "tip": "Mention both cost and strategic factors in your answer.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the pros and cons of single sourcing versus multiple sourcing?",
+        "a": "Single sourcing gives stronger partnership, volume discounts and simpler management but higher supply risk, while multiple sourcing reduces risk and increases bargaining power but may mean higher management effort and less volume leverage.",
+        "explain": "The right choice depends on item criticality and supplier risk.",
+        "example": "Using two suppliers for a critical component to avoid a production stoppage.",
+        "keywords": "single sourcing, multiple sourcing, risk, bargaining power",
+        "tip": "Say that critical items usually justify a backup supplier.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "A key supplier says the delivery will be 10 days late. What do you do?",
+        "a": "Confirm the reason and the new date, assess the impact on production and customers, look for alternatives such as partial shipments, expediting or another supplier, and inform internal teams and customers promptly.",
+        "explain": "Quick, calm action and clear communication limit the damage from the delay.",
+        "example": "Arranging an air shipment for the critical part and using stock of other parts to keep the line running.",
+        "keywords": "supplier delay, impact assessment, alternatives, communication",
+        "tip": "Structure the answer as assess, act and communicate.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How can you reduce stock-outs and excess inventory at the same time?",
+        "a": "Improve forecast accuracy, segment items with ABC-XYZ, set safety stock by variability, shorten lead times, review slow movers regularly and align replenishment rules with real demand.",
+        "explain": "Excess and shortages often occur together because inventory is in the wrong place or based on poor forecasts.",
+        "example": "Cutting safety stock on stable A items and increasing it on volatile ones.",
+        "keywords": "stock-out, excess inventory, forecast, segmentation",
+        "tip": "Say that the answer is better planning, not just more or less stock.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you explain a stock-out problem to senior management?",
+        "a": "Present the facts briefly: what happened, the impact in sales and customers, the root cause, the actions taken, and what you need from management, supported by one or two clear numbers or charts.",
+        "explain": "Managers want a clear summary and a plan, not a long technical explanation.",
+        "example": "Stock-outs on 5 top items caused a 4 percent sales loss; the cause was a forecast error, and we are adjusting the reorder points.",
+        "keywords": "communication, management reporting, root cause, action plan",
+        "tip": "Lead with the impact and the solution.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "A supplier offers you an expensive gift during a tender. What do you do?",
+        "a": "Politely decline, report the offer according to company policy and make sure the supplier is assessed only on the tender criteria.",
+        "explain": "Accepting gifts during a tender can create a conflict of interest and harm fair competition.",
+        "example": "I would return the gift with a polite note and inform my manager or the compliance team.",
+        "keywords": "ethics, gifts, tender, conflict of interest, compliance",
+        "tip": "Show that you know the company policy and act transparently.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Your manager asks you to adjust inventory figures so the month-end report looks better. What do you do?",
+        "a": "Politely refuse to change figures without a valid reason, explain the risks of inaccurate reporting, offer to explain or fix the real cause of the gap and escalate through the proper channel if pressure continues.",
+        "explain": "Falsifying data is unethical, can be illegal and damages trust and decisions.",
+        "example": "I would show the real numbers with an action plan to recover instead of changing them.",
+        "keywords": "ethics, data integrity, reporting, escalation",
+        "tip": "Be firm but respectful, and always offer a constructive alternative.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle backorders and allocate limited stock?",
+        "a": "Prioritise by customer importance, order date, contractual commitments and margin, inform customers about delays and keep a clear record of backorders until they are filled.",
+        "explain": "A fair, clear allocation rule keeps customers informed and protects key relationships.",
+        "example": "Allocating scarce stock first to contracted customers and urgent hospital orders.",
+        "keywords": "backorder, allocation, prioritisation, customers",
+        "tip": "Mention transparent rules and proactive communication.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you forecast demand for a new product with no sales history?",
+        "a": "Use similar product history, market research, pilot sales, input from sales and marketing, and early sales data, then update the forecast frequently as real data arrives.",
+        "explain": "Without history, judgement and analogies are used, and accuracy improves over time.",
+        "example": "Using the first-year sales of a similar earlier product as a starting point for the launch forecast.",
+        "keywords": "new product, forecasting, analogy, market research",
+        "tip": "Say that you start cautiously and update as data comes in.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "How would you design or redesign a supply chain network?",
+        "a": "Define service targets and constraints, collect demand, cost and location data, model options for the number and location of plants and warehouses, compare total landed cost and service, test scenarios and risks, then implement in phases.",
+        "explain": "Network design decides the long-term cost, speed and resilience of the whole supply chain.",
+        "example": "Moving from one central warehouse to three regional warehouses to cut delivery time from five days to two while keeping total cost similar.",
+        "keywords": "network design, facility location, total cost, service level",
+        "tip": "Always mention the trade-off between inventory, transport cost and service.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What causes the bullwhip effect and how do you reduce it?",
+        "a": "It is caused by demand forecast updating, batch ordering, price fluctuations and shortage gaming, and it is reduced by sharing real demand data, smaller and more frequent orders, stable pricing and better collaboration.",
+        "explain": "Order swings grow as they move upstream, causing excess stock at some points and shortages at others.",
+        "example": "Sharing daily point-of-sale data with suppliers so they plan on real demand instead of the distributor's inflated orders.",
+        "keywords": "bullwhip effect, information sharing, order batching, collaboration",
+        "tip": "Name at least three causes and two remedies.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is Total Cost of Ownership (TCO) and how do you use it in sourcing?",
+        "a": "TCO is the full cost of buying and using an item over its life, including price, freight, duty, quality failures, inventory holding, administration, risk and disposal.",
+        "explain": "The lowest purchase price often has higher total cost once hidden costs are counted.",
+        "example": "A cheaper supplier with a 6 percent defect rate can cost more overall than a higher-priced supplier with a 1 percent defect rate.",
+        "keywords": "TCO, hidden costs, sourcing, total cost",
+        "tip": "Give a numeric example comparing two suppliers.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you build a supply chain risk management framework?",
+        "a": "Identify risks, assess their likelihood and impact, prioritise them, define mitigation and contingency actions, assign owners, monitor early warning signals and review regularly.",
+        "explain": "A structured approach prepares the company before disruptions occur instead of reacting afterwards.",
+        "example": "A risk register listing single-source parts, with a plan to qualify a second supplier for each high-risk item.",
+        "keywords": "risk management, risk register, mitigation, contingency",
+        "tip": "Mention both prevention and recovery plans.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A major port closes for two weeks and your imports are stuck. What is your plan?",
+        "a": "Assess which orders and customers are affected, check stock cover, reroute or switch to other ports or modes, expedite critical items, talk to customers and suppliers early, and review the cost and service trade-offs.",
+        "explain": "Speed, prioritisation and communication matter most during a disruption.",
+        "example": "Air freighting only the top critical parts while rerouting the rest through another port.",
+        "keywords": "disruption, contingency, rerouting, prioritisation",
+        "tip": "Structure the answer as assess, prioritise, act and communicate.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you run an effective S&OP cycle?",
+        "a": "Follow a monthly cycle of data review, demand planning, supply planning, a pre-S&OP meeting to resolve gaps and an executive meeting to approve one plan, with clear owners and follow-up on decisions.",
+        "explain": "A disciplined cycle aligns sales, operations and finance around one set of numbers and reduces surprises.",
+        "example": "Sales and supply agree to add a second shift for two months to meet a planned promotion.",
+        "keywords": "S&OP, demand review, supply review, executive meeting",
+        "tip": "Stress cross-functional ownership and one version of the truth.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is multi-echelon inventory optimisation?",
+        "a": "It is the practice of setting inventory levels across all stages of the network (plant, central warehouse, regional warehouse, store) together rather than separately, to meet service targets at minimum total inventory.",
+        "explain": "Optimising each location alone usually results in more total stock than needed.",
+        "example": "Holding more buffer stock centrally and less at stores because the central stock can serve any region.",
+        "keywords": "multi-echelon, inventory optimisation, network, buffer stock",
+        "tip": "Link it to risk pooling.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are risk pooling and postponement?",
+        "a": "Risk pooling combines inventory or demand from several locations to reduce overall variability, and postponement delays final product customisation until demand is known.",
+        "explain": "Both reduce the inventory needed to maintain service because uncertainty is smaller at an aggregated or later stage.",
+        "example": "Keeping plain products in a central warehouse and adding the local label or packaging only after orders arrive.",
+        "keywords": "risk pooling, postponement, customisation, variability",
+        "tip": "Give one example of each.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are VMI and CPFR?",
+        "a": "VMI (Vendor Managed Inventory) means the supplier monitors and replenishes the customer's stock, and CPFR (Collaborative Planning, Forecasting and Replenishment) means trading partners jointly plan and forecast demand.",
+        "explain": "Both rely on information sharing to cut stock-outs, inventory and bullwhip effect.",
+        "example": "A supplier tracks a retailer's daily sales data and ships replenishment without waiting for orders.",
+        "keywords": "VMI, CPFR, collaboration, replenishment",
+        "tip": "Mention that both need trust and data sharing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Kraljic matrix and how is it used?",
+        "a": "The Kraljic matrix classifies purchased items by supply risk and profit impact into four groups: non-critical, leverage, bottleneck and strategic items.",
+        "explain": "Each group needs a different sourcing strategy, such as competitive bidding for leverage items and partnerships for strategic items.",
+        "example": "Office supplies are non-critical, while a rare component with one supplier is a strategic or bottleneck item.",
+        "keywords": "Kraljic matrix, sourcing strategy, supply risk, profit impact",
+        "tip": "Explain the strategy for each quadrant in a single line.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you prepare for and conduct a supplier negotiation?",
+        "a": "Research the market and costs, define your objectives and BATNA (best alternative), identify what matters to the supplier, plan concessions, negotiate on total value including price, terms, quality and service, and document the agreement.",
+        "explain": "Preparation and alternatives give you leverage and help create win-win deals.",
+        "example": "Trading a longer contract and volume commitment for a lower price and faster delivery.",
+        "keywords": "negotiation, BATNA, total value, win-win",
+        "tip": "Say that you protect the long-term relationship while seeking value.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you develop an underperforming supplier?",
+        "a": "Share clear performance data, agree on root causes and improvement targets, provide support or training, set a timeline with regular reviews and, if there is no improvement, prepare a backup supplier and exit plan.",
+        "explain": "Developing a supplier can be cheaper and less risky than replacing one, but it needs structure and deadlines.",
+        "example": "Working with a supplier to fix a packaging defect and reviewing defect rates monthly for six months.",
+        "keywords": "supplier development, performance, root cause, improvement plan",
+        "tip": "Mention having a contingency before escalating.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the key clauses in a supply contract?",
+        "a": "Key clauses include price and payment terms, quantity and delivery, quality specifications, SLAs and penalties, warranty, liability, confidentiality, force majeure, termination and dispute resolution.",
+        "explain": "Clear contracts prevent disputes and define responsibilities when things go wrong.",
+        "example": "A contract with a late delivery penalty of 1 percent of order value per week of delay.",
+        "keywords": "contract, SLA, force majeure, penalty, liability",
+        "tip": "Say that you would involve the legal team for the final wording.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is category management in procurement?",
+        "a": "Category management groups similar spend into categories and develops a tailored sourcing strategy for each based on market analysis, spend data and business needs.",
+        "explain": "It helps leverage volume, cut cost and manage risk more strategically than buying item by item.",
+        "example": "Consolidating all packaging purchases across plants and negotiating one agreement with two suppliers.",
+        "keywords": "category management, spend analysis, strategy, consolidation",
+        "tip": "Mention starting with a spend analysis.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you reduce supply chain cost without hurting service?",
+        "a": "Analyse total cost to find the biggest drivers, then improve forecast accuracy, consolidate shipments, optimise inventory, renegotiate contracts, reduce waste and automate manual work while tracking service KPIs.",
+        "explain": "Sustainable savings come from removing waste, not cutting service or quality.",
+        "example": "Consolidating shipments saved 8 percent in freight while OTIF stayed above 95 percent.",
+        "keywords": "cost reduction, consolidation, waste, service level",
+        "tip": "Always say you will monitor service KPIs after any change.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How can supply chain improve working capital?",
+        "a": "Reduce inventory days through better planning, negotiate longer supplier payment terms, speed up collections from customers, cut obsolete stock and shorten lead times.",
+        "explain": "Freeing cash from inventory and receivables improves cash flow and reduces financing cost.",
+        "example": "Reducing inventory by 10 days of supply releases cash equal to ten days of cost of goods sold.",
+        "keywords": "working capital, inventory days, payment terms, cash flow",
+        "tip": "Link your answer to the cash-to-cash cycle.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How are AI and machine learning used in demand planning?",
+        "a": "They analyse large amounts of data, such as sales, promotions, weather and trends, to find patterns and produce more accurate and more granular forecasts, and can automatically adjust as new data arrives.",
+        "explain": "They help especially with complex, volatile demand, but still need clean data and human judgement.",
+        "example": "A model predicting higher beverage demand during a heatwave and a local festival.",
+        "keywords": "AI, machine learning, demand planning, forecasting",
+        "tip": "Say that data quality and planner review remain essential.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are a digital twin and a control tower in supply chain?",
+        "a": "A digital twin is a virtual model of the supply chain used to simulate scenarios, and a control tower is a central view that gives real-time visibility of orders, inventory and shipments with alerts for exceptions.",
+        "explain": "Both help detect issues early and test decisions before applying them.",
+        "example": "A control tower alerts the team that a shipment will miss its slot, and they reroute it before the customer is affected.",
+        "keywords": "digital twin, control tower, visibility, simulation",
+        "tip": "Say that visibility is only useful if someone acts on the alerts.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How are IoT and blockchain used for supply chain visibility?",
+        "a": "IoT sensors track location, temperature and condition of goods in real time, while blockchain provides a shared, tamper-resistant record of transactions and product history between partners.",
+        "explain": "Together they improve traceability, trust and quality control.",
+        "example": "Sensors on a vaccine shipment record temperature, and the record is shared with all partners.",
+        "keywords": "IoT, blockchain, traceability, visibility",
+        "tip": "Mention the practical limits such as cost and partner adoption.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How does warehouse automation work and when is it worth it?",
+        "a": "Automation uses systems such as conveyors, AS/RS, autonomous mobile robots and goods-to-person picking to cut labour, errors and time, and it is worth it when volumes, labour cost and accuracy needs justify the investment.",
+        "explain": "A business case should compare investment, savings, flexibility and payback period.",
+        "example": "Robots bringing shelves to pickers raised pick rates and cut walking time in a high-volume e-commerce warehouse.",
+        "keywords": "automation, AS/RS, robots, business case",
+        "tip": "Mention checking payback period and flexibility before investing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you decide between 3PL and 4PL, or outsourcing and in-house logistics?",
+        "a": "Compare cost, control, expertise, scalability, service levels and strategic importance, using a pilot or a total cost model, and choose 4PL when you want one partner to manage multiple logistics providers.",
+        "explain": "Outsourcing gives flexibility and expertise, while in-house gives control.",
+        "example": "Outsourcing seasonal warehousing to a 3PL but keeping critical customer deliveries in-house.",
+        "keywords": "3PL, 4PL, outsourcing, in-house, control",
+        "tip": "Cover both cost and control in your reasoning.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you optimise transportation cost and efficiency?",
+        "a": "Consolidate shipments, improve load utilisation, optimise routes, choose the right mode, negotiate carrier contracts, reduce empty runs and use TMS data to monitor cost and performance.",
+        "explain": "Transportation is often one of the largest supply chain costs, so small gains add up.",
+        "example": "Moving from daily half-empty trucks to full trucks three times a week cut freight cost by 12 percent.",
+        "keywords": "transportation optimisation, consolidation, utilisation, routing",
+        "tip": "Show the trade-off between consolidation and delivery time.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you manage carriers and run a freight tender?",
+        "a": "Collect lane and volume data, invite qualified carriers to bid, compare rates and service performance, award lanes across primary and backup carriers, set KPIs and review performance regularly.",
+        "explain": "A good tender balances cost with reliability and capacity.",
+        "example": "Awarding 70 percent of a lane to the best carrier and 30 percent to a backup.",
+        "keywords": "carrier management, tender, lanes, KPIs",
+        "tip": "Mention backup carriers for capacity risk.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is global trade compliance and why does it matter?",
+        "a": "Global trade compliance means following all import, export, customs, sanctions and licensing rules, and non-compliance can lead to fines, shipment seizure, delays and reputational damage.",
+        "explain": "Supply chain executives must make sure that products, parties and routes meet legal requirements.",
+        "example": "Screening customers and suppliers against sanctions lists before shipping.",
+        "keywords": "trade compliance, sanctions, export controls, customs",
+        "tip": "Say that you work closely with compliance and customs experts.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do tariffs and trade policy changes affect the supply chain?",
+        "a": "They change landed cost, supplier competitiveness and sourcing decisions, and can lead to re-sourcing, route changes, price changes or stock building ahead of the change.",
+        "explain": "Companies need scenario planning to react quickly to policy shifts.",
+        "example": "A new import duty makes a supplier in one country 15 percent more expensive, so the company evaluates alternative sources.",
+        "keywords": "tariffs, trade policy, landed cost, re-sourcing",
+        "tip": "Mention scenario analysis and flexible sourcing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you manage currency risk in global sourcing?",
+        "a": "Use options such as pricing in local currency, forward contracts or hedging through the finance team, natural hedges, price adjustment clauses and diversified suppliers.",
+        "explain": "Exchange rate swings can change the real cost of imports significantly.",
+        "example": "Agreeing a forward contract to lock the exchange rate for a large import order.",
+        "keywords": "currency risk, hedging, forward contract, import cost",
+        "tip": "Say that you coordinate with finance rather than acting alone.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are nearshoring, reshoring and offshoring, and when would you use each?",
+        "a": "Offshoring moves production to a distant, usually lower-cost country, nearshoring moves it to a nearby country, and reshoring brings it back to the home country.",
+        "explain": "The choice balances cost, speed, risk, quality control and geopolitical factors.",
+        "example": "Moving a fast-fashion line closer to market to cut lead time and respond faster to trends.",
+        "keywords": "offshoring, nearshoring, reshoring, location strategy",
+        "tip": "Use total landed cost and risk, not labour cost alone.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you balance resilience and efficiency in the supply chain?",
+        "a": "Identify critical products and risks, add buffers, dual sources or flexible capacity where the cost of failure is high, and keep lean operations elsewhere.",
+        "explain": "Pure efficiency leaves no buffer, while too much resilience adds cost, so the balance must be intentional.",
+        "example": "Holding extra stock for one critical component while running other items lean.",
+        "keywords": "resilience, efficiency, buffer, dual sourcing",
+        "tip": "Say that resilience is a business decision based on risk and cost.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is ESG and Scope 3 emissions in supply chain?",
+        "a": "ESG covers environmental, social and governance performance, and Scope 3 emissions are indirect emissions from the value chain, such as suppliers and transport, which often form most of a company's carbon footprint.",
+        "explain": "Reducing them requires working with suppliers and logistics partners.",
+        "example": "Switching to lower-emission transport modes and asking key suppliers to report their emissions.",
+        "keywords": "ESG, Scope 3, carbon footprint, sustainable sourcing",
+        "tip": "Give one practical action you would take.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you make sure suppliers follow ethical labour and safety standards?",
+        "a": "Set a supplier code of conduct, assess and audit suppliers, require corrective actions, work with certified suppliers, include compliance clauses in contracts and take action when violations are found.",
+        "explain": "Companies are responsible for their suppliers' practices, and violations can cause legal and reputational harm.",
+        "example": "Auditing a factory and requiring a corrective plan after finding unsafe working conditions.",
+        "keywords": "ethical sourcing, audits, code of conduct, labour standards",
+        "tip": "Show that you would act on audit findings and not ignore them.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A supplier is much cheaper but you suspect poor labour practices. What do you do?",
+        "a": "Do not award the business until the concern is checked, request an audit or evidence, consult compliance and leadership, and only proceed if the supplier meets required standards.",
+        "explain": "Short-term savings are not worth legal, ethical and reputational risk.",
+        "example": "Pausing the award, arranging a third-party audit and choosing another supplier if issues are confirmed.",
+        "keywords": "ethics, labour practices, due diligence, compliance",
+        "tip": "Show that you protect the company and act on facts, not rumours.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What would you do if you discovered that a colleague was taking kickbacks from a supplier?",
+        "a": "Do not ignore it, collect factual information carefully, and report it through the company's whistleblowing or compliance channel instead of confronting the colleague or spreading rumours.",
+        "explain": "Corruption harms the company and fair competition, and it must be reported through proper channels.",
+        "example": "Reporting the unusual pricing and the supplier relationship to the compliance team with the supporting documents.",
+        "keywords": "ethics, corruption, whistleblowing, compliance",
+        "tip": "Say that you would follow the anti-bribery policy and report confidentially.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "You are under pressure to hit a delivery target by skipping a quality or safety check. What do you do?",
+        "a": "Refuse to skip the check, explain the risk to customers and the company, propose alternatives such as expediting or partial shipment, and escalate if needed.",
+        "explain": "Safety and quality cannot be traded for speed, because failures can cause harm and bigger costs later.",
+        "example": "Dispatching the verified part of the order on time and the rest after inspection, with the customer informed.",
+        "keywords": "ethics, quality, safety, pressure, escalation",
+        "tip": "Offer a practical alternative along with your refusal.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the SCOR model?",
+        "a": "The SCOR (Supply Chain Operations Reference) model is a framework that describes and measures supply chain processes using the main areas of Plan, Source, Make, Deliver, Return and Enable.",
+        "explain": "It gives a common language and set of metrics to benchmark and improve performance.",
+        "example": "Using SCOR metrics to compare delivery reliability and cost against industry benchmarks.",
+        "keywords": "SCOR, plan, source, make, deliver, return",
+        "tip": "List the process areas and name one metric for each.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you design a KPI hierarchy and dashboard for supply chain leaders?",
+        "a": "Link strategic goals to a small set of top-level KPIs (service, cost, inventory, agility), break them into operational drivers, define owners and targets, and give each level the view it needs.",
+        "explain": "Too many unlinked KPIs cause confusion, so metrics must lead to action.",
+        "example": "OTIF at the top level, with supplier delays, pick errors and transport delays as drill-down drivers.",
+        "keywords": "KPI hierarchy, dashboard, targets, ownership",
+        "tip": "Say that each KPI should have an owner and an action trigger.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the four levels of supply chain analytics?",
+        "a": "They are descriptive (what happened), diagnostic (why it happened), predictive (what will happen) and prescriptive (what should we do).",
+        "explain": "Companies move from simple reporting to advanced optimisation as their data and skills mature.",
+        "example": "Reporting late deliveries, finding the cause, forecasting delays and recommending a better carrier mix.",
+        "keywords": "analytics, descriptive, predictive, prescriptive",
+        "tip": "Say where your current skills sit and what you would like to build.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Deliveries keep arriving late. How do you find the root cause?",
+        "a": "Define the problem with data, map the process, use tools such as 5 Whys and fishbone diagrams, check each stage including supplier, transport and internal handling, test the likely cause, fix it and monitor results.",
+        "explain": "Treating symptoms does not stop the problem from coming back.",
+        "example": "Data shows most delays happen at dispatch, and the cause is late order release, so the cut-off process is fixed.",
+        "keywords": "root cause analysis, 5 Whys, fishbone, process mapping",
+        "tip": "Insist on data before concluding.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you manage change during an ERP or WMS implementation?",
+        "a": "Involve users early, communicate the reasons and benefits, clean and migrate data carefully, train users, run pilots and parallel testing, set up support after go-live and track adoption.",
+        "explain": "Many system projects fail because of people and data issues, not technology.",
+        "example": "Running a pilot at one warehouse and fixing issues before rolling out to all sites.",
+        "keywords": "change management, ERP, WMS, training, data migration",
+        "tip": "Highlight communication and training as the success factors.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Sales wants high stock, finance wants low inventory and operations wants smooth production. How do you handle this conflict?",
+        "a": "Bring the teams together with shared data, explain each trade-off in terms of cost and service, agree on common targets in the S&OP process and decide using business impact, not individual preference.",
+        "explain": "Each function optimises its own goal, so alignment around company goals is needed.",
+        "example": "Agreeing on higher stock only for top-selling items and lower stock for slow movers.",
+        "keywords": "conflict resolution, cross-functional, alignment, trade-offs",
+        "tip": "Show that you listen to each side and use data to decide.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you influence senior stakeholders and get approval for a supply chain proposal?",
+        "a": "Understand their priorities, present a clear business case with cost, benefit, risk and timeline, use simple data and visuals, address concerns early and ask for a specific decision.",
+        "explain": "Leaders approve proposals that link to business outcomes and clearly show value.",
+        "example": "Presenting a proposal that saves 10 million in freight with a payback of eight months.",
+        "keywords": "stakeholder management, business case, influence, communication",
+        "tip": "Start with the benefit to the business, then the details.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you communicate during a supply chain crisis?",
+        "a": "Communicate quickly and honestly, give facts and next steps, name a single point of contact, update regularly, and keep customers, suppliers and internal teams aligned on the same message.",
+        "explain": "Clear communication keeps trust, even when the news is bad.",
+        "example": "Sending key customers a same-day notice with the issue, the expected recovery date and a daily update schedule.",
+        "keywords": "crisis communication, transparency, updates, trust",
+        "tip": "Never guess or hide information; say what you know and when you will update.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you lead and motivate your team during peak season?",
+        "a": "Set clear goals and priorities, plan resources early, share workloads fairly, communicate often, recognise effort, remove obstacles and watch for burnout and safety.",
+        "explain": "A well-organised and motivated team handles peak volumes with fewer errors.",
+        "example": "Planning temporary staff and shifts early and holding a short daily huddle to review targets.",
+        "keywords": "leadership, motivation, peak season, team management",
+        "tip": "Give a real example of how you supported a team under pressure.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you plan the supply chain for a festive or peak season?",
+        "a": "Build the demand forecast with promotions and history, plan inventory and supplier capacity early, secure transport and warehouse space, add temporary labour, define a contingency plan and monitor daily.",
+        "explain": "Peak demand tests the whole network, so early planning and daily tracking are essential.",
+        "example": "Pre-positioning stock in regional warehouses two weeks before the festival.",
+        "keywords": "peak season, capacity planning, forecasting, contingency",
+        "tip": "Cover demand, supply, transport and people in your answer.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you plan the supply chain for a new product launch?",
+        "a": "Coordinate with sales and marketing on timing and volumes, set initial stock and supplier capacity, plan distribution and packaging, define a monitoring and replenishment approach and prepare for both a weak and a strong launch.",
+        "explain": "Launch demand is uncertain, so flexibility and fast feedback are key.",
+        "example": "Starting with limited stock at key stores, reviewing sales daily and adjusting replenishment quickly.",
+        "keywords": "product launch, forecasting, flexibility, replenishment",
+        "tip": "Mention scenario planning for high and low demand.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you manage excess and obsolete (E&O) inventory?",
+        "a": "Review slow-moving stock regularly, identify the root causes, then rework, return to supplier, discount, sell through other channels, donate, recycle or write off, and fix the planning process to prevent recurrence.",
+        "explain": "Early action recovers more value than waiting until stock is completely obsolete.",
+        "example": "Selling aged stock through an outlet channel and reducing future order quantities.",
+        "keywords": "excess inventory, obsolete, write-off, root cause",
+        "tip": "Always address the cause, not just the stock.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle a product recall and ensure traceability?",
+        "a": "Use batch or lot tracking to identify affected products quickly, stop shipments, locate stock in the network, notify customers and authorities, retrieve and dispose of the products, and investigate the root cause.",
+        "explain": "Good traceability limits the size, cost and risk of a recall.",
+        "example": "Tracing a faulty batch to 12 stores and removing it within 24 hours.",
+        "keywords": "recall, traceability, batch tracking, quality",
+        "tip": "Stress speed and clear communication.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you ensure compliance in a temperature-sensitive supply chain such as pharma or food?",
+        "a": "Use validated cold storage and transport, continuous temperature monitoring, trained staff, strict documentation, qualified carriers, contingency plans for excursions and regular audits.",
+        "explain": "A single temperature failure can ruin products and risk patient or consumer safety.",
+        "example": "Data loggers in every vaccine shipment with alerts when temperature goes out of range.",
+        "keywords": "cold chain, compliance, monitoring, validation, GDP",
+        "tip": "Mention documentation and excursion handling procedures.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Theory of Constraints and how do you use it for capacity planning?",
+        "a": "The Theory of Constraints says that the output of a system is limited by its biggest bottleneck, so you identify the constraint, make the best use of it, align other steps to it, then expand its capacity.",
+        "explain": "Improving a non-bottleneck step does not increase total output.",
+        "example": "Adding a second packing line because packing limits dispatch, instead of adding more pickers.",
+        "keywords": "theory of constraints, bottleneck, capacity, throughput",
+        "tip": "Give a warehouse or production example of a bottleneck.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you reduce order-to-delivery lead time by 20 percent?",
+        "a": "Map the end-to-end process with timings, find the longest and most wasteful steps, fix the top causes through process changes, automation, supplier or transport improvements, run a pilot and track the results.",
+        "explain": "Data on where time is lost is needed so effort goes to the biggest delays.",
+        "example": "Finding that orders wait 18 hours for approval and introducing automatic approval for small orders.",
+        "keywords": "lead time reduction, process mapping, waste, improvement",
+        "tip": "Show a structured method: measure, analyse, improve and control.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What would your first 90 days as a Supply Chain Executive look like?",
+        "a": "In the first 30 days, learn the processes, systems and people, in the next 30 days analyse KPIs and find quick wins, and in the final 30 days start improvements, share results and build a longer-term plan.",
+        "explain": "A structured plan shows that you can learn fast, deliver value and communicate progress.",
+        "example": "Meeting key suppliers and teams, finding the top three service issues and starting an improvement on the largest one.",
+        "keywords": "90-day plan, learning, quick wins, improvement",
+        "tip": "Balance listening and learning with delivering a visible early result.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

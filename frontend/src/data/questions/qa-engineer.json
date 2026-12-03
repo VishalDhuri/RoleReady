@@ -1,0 +1,1361 @@
+{
+  "role": "QA Engineer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is software testing, and why is it needed?",
+        "a": "Software testing is the process of evaluating a product to find defects and to check that it meets requirements and user needs. It reduces the risk of failures in production, gives stakeholders information about quality, and helps avoid costly rework. Testing can show that defects are present, but it cannot prove that none remain.",
+        "explain": "Testing finds problems before users do.",
+        "example": "A UPI payment screen is tested to confirm that money is debited only once, even if the user taps Pay twice.",
+        "keywords": "software testing, defects, risk, requirements",
+        "tip": "Link testing to business risk, not only to finding bugs.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Quality Assurance and Quality Control?",
+        "a": "Quality Assurance (QA) is process-oriented and aims to prevent defects by improving how software is built, for example through standards, reviews and audits. Quality Control (QC) is product-oriented and aims to detect defects in the work produced, mainly through testing and inspection. QA and QC support each other.",
+        "explain": "QA prevents defects through good process; QC finds them in the product.",
+        "example": "Defining a code review checklist is QA. Executing test cases on a build is QC.",
+        "keywords": "QA, QC, prevention, detection",
+        "tip": "Give one activity for each to show you understand the difference.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are error, defect and failure?",
+        "a": "An error is a human mistake. That mistake can introduce a defect (also called a bug or fault) in code, design or documents. If the defective part is executed under certain conditions, it may cause a failure, which is the visible incorrect behaviour of the system. Not every defect leads to a failure.",
+        "explain": "A person makes an error, the product carries a defect, and the user sees a failure.",
+        "example": "A developer types > instead of >= (error), the age check is wrong (defect), and an 18-year-old cannot register (failure).",
+        "keywords": "error, defect, fault, failure",
+        "tip": "Explain the cause-and-effect chain with one example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the seven principles of testing?",
+        "a": "The ISTQB principles are: testing shows the presence of defects, not their absence; exhaustive testing is impossible; early testing saves time and money; defects cluster together; tests wear out (the pesticide paradox); testing is context dependent; and the absence-of-defects fallacy, meaning a bug-free product can still fail to meet user needs.",
+        "explain": "These are basic truths that guide how testing is planned.",
+        "example": "If the payment module has produced most past bugs, defect clustering suggests testing it more deeply.",
+        "keywords": "ISTQB, testing principles, defect clustering, pesticide paradox",
+        "tip": "Do not just list them; explain any two with examples.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Software Development Life Cycle (SDLC)?",
+        "a": "SDLC is the set of stages used to build and maintain software: planning, requirement analysis, design, development, testing, deployment and maintenance. Models such as Waterfall, V-model and Agile arrange these stages differently. A tester can contribute at every stage, for instance by reviewing requirements before any code exists.",
+        "explain": "SDLC is the journey of software from idea to maintenance.",
+        "example": "For a food delivery app, QA reviews the order-cancellation requirement and asks what happens after the restaurant accepts.",
+        "keywords": "SDLC, phases, Waterfall, Agile",
+        "tip": "Mention what QA does before coding starts.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Software Testing Life Cycle (STLC)?",
+        "a": "STLC is the sequence of testing activities, commonly described as requirement analysis, test planning, test case design, environment setup, test execution and test closure. Each phase has entry criteria, activities and deliverables. In Agile teams these activities still happen, but in short, overlapping cycles.",
+        "explain": "STLC is the step-by-step path of the testing work.",
+        "example": "Deliverables include a test plan, test cases, defect reports and a closure summary.",
+        "keywords": "STLC, test planning, execution, closure",
+        "tip": "Name one deliverable for each phase.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between verification and validation?",
+        "a": "Verification checks whether work products are built correctly against their specifications, often through reviews, walkthroughs and static analysis. Validation checks whether the right product has been built for the user's needs, usually by executing the software. Both are needed because a product can match a flawed specification.",
+        "explain": "Verification asks \"built right?\"; validation asks \"right thing built?\".",
+        "example": "Reviewing the design of a login page is verification. Letting users try to log in on a working build is validation.",
+        "keywords": "verification, validation, reviews, execution",
+        "tip": "Use the two short questions, then give an example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between static and dynamic testing?",
+        "a": "Static testing examines work products without executing the code, such as requirement reviews, code reviews and static analysis. Dynamic testing executes the software and compares actual behaviour with expected behaviour. Static testing finds defects early, while dynamic testing reveals runtime behaviour.",
+        "explain": "Static testing reads; dynamic testing runs.",
+        "example": "A linter reporting an unused variable is static. Entering a wrong password on the app is dynamic.",
+        "keywords": "static testing, dynamic testing, review, static analysis",
+        "tip": "Point out that requirement documents can be tested too.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between black-box, white-box and grey-box testing?",
+        "a": "Black-box testing derives tests from requirements and behaviour without looking at the code. White-box testing uses knowledge of the internal structure, such as branches and paths. Grey-box testing combines both, for example testing through the UI while using knowledge of database tables or APIs.",
+        "explain": "The difference is how much of the inside the tester can see.",
+        "example": "After placing an order through the UI, a grey-box tester also checks the new row in the orders table.",
+        "keywords": "black-box, white-box, grey-box, test design",
+        "tip": "Say which one you have practised and how.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the common levels of testing?",
+        "a": "The common levels are unit (component) testing, integration testing, system testing and acceptance testing. Unit testing checks small pieces of code, integration testing checks interactions, system testing checks the complete product, and acceptance testing checks readiness for users or the business. ISTQB further splits integration into component and system integration.",
+        "explain": "Testing grows from small parts to the whole product.",
+        "example": "Test a discount function, then cart with payment, then the whole shop, then let the client approve it.",
+        "keywords": "unit, integration, system, acceptance",
+        "tip": "Say who usually performs each level.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is functional testing?",
+        "a": "Functional testing checks what the system does, verifying features against requirements or expected behaviour. It covers inputs, outputs, business rules, data handling and error messages. It can be performed at any test level, manually or through automation.",
+        "explain": "It checks that each feature does its job.",
+        "example": "Verify that applying a valid coupon on a ₹1,000 cart with 10% off gives a payable amount of ₹900.",
+        "keywords": "functional testing, features, business rules",
+        "tip": "Cover positive, negative and boundary cases in your example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is non-functional testing?",
+        "a": "Non-functional testing evaluates how well the system works, including performance, security, usability, reliability, compatibility and accessibility. Good non-functional requirements are measurable, so results can be judged objectively. It matters because a feature that works but is slow or unsafe still fails users.",
+        "explain": "It checks quality traits such as speed, safety and ease of use.",
+        "example": "A measurable target: 95% of search requests respond within 2 seconds with 1,000 concurrent users.",
+        "keywords": "non-functional, performance, security, usability",
+        "tip": "Turn a vague word like \"fast\" into a number.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is smoke testing?",
+        "a": "Smoke testing is a quick, broad check of the most critical functions to decide whether a build is stable enough for further testing. If it fails, the build is usually rejected and returned to development. Smoke suites are often automated and run after every deployment.",
+        "explain": "A quick health check of a new build.",
+        "example": "Open the app, log in, search a product, add it to the cart and reach the payment page.",
+        "keywords": "smoke testing, build verification, critical path",
+        "tip": "Stress that it is broad and shallow.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is sanity testing, and how does it differ from smoke testing?",
+        "a": "Sanity testing is a focused check on a particular change or area to see whether it behaves reasonably before deeper testing. Smoke testing is broader and checks overall build stability. Teams use these terms differently, and some treat them as synonyms, so confirm the local definition.",
+        "explain": "Smoke checks the whole build lightly; sanity checks a changed area.",
+        "example": "After a fix to password reset, quickly verify that the reset link is sent and the new password works.",
+        "keywords": "sanity testing, smoke testing, focused check",
+        "tip": "Mention that terminology varies between organisations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between retesting and regression testing?",
+        "a": "Retesting (confirmation testing) runs the failed test again to confirm that a specific defect is fixed. Regression testing checks that changes have not broken other, previously working behaviour. Both are usually needed after a fix.",
+        "explain": "Retesting checks the fix; regression checks for side effects.",
+        "example": "After fixing a coupon bug, retest the coupon, then run cart, tax and checkout tests as regression.",
+        "keywords": "retesting, confirmation, regression, side effects",
+        "tip": "Explain the order: confirm the fix, then check the surroundings.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a test case, and what does it contain?",
+        "a": "A test case is a set of preconditions, inputs, actions and expected results designed to check a specific condition. Typical fields are ID, title, preconditions, steps, test data, expected result, actual result, status, priority and requirement reference. It should be clear enough for another tester to execute consistently.",
+        "explain": "A test case is a written recipe for checking one behaviour.",
+        "example": "TC_LOGIN_02 | Precondition: registered user | Data: wrong password | Steps: enter email and password, tap Login | Expected: error shown, user stays on login page.",
+        "keywords": "test case, preconditions, expected result, test data",
+        "tip": "Be ready to write one on the spot.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a test scenario, and how is it different from a test case?",
+        "a": "A test scenario is a high-level statement of what to test. A test case gives the detailed conditions, data, steps and expected result for checking it. One scenario often leads to several test cases.",
+        "explain": "A scenario says what to test; a case says exactly how.",
+        "example": "Scenario: verify login. Cases: valid credentials, wrong password, blank email, locked account.",
+        "keywords": "test scenario, test case, coverage",
+        "tip": "Show one scenario expanding into multiple cases.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a test plan?",
+        "a": "A test plan describes the objectives, scope, approach, resources, schedule, environments, entry and exit criteria, risks and deliverables for testing. It aligns the team on what will and will not be tested. It should be updated when scope or risks change.",
+        "explain": "It is the roadmap for a testing effort.",
+        "example": "In scope: UPI and card payments. Out of scope: international cards. Exit: no open critical defects.",
+        "keywords": "test plan, scope, approach, exit criteria",
+        "tip": "Mention out-of-scope items; candidates often forget them.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a test strategy and a test plan?",
+        "a": "A test strategy describes the general approach to testing, often across an organisation or product, such as levels, types, automation policy and tools. A test plan applies an approach to a particular project, release or level, with scope, schedule and people. In some small teams both are combined in one document.",
+        "explain": "Strategy is the general way of testing; plan is the specific arrangement.",
+        "example": "Strategy: automate stable regression tests at API level first. Plan: Priya tests the refund API in Sprint 7.",
+        "keywords": "test strategy, test plan, approach",
+        "tip": "Note that naming and document structure vary by team.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are entry and exit criteria?",
+        "a": "Entry criteria are conditions that should be met before an activity starts, such as an available build and test data. Exit criteria define when it can be considered complete, such as planned tests executed and no unresolved critical defects. They make decisions objective, though stakeholders may knowingly accept exceptions.",
+        "explain": "They say when to start and when to stop.",
+        "example": "Entry: smoke test passed. Exit: 100% of high-priority cases run and zero open Severity 1 defects.",
+        "keywords": "entry criteria, exit criteria, completion",
+        "tip": "Give measurable criteria.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Requirement Traceability Matrix (RTM)?",
+        "a": "An RTM maps requirements to test cases and often to execution results and defects. It shows which requirements are untested and which tests are affected when a requirement changes. Traceability can be maintained in a spreadsheet or a test management tool.",
+        "explain": "It shows that every requirement has a matching test.",
+        "example": "REQ-01 -> TC-01, TC-02 (Passed); REQ-02 -> TC-03 (Failed, BUG-14); REQ-03 -> no test (gap).",
+        "keywords": "RTM, traceability, coverage, requirements",
+        "tip": "Mention forward and backward traceability.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a defect life cycle?",
+        "a": "It is the set of states a defect passes through, commonly New, Assigned, In Progress, Fixed, Ready for Retest, Verified and Closed. It may also be Reopened, Rejected, Deferred or marked Duplicate. The exact workflow is configured by each team.",
+        "explain": "It tracks a bug from discovery to closure.",
+        "example": "New -> Assigned -> Fixed -> Retest fails -> Reopened -> Fixed -> Retest passes -> Closed.",
+        "keywords": "defect life cycle, bug status, reopen, closure",
+        "tip": "Include the reopen and rejected paths.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What should a good bug report contain?",
+        "a": "It should have a specific title, environment and build version, preconditions, numbered reproduction steps, test data, expected result, actual result, severity and evidence such as screenshots or logs. It should describe facts without blaming anyone. Reproducibility frequency is also useful.",
+        "explain": "A good report lets someone reproduce the bug without asking you.",
+        "example": "Title: \"Checkout charges full price after valid coupon SAVE10 on Android\". Expected: ₹900. Actual: ₹1,000. Build 2.4.1.",
+        "keywords": "bug report, steps to reproduce, evidence, environment",
+        "tip": "Practise writing a title that states what, where and when.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between severity and priority?",
+        "a": "Severity indicates how badly a defect affects the system or user. Priority indicates how urgently it should be fixed, based on business needs. They are independent, and the product owner or triage team often decides priority.",
+        "explain": "Severity is impact; priority is urgency.",
+        "example": "A misspelt company name on the home page is low severity but high priority. A crash in a rarely used export may be high severity but lower priority.",
+        "keywords": "severity, priority, triage, impact",
+        "tip": "Prepare examples of all four high and low combinations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Equivalence Partitioning?",
+        "a": "Equivalence Partitioning divides data into groups that are expected to be handled the same way, then tests at least one value from each group. It covers both valid and invalid partitions while reducing the number of tests. It relies on correctly identifying how the system treats the values.",
+        "explain": "Test one representative from each group of similar inputs.",
+        "example": "Age field accepts 18 to 60. Partitions: below 18 (use 10), 18-60 (use 35), above 60 (use 70).",
+        "keywords": "equivalence partitioning, valid, invalid, test design",
+        "tip": "Remember non-numeric and empty inputs as invalid partitions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Boundary Value Analysis?",
+        "a": "Boundary Value Analysis tests the edges of ordered partitions, where off-by-one defects often occur. Two-value analysis tests each boundary and its nearest neighbour in the adjacent partition. Three-value analysis tests the boundary and both of its neighbours.",
+        "explain": "Test at and around the limits.",
+        "example": "For a valid range of 18 to 60, two-value: 17, 18, 60, 61. Three-value: 17, 18, 19, 59, 60, 61.",
+        "keywords": "boundary value analysis, off-by-one, limits",
+        "tip": "State whether you use the two-value or three-value method.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is decision table testing?",
+        "a": "Decision table testing lists combinations of conditions and the expected actions for each. It suits business rules where outcomes depend on several inputs. Each feasible rule becomes at least one test, and irrelevant or impossible combinations may be merged or removed.",
+        "explain": "A table that makes sure no rule combination is missed.",
+        "example": "Rules for free delivery (member OR order >= ₹500): (Y,Y)=free; (Y,N)=free; (N,Y)=free; (N,N)=charged.",
+        "keywords": "decision table, conditions, actions, business rules",
+        "tip": "With n yes/no conditions, start with 2^n combinations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is state transition testing?",
+        "a": "State transition testing models the states of a system, the events that move it between states and the resulting actions. Tests cover valid transitions and also attempt invalid ones. It is useful for orders, accounts, sessions and workflows.",
+        "explain": "It checks that the system changes state only as allowed.",
+        "example": "Order: Placed -> Packed -> Shipped -> Delivered. Try cancelling after Delivered and expect rejection.",
+        "keywords": "state transition, states, events, workflow",
+        "tip": "Draw the diagram and include an invalid transition.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is error guessing?",
+        "a": "Error guessing uses a tester's experience and knowledge of common mistakes to predict where defects may exist. It complements systematic techniques and should not replace them. Defect history and checklists make it more effective.",
+        "explain": "Use experience to guess what is likely to break.",
+        "example": "Try leading spaces, emojis, double-clicking Submit, a zero quantity and 29 February.",
+        "keywords": "error guessing, experience-based, negative testing",
+        "tip": "Offer concrete inputs you would try.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is exploratory testing?",
+        "a": "Exploratory testing is simultaneous learning, test design and execution, guided by what the tester discovers. It is often structured with a charter, a time box and session notes. It is different from random clicking because it has a purpose and records findings.",
+        "explain": "Learn and test at the same time, with a goal.",
+        "example": "Charter: explore profile photo upload with unusual files and weak networks for 45 minutes.",
+        "keywords": "exploratory testing, charter, time box, session notes",
+        "tip": "Describe how you would document the session.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is ad hoc testing?",
+        "a": "Ad hoc testing is informal testing performed without predefined test cases or much documentation. It can quickly reveal surprising defects, but coverage is hard to measure and results can be difficult to reproduce. It should supplement planned testing.",
+        "explain": "Quick, unplanned testing.",
+        "example": "After scripted tests, switch language, rotate the phone and press Back during checkout.",
+        "keywords": "ad hoc testing, informal, unplanned",
+        "tip": "Contrast it with exploratory testing, which is usually more structured.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is positive and negative testing?",
+        "a": "Positive testing checks that the system behaves correctly with valid input and expected actions. Negative testing checks that invalid input or unexpected actions are handled safely, without crashes, data corruption or misleading messages. Both need clear expected results.",
+        "explain": "Test what should work and what should be refused.",
+        "example": "Positive: 10-digit mobile number accepted. Negative: 9 digits or letters rejected with a clear message.",
+        "keywords": "positive testing, negative testing, validation",
+        "tip": "In any \"test this\" question, cover both.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is User Acceptance Testing (UAT)?",
+        "a": "UAT checks whether the system supports users' real business processes and is acceptable for release. It is typically performed by end users, clients or business representatives, with QA supporting. It is not a substitute for earlier testing.",
+        "explain": "Users confirm the product works for their job.",
+        "example": "An HR executive runs a full month's payroll process before approving the new payroll system.",
+        "keywords": "UAT, acceptance, business users, sign-off",
+        "tip": "Be clear that QA supports UAT but usually does not own acceptance.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between alpha and beta testing?",
+        "a": "Alpha testing is acceptance testing carried out at the developer's site, by potential users or an independent team. Beta testing is done by external users in their own environments before or around wider release. Beta feedback exposes real devices, networks and usage patterns.",
+        "explain": "Alpha is in-house; beta is out in users' hands.",
+        "example": "A banking app first runs alpha in the company lab, then a beta with a small group of customers.",
+        "keywords": "alpha, beta, acceptance testing, feedback",
+        "tip": "Focus on where and by whom each is done.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is compatibility testing?",
+        "a": "Compatibility testing checks that software works across the required browsers, operating systems, devices, screen sizes and networks. Since all combinations are rarely possible, teams build a support matrix using user analytics and risk.",
+        "explain": "It checks the product works where users actually use it.",
+        "example": "Matrix: Chrome on Windows, Chrome on a mid-range Android phone, Safari on iPhone.",
+        "keywords": "compatibility, cross-browser, device matrix",
+        "tip": "For India-focused apps, mention low-end Android devices and slow networks.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is usability testing?",
+        "a": "Usability testing evaluates how effectively, efficiently and satisfactorily representative users complete tasks. Observers note errors, confusion and time taken rather than guiding the user. It differs from checking visual design against a mockup.",
+        "explain": "Watch real users to see whether the product is easy to use.",
+        "example": "Ask five first-time users to book a train ticket and note where they hesitate.",
+        "keywords": "usability, user experience, task completion",
+        "tip": "Mention measurable signals such as task success and time.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the V-model?",
+        "a": "The V-model pairs each development activity with a corresponding test level: requirements with acceptance testing, system design with system testing, architecture with integration testing and module design with unit testing. Test design can begin when the matching development document is ready.",
+        "explain": "Each build stage has a matching test stage.",
+        "example": "While requirements are written, testers draft acceptance tests, long before code is complete.",
+        "keywords": "V-model, verification, validation, test levels",
+        "tip": "Sketch the V and show the pairings.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How does testing differ between Waterfall and Agile?",
+        "a": "In classic Waterfall, most test execution follows development in a separate phase. In Agile, testing happens continuously within short iterations and the whole team shares responsibility for quality. Agile therefore depends more on fast feedback, collaboration and regression automation.",
+        "explain": "Waterfall tests later; Agile tests throughout.",
+        "example": "In a two-week sprint, a story is tested as soon as it is deployed to the test environment, not at the end.",
+        "keywords": "Waterfall, Agile, iteration, continuous testing",
+        "tip": "Do not claim Agile has no documentation or planning.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a user story and what are acceptance criteria?",
+        "a": "A user story is a short description of a need from a user's point of view. Acceptance criteria are specific conditions the story must meet to be accepted. Testers help make the criteria clear and testable before development.",
+        "explain": "The story says who wants what; criteria say how to judge it.",
+        "example": "Story: As a customer, I want to reset my password. Criterion: the reset link expires after 15 minutes and works only once.",
+        "keywords": "user story, acceptance criteria, testability",
+        "tip": "Show how you would question a vague criterion.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is test data and how do you prepare it?",
+        "a": "Test data is the data used as input or preconditions for testing. It should cover valid, invalid, boundary and special cases, and can be created manually, by scripts or by generating synthetic records. Real personal data should not be used without proper authorisation and masking.",
+        "explain": "Test data is what you feed the system to check it.",
+        "example": "For a name field: \"Asha\", \"O'Brien\", a Devanagari name, 1 character, the maximum length and blank.",
+        "keywords": "test data, synthetic data, masking",
+        "tip": "Mention data privacy.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a test environment?",
+        "a": "A test environment is the setup of hardware, software, network, configuration, services and data used to execute tests. It should resemble production closely enough for the test purpose. Differences must be known because they can hide or create defects.",
+        "explain": "It is the practice ground that imitates production.",
+        "example": "A staging server with the production database engine version and a payment gateway sandbox.",
+        "keywords": "test environment, staging, configuration",
+        "tip": "Name the usual stages: development, test or QA, staging, production.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a stub and a driver?",
+        "a": "Both are temporary substitutes used when components are unavailable. A stub replaces a component that is called by the code under test and returns controlled responses. A driver calls the code under test, supplying inputs in place of the missing caller.",
+        "explain": "A stub is called by your code; a driver calls your code.",
+        "example": "Testing checkout with no payment service: use a stub. Testing the payment module with no checkout screen: use a driver.",
+        "keywords": "stub, driver, integration testing",
+        "tip": "Connect stubs to top-down and drivers to bottom-up integration.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Can software be tested completely?",
+        "a": "Except for trivial cases, exhaustive testing of all inputs, paths, timings and environments is not feasible. Testers use risk, priorities and test design techniques to choose a useful subset. Remaining risk should be communicated honestly.",
+        "explain": "You cannot test everything, so test what matters most.",
+        "example": "An 8-character password using 62 letters and digits already has 62^8, about 218 trillion, combinations.",
+        "keywords": "exhaustive testing, risk-based, coverage",
+        "tip": "Follow \"no\" with how you would prioritise.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How would you test a login page?",
+        "a": "Start by clarifying requirements. Cover valid login, wrong and blank credentials, boundaries, password masking, error messages that do not reveal whether an account exists, lockout or rate limiting, session handling, logout, password reset, keyboard access and supported browsers. Include basic security checks within authorised scope.",
+        "explain": "Cover function, errors, security, usability and compatibility.",
+        "example": "After logout, press the browser Back button; protected account data should not be usable.",
+        "keywords": "login testing, authentication, session, negative testing",
+        "tip": "Group your ideas into categories instead of listing randomly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How would you test an OTP verification feature?",
+        "a": "Check that a correct OTP succeeds, wrong and expired OTPs fail, and a used OTP cannot be reused. Verify resend limits, whether an older OTP is invalidated according to the requirement, attempt limits, delayed SMS, auto-read behaviour and that OTPs do not appear in responses or logs.",
+        "explain": "Test correctness, expiry, reuse, limits and leaks.",
+        "example": "If validity is 5 minutes, test at 4:59 and 5:01 using a controllable test clock where possible.",
+        "keywords": "OTP, expiry, rate limit, security",
+        "tip": "Ask for the expiry and retry rules before answering.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How would you test a search box in a shopping app?",
+        "a": "Check exact and partial matches, case handling, extra spaces, spelling variations if supported, no-result messages, special characters, long input, filters, sorting and pagination. Also check relevance, response time and that input is not executed as code or a query.",
+        "explain": "Check what is found, how it is shown and how odd input is handled.",
+        "example": "Search \"  Saree \", \"saree\", \"sare\" and a very long string, and compare against the stated rules.",
+        "keywords": "search testing, filters, pagination, relevance",
+        "tip": "State assumptions about fuzzy search and sorting.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What SQL basics should a tester know, with an example?",
+        "a": "A tester should be able to use SELECT, WHERE, ORDER BY, GROUP BY, HAVING, joins and aggregate functions to verify data. Write access should be used carefully and only on permitted environments. SQL helps confirm that what the UI shows matches what was stored.",
+        "explain": "SQL lets you check the data behind the screen.",
+        "example": "SELECT order_id, status, amount FROM orders WHERE user_id = 101 ORDER BY order_id DESC;",
+        "keywords": "SQL, SELECT, database verification",
+        "tip": "Practise joins and GROUP BY by hand.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are manual and automation testing, and when is each useful?",
+        "a": "In manual testing a person performs the checks and observes results. In automation, scripts or tools execute checks and compare outcomes. Manual work suits exploration and usability, while automation suits stable, repeated and data-heavy checks. Automation still needs design and maintenance.",
+        "explain": "People explore; scripts repeat.",
+        "example": "Automate the nightly login and checkout regression; manually explore a brand-new onboarding flow.",
+        "keywords": "manual testing, automation, regression",
+        "tip": "Avoid saying automation will replace all manual testing.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is \"shift-left\" testing?",
+        "a": "Shift-left means starting quality activities earlier, such as reviewing requirements, designing tests before coding, static analysis and developer-level testing. Earlier feedback usually makes defects cheaper to fix. It does not remove the need to test later or monitor production.",
+        "explain": "Start testing activities earlier.",
+        "example": "During story refinement, QA asks how a partial refund should work, preventing a wrong implementation.",
+        "keywords": "shift-left, early testing, prevention",
+        "tip": "Give an action a fresher could actually take.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Why do you want to work as a QA Engineer?",
+        "a": "Give an honest answer that connects your interests to the work: investigating how things break, protecting users and paying attention to detail. Support it with evidence such as a project you tested or a bug you reported. Show that you see QA as a skilled discipline, not a fallback from development.",
+        "explain": "Show real interest and back it with proof.",
+        "example": "\"While building my college library app, I found that one book could be issued twice. Tracking down why made me enjoy testing, so I practised test design and basic automation.\"",
+        "keywords": "motivation, QA career, attention to detail",
+        "tip": "Use a true example from your own work; do not borrow this one.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "How do you apply pairwise testing to many configuration combinations?",
+        "a": "Pairwise testing selects combinations so that every pair of parameter values appears at least once. It greatly reduces the number of runs and targets defects caused by two-factor interactions, but it can miss faults needing three or more factors. Add known high-risk combinations explicitly and use a tool such as PICT for larger models.",
+        "explain": "Cover every pair of values instead of every full combination.",
+        "example": "Three factors with 2 values each need 8 full runs, but 4 cover all pairs: (Chrome, Android, WiFi), (Chrome, Windows, 4G), (Firefox, Android, 4G), (Firefox, Windows, WiFi).",
+        "keywords": "pairwise, combinatorial testing, PICT",
+        "tip": "State the limitation as well as the benefit.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "A requirement says \"the page should load quickly\". What do you do?",
+        "a": "Flag it as ambiguous and not testable. Ask which page, which metric, which devices and networks, what load and what percentile is acceptable, and who decides. Record the agreed target in the acceptance criteria.",
+        "explain": "Turn vague words into measurable conditions.",
+        "example": "\"On a mid-range Android phone over 4G, the product page's Largest Contentful Paint is at most 2.5 seconds for 75% of page loads.\"",
+        "keywords": "ambiguous requirement, testability, acceptance criteria",
+        "tip": "Propose a measurable rewrite, not just a complaint.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test when requirements are missing or incomplete?",
+        "a": "Gather information from the product owner, developers, designs, existing behaviour, similar features, support tickets and applicable standards. Write down assumptions and get them confirmed. Use exploratory testing to learn the feature and report open questions and risks visibly.",
+        "explain": "Find other sources, state assumptions and confirm them.",
+        "example": "Share a note: \"Assumption: a cancelled order refunds to the original payment method. Please confirm before Friday.\"",
+        "keywords": "missing requirements, assumptions, exploratory testing",
+        "tip": "Never say you would simply wait.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you decide what to test first when time is limited?",
+        "a": "Prioritise by risk: likelihood of failure multiplied by impact on users and business. Consider changed areas, complex logic, past defects, high-usage flows, money and security. Tell stakeholders what will not be covered so that the release decision is informed.",
+        "explain": "Test the riskiest things first and say what is left.",
+        "example": "Score 1 to 5: payment (likelihood 3 x impact 5 = 15), profile avatar (2 x 1 = 2). Test payment first.",
+        "keywords": "risk-based testing, prioritisation, impact, likelihood",
+        "tip": "End with how you would communicate untested risk.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "A developer says \"it works on my machine\". How do you respond?",
+        "a": "Stay factual and compare environments: build version, configuration, data, user role, browser or device, network and feature flags. Share a recording, logs and exact steps, and try to reproduce together. The goal is to find the difference, not to win an argument.",
+        "explain": "Compare the two setups until the difference appears.",
+        "example": "The bug occurs only for accounts with no saved address; the developer's test account had one.",
+        "keywords": "reproduction, environment, collaboration",
+        "tip": "Show a calm, evidence-first attitude.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "A developer rejects your bug as \"not a defect\". What next?",
+        "a": "Re-read the requirement and your evidence, and listen to the developer's reasoning. If behaviour is ambiguous, ask the product owner to decide and explain user impact. Update the report with the outcome; if the requirement is wrong or missing, get it corrected.",
+        "explain": "Check facts, then let the right person decide.",
+        "example": "\"The story does not say whether expired coupons should be hidden. Users currently see them and get an error. Which do we want?\"",
+        "keywords": "defect rejection, triage, communication",
+        "tip": "Mention that you accept being wrong when evidence shows it.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle a bug that cannot be reproduced consistently?",
+        "a": "Record everything known: time, user, build, device, data, network and logs. Look for patterns such as timing, concurrency, cache or specific data, and repeat the steps with controlled variation. Report it as intermittent with a frequency instead of discarding it, and ask for extra logging if needed.",
+        "explain": "Collect clues and vary one factor at a time.",
+        "example": "\"Order summary blank in 3 of 20 attempts, only when switching from WiFi to mobile data during loading.\"",
+        "keywords": "intermittent defect, logs, reproducibility",
+        "tip": "Give the kinds of causes you would suspect.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use JIRA for defect and test tracking?",
+        "a": "JIRA is an issue-tracking tool in which teams create issues such as stories, tasks and bugs and move them through configured workflows. A tester logs bugs with steps and attachments, links them to stories, sets fields and updates status after retesting. Filters, boards and dashboards show progress; test case management usually needs an add-on or a separate tool.",
+        "explain": "It records work and bugs and shows their status.",
+        "example": "JQL: project = SHOP AND issuetype = Bug AND status != Done AND priority = High ORDER BY created DESC",
+        "keywords": "JIRA, JQL, workflow, defect tracking",
+        "tip": "Claim only the features you have actually used.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the main HTTP methods a tester should understand?",
+        "a": "GET retrieves a resource, POST commonly creates one or triggers processing, PUT replaces or creates a resource at a given URI, PATCH applies a partial change and DELETE removes it. GET is meant to be safe. GET, PUT and DELETE are idempotent by definition, while POST and PATCH are not guaranteed to be.",
+        "explain": "Methods tell the server what kind of action you want.",
+        "example": "GET /users/7 reads, PATCH /users/7 {\"city\":\"Pune\"} changes one field, DELETE /users/7 removes.",
+        "keywords": "HTTP methods, REST, idempotent",
+        "tip": "Explain idempotency with repeated requests.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What do common HTTP status codes mean?",
+        "a": "2xx means success (200 OK, 201 Created, 204 No Content). 3xx is redirection. 4xx means a problem with the request (400 Bad Request, 401 authentication required or invalid, 403 refused, 404 not found, 409 conflict, 429 too many requests). 5xx indicates server-side failure (500, 502, 503, 504).",
+        "explain": "The first digit tells you the family of result.",
+        "example": "A missing token should typically return 401; a normal user calling an admin API should typically return 403.",
+        "keywords": "status codes, 401, 403, 500",
+        "tip": "Be sure you can separate 401 from 403.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test a REST API?",
+        "a": "Check status codes, response body, data types, headers, authentication and authorisation, validation of bad input, error messages, side effects in the database and response time. Cover missing fields, wrong types, boundaries, duplicate requests and unsupported methods. Test against the API contract or documentation.",
+        "explain": "Verify what goes in, what comes out and what changes.",
+        "example": "POST /users with a duplicate email -> expect 409 (if the contract says so), a clear message and no new row.",
+        "keywords": "API testing, REST, contract, validation",
+        "tip": "Mention checking side effects, not only the response.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you write a test script in Postman?",
+        "a": "Postman lets you add JavaScript that runs after a response is received. The pm object is used to assert status, fields and timing, and to save values into variables for later requests. Collections can be run in the Collection Runner or from the command line with Newman or the Postman CLI.",
+        "explain": "Add small JavaScript checks to each request.",
+        "example": "pm.test(\"status is 200\", () => pm.response.to.have.status(200));\npm.test(\"has token\", () => {\n  const body = pm.response.json();\n  pm.expect(body.token).to.be.a(\"string\");\n  pm.environment.set(\"token\", body.token);\n});",
+        "keywords": "Postman, pm.test, assertions, Newman",
+        "tip": "Show how one request passes data to the next.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between authentication and authorisation, and how do you test them?",
+        "a": "Authentication verifies who the user is; authorisation decides what that user may do. Test valid, invalid and expired credentials, then test each role against permitted and forbidden actions. Check permissions at the API, not just by seeing whether buttons are hidden.",
+        "explain": "First \"who are you?\", then \"what may you do?\".",
+        "example": "Log in as customer A and request /orders/{B's order id}. The server should refuse or return not found.",
+        "keywords": "authentication, authorisation, roles, access control",
+        "tip": "Mention the object-ID tampering check.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you verify data with SQL joins?",
+        "a": "Joins combine related tables so you can check consistency across them. An INNER JOIN returns matching rows, while a LEFT JOIN keeps all rows from the left table, which helps find missing related records. Run checks with read-only access where possible.",
+        "explain": "Joins help you find mismatched or missing data.",
+        "example": "-- Paid orders that have no successful payment record\nSELECT o.order_id\nFROM orders o\nLEFT JOIN payments p\n  ON p.order_id = o.order_id AND p.status = 'SUCCESS'\nWHERE o.status = 'PAID' AND p.order_id IS NULL;",
+        "keywords": "SQL join, LEFT JOIN, data integrity",
+        "tip": "Explain why the payment status condition sits in ON, not WHERE.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you find duplicate records using SQL?",
+        "a": "Group rows by the columns that should be unique and keep groups with a count above one using HAVING. Decide how case, spaces and NULL values should be treated. Report the underlying cause, such as a missing unique constraint, rather than only the rows.",
+        "explain": "Group by the unique field and count.",
+        "example": "SELECT LOWER(TRIM(email)) AS email_key, COUNT(*) AS copies\nFROM users\nWHERE email IS NOT NULL\nGROUP BY LOWER(TRIM(email))\nHAVING COUNT(*) > 1;",
+        "keywords": "GROUP BY, HAVING, duplicates",
+        "tip": "Know that WHERE filters rows and HAVING filters groups.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Selenium and what are its components?",
+        "a": "Selenium is an open-source suite for automating web browsers. WebDriver controls browsers through language bindings, Selenium IDE records and replays tests, and Selenium Grid runs tests remotely and in parallel. It does not by itself provide a test runner or reporting, so it is paired with tools such as TestNG, JUnit or pytest.",
+        "explain": "Selenium drives the browser the way a user would.",
+        "example": "from selenium import webdriver\ndriver = webdriver.Chrome()\ntry:\n    driver.get(\"https://example.com\")\n    assert \"Example\" in driver.title\nfinally:\n    driver.quit()",
+        "keywords": "Selenium, WebDriver, Grid, IDE",
+        "tip": "Say that Selenium is for web browsers, not native mobile apps.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What locator strategies are used in UI automation, and which do you prefer?",
+        "a": "Common strategies are ID, name, CSS selector, XPath, link text, class name and tag name. Prefer stable, unique attributes such as a dedicated test ID or a reliable ID, then concise CSS. Use XPath when you need text or complex relationships, and avoid long absolute paths that break with layout changes.",
+        "explain": "Choose locators that stay the same when the page design changes.",
+        "example": "Good: [data-testid=\"pay-button\"]. Fragile: /html/body/div[2]/div[1]/form/div[4]/button.",
+        "keywords": "locators, CSS selector, XPath, data-testid",
+        "tip": "Mention asking developers to add test IDs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between implicit and explicit waits in Selenium?",
+        "a": "An implicit wait is a global setting that makes element searches retry for up to a set time. An explicit wait waits for a specific condition, such as visibility or clickability. Selenium advises against mixing them because total wait times can become unpredictable; fixed sleeps are also best avoided.",
+        "explain": "Wait for the condition you actually need.",
+        "example": "from selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import WebDriverWait\nfrom selenium.webdriver.support import expected_conditions as EC\nwait = WebDriverWait(driver, 10)\nbutton = wait.until(EC.element_to_be_clickable((By.ID, \"pay\")))\nbutton.click()",
+        "keywords": "implicit wait, explicit wait, synchronisation",
+        "tip": "Explain why sleep makes tests slow and flaky.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the Page Object Model?",
+        "a": "The Page Object Model puts the locators and actions of a page or component into a class, while tests express behaviour and assertions. A UI change then needs an update in one place. Keep page objects focused and avoid turning them into very large classes.",
+        "explain": "Keep page details separate from test logic.",
+        "example": "from selenium.webdriver.common.by import By\nclass LoginPage:\n    def __init__(self, driver):\n        self.driver = driver\n    def login(self, email, password):\n        self.driver.find_element(By.ID, \"email\").send_keys(email)\n        self.driver.find_element(By.ID, \"password\").send_keys(password)\n        self.driver.find_element(By.ID, \"submit\").click()",
+        "keywords": "Page Object Model, maintainability, design pattern",
+        "tip": "State the maintenance benefit with an example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you write data-driven tests?",
+        "a": "Separate test logic from input and expected values, then run the same logic for each data row. Data can live in the code, CSV, JSON or a database. Give each case a readable name so failures are easy to identify.",
+        "explain": "One test, many sets of data.",
+        "example": "import pytest\ndef valid_age(age):\n    return 18 <= age <= 60\n@pytest.mark.parametrize(\"age,expected\",\n    [(17, False), (18, True), (60, True), (61, False)])\ndef test_age(age, expected):\n    assert valid_age(age) == expected",
+        "keywords": "data-driven, parametrize, pytest",
+        "tip": "Combine it with boundary values in your example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What do TestNG or JUnit annotations do in test automation?",
+        "a": "Annotations tell the framework which methods are tests and what runs before or after them. In TestNG, examples include @BeforeMethod, @Test and @AfterMethod; JUnit 5 uses @BeforeEach, @Test and @AfterEach. Setup and cleanup keep tests independent.",
+        "explain": "They control when each piece of test code runs.",
+        "example": "@BeforeEach\nvoid openBrowser() { driver = new ChromeDriver(); }\n@Test\nvoid titleIsShown() {\n    driver.get(\"https://example.com\");\n    assertTrue(driver.getTitle().contains(\"Example\"));\n}\n@AfterEach\nvoid closeBrowser() { driver.quit(); }",
+        "keywords": "TestNG, JUnit 5, annotations, fixtures",
+        "tip": "Do not mix up TestNG and JUnit annotation names.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle dropdowns, alerts and iframes in Selenium?",
+        "a": "For a native HTML select element, use the Select class. For JavaScript alerts, switch to the alert and accept or dismiss it. To reach elements inside an iframe, switch into the frame first and switch back afterwards. Custom dropdowns are handled like ordinary elements.",
+        "explain": "Switch to the right context before acting.",
+        "example": "from selenium.webdriver.common.by import By\nfrom selenium.webdriver.support.ui import Select\nSelect(driver.find_element(By.ID, \"state\")).select_by_visible_text(\"Kerala\")\ndriver.switch_to.alert.accept()   # when an alert is open\ndriver.switch_to.frame(\"payment-frame\")\ndriver.switch_to.default_content()",
+        "keywords": "Select, alert, iframe, switch_to",
+        "tip": "Mention that Select works only with select elements.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What causes StaleElementReferenceException and how do you fix it?",
+        "a": "It occurs when a stored element reference no longer points to an element attached to the current page, often after a re-render or navigation. Wait for the page change to finish and locate the element again. A limited retry can help, but understand why the DOM changed.",
+        "explain": "The element was replaced, so find it again.",
+        "example": "After applying a filter, re-find the first product row instead of reusing the element saved before filtering.",
+        "keywords": "stale element, DOM, re-locate, wait",
+        "tip": "Distinguish it from NoSuchElementException.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Which test cases should be automated first?",
+        "a": "Choose stable, repetitive, high-value tests with clear expected results, such as smoke and critical regression flows or data-heavy checks. Postpone rapidly changing features, one-time checks and subjective usability judgments. Weigh build and maintenance effort against time saved and risk reduced.",
+        "explain": "Automate what is important, repeated and stable.",
+        "example": "A 20-minute manual check run 10 times a month costs 200 minutes. If automation takes 600 minutes to build and 20 a month to maintain, break-even is 600/180 = about 3.3 months.",
+        "keywords": "automation candidates, ROI, regression",
+        "tip": "Include maintenance cost in your reasoning.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the test automation pyramid?",
+        "a": "It suggests having many fast unit tests, fewer service or API integration tests and a small number of end-to-end UI tests. Lower-level tests are usually faster and easier to diagnose. It is a guideline, and the right mix depends on the architecture.",
+        "explain": "Many small tests, few big ones.",
+        "example": "Check 30 discount rules with unit tests, the pricing endpoint with a few API tests and one checkout journey in the UI.",
+        "keywords": "test pyramid, unit, API, end-to-end",
+        "tip": "Explain why UI tests cost more.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does Git help a QA Engineer, and which commands should you know?",
+        "a": "Git version-controls test code and test assets, supports branching and review, and shows what changed before a failure. Know clone, status, pull, branch, switch, add, commit, push, log and diff. Resolve merge conflicts carefully and never commit passwords.",
+        "explain": "Git tracks changes and lets a team work safely.",
+        "example": "git switch -c test/refund-api\ngit add tests/test_refund.py\ngit commit -m \"Add refund API tests\"\ngit push -u origin test/refund-api",
+        "keywords": "Git, branch, commit, pull request",
+        "tip": "Be ready to explain merge versus pull.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is CI/CD, and where does testing fit?",
+        "a": "Continuous Integration merges changes frequently and verifies them with automated builds and tests. Continuous Delivery keeps software ready to release, while Continuous Deployment releases passing changes automatically. Fast checks run early and slower suites later, with failures stopping promotion according to agreed gates.",
+        "explain": "Every change is built and tested automatically.",
+        "example": "# GitHub Actions example\nname: tests\non: [pull_request]\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with: {python-version: \"3.12\"}\n      - run: pip install -r requirements.txt && pytest",
+        "keywords": "CI/CD, pipeline, quality gate",
+        "tip": "Distinguish delivery from deployment.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you perform cross-browser testing efficiently?",
+        "a": "Select browsers and devices from user analytics, requirements and risk. Run core flows on the priority matrix, check layout and browser-specific features, and use automation or a cloud device service for wider coverage. Verify important cases on real devices because emulators do not reproduce everything.",
+        "explain": "Cover what your users use, in order of risk.",
+        "example": "Tier 1: full regression on the most-used browser. Tier 2: smoke test on others.",
+        "keywords": "cross-browser, device matrix, real devices",
+        "tip": "Mention analytics-driven selection.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use browser developer tools while testing?",
+        "a": "Use the Elements panel to inspect the DOM and styles, Console for JavaScript errors, Network for requests, status, payloads and timing, and the Application or Storage panel for cookies and local storage. Device mode and throttling help simulate screens and slow networks.",
+        "explain": "DevTools shows what happens behind the page.",
+        "example": "The UI says \"Saved\", but the Network tab shows PUT /profile returned 500. Attach this to the bug.",
+        "keywords": "DevTools, Network tab, Console, debugging",
+        "tip": "Remove tokens and personal data before attaching captures.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you decide whether a bug is front-end or back-end?",
+        "a": "Check the request sent and the response received. If the request is wrong, suspect the client; if the request is correct but the response is wrong, suspect the server or its dependencies; if the response is correct but the display is wrong, suspect the front end. Confirm with logs and data.",
+        "explain": "Follow the data and find where it first becomes wrong.",
+        "example": "API returns price 499.00 but screen shows 49900, indicating a formatting or unit-handling problem in the client.",
+        "keywords": "defect isolation, request, response, logs",
+        "tip": "Walk through the chain: UI, request, server, database, response.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test a file upload feature?",
+        "a": "Check allowed and disallowed types, size boundaries, empty and corrupt files, long or unusual names, duplicates, interrupted networks, progress and error messages. Confirm that the server validates content and permissions, not just the extension. Verify download and deletion behaviour too.",
+        "explain": "Test the file's type, size, content and journey.",
+        "example": "Limit 5 MB: upload one byte below, exactly 5 MB and one byte above. Rename a .exe to .jpg and expect rejection.",
+        "keywords": "file upload, boundary, validation, security",
+        "tip": "Ask how MB is defined for the boundary.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test a payment or UPI checkout flow?",
+        "a": "Use the gateway's sandbox. Cover success, decline, insufficient funds, timeout, cancellation, app switching, pending status, duplicate taps, delayed or repeated callbacks and refunds. Verify that order status, amount charged and database records agree.",
+        "explain": "Money must be charged exactly once and recorded correctly.",
+        "example": "Close the app after approving in the UPI app. On reopening, the order should reconcile to the true status without asking for a second payment blindly.",
+        "keywords": "payment testing, UPI, idempotency, reconciliation",
+        "tip": "Never suggest testing with real customer payment data.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test a coupon code feature?",
+        "a": "Clarify eligibility, minimum order value, discount type, cap, expiry, usage limit, stacking, rounding and cancellation behaviour. Apply decision tables and boundary analysis. Validate the discount on the server as well as on screen.",
+        "explain": "Check every rule and its limits.",
+        "example": "20% off, minimum ₹500, cap ₹150: at ₹499 reject; at ₹500 discount ₹100; at ₹750 discount ₹150; at ₹1,000 discount stays ₹150.",
+        "keywords": "coupon, boundary, decision table, business rules",
+        "tip": "Do the arithmetic aloud to show care.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How is mobile app testing different from web testing?",
+        "a": "Mobile testing must also cover installation and upgrades, OS versions, screen sizes, permissions, interruptions, battery and memory use, offline behaviour, network switching and gestures. Released app versions may remain on users' devices, so backward compatibility with APIs matters.",
+        "explain": "Phones add interruptions, variety and changing networks.",
+        "example": "Receive a call during payment, deny camera permission and update the app while logged in.",
+        "keywords": "mobile testing, interruptions, permissions, network",
+        "tip": "Mention upgrade testing from an older version.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Appium and when would you use it?",
+        "a": "Appium is an open-source automation framework for apps on mobile and other platforms, using the WebDriver protocol. Platform support comes from drivers such as UiAutomator2 for Android and XCUITest for iOS. It suits cross-platform black-box automation, while native frameworks may be faster for a single platform.",
+        "explain": "Appium automates mobile apps much like Selenium automates browsers.",
+        "example": "One login test design can run on Android and iOS, with platform-specific locators where needed.",
+        "keywords": "Appium, UiAutomator2, XCUITest, mobile automation",
+        "tip": "Do not claim that all code is identical across platforms.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is BDD, and how is Gherkin used?",
+        "a": "Behaviour-Driven Development is a collaborative practice that uses concrete examples to agree on behaviour. Gherkin expresses them with Given, When and Then, and tools such as Cucumber can connect them to automation code. Its value comes from shared understanding, not merely from the syntax.",
+        "explain": "Describe behaviour in plain structured language.",
+        "example": "Scenario: Expired reset link\n  Given a reset link that has expired\n  When the user opens the link\n  Then the password form is not shown\n  And the user can request a new link",
+        "keywords": "BDD, Gherkin, Cucumber, Given When Then",
+        "tip": "Keep scenarios about behaviour, not button-by-button steps.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are the types of performance testing?",
+        "a": "Load testing checks behaviour under expected load. Stress testing pushes beyond limits to see how the system fails and recovers. Spike testing applies sudden surges, endurance testing runs for long periods and volume testing uses large amounts of data. Scalability testing examines how capacity changes with resources or demand.",
+        "explain": "Different load shapes answer different questions.",
+        "example": "A ticket-booking site: spike test for the minute bookings open; endurance test for several hours of steady traffic.",
+        "keywords": "load, stress, spike, endurance",
+        "tip": "Give a business situation for each type.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you create a basic load test in JMeter?",
+        "a": "Create a test plan with a Thread Group, add HTTP Request samplers, define users, ramp-up and duration, add data, timers and assertions, and correlate dynamic values such as tokens. Validate with a few users first. Run large tests in non-GUI mode and only against systems you are authorised to load.",
+        "explain": "Simulate users, check responses and measure results.",
+        "example": "jmeter -n -t checkout.jmx -l results.jtl -e -o report",
+        "keywords": "JMeter, thread group, ramp-up, correlation",
+        "tip": "Know that the GUI is for building and debugging, not heavy runs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What basic security tests can a QA Engineer perform?",
+        "a": "Within written authorisation, check input validation, access control, session expiry, logout, error messages, sensitive data in URLs or logs, password handling and HTTPS use. Use the OWASP Top 10 as an awareness guide. Specialist penetration testing is still needed for deeper assurance.",
+        "explain": "Check that users can access only what they should and that data stays protected.",
+        "example": "After logout, replay an authenticated API request. If the session was meant to be revoked, it should be rejected.",
+        "keywords": "security testing, OWASP, session, access control",
+        "tip": "Always mention authorisation to test.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you perform basic accessibility testing?",
+        "a": "Navigate using only the keyboard, check visible focus and logical order, verify labels, text alternatives, colour contrast and zoom, and try a screen reader. Use WCAG as the reference. Automated scanners find only part of the problems, so manual checks are needed.",
+        "explain": "Check that people with different abilities can use it.",
+        "example": "Complete signup with Tab, Shift+Tab, Enter and Space. Errors should be announced and linked to their fields.",
+        "keywords": "accessibility, WCAG, keyboard, screen reader",
+        "tip": "WCAG AA asks at least 4.5:1 contrast for normal-size text.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is localisation testing for an Indian multilingual app?",
+        "a": "It checks that the product is correct for a language and region: translation meaning, script rendering, text expansion, input methods, fonts, dates, currency and number grouping. Internationalisation is the design that makes such adaptation possible. Involve fluent speakers for meaning.",
+        "explain": "Check the app feels correct in each language and region.",
+        "example": "Under Indian grouping, 1234567 is shown as 12,34,567. Check that Tamil or Hindi labels are not clipped.",
+        "keywords": "localisation, internationalisation, Indic scripts",
+        "tip": "Mention matras and conjuncts rendering correctly.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you estimate testing effort?",
+        "a": "Break work into testable items and consider complexity, risk, data and environment needs, automation, defect retesting and regression. Use team history, expert judgement, planning poker or three-point estimation. State assumptions and revise when scope changes.",
+        "explain": "Split the work, estimate parts and state assumptions.",
+        "example": "Three-point (PERT) estimate: optimistic 2 days, likely 4, pessimistic 12 gives (2 + 4x4 + 12)/6 = 5 days.",
+        "keywords": "estimation, three-point, planning poker",
+        "tip": "Include time for retesting and environment issues.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Which testing metrics are useful?",
+        "a": "Useful metrics include execution progress, requirement coverage, open defects by severity, defect leakage, reopen rate, automation reliability and time to feedback. Choose metrics that support a decision and read them with context. Counts of bugs or test cases should not be used to judge individuals.",
+        "explain": "Measure what helps the team decide.",
+        "example": "Leakage = production defects / (pre-release + production defects) x 100. With 5 and 45, it is 10%.",
+        "keywords": "metrics, defect leakage, coverage, reopen rate",
+        "tip": "State the formula you use, since definitions vary.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the tester's role in Scrum ceremonies?",
+        "a": "A QA person helps refine stories for testability, raises effort and risks in sprint planning, shares progress and blockers in the daily scrum, demonstrates quality information at review and suggests improvements in the retrospective. In Scrum, quality is the whole team's responsibility.",
+        "explain": "QA contributes in every discussion, not only at the end.",
+        "example": "In refinement: \"What happens if the delivery address is changed after dispatch?\"",
+        "keywords": "Scrum, sprint, refinement, retrospective",
+        "tip": "Note that Scrum defines a Developers role, with no separate tester role.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Definition of Done and acceptance criteria?",
+        "a": "The Definition of Done is a shared quality standard applying to every increment. Acceptance criteria are specific to a particular backlog item. An item is complete only when it meets both as the team has defined them.",
+        "explain": "Done applies to all work; criteria apply to one story.",
+        "example": "Done: reviewed, tests pass, no open critical bugs. Criterion for this story: invoice PDF shows the GSTIN entered by the customer.",
+        "keywords": "Definition of Done, acceptance criteria, Scrum",
+        "tip": "Give one example of each.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are test doubles, and how do mocks differ from stubs?",
+        "a": "Test double is a general term for substitutes used in testing. A stub provides prepared answers, a mock also verifies expected interactions, a fake is a simplified working implementation and a spy records calls. Over-mocking can make tests pass while real integration fails.",
+        "explain": "Stubs answer; mocks check how they were called.",
+        "example": "from unittest.mock import Mock\ndef place_order(sms, phone):\n    sms.send(phone, \"Order placed\")\nsms = Mock()\nplace_order(sms, \"9000000000\")\nsms.send.assert_called_once_with(\"9000000000\", \"Order placed\")",
+        "keywords": "mock, stub, fake, spy",
+        "tip": "Add that some real integration tests remain necessary.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test an email or SMS notification feature?",
+        "a": "Verify the trigger, recipient, content, personalisation, links, language, timing and that no message is sent when it should not be. Check retries, duplicates, provider failure and opt-out where relevant. Use a sandbox or capture tool to avoid messaging real people.",
+        "explain": "Right message, right person, right time, only once.",
+        "example": "Retry the order-placed job twice and confirm the customer still receives one confirmation.",
+        "keywords": "notifications, sandbox, duplicates, triggers",
+        "tip": "Include the \"should not send\" cases.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test pagination or infinite scrolling?",
+        "a": "Check first, middle and last pages, page size boundaries, empty results, ordering stability, duplicates and missing items. Add or delete records while paging, since offset pagination can shift results. Check back navigation and slow-network loading.",
+        "explain": "Every item should appear once, in the right order.",
+        "example": "With 101 records and page size 20, expect 6 pages, the last containing 1 record.",
+        "keywords": "pagination, offset, cursor, boundaries",
+        "tip": "Mention changes to data during paging.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you plan regression testing for a small change?",
+        "a": "Perform impact analysis: identify changed code, dependencies, shared data and affected user flows. Run targeted tests plus a core smoke or regression set, and widen coverage when the change touches shared components. Update the suite with tests for new defects.",
+        "explain": "Follow the change to everything it could affect.",
+        "example": "A tax rounding change affects cart, invoice, refund and reports, not only checkout.",
+        "keywords": "impact analysis, regression selection, dependencies",
+        "tip": "Say you would ask the developer what else the code touches.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What should a test summary report contain?",
+        "a": "It should state scope, build and environment, what was executed, results, open defects with impact, untested areas, risks and a recommendation. Keep it short enough for decision makers and link to detail. Do not hide limitations behind a high pass percentage.",
+        "explain": "It tells stakeholders what was tested and what risk remains.",
+        "example": "\"118 of 120 run: 114 pass, 4 fail; 2 blocked by sandbox outage. One high-severity refund bug open. Recommendation: do not release refunds yet.\"",
+        "keywords": "test summary, release recommendation, risk",
+        "tip": "Lead with the conclusion and the biggest risk.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "How would you design a test strategy for a new product from scratch?",
+        "a": "Start with business goals, users, architecture, risks and constraints. Define quality attributes, test levels and types, responsibilities, environments, data, automation approach, release gates and reporting. Keep it short, review it with the team and revise it as the product and risks change.",
+        "explain": "Begin with risks, then choose how to reduce them.",
+        "example": "Lending app: money calculations tested at unit and API level, KYC integrations by contract and sandbox tests, a few end-to-end journeys and a security review.",
+        "keywords": "test strategy, risk, quality attributes, release gates",
+        "tip": "Ask clarifying questions before proposing tools.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A critical bug reached production. What do you do?",
+        "a": "First help assess impact and contain it through rollback, a feature flag or a hotfix, while preserving evidence. Reproduce it, verify the fix and run targeted regression. Afterwards hold a blameless review to find why it was introduced and why it was not detected, then assign preventive actions.",
+        "explain": "Contain, fix, verify, then learn.",
+        "example": "Duplicate charges: disable the new retry flag, identify affected transactions, verify idempotency and add an automated duplicate-callback test.",
+        "keywords": "production incident, rollback, hotfix, postmortem",
+        "tip": "Do not start your answer with who is to blame.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you perform root cause analysis for an escaped defect?",
+        "a": "Build a timeline from evidence, then ask why it occurred and why existing controls missed it. Techniques include 5 Whys and a fishbone diagram. There may be several contributing causes, and each action should have an owner and a way to check its effect.",
+        "explain": "Find the process gap behind the bug.",
+        "example": "Wrong tax charged -> rule changed -> test data had one state only -> no inter-state criterion -> story template lacked tax variations.",
+        "keywords": "root cause analysis, 5 Whys, fishbone, prevention",
+        "tip": "Offer a system fix, not \"be more careful\".",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your automated tests are flaky. How do you troubleshoot them?",
+        "a": "Measure which tests fail and how often, then compare logs, screenshots, traces and timing. Typical causes are poor synchronisation, shared data, order dependence, unstable environments, fragile locators and real race conditions in the product. Quarantine with an owner and deadline if necessary; blind retries hide problems.",
+        "explain": "Find the cause of randomness instead of rerunning until green.",
+        "example": "A test passes alone but fails in parallel because two workers edit the same user. Give each worker its own account.",
+        "keywords": "flaky tests, synchronisation, isolation, quarantine",
+        "tip": "Mention that flakiness can reveal a real product bug.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A test passes locally but fails in CI. How do you investigate?",
+        "a": "Compare runtime and dependency versions, environment variables, secrets, time zone, locale, screen size, headless mode, file-name case sensitivity, resources, network and test order. Collect CI artefacts and try to reproduce using the same container or command.",
+        "explain": "List the differences between the two runs and eliminate them.",
+        "example": "A date test passes in IST but fails on a UTC runner between midnight and 05:30 IST because the dates differ.",
+        "keywords": "CI failure, environment parity, time zone, headless",
+        "tip": "Start from the log and artefacts, not guesses.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "The regression suite takes six hours. How would you speed it up?",
+        "a": "Measure time per test and find the biggest costs. Remove redundant tests, move checks to unit or API level, replace slow UI setup with API setup, use condition-based waits, isolate data and run in parallel. Select tests by risk or change for pull requests and keep fuller runs scheduled.",
+        "explain": "Cut waste first, then run in parallel.",
+        "example": "Ideally 360 minutes across 6 equal workers is about 60 minutes, but uneven test lengths and shared resources make the real figure higher.",
+        "keywords": "execution time, parallelisation, test selection",
+        "tip": "Propose measuring before changing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a maintainable automation framework?",
+        "a": "Choose a language and runner the team can support. Separate tests, page or API clients, data, configuration and utilities; provide independent setup and cleanup, secure secret handling, clear assertions, logs, reports and CI execution. Start small and avoid abstractions before they are needed.",
+        "explain": "Organise it so that change is easy and failures are clear.",
+        "example": "tests/      # what is verified\npages/      # UI actions\napi/        # service clients\nfixtures/   # setup and cleanup\nconfig/     # per-environment settings, no secrets",
+        "keywords": "automation framework, architecture, reporting, config",
+        "tip": "Explain why each layer exists.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you manage test data for parallel automation?",
+        "a": "Each test should own its data or use isolated pools. Create data through APIs or fixtures, use unique identifiers and clean up even after failure. Avoid dependency on records another test can change, and keep any production-derived data masked.",
+        "explain": "Tests should not share data they modify.",
+        "example": "import uuid, pytest\n@pytest.fixture\ndef user(api):            # api: your own client fixture\n    email = f\"qa-{uuid.uuid4().hex}@example.com\"\n    created = api.create_user(email)\n    yield created\n    api.delete_user(created[\"id\"])",
+        "keywords": "test data, isolation, fixtures, parallel",
+        "tip": "Mention what happens if cleanup fails.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test for a race condition?",
+        "a": "Identify shared state and send overlapping requests, ideally synchronised, many times. Check invariants such as stock never being negative or a coupon being used once. Passing runs do not prove safety, so also review locking, transactions and database constraints with developers.",
+        "explain": "Make two actions happen together and check the rules still hold.",
+        "example": "from concurrent.futures import ThreadPoolExecutor\n# buy() is your helper that calls the test API and returns the status code\nwith ThreadPoolExecutor(max_workers=2) as pool:\n    results = list(pool.map(lambda user: buy(user, item_id=7), [\"u1\", \"u2\"]))\nassert sorted(results) == [201, 409]   # stock was 1, per this API contract",
+        "keywords": "race condition, concurrency, invariants, locking",
+        "tip": "Name the invariant you are protecting.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test idempotency in a payment or order API?",
+        "a": "Send the same request again with the same idempotency key, both sequentially and concurrently, and after a simulated timeout. Verify one business effect and a consistent response as documented. Also try the same key with a different payload and check the contract's behaviour.",
+        "explain": "Repeating a request must not repeat its effect.",
+        "example": "POST /payments twice with Idempotency-Key: abc123 -> one debit, one payment record, same payment ID.",
+        "keywords": "idempotency, retries, duplicate payment, API",
+        "tip": "Remember that an idempotency key is an API design choice, so check the contract.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Users are charged but their order shows as failed. How do you investigate?",
+        "a": "Treat it as high impact and trace a transaction ID through client, order service, gateway, callbacks and database. Look for timeouts treated as failure, lost or late webhooks, signature verification errors, wrong state transitions and missing reconciliation. Escalate promptly and verify affected records are corrected.",
+        "explain": "Follow one transaction until the systems disagree.",
+        "example": "Gateway shows success at 10:00:05, webhook receives HTTP 500, no retry is processed, so the order stays failed.",
+        "keywords": "payment reconciliation, webhook, logs, correlation ID",
+        "tip": "Include customer remediation, not only the code fix.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you use logs to troubleshoot a defect?",
+        "a": "Note the exact time, time zone and request or correlation ID, then filter logs around it. Follow errors back to the first abnormal event and compare with a successful request. Treat logs as evidence, and avoid copying secrets or personal data into reports.",
+        "explain": "Find the first thing that went wrong.",
+        "example": "grep -n \"req-8f21\" app.log          # follow one request\ngrep -n -A5 \"ERROR\" app.log | head  # errors with the 5 lines after them",
+        "keywords": "logs, correlation ID, grep, debugging",
+        "tip": "Explain why the last error is not always the root error.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test microservices?",
+        "a": "Combine unit tests, service-level tests with controlled dependencies, contract tests, integration tests with real infrastructure and a few end-to-end journeys. Also test timeouts, retries, duplicate or out-of-order messages and partial failure. Tracing and logs help isolate faults.",
+        "explain": "Test each service, their agreements and how failures spread.",
+        "example": "Stop the inventory service and confirm checkout gives a controlled response without charging the customer.",
+        "keywords": "microservices, contract testing, resilience, tracing",
+        "tip": "Do not rely only on end-to-end tests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is contract testing and when is it useful?",
+        "a": "Contract testing checks that a consumer and a provider agree on requests and responses or message formats. Consumer-driven tools such as Pact record consumer expectations and verify them against the provider. It catches interface breaks early but does not replace functional or integration testing.",
+        "explain": "It stops one service from silently breaking another.",
+        "example": "The provider renames \"userId\" to \"user_id\"; verification of the consumer contract fails before deployment.",
+        "keywords": "contract testing, Pact, consumer, provider",
+        "tip": "Mention its limits.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test event-driven or message queue systems?",
+        "a": "Verify message schema, publication, consumption and side effects, then test duplicates, delay, reordering, consumer restarts, poison messages, retries and dead-letter handling according to the delivery guarantees. Use polling with a timeout for asynchronous results rather than fixed sleeps.",
+        "explain": "Messages may arrive late or twice, so test for that.",
+        "example": "import time\ndef wait_for(check, timeout=10, interval=0.5):\n    end = time.monotonic() + timeout\n    while time.monotonic() < end:\n        if check():\n            return True\n        time.sleep(interval)\n    return False",
+        "keywords": "message queue, eventual consistency, dead letter, async",
+        "tip": "Ask whether delivery is at-least-once.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test database migration or data migration?",
+        "a": "Rehearse on a masked, realistic copy. Reconcile row counts, key totals, field mappings, constraints, nulls, encoding and rejected rows, then test the application and performance. Verify backup, rollback or roll-forward plans and handling of reruns or interruption.",
+        "explain": "Prove that data arrived complete, correct and usable.",
+        "example": "SELECT COUNT(*), SUM(amount) FROM old_orders;\nSELECT COUNT(*), SUM(amount) FROM new_orders;\n-- Totals can match while rows are wrong, so compare by key too\nSELECT o.id FROM old_orders o\nLEFT JOIN new_orders n ON n.id = o.id\nWHERE n.id IS NULL;",
+        "keywords": "data migration, reconciliation, rollback",
+        "tip": "Say that counts alone are not enough.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "The API is slow under load. How do you troubleshoot performance?",
+        "a": "Confirm the target and reproduce with a controlled workload. Look at percentiles, throughput and errors, then correlate with CPU, memory, database queries, connection pools, external calls and traces. Check that the load generator is not the bottleneck, change one thing and measure again.",
+        "explain": "Measure, locate the bottleneck, change and re-measure.",
+        "example": "p95 rises from 400 ms to 4 s at 200 users while the database connection pool is full and CPU is low: investigate slow queries or connection handling.",
+        "keywords": "performance, p95, bottleneck, connection pool",
+        "tip": "Avoid using only average response time.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What do percentiles such as p95 and p99 mean?",
+        "a": "p95 is the value within which 95% of observed measurements fall; p99 does the same for 99%. They show tail behaviour that an average can hide. Interpret them with sample size, workload, time window and error rate.",
+        "explain": "They show how slow the slower requests are.",
+        "example": "90 requests take 100 ms and 10 take 5,000 ms: average is 590 ms, but p95 is 5,000 ms.",
+        "keywords": "p95, p99, latency, average",
+        "tip": "Be ready to explain why averages mislead.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you detect and report a memory leak?",
+        "a": "Run a repeated or long-duration workload and observe memory after warm-up and garbage collection. A baseline that keeps rising without returning suggests a leak, though caches can look similar. Use heap snapshots or profilers and report the scenario, duration and graphs.",
+        "explain": "Watch whether memory keeps growing during repeated use.",
+        "example": "Open and close the chat screen 100 times; retained screen objects rising to about 100 suggests they are not released.",
+        "keywords": "memory leak, soak test, heap snapshot, profiler",
+        "tip": "Do not conclude a leak from one high reading.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test an application on poor or changing networks?",
+        "a": "Use throttling or network shaping to introduce latency, loss, disconnection and recovery. Check loading states, timeouts, retries, cached data, duplicate submissions and data consistency. Confirm important journeys on real devices and networks.",
+        "explain": "Break the connection at important moments.",
+        "example": "Turn on airplane mode after tapping Place Order, reconnect and verify there is exactly one order and a clear status.",
+        "keywords": "network testing, offline, retries, throttling",
+        "tip": "Pick the moments where state can become inconsistent.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test a feature released behind a feature flag?",
+        "a": "Test both on and off states, targeting rules, default behaviour when the flag service is unavailable, switching during sessions and data compatibility after disabling. Test relevant flag combinations and plan removal of obsolete flags.",
+        "explain": "The old and new paths must both work.",
+        "example": "Enable new checkout for 5% of users, create an order, disable the flag and confirm that order is still viewable.",
+        "keywords": "feature flag, rollout, kill switch, fallback",
+        "tip": "Include the data created while the flag was on.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between canary, blue-green and A/B releases, and what does QA check?",
+        "a": "A canary release exposes a change to a small portion of traffic first. Blue-green keeps two environments and switches traffic between them. A/B testing compares variants to learn about user behaviour. QA checks health metrics, rollback, version and data compatibility and correct user assignment.",
+        "explain": "Canary limits risk, blue-green swaps environments, A/B compares choices.",
+        "example": "Roll back the canary if checkout error rate exceeds the agreed threshold compared with the old version.",
+        "keywords": "canary, blue-green, A/B testing, rollback",
+        "tip": "Do not call A/B testing a defect-finding method first.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is testing in production, and how do you do it safely?",
+        "a": "It means validating behaviour in the live system using controlled techniques such as monitoring, synthetic checks, feature flags and canaries. Use approved test accounts, limit impact, avoid unauthorised load or real customer data changes and have a rollback plan. It complements pre-release testing.",
+        "explain": "Check the live system carefully with limited exposure.",
+        "example": "A scheduled synthetic check logs in with a test account and searches, but does not create real shipments.",
+        "keywords": "testing in production, monitoring, synthetic checks",
+        "tip": "Stress permission and safety.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A release is due today and a high-severity bug is open. What do you do?",
+        "a": "Describe impact, likelihood, affected users, workaround and the options: fix and retest, disable the feature, delay or release with accepted risk. Give your recommendation with evidence and let the accountable owner decide. Record the decision and monitoring plan.",
+        "explain": "Present the risk clearly and offer options.",
+        "example": "\"Refunds fail for UPI payments, with no automatic recovery. I recommend disabling UPI refunds or delaying until fixed.\"",
+        "keywords": "release decision, risk, escalation, go no-go",
+        "tip": "Avoid both \"QA blocks everything\" and silent agreement.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "You have two hours to test a build that normally needs two days. How do you proceed?",
+        "a": "Confirm what changed and what is business critical. Run smoke and highest-risk tests, retest key fixes and use focused exploration, coordinating with developers. Report clearly what was not tested and the resulting risk.",
+        "explain": "Focus on change and impact, then state the gaps.",
+        "example": "Plan: 15 min impact analysis, 60 min changed payment flow, 30 min core smoke, 15 min report.",
+        "keywords": "time pressure, risk-based testing, communication",
+        "tip": "Give a time-boxed plan.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a requirement change late in a sprint?",
+        "a": "Clarify the change and reason, assess impact on design, tests, data and regression, and share effort and risk. The product owner and developers negotiate scope while protecting the sprint goal and Definition of Done. Update criteria and tests.",
+        "explain": "Assess impact before accepting the change.",
+        "example": "Adding wallet payment affects refunds and reports, so it may move to the next sprint.",
+        "keywords": "change management, impact analysis, sprint",
+        "tip": "Show flexibility without skipping quality.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you measure and improve test coverage meaningfully?",
+        "a": "Look at coverage of requirements, risks, user journeys, platforms and code. Code coverage shows what executed, not whether results were checked or requirements were right. Use gaps to design valuable tests; mutation testing can help assess assertion strength.",
+        "explain": "High coverage does not guarantee good testing.",
+        "example": "def add(a, b):\n    return a - b      # defect\ndef test_add():\n    add(2, 3)         # 100% line coverage of add, but no assertion",
+        "keywords": "code coverage, requirements coverage, mutation testing",
+        "tip": "Use this example to show why a percentage can mislead.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is mutation testing?",
+        "a": "Mutation testing makes small deliberate changes to code and runs the tests. If a test fails, the mutant is killed; if all pass, it survives and may reveal weak assertions or missing cases. Some mutants are equivalent in behaviour, and the process can be expensive.",
+        "explain": "It tests whether your tests notice planted faults.",
+        "example": "Change age >= 18 to age > 18. A suite without an age-18 case will let the mutant survive.",
+        "keywords": "mutation testing, mutants, test effectiveness",
+        "tip": "Connect surviving mutants to boundary cases.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test for SQL injection safely?",
+        "a": "Only in authorised test environments, send input containing SQL metacharacters to fields and APIs and observe errors or altered results. Review that queries use parameters rather than string concatenation. Absence of an error does not prove safety, so include code review and security scanning.",
+        "explain": "User input must be treated as data, never as a command.",
+        "example": "# Unsafe\ncursor.execute(\"SELECT id FROM users WHERE email = '\" + email + \"'\")\n# Safer: parameterised (psycopg-style placeholder)\ncursor.execute(\"SELECT id FROM users WHERE email = %s\", (email,))",
+        "keywords": "SQL injection, parameterised query, security",
+        "tip": "Focus on the fix and authorisation, not attack tricks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test for cross-site scripting and CSRF at a basic level?",
+        "a": "For XSS, enter harmless markup in authorised environments and check it is encoded or sanitised wherever displayed, including admin pages. For CSRF, check that state-changing requests relying on cookies need protection such as validated tokens, with suitable SameSite settings. Escalate findings to security specialists.",
+        "explain": "XSS runs unwanted script; CSRF misuses a logged-in session.",
+        "example": "Save the name <b>test</b>. It should appear as text where formatting is not allowed, not as bold.",
+        "keywords": "XSS, CSRF, output encoding, SameSite",
+        "tip": "Explain the two attacks in one sentence each.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test role-based access control thoroughly?",
+        "a": "Create a matrix of roles, resources and actions, including denied cases and tenant or ownership rules. Test at the API with direct requests, check role changes and revoked sessions, and automate the matrix for regression. Default behaviour should be deny.",
+        "explain": "Check every role against every sensitive action.",
+        "example": "import pytest\n@pytest.mark.parametrize(\"role,status\",\n    [(\"admin\", 204), (\"manager\", 403), (\"viewer\", 403)])\ndef test_delete_user(client_for, role, status):  # your own fixture\n    assert client_for(role).delete(\"/users/test-id\").status_code == status",
+        "keywords": "RBAC, access matrix, authorisation, API",
+        "tip": "Include cross-customer access, not just roles.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test date and time handling?",
+        "a": "Check time zones, UTC conversion, midnight, month and year ends, leap years, expiry boundaries, formats and incorrect device clocks. Use a controllable clock in automation. Agree whether limits are inclusive and which time zone defines a business day.",
+        "explain": "Dates fail at boundaries and across time zones.",
+        "example": "An offer ending 31 December 23:59:59 IST ends at 18:29:59 UTC that day.",
+        "keywords": "time zone, UTC, leap year, expiry",
+        "tip": "Mention that IST is UTC+05:30.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you validate calculations involving money?",
+        "a": "Confirm currency, precision, rounding rule and the stage at which rounding happens. Use decimal or integer minor units rather than binary floating point, and reconcile line items, taxes, discounts, totals and refunds. Test values at rounding boundaries.",
+        "explain": "Small rounding errors become real money problems.",
+        "example": "from decimal import Decimal, ROUND_HALF_UP\nprint(0.1 + 0.2)   # 0.30000000000000004\namount = Decimal(\"2.675\").quantize(Decimal(\"0.01\"), rounding=ROUND_HALF_UP)\nprint(amount)      # 2.68",
+        "keywords": "rounding, decimal, precision, reconciliation",
+        "tip": "Ask for the business rounding rule instead of assuming one.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test caching problems?",
+        "a": "Understand what is cached, its key, lifetime and invalidation. Update data and check all views, test cache hit, miss and expiry, user isolation and behaviour when the cache fails. Compare with the source of truth.",
+        "explain": "Make sure users do not see stale or someone else's data.",
+        "example": "Change a product price and verify listing, cart and checkout follow the agreed freshness rules.",
+        "keywords": "caching, invalidation, stale data, TTL",
+        "tip": "Mention the risk of a cache key missing the user ID.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you maintain API tests when an API evolves?",
+        "a": "Keep tests tied to a versioned contract, centralise request building, validate schema and business behaviour, and check backward compatibility for existing clients. Treat unexpected breaking changes as defects or agreed version changes rather than simply editing assertions.",
+        "explain": "Detect breaking changes instead of hiding them.",
+        "example": "import requests\nr = requests.get(f\"{base_url}/orders/101\", headers=headers, timeout=10)\nassert r.status_code == 200\nbody = r.json()\nassert isinstance(body[\"id\"], int)\nassert body[\"status\"] in {\"PLACED\", \"SHIPPED\", \"DELIVERED\", \"CANCELLED\"}",
+        "keywords": "API versioning, backward compatibility, schema",
+        "tip": "Explain why old mobile app versions matter.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Selenium click fails because another element intercepts it. How do you fix it?",
+        "a": "Inspect what covers the target, such as a loader, sticky header, modal or cookie banner. Wait for the overlay to disappear or handle it as a user would, and make sure the element is visible. A JavaScript click can bypass a real usability defect, so avoid it as a default.",
+        "explain": "Remove or wait for whatever is blocking the click.",
+        "example": "wait.until(EC.invisibility_of_element_located((By.ID, \"spinner\")))\nwait.until(EC.element_to_be_clickable((By.ID, \"submit\"))).click()",
+        "keywords": "click intercepted, overlay, explicit wait",
+        "tip": "Say you would check whether users are also blocked.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do tools such as Playwright and Selenium differ, and how would you choose?",
+        "a": "Both automate browsers. Playwright offers built-in auto-waiting, isolated browser contexts and tracing across Chromium, Firefox and WebKit. Selenium follows the W3C WebDriver standard and has broad language and ecosystem support. Choose from team skills, browser needs, existing code and a small proof of concept.",
+        "explain": "Pick the tool that fits your team and product.",
+        "example": "from playwright.sync_api import expect\npage.get_by_role(\"button\", name=\"Pay\").click()\nexpect(page.get_by_text(\"Payment successful\")).to_be_visible()",
+        "keywords": "Playwright, Selenium, tool selection, auto-waiting",
+        "tip": "Avoid declaring one tool best for everything.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle secrets and personal data in testing?",
+        "a": "Keep secrets in an approved secret store or protected CI variables, give least privilege and never commit them. Prefer synthetic data; if production-derived data is approved, mask it and control access and retention. Check logs, screenshots and reports for leaks and follow applicable law and policy.",
+        "explain": "Protect credentials and real people's data.",
+        "example": "import os\napi_key = os.environ[\"PAYMENT_SANDBOX_KEY\"]  # not written in code",
+        "keywords": "secrets, data masking, privacy, DPDP",
+        "tip": "Say that a leaked secret must be rotated, not just deleted.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test an AI or chatbot feature whose answers vary?",
+        "a": "Define quality criteria and build a representative evaluation set including edge, adversarial and unsupported questions. Check factuality against sources, safety, privacy, refusals and language handling across repeated runs, using deterministic checks where possible and human review where needed. Track results across model or prompt changes.",
+        "explain": "Judge properties of answers, not one exact sentence.",
+        "example": "For \"What is your refund window?\", require the policy's correct number of days and no invented condition.",
+        "keywords": "AI testing, evaluation set, hallucination, non-determinism",
+        "tip": "Explain how you would define pass thresholds.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test an offline-first app's synchronisation?",
+        "a": "Create and edit data offline, reconnect, interrupt synchronisation and edit the same record on two devices. Check ordering, conflict rules, duplicates, deletes, retries, expired sessions and visible sync status. Verify both local and server data.",
+        "explain": "Check that nothing is lost or duplicated when reconnecting.",
+        "example": "Delete a note on phone A while editing it on offline phone B, then verify the documented conflict behaviour.",
+        "keywords": "offline sync, conflict resolution, mobile",
+        "tip": "Ask what the conflict rule is.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your team has no QA process. How would you introduce one?",
+        "a": "Observe the current workflow and pain points, then start with small changes: clear acceptance criteria, a bug template, a smoke checklist and a shared Definition of Done. Add automation where it pays off and track a few outcomes. As an early-career tester, seek support and agree changes with the team.",
+        "explain": "Start small, solve real pain and show results.",
+        "example": "First month: smoke checklist and bug template. Next: automate login and checkout checks.",
+        "keywords": "process improvement, QA adoption, Definition of Done",
+        "tip": "Avoid proposing a heavy process on day one.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Defects keep reopening. How do you address it?",
+        "a": "Analyse a sample for causes: incomplete fixes, unclear expectations, wrong build or environment, weak reports or missing regression checks. Agree on expected behaviour, ask developers to share root cause and affected areas, verify deployment and add tests.",
+        "explain": "Find the pattern behind the reopens.",
+        "example": "Several bugs reopened because retesting began before deployment finished; show the build number on the test site.",
+        "keywords": "reopen rate, root cause, collaboration",
+        "tip": "Frame it as a shared problem.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you review another tester's test cases or automation code?",
+        "a": "Check traceability, important risks, clear expected results, independence, data handling, meaningful assertions, readability and duplication. For code, also check waits, cleanup and secrets. Give specific, respectful suggestions and ask questions where intent is unclear.",
+        "explain": "Review for coverage, clarity and reliability.",
+        "example": "\"This test only checks that the page loads. Should it also verify the saved address after refresh?\"",
+        "keywords": "peer review, code review, assertions",
+        "tip": "Show that you can accept review too.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How should you describe a testing project in an interview?",
+        "a": "Explain the product, your own role, main risks, test approach, tools, notable defects, results and what you would improve. Distinguish your work from the team's. Use only numbers you can justify and avoid confidential details.",
+        "explain": "Tell what you tested, how and what you learned.",
+        "example": "Format: \"In my practice e-commerce project, I wrote [number] cases, automated [flows] and found [defect]; next I would add [improvement].\"",
+        "keywords": "project explanation, contribution, evidence",
+        "tip": "Fill the placeholders with true facts only.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "As a fresher with no work experience, what practice project would demonstrate QA skills?",
+        "a": "Test a demo application that permits testing. Produce a short test plan, test design with boundaries and decision tables, bug reports, a few API checks, a small UI automation suite in CI and a summary of risks. Quality and your ability to explain choices matter more than the number of tests.",
+        "explain": "Build a small, complete example of the testing process.",
+        "example": "qa-portfolio/\n  test-plan.md\n  test-cases.csv\n  bug-reports/\n  tests/api/\n  tests/ui/\n  README.md   # scope, how to run, findings, limits",
+        "keywords": "portfolio, practice project, GitHub, fresher",
+        "tip": "Be able to run and explain every file yourself.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a ride-booking feature end to end?",
+        "a": "Cover pickup and destination, fare estimate, driver matching, cancellation, state changes, payment and receipt. Add GPS errors, no available drivers, simultaneous accept and cancel, network loss, duplicate requests, privacy of location and phone numbers and load at peak times.",
+        "explain": "Follow the whole journey and disrupt it at key points.",
+        "example": "Rider cancels as a driver accepts: both apps and the server must reach one consistent state and apply the fee rule correctly.",
+        "keywords": "end-to-end, state transition, concurrency, GPS",
+        "tip": "Structure by journey, failure cases and non-functional needs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a ticket booking system where many users want the same seat?",
+        "a": "Check seat hold, expiry, payment and confirmation states. Send concurrent requests for one seat and verify only one booking is confirmed. Test payment success after the hold expires, retries, service failure and load near opening time, then reconcile bookings and payments.",
+        "explain": "One seat must never be sold twice.",
+        "example": "SELECT show_id, seat_no, COUNT(*) AS bookings\nFROM bookings\nWHERE status = 'CONFIRMED'\nGROUP BY show_id, seat_no\nHAVING COUNT(*) > 1;   -- expected: no rows",
+        "keywords": "concurrency, seat locking, booking, reconciliation",
+        "tip": "State the invariant first, then your tests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "After deployment, monitoring shows a rise in errors but all tests passed. What do you do?",
+        "a": "Alert the owner, check user impact and correlate errors with the release, version, region, device and endpoint. Follow rollback or flag procedures if thresholds are exceeded. Reproduce using safe data and identify the gap, such as configuration, scale, data variety or dependency behaviour.",
+        "explain": "Trust the live evidence, contain impact and find the missed condition.",
+        "example": "Errors occur only for old accounts where a new field is NULL; add a legacy-data fixture and a migration check.",
+        "keywords": "monitoring, rollback, observability, test gap",
+        "tip": "Point out that passing tests show only what they checked.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot a bug that affects only some users?",
+        "a": "Find what the affected users share: account age or type, data values, region, language, device, app version, feature flags, cache or server instance. Compare them with unaffected users and test one hypothesis at a time. Reproduce with synthetic data that has the same characteristics, protecting personal information.",
+        "explain": "Compare affected and unaffected users to find the difference.",
+        "example": "Only users with an apostrophe in their name cannot download invoices, which points to input or file-name handling.",
+        "keywords": "defect isolation, segmentation, hypothesis, user data",
+        "tip": "Describe a method of narrowing down, not a lucky guess.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you test backup, recovery and failover?",
+        "a": "Agree on the Recovery Time Objective (maximum acceptable time to restore service) and Recovery Point Objective (maximum acceptable data loss, measured in time). In an approved environment, restore backups or trigger failover, then measure both and verify data integrity and key journeys. A backup is unproven until it has been restored.",
+        "explain": "Break it deliberately and check how fast and how completely it recovers.",
+        "example": "RTO 30 minutes, RPO 5 minutes: failure at 10:00 requires service by 10:30 and data at least up to 09:55.",
+        "keywords": "disaster recovery, failover, RTO, RPO",
+        "tip": "Define RTO and RPO clearly with numbers.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

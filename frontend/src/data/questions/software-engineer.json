@@ -1,0 +1,1361 @@
+{
+  "role": "Software Engineer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is the difference between C and C++?",
+        "a": "C is a procedural programming language that does not support classes and objects, while C++ is a multi-paradigm language that supports both procedural and Object-Oriented Programming (OOP) features like inheritance and polymorphism.",
+        "explain": "C focuses on steps and functions, whereas C++ focuses on data and objects.",
+        "example": "In C, you use structures (struct), but in C++ you use classes to encapsulate data and methods.",
+        "keywords": "C, C++, OOP, Procedural, Language differences",
+        "tip": "Mention that C++ is a superset of C, meaning most C code can run in C++ compilers.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Explain the concept of 'Pointers' in C/C++.",
+        "a": "A pointer is a variable that stores the memory address of another variable rather than a direct value.",
+        "explain": "Pointers allow you to manipulate memory directly and are essential for dynamic memory allocation.",
+        "example": "int x = 10; int *p = &x; // p now holds the address of x",
+        "keywords": "Pointers, Memory Address, C++, Referencing",
+        "tip": "Be prepared to explain 'null pointers' and 'dangling pointers' if asked follow-up questions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the four pillars of OOP?",
+        "a": "The four pillars are Abstraction, Encapsulation, Inheritance, and Polymorphism.",
+        "explain": "These principles help in organizing code, making it reusable, and hiding complexity.",
+        "example": "Inheritance allows a 'Car' class to inherit properties from a 'Vehicle' class.",
+        "keywords": "OOP, Abstraction, Encapsulation, Inheritance, Polymorphism",
+        "tip": "Have a real-world analogy ready for each pillar to show deep understanding.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Linked List and how does it differ from an Array?",
+        "a": "A Linked List is a linear data structure where elements are stored in nodes, and each node points to the next. Unlike arrays, Linked Lists do not require contiguous memory and can grow dynamically.",
+        "explain": "Arrays have fixed sizes and fast access; Linked Lists have dynamic sizes and fast insertions/deletions.",
+        "example": "Node { int data; Node* next; }",
+        "keywords": "Linked List, Array, Data Structures, Memory Allocation",
+        "tip": "Mention that array access is O(1) while Linked List access is O(n).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the 'static' keyword in Java or C++?",
+        "a": "The 'static' keyword is used for memory management; it indicates that a particular member (variable or method) belongs to the class itself rather than an instance of the class.",
+        "explain": "Static members are shared among all instances of a class.",
+        "example": "A static variable 'count' in a class can track how many objects have been created.",
+        "keywords": "static, Java, C++, Memory Management, Class members",
+        "tip": "Note that static methods cannot access non-static instance variables directly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Explain the difference between Method Overloading and Method Overriding.",
+        "a": "Overloading happens within the same class (same name, different parameters), while Overriding happens in a subclass (same name, same parameters as the parent).",
+        "explain": "Overloading is Compile-time polymorphism; Overriding is Runtime polymorphism.",
+        "example": "Overloading: add(int a, int b) and add(double a, double b). Overriding: Parent class has drive(), Child class redefines drive().",
+        "keywords": "Polymorphism, Overloading, Overriding, OOP",
+        "tip": "Use the terms 'Static Binding' and 'Dynamic Binding' to impress the interviewer.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a constructor?",
+        "a": "A constructor is a special member function of a class that is automatically called when an object of that class is created to initialize its members.",
+        "explain": "Constructors usually have the same name as the class and no return type.",
+        "example": "class Car { Car() { color = 'Red'; } }",
+        "keywords": "Constructor, Initialization, Class, Object",
+        "tip": "Mention that if you don't define one, the compiler provides a default constructor.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Stack and Queue?",
+        "a": "A Stack follows the Last-In-First-Out (LIFO) principle, while a Queue follows the First-In-First-Out (FIFO) principle.",
+        "explain": "Think of a stack of plates vs. a queue at a ticket counter.",
+        "example": "Stack operations: push(), pop(). Queue operations: enqueue(), dequeue().",
+        "keywords": "Stack, Queue, LIFO, FIFO, Data Structures",
+        "tip": "Common applications include recursion (Stack) and task scheduling (Queue).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an Abstract Class?",
+        "a": "An abstract class is a class that cannot be instantiated and is used as a base for other classes. it often contains at least one pure virtual function (in C++) or abstract method (in Java).",
+        "explain": "It defines a template for subclasses to implement.",
+        "example": "abstract class Shape { abstract void draw(); }",
+        "keywords": "Abstract Class, Interface, OOP, Inheritance",
+        "tip": "Contrast it with an Interface: a class can implement multiple interfaces but inherit only one abstract class.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between '==' and '.equals()' in Java?",
+        "a": "The '==' operator compares memory references (addresses), while the '.equals()' method compares the actual content or values of the objects.",
+        "explain": "Use '==' for primitives and '.equals()' for comparing strings or objects.",
+        "example": "String s1 = new String('hi'); String s2 = new String('hi'); s1 == s2 is false; s1.equals(s2) is true.",
+        "keywords": "Java, String Comparison, References, Memory",
+        "tip": "This is a very common Java fresher question; answer it precisely.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is recursion?",
+        "a": "Recursion is a programming technique where a function calls itself to solve a smaller version of the same problem until it reaches a base case.",
+        "explain": "It requires a base case to prevent infinite loops and stack overflow.",
+        "example": "Factorial(n) = n * Factorial(n-1). Base case: Factorial(1) = 1.",
+        "keywords": "Recursion, Base Case, Stack, Function Call",
+        "tip": "Always mention the importance of the 'base case' to avoid infinite recursion.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Database Management System (DBMS)?",
+        "a": "DBMS is software used to store, retrieve, and manage data in a structured way, providing an interface between users and the data.",
+        "explain": "It ensures data security, integrity, and easy access.",
+        "example": "MySQL, PostgreSQL, and Oracle are popular DBMS examples.",
+        "keywords": "DBMS, Database, Data Management, SQL",
+        "tip": "Mention that it helps in reducing data redundancy and inconsistency.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are Primary Keys and Foreign Keys?",
+        "a": "A Primary Key uniquely identifies a record in a table, while a Foreign Key is a field in one table that links to the Primary Key of another table.",
+        "explain": "Primary Keys ensure uniqueness; Foreign Keys maintain referential integrity between tables.",
+        "example": "EmployeeID is a Primary Key in the Employee table; DeptID in the Employee table is a Foreign Key to the Department table.",
+        "keywords": "SQL, Primary Key, Foreign Key, Relational Database",
+        "tip": "A table can have only one Primary Key but multiple Foreign Keys.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is normalization in databases?",
+        "a": "Normalization is the process of organizing data in a database to reduce redundancy and improve data integrity by dividing large tables into smaller ones.",
+        "explain": "It involves applying rules like 1NF, 2NF, and 3NF.",
+        "example": "Moving student addresses to a separate table to avoid repeating them for every course a student takes.",
+        "keywords": "Normalization, 1NF, 2NF, 3NF, Data Redundancy",
+        "tip": "Focus on the first three normal forms as they are most commonly asked.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between local and global variables?",
+        "a": "Local variables are declared inside a function or block and exist only there; global variables are declared outside all functions and can be accessed from anywhere in the program.",
+        "explain": "Local is limited scope; Global is program-wide scope.",
+        "example": "void fun() { int localX; } int globalY; // accessible everywhere",
+        "keywords": "Scope, Local Variable, Global Variable, Memory",
+        "tip": "Mention that global variables are generally avoided to prevent unintended changes from different parts of the code.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a Compiler and an Interpreter?",
+        "a": "A compiler translates the entire source code into machine code at once before execution, while an interpreter translates and executes the code line-by-line.",
+        "explain": "Compilers are generally faster for execution; Interpreters are easier for debugging.",
+        "example": "C++ uses a compiler; Python uses an interpreter.",
+        "keywords": "Compiler, Interpreter, Programming Basics, Execution",
+        "tip": "Java uses both (javac compiles to bytecode, JVM interprets/JIT compiles).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an Operating System?",
+        "a": "An Operating System (OS) is system software that manages computer hardware, software resources, and provides common services for computer programs.",
+        "explain": "It acts as an intermediary between the user and the hardware.",
+        "example": "Windows, Linux, and macOS.",
+        "keywords": "OS, Hardware Management, Kernel, System Software",
+        "tip": "Mention key functions like process management, memory management, and file systems.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Process and what is a Thread?",
+        "a": "A process is a program in execution, while a thread is a lightweight sub-unit of a process that can run concurrently with other threads.",
+        "explain": "A process has its own memory space; threads share the memory of the parent process.",
+        "example": "A browser is a process; each tab could be a thread.",
+        "keywords": "Process, Thread, Multi-threading, OS",
+        "tip": "Mention that context switching is faster between threads than processes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between DELETE and TRUNCATE in SQL?",
+        "a": "DELETE is a DML command used to remove specific rows (can be rolled back), while TRUNCATE is a DDL command that removes all rows from a table (cannot be easily rolled back and is faster).",
+        "explain": "DELETE uses a WHERE clause; TRUNCATE does not.",
+        "example": "DELETE FROM users WHERE id=1; vs TRUNCATE TABLE users;",
+        "keywords": "SQL, DELETE, TRUNCATE, DML, DDL",
+        "tip": "TRUNCATE resets identity columns; DELETE does not.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the SDLC?",
+        "a": "The Software Development Life Cycle (SDLC) is a structured process used by the software industry to design, develop, and test high-quality software.",
+        "explain": "It includes phases like Requirement Analysis, Design, Implementation, Testing, and Maintenance.",
+        "example": "Agile and Waterfall are common SDLC models.",
+        "keywords": "SDLC, Waterfall, Agile, Software Engineering",
+        "tip": "Know the difference between Waterfall (sequential) and Agile (iterative).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Explain the concept of 'Exception Handling'.",
+        "a": "Exception handling is a mechanism to handle runtime errors so that the normal flow of the program is not interrupted.",
+        "explain": "It uses blocks like try, catch, finally, and throw.",
+        "example": "try { int x = 10/0; } catch (ArithmeticException e) { print('Error'); }",
+        "keywords": "Exception Handling, Try-Catch, Runtime Error, Java",
+        "tip": "Always mention that the 'finally' block executes regardless of whether an exception occurred.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a String in programming?",
+        "a": "A string is a sequence of characters, usually treated as an object in high-level languages like Java and Python.",
+        "explain": "Strings are used to store and manipulate text data.",
+        "example": "String name = 'Rahul';",
+        "keywords": "String, Data Types, Characters",
+        "tip": "Mention that in Java, strings are immutable.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between public, private, and protected modifiers?",
+        "a": "These are access modifiers: 'public' is accessible everywhere, 'private' only within the class, and 'protected' within the class and its subclasses.",
+        "explain": "They control the visibility of class members.",
+        "example": "private int salary; // cannot be accessed from outside class",
+        "keywords": "Access Modifiers, Encapsulation, OOP",
+        "tip": "Explain how this aids 'Encapsulation' by hiding data.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an Array Index Out Of Bounds error?",
+        "a": "This error occurs when you try to access an array element using an index that is either negative or greater than or equal to the array's size.",
+        "explain": "If an array has size 5, valid indices are 0 to 4. Accessing index 5 causes this error.",
+        "example": "int arr[5]; arr[5] = 10; // Error",
+        "keywords": "Array, Index, Runtime Error, Debugging",
+        "tip": "Always check loop boundaries (i < array.length).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the significance of the main() function?",
+        "a": "The main() function is the entry point of a program where execution starts.",
+        "explain": "When the program runs, the OS or JVM looks for main() to begin processing.",
+        "example": "public static void main(String[] args) { ... }",
+        "keywords": "Entry Point, main(), Execution Flow",
+        "tip": "In Java, mention that it must be static so it can be called without creating an object.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a 'Call by Value' and 'Call by Reference'?",
+        "a": "In Call by Value, a copy of the argument is passed; changes inside the function don't affect the original. In Call by Reference, the memory address is passed; changes affect the original variable.",
+        "explain": "Java uses Call by Value (but objects are passed as value of the reference). C++ supports both.",
+        "example": "void swap(int &a, int &b) // Reference in C++",
+        "keywords": "Call by Value, Call by Reference, Parameters, Memory",
+        "tip": "Be careful with Java: it's strictly pass-by-value, even for references.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Garbage Collector?",
+        "a": "A Garbage Collector (GC) is a background process in languages like Java and C# that automatically reclaims memory occupied by objects that are no longer in use.",
+        "explain": "It prevents memory leaks by cleaning up unreachable objects.",
+        "example": "System.gc() in Java (though it's just a hint to the JVM).",
+        "keywords": "Garbage Collection, Memory Management, Java, JVM",
+        "tip": "Mention that C++ requires manual memory management using delete/free.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a List and a Set in Java?",
+        "a": "A List is an ordered collection that allows duplicate elements. A Set is an unordered collection that does not allow duplicates.",
+        "explain": "Use List when order matters; use Set when uniqueness matters.",
+        "example": "ArrayList (List) vs HashSet (Set).",
+        "keywords": "Collections Framework, List, Set, Java",
+        "tip": "Mention that List uses index-based access, while Set generally doesn't.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the 'final' keyword in Java?",
+        "a": "The 'final' keyword can be used with variables (to make them constants), methods (to prevent overriding), and classes (to prevent inheritance).",
+        "explain": "It is used to restrict the user from further modification.",
+        "example": "final int MAX = 100;",
+        "keywords": "final, Java, Constants, Restrictions",
+        "tip": "Explain the difference between 'final', 'finally', and 'finalize'.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is SQL?",
+        "a": "SQL (Structured Query Language) is the standard language used to communicate with and manipulate relational databases.",
+        "explain": "It is used for tasks like inserting data, querying records, and updating tables.",
+        "example": "SELECT * FROM Employees;",
+        "keywords": "SQL, Database, Query, RDBMS",
+        "tip": "Know the basic commands: SELECT, INSERT, UPDATE, DELETE.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a primary difference between HTTP and HTTPS?",
+        "a": "HTTPS is a secure version of HTTP that uses SSL/TLS encryption to protect data transmitted between a browser and a server.",
+        "explain": "HTTPS encrypts the communication; HTTP sends it in plain text.",
+        "example": "Banking websites always use HTTPS.",
+        "keywords": "HTTP, HTTPS, Security, Networking",
+        "tip": "Mention that HTTPS uses port 443 and HTTP uses port 80.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a 'Merge Sort' algorithm?",
+        "a": "Merge Sort is a Divide and Conquer algorithm that splits an array into halves, recursively sorts them, and then merges the sorted halves.",
+        "explain": "It has a time complexity of O(n log n).",
+        "example": "Split [3, 1, 4, 2] into [3, 1] and [4, 2], sort to [1, 3] and [2, 4], then merge.",
+        "keywords": "Algorithms, Sorting, Merge Sort, Divide and Conquer",
+        "tip": "Note that it is stable and faster than Bubble Sort for large datasets.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Binary Search?",
+        "a": "Binary Search is an efficient algorithm for finding an item from a sorted list of items by repeatedly dividing the search interval in half.",
+        "explain": "It works in O(log n) time but requires the array to be sorted.",
+        "example": "Finding 7 in [1, 3, 5, 7, 9] by checking the middle element (5).",
+        "keywords": "Algorithms, Binary Search, Searching, Complexity",
+        "tip": "Always emphasize that the list must be sorted first.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an Interface in Java?",
+        "a": "An interface is a blueprint of a class that only contains abstract methods and constants; it is used to achieve full abstraction and multiple inheritance.",
+        "explain": "A class 'implements' an interface and must provide bodies for its methods.",
+        "example": "interface Animal { void eat(); }",
+        "keywords": "Interface, Abstraction, Java, OOP",
+        "tip": "In Java 8+, mention that interfaces can have 'default' and 'static' methods.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a class and an object?",
+        "a": "A class is a blueprint or template, while an object is a real-world entity or an instance of that class.",
+        "explain": "The class defines what the object will be, and the object is the actual manifestation.",
+        "example": "Class: Fruit; Object: Apple, Banana.",
+        "keywords": "Class, Object, OOP, Instance",
+        "tip": "A class doesn't occupy memory until an object is created.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the role of the 'this' keyword?",
+        "a": "The 'this' keyword refers to the current instance of the class and is used to resolve ambiguity between instance variables and parameters.",
+        "explain": "It helps the compiler know you are talking about the object's variable.",
+        "example": "this.name = name; // sets the instance variable 'name' to the parameter 'name'",
+        "keywords": "this, Java, C++, Instance",
+        "tip": "It can also be used to call other constructors in the same class (Constructor Chaining).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an Integrated Development Environment (IDE)?",
+        "a": "An IDE is a software application that provides comprehensive facilities to computer programmers for software development, including a code editor, compiler/interpreter, and debugger.",
+        "explain": "It makes coding faster by providing tools like auto-complete and debugging.",
+        "example": "VS Code, IntelliJ IDEA, Eclipse.",
+        "keywords": "IDE, Coding Tools, Development Environment",
+        "tip": "Be able to name the IDE you used for your projects.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is 'Version Control'?",
+        "a": "Version Control is a system that records changes to a file or set of files over time so that you can recall specific versions later.",
+        "explain": "It allows multiple people to work on the same project without overwriting each other's work.",
+        "example": "Git is the most popular version control system.",
+        "keywords": "Version Control, Git, Collaboration, Software Engineering",
+        "tip": "Mention GitHub or GitLab as platforms used for hosting Git repositories.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between TCP and UDP?",
+        "a": "TCP is a connection-oriented, reliable protocol that ensures data delivery, while UDP is connectionless and faster but does not guarantee delivery.",
+        "explain": "TCP is like a phone call; UDP is like a broadcast or a letter.",
+        "example": "TCP for web browsing; UDP for video streaming/gaming.",
+        "keywords": "Networking, TCP, UDP, Protocols",
+        "tip": "Focus on reliability (TCP) vs speed (UDP).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an API?",
+        "a": "An API (Application Programming Interface) is a set of rules and definitions that allow different software applications to communicate with each other.",
+        "explain": "It acts as a messenger that takes your request to a system and brings the response back.",
+        "example": "Using a Google Maps API to show a map on your own website.",
+        "keywords": "API, Web Services, Communication, Software Integration",
+        "tip": "Mention REST APIs as a very common type in modern development.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a 'Variable'?",
+        "a": "A variable is a container (memory location) used to store data values that can be changed during program execution.",
+        "explain": "Every variable has a name, a type, and a value.",
+        "example": "int age = 21;",
+        "keywords": "Variable, Data Types, Programming Basics",
+        "tip": "Mention naming conventions like 'camelCase' used in the industry.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a for-loop and a while-loop?",
+        "a": "A for-loop is typically used when the number of iterations is known, while a while-loop is used when the number of iterations depends on a condition.",
+        "explain": "They both achieve repetition but are used in different scenarios.",
+        "example": "for(int i=0; i<10; i++) vs while(condition == true).",
+        "keywords": "Loops, Iteration, Flow Control",
+        "tip": "Mention that a 'do-while' loop always executes at least once.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Primary Key?",
+        "a": "A Primary Key is a unique identifier for a row in a database table. It cannot contain null values.",
+        "explain": "It ensures that every record is unique and accessible.",
+        "example": "A 'StudentID' in a school database.",
+        "keywords": "Database, Primary Key, SQL",
+        "tip": "A table can have only one Primary Key.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is 'Pseudo-code'?",
+        "a": "Pseudo-code is an informal way of writing programs that doesn't require any strict programming language syntax.",
+        "explain": "It is used to plan the logic of an algorithm before writing the actual code.",
+        "example": "IF user_age > 18 THEN allow_vote()",
+        "keywords": "Pseudo-code, Algorithm, Planning",
+        "tip": "It's a great tool for technical interviews to explain your logic before coding.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the meaning of 'Dry Run' in programming?",
+        "a": "A dry run is the process of manually stepping through your code logic with paper and pen to see how variables change and what the output will be.",
+        "explain": "It helps in finding logic errors before running the code on a computer.",
+        "example": "Tracing a loop step-by-step for a specific input.",
+        "keywords": "Dry Run, Debugging, Logic, Manual Testing",
+        "tip": "Interviewers often ask you to dry run your code to see if you understand your own logic.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Hash Table?",
+        "a": "A Hash Table is a data structure that stores key-value pairs and uses a hash function to compute an index where an element is stored.",
+        "explain": "It provides very fast data retrieval, average O(1) time.",
+        "example": "Using a name (key) to find a phone number (value).",
+        "keywords": "Hash Table, Hash Function, Key-Value Pair, Data Structures",
+        "tip": "Be aware of 'collisions'—when two keys hash to the same index.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is 'Null' in programming?",
+        "a": "Null is a special value used to represent the absence of a value or a reference that doesn't point to any object.",
+        "explain": "It indicates that a variable has been declared but not yet assigned an object.",
+        "example": "String name = null;",
+        "keywords": "Null, Reference, Pointers",
+        "tip": "Mention 'NullPointerException' as a common error when trying to use a null reference.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between constant and literal?",
+        "a": "A literal is a fixed value directly written in the code (like 10 or 'Hello'), while a constant is a named variable whose value cannot be changed once assigned.",
+        "explain": "Literal is the value; Constant is the container that holds a fixed value.",
+        "example": "const int MAX = 100; // MAX is a constant, 100 is a literal.",
+        "keywords": "Constant, Literal, Programming Basics",
+        "tip": "Constants are usually written in ALL_CAPS.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is 'Debugging'?",
+        "a": "Debugging is the process of finding and fixing errors (bugs) in software code.",
+        "explain": "It involves using tools and logic to identify why a program is not behaving as expected.",
+        "example": "Using print statements or an IDE's debugger to track variable values.",
+        "keywords": "Debugging, Bugs, Troubleshooting, Software Development",
+        "tip": "Mention that debugging is as important a skill as writing code.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a 'Unit Test'?",
+        "a": "A unit test is a way of testing the smallest piece of code (like a function or method) to ensure it works correctly in isolation.",
+        "explain": "It helps in identifying bugs early in the development cycle.",
+        "example": "Testing an 'add' function with inputs 2 and 3 to see if it returns 5.",
+        "keywords": "Unit Testing, QA, Software Testing, Development",
+        "tip": "Mention popular frameworks like JUnit (Java) or Pytest (Python).",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "What are the common design patterns you know?",
+        "a": "Common patterns include Singleton, Factory, and Observer patterns.",
+        "explain": "Design patterns are standard solutions to common problems in software design.",
+        "example": "A Singleton pattern ensures only one instance of a Database class exists.",
+        "keywords": "Design Patterns, Singleton, Factory, Observer",
+        "tip": "Don't just name them; explain a scenario where you would use one.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'Normalization' vs 'Denormalization'.",
+        "a": "Normalization reduces redundancy by splitting tables; Denormalization adds redundancy to improve read performance by reducing joins.",
+        "explain": "Normalization is for data integrity; Denormalization is for speed in read-heavy systems.",
+        "example": "A normalized DB has 'Users' and 'Addresses' tables; a denormalized one might merge them for faster reporting.",
+        "keywords": "Database, Normalization, Denormalization, Performance",
+        "tip": "Use Denormalization carefully as it can lead to data inconsistency.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between a Process and a Thread in terms of resources?",
+        "a": "Processes have independent memory spaces and are managed by the OS; threads share memory within the same process and are lighter.",
+        "explain": "Thread communication is easier, but a crash in one thread can affect others in the same process.",
+        "example": "Multi-threaded server handling multiple requests simultaneously.",
+        "keywords": "Process, Thread, Memory, Concurrency",
+        "tip": "Explain that threads share the heap but have their own stack.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are RESTful Web Services?",
+        "a": "REST (Representational State Transfer) is an architectural style for designing networked applications using HTTP methods like GET, POST, PUT, and DELETE.",
+        "explain": "It is stateless, meaning each request contains all information needed to process it.",
+        "example": "A client sends a GET request to '/api/users/1' to fetch user details.",
+        "keywords": "REST, Web Services, HTTP, API",
+        "tip": "Mention that REST typically uses JSON for data exchange.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does Git work? Explain 'commit' and 'push'.",
+        "a": "Git tracks changes locally. A 'commit' saves your changes to the local repository, and 'push' uploads those local changes to a remote server like GitHub.",
+        "explain": "It allows developers to work on versions (branches) and merge them later.",
+        "example": "git commit -m 'Added login' then git push origin main.",
+        "keywords": "Git, Version Control, Commit, Push, GitHub",
+        "tip": "Understand the difference between 'git pull' and 'git fetch'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the 'Time Complexity' of an algorithm?",
+        "a": "Time complexity measures the amount of time an algorithm takes to run as a function of the length of the input (n).",
+        "explain": "We use Big O notation (O(n), O(log n)) to express the worst-case scenario.",
+        "example": "Searching an unsorted array takes O(n) time.",
+        "keywords": "Time Complexity, Big O, Algorithms, Efficiency",
+        "tip": "Be ready to calculate the complexity of a given code snippet.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Deadlock' in an Operating System?",
+        "a": "A deadlock occurs when two or more processes are stuck waiting for each other to release resources, resulting in a standstill.",
+        "explain": "It happens due to four conditions: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.",
+        "example": "Process A holds Res 1 and waits for Res 2; Process B holds Res 2 and waits for Res 1.",
+        "keywords": "Deadlock, OS, Process Management, Resources",
+        "tip": "Mention deadlock prevention and avoidance strategies like the Banker's algorithm.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'Join' in SQL and its types?",
+        "a": "A Join is used to combine rows from two or more tables based on a related column. Types include Inner, Left, Right, and Full Joins.",
+        "explain": "Inner Join returns matches in both; Left Join returns all from left plus matching from right.",
+        "example": "SELECT * FROM Users JOIN Orders ON Users.id = Orders.user_id;",
+        "keywords": "SQL, Joins, Inner Join, Left Join, RDBMS",
+        "tip": "Use a Venn diagram mentally to remember how different joins work.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'Interface' vs 'Abstract Class' in Java.",
+        "a": "An abstract class can have constructors and member variables, while an interface cannot (until Java 8). A class can implement many interfaces but inherit only one class.",
+        "explain": "Abstract class defines 'is-a' relationship; Interface defines 'can-do' behavior.",
+        "example": "Class Dog inherits Abstract Class Animal and implements Interface Pet.",
+        "keywords": "Java, OOP, Interface, Abstract Class",
+        "tip": "This is a classic question; highlight multiple inheritance as the main difference.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Docker' and why is it used?",
+        "a": "Docker is a tool that allows you to package an application and its dependencies into a 'container,' ensuring it runs consistently across different environments.",
+        "explain": "It solves the 'it works on my machine' problem.",
+        "example": "Running a Node.js app in a Docker container on both Windows and Linux.",
+        "keywords": "Docker, Containers, DevOps, Deployment",
+        "tip": "Explain that containers are lighter than Virtual Machines because they share the host OS kernel.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'Self Join'?",
+        "a": "A self join is a regular join where a table is joined with itself.",
+        "explain": "It is useful for querying hierarchical data within a single table.",
+        "example": "An Employee table where one column is 'ManagerID' which refers back to the 'EmployeeID' in the same table.",
+        "keywords": "SQL, Self Join, Hierarchical Data",
+        "tip": "You must use table aliases to distinguish the two instances of the table.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Dependency Injection'?",
+        "a": "Dependency Injection (DI) is a design pattern where an object's dependencies are provided by an external entity rather than created by the object itself.",
+        "explain": "It promotes loose coupling and easier testing.",
+        "example": "Using Spring Framework's @Autowired to inject a Service into a Controller.",
+        "keywords": "Dependency Injection, Spring, Loosely Coupled, Design Patterns",
+        "tip": "Mention it is a specific implementation of Inversion of Control (IoC).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between monolithic and microservices architecture?",
+        "a": "Monolithic architecture builds an app as a single unified unit; Microservices break it into small, independent services that communicate over a network.",
+        "explain": "Microservices are easier to scale but harder to manage and deploy.",
+        "example": "A giant Java app vs several small services (Auth, Payment, Order) talking via APIs.",
+        "keywords": "Architecture, Microservices, Monolith, Scalability",
+        "tip": "Mention that microservices allow different services to be written in different languages.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does a 'Hash Map' handle collisions?",
+        "a": "It uses techniques like 'Chaining' (using a linked list at the bucket) or 'Open Addressing' (finding the next empty slot).",
+        "explain": "In Java 8, long linked lists in buckets are converted to Balanced Trees for better performance.",
+        "example": "If 'Alice' and 'Bob' hash to index 5, index 5 stores both in a list.",
+        "keywords": "HashMap, Collision, Chaining, Data Structures",
+        "tip": "Explain that O(1) becomes O(n) or O(log n) during collisions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Concurrency' vs 'Parallelism'?",
+        "a": "Concurrency is dealing with multiple tasks at once (interleaving), while Parallelism is executing multiple tasks at the same time (multi-core).",
+        "explain": "Concurrency is about structure; Parallelism is about execution.",
+        "example": "A single-core CPU switching between tasks (Concurrency) vs multi-core executing tasks simultaneously (Parallelism).",
+        "keywords": "Concurrency, Parallelism, Multi-threading, Performance",
+        "tip": "A good analogy: Concurrency is one person juggling; Parallelism is two people juggling.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Lazy Loading'?",
+        "a": "Lazy loading is a design pattern that delays the initialization of an object until the point at which it is needed.",
+        "explain": "It improves performance by reducing startup time and memory usage.",
+        "example": "Loading images on a webpage only when the user scrolls down to them.",
+        "keywords": "Lazy Loading, Optimization, Performance, Design Patterns",
+        "tip": "Mention Hibernate's lazy fetching for database entities.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'JWT' (JSON Web Token)?",
+        "a": "JWT is an open standard used to securely transmit information between parties as a JSON object, often used for authentication.",
+        "explain": "It contains a header, payload, and signature, allowing servers to verify the sender.",
+        "example": "After login, a user receives a JWT to include in the header of subsequent API requests.",
+        "keywords": "JWT, Authentication, Security, API",
+        "tip": "Emphasize that JWTs are stateless and don't require server-side session storage.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between 'let', 'var', and 'const' in JavaScript?",
+        "a": "'var' is function-scoped, while 'let' and 'const' are block-scoped. 'const' variables cannot be reassigned.",
+        "explain": "'let' and 'const' were introduced in ES6 to provide better scope control.",
+        "example": "if(true) { let x = 5; } console.log(x); // Error",
+        "keywords": "JavaScript, ES6, Scope, Variable declaration",
+        "tip": "Always prefer 'const' by default, then 'let' if the value changes. Avoid 'var'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Continuous Integration' (CI)?",
+        "a": "CI is the practice of automatically integrating code changes from multiple contributors into a shared repository several times a day, followed by automated builds and tests.",
+        "explain": "It helps in catching bugs early and ensuring the software is always in a releasable state.",
+        "example": "Using Jenkins or GitHub Actions to run tests every time you push code.",
+        "keywords": "CI/CD, DevOps, Automation, Testing",
+        "tip": "Contrast CI with CD (Continuous Delivery/Deployment).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Recursion' vs 'Iteration'?",
+        "a": "Recursion solves a problem by a function calling itself; iteration uses loops (for, while).",
+        "explain": "Recursion is often cleaner but can lead to Stack Overflow; iteration is usually more memory-efficient.",
+        "example": "Calculating Fibonacci using a recursive function vs a loop.",
+        "keywords": "Recursion, Iteration, Stack, Memory",
+        "tip": "Know how to convert a recursive solution into an iterative one (Dynamic Programming).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'NoSQL' and when would you use it?",
+        "a": "NoSQL databases are non-relational and can store unstructured data. They are used for high-volume, real-time web apps that need to scale horizontally.",
+        "explain": "Unlike SQL, they don't use fixed schemas.",
+        "example": "MongoDB for storing flexible JSON-like documents; Redis for caching.",
+        "keywords": "NoSQL, MongoDB, Scalability, Database",
+        "tip": "Use NoSQL when data structure is changing or you need massive scale.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain the 'MVC' architecture.",
+        "a": "Model-View-Controller (MVC) is a pattern that divides an application into three parts: Model (Data), View (UI), and Controller (Logic).",
+        "explain": "It separates concerns, making the app easier to develop and maintain.",
+        "example": "Spring MVC or Django use this pattern.",
+        "keywords": "MVC, Architecture, Web Development, Design Patterns",
+        "tip": "Explain the flow: User -> Controller -> Model -> Controller -> View.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'Stub' vs a 'Mock' in testing?",
+        "a": "A stub is a dummy object with hardcoded data for testing; a mock is a more complex object that verifies that certain methods were called.",
+        "explain": "Stubs provide state; Mocks verify behavior.",
+        "example": "Mocking a database call to ensure the 'save' method was called exactly once.",
+        "keywords": "Testing, Mockito, Unit Testing, Stubs",
+        "tip": "Think of Mocking as 'Behavior Testing'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Big O' of an average QuickSort?",
+        "a": "The average case is O(n log n), but the worst case is O(n²).",
+        "explain": "QuickSort uses a pivot to partition the array; its performance depends on pivot choice.",
+        "example": "Picking the first element as a pivot on an already sorted array leads to O(n²).",
+        "keywords": "Algorithms, Sorting, QuickSort, Complexity",
+        "tip": "Explain that choosing a 'random pivot' usually ensures O(n log n).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'CORS'?",
+        "a": "Cross-Origin Resource Sharing (CORS) is a security feature that restricts web pages from making requests to a different domain than the one that served the page.",
+        "explain": "Servers must explicitly allow cross-origin requests using headers.",
+        "example": "A frontend on 'localhost:3000' trying to call an API on 'api.myapp.com'.",
+        "keywords": "CORS, Web Security, Browsers, API",
+        "tip": "Mention 'Access-Control-Allow-Origin' as a key header.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'ACID' properties in DBMS.",
+        "a": "ACID stands for Atomicity, Consistency, Isolation, and Durability, which ensure reliable database transactions.",
+        "explain": "Atomicity ensures 'all or nothing'; Durability ensures changes stay saved even after a crash.",
+        "example": "A bank transfer must subtract from one account and add to another; it can't do just one.",
+        "keywords": "DBMS, ACID, Transactions, Reliability",
+        "tip": "Relational databases (SQL) strictly follow ACID; NoSQL often follows BASE.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Inheritance' vs 'Composition'?",
+        "a": "Inheritance is an 'is-a' relationship (Child is a Parent); Composition is a 'has-a' relationship (Car has an Engine).",
+        "explain": "Composition is generally preferred for flexibility as it allows changing behavior at runtime.",
+        "example": "A 'Bird' class inherits from 'Animal' vs a 'Bird' having a 'FlyingBehavior' object.",
+        "keywords": "OOP, Inheritance, Composition, Design Principles",
+        "tip": "Quote the principle: 'Favor composition over inheritance.'",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Dynamic Programming'?",
+        "a": "Dynamic Programming (DP) is a technique for solving complex problems by breaking them into simpler subproblems and storing the results (Memoization) to avoid redundant calculations.",
+        "explain": "It's used when problems have 'overlapping subproblems' and 'optimal substructure'.",
+        "example": "Fibonacci with memoization: fib(n) = fib(n-1) + fib(n-2), where values are stored in an array.",
+        "keywords": "Algorithms, DP, Memoization, Optimization",
+        "tip": "Contrast it with 'Greedy' algorithms which take the local optimum at each step.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the 'Heap' vs 'Stack' memory?",
+        "a": "The Stack stores local variables and function calls (LIFO); the Heap is used for dynamic memory allocation of objects.",
+        "explain": "Stack memory is fast and automatically managed; Heap is larger and requires garbage collection.",
+        "example": "In Java, the object reference is on the stack, but the actual object is on the heap.",
+        "keywords": "Memory Management, Heap, Stack, JVM",
+        "tip": "Stack Overflow happens due to deep recursion; Out of Memory happens when Heap is full.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'Asynchronous' programming.",
+        "a": "Asynchronous programming allows a program to start a task and move on to another task before the first one finishes.",
+        "explain": "It is used for non-blocking operations like I/O and network requests.",
+        "example": "Using 'async/await' in JavaScript to fetch data without freezing the UI.",
+        "keywords": "Asynchronous, Event Loop, Non-blocking, JS",
+        "tip": "Mention the 'Event Loop' if discussing JavaScript.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'Primary Key' vs a 'Unique Key'?",
+        "a": "A Primary Key cannot be NULL and there's only one per table; a Unique Key can be NULL (usually once) and you can have multiple per table.",
+        "explain": "Both ensure uniqueness of values in a column.",
+        "example": "Primary Key: EmployeeID; Unique Key: PassportNumber.",
+        "keywords": "SQL, Database, Primary Key, Unique Key",
+        "tip": "Think of Primary Key as the main ID and Unique Keys as alternative IDs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Polymorphism' and its types?",
+        "a": "Polymorphism allows one thing to take many forms. Types are Compile-time (Overloading) and Runtime (Overriding).",
+        "explain": "It allows a single interface to be used for a general class of actions.",
+        "example": "A single 'draw()' method behaving differently for Circle, Square, and Triangle.",
+        "keywords": "OOP, Polymorphism, Overloading, Overriding",
+        "tip": "Runtime polymorphism is achieved through 'Virtual Functions' in C++ and 'Method Overriding' in Java.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle a 'Merge Conflict' in Git?",
+        "a": "Merge conflicts happen when two branches change the same line of a file. You must manually edit the file to choose which changes to keep, then commit the resolved file.",
+        "explain": "Git marks the conflict area with markers like <<<<<< and >>>>>>.",
+        "example": "Edit 'file.js', remove markers, 'git add', and 'git commit'.",
+        "keywords": "Git, Merge Conflict, Collaboration, Debugging",
+        "tip": "Regularly pulling (git pull) from the main branch reduces the chance of large conflicts.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Garbage Collection' in Python?",
+        "a": "Python primarily uses Reference Counting and a cyclic garbage collector to manage memory.",
+        "explain": "When an object's reference count drops to zero, it is deallocated.",
+        "example": "An object in a loop being reassigned at each iteration.",
+        "keywords": "Python, Memory Management, Garbage Collection",
+        "tip": "Mention that the 'gc' module allows manual control over garbage collection.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'SQL Injection' and how to prevent it?",
+        "a": "SQL Injection is a security vulnerability where an attacker can execute malicious SQL statements by manipulating user input.",
+        "explain": "It happens when input is directly concatenated into a query string.",
+        "example": "Entering '1 OR 1=1' in a login field to bypass authentication.",
+        "keywords": "Security, SQL Injection, Web Development",
+        "tip": "Prevention: Use 'Prepared Statements' or 'Parameterized Queries'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Virtual Memory'?",
+        "a": "Virtual Memory is a memory management technique where the OS uses hard drive space as if it were RAM to allow running larger programs.",
+        "explain": "It provides an illusion of a very large main memory.",
+        "example": "Paging and Swapping processes between RAM and Disk.",
+        "keywords": "OS, Memory Management, Virtual Memory, Paging",
+        "tip": "Mention that excessive swapping leads to 'Thrashing', which slows down the system.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'Linux File Permissions'.",
+        "a": "Permissions are defined for Owner, Group, and Others, using Read (r), Write (w), and Execute (x).",
+        "explain": "Represented by numbers: 4(r), 2(w), 1(x).",
+        "example": "chmod 755 script.sh (Owner can do all; others can read and execute).",
+        "keywords": "Linux, chmod, Security, File System",
+        "tip": "Know how to calculate the numeric values (e.g., 7 = 4+2+1).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'Lambda Expression' in Java/Python?",
+        "a": "A lambda expression is a short, anonymous function that can be treated as a first-class citizen (passed as an argument).",
+        "explain": "It provides a concise way to represent functional interfaces.",
+        "example": "(a, b) -> a + b (Java) or lambda a, b: a + b (Python).",
+        "keywords": "Functional Programming, Lambda, Java, Python",
+        "tip": "Mention that they make code more readable and are heavily used in Stream API (Java).",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Database Indexing'?",
+        "a": "Indexing is a data structure technique to quickly find and access data in a database without searching every row.",
+        "explain": "It speeds up SELECT queries but slows down INSERT/UPDATE/DELETE operations.",
+        "example": "An index on 'email' in a Users table for fast login lookups.",
+        "keywords": "Database, Indexing, Performance, SQL",
+        "tip": "Explain that indexes are usually implemented using B-Trees.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain 'Call by Value' in Java specifically.",
+        "a": "Java is always 'Call by Value'. For primitives, the value is copied. For objects, the 'value' of the memory reference is copied.",
+        "explain": "This means you cannot change where a passed reference points, but you can change the object's internal state.",
+        "example": "Passing a List and adding an item works, but reassignment doesn't reflect outside.",
+        "keywords": "Java, Call by Value, Memory, References",
+        "tip": "Be very clear: Java does NOT have 'Pass by Reference'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Thread Safety'?",
+        "a": "Thread safety is a property of code that ensures it functions correctly during simultaneous execution by multiple threads.",
+        "explain": "It avoids 'Race Conditions' where multiple threads modify shared data at the same time.",
+        "example": "Using 'synchronized' blocks in Java to lock an object.",
+        "keywords": "Concurrency, Thread Safety, Synchronized, Multi-threading",
+        "tip": "Mention 'Atomic' variables and 'Locks' as alternatives to 'synchronized'.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between a 'Tree' and a 'Graph'?",
+        "a": "A Tree is a special type of Graph that is connected and has no cycles. A Graph can have cycles and multiple paths between nodes.",
+        "explain": "Every Tree is a Graph, but not every Graph is a Tree.",
+        "example": "Family tree vs Social network (friends can have mutual friends, forming cycles).",
+        "keywords": "Data Structures, Tree, Graph, Algorithms",
+        "tip": "A tree with N nodes always has N-1 edges.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Method Chaining'?",
+        "a": "Method chaining is a syntax for calling multiple methods on the same object in a single line.",
+        "explain": "Each method returns the object (this) to allow the next call.",
+        "example": "obj.setX(5).setY(10).calculate();",
+        "keywords": "OOP, Method Chaining, Clean Code",
+        "tip": "Commonly seen in 'Builder' design patterns and jQuery.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Big O' of an insertion in a sorted vs unsorted Array?",
+        "a": "In an unsorted array, it's O(1) (just add to end). In a sorted array, it's O(n) because you may have to shift elements.",
+        "explain": "Maintaining order adds overhead to write operations.",
+        "example": "Inserting 5 into [1, 2, 3, 4] means shifting nothing; inserting 2 into [1, 3, 4, 5] means shifting 3, 4, and 5.",
+        "keywords": "Complexity, Arrays, Data Structures",
+        "tip": "Always clarify if the question implies maintaining the sorted property.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Refactoring'?",
+        "a": "Refactoring is the process of restructuring existing code without changing its external behavior to improve its internal quality (readability, maintainability).",
+        "explain": "It is like 'cleaning' the code after it works.",
+        "example": "Breaking a long function into smaller, well-named functions.",
+        "keywords": "Clean Code, Refactoring, Software Maintenance",
+        "tip": "Unit tests are crucial before refactoring to ensure behavior doesn't break.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a 'CDN'?",
+        "a": "A Content Delivery Network (CDN) is a group of geographically distributed servers that speed up the delivery of web content by bringing it closer to users.",
+        "explain": "It caches static files like images and scripts at 'edge' locations.",
+        "example": "Cloudflare or Akamai serving images for a global website.",
+        "keywords": "CDN, Web Performance, Networking, Caching",
+        "tip": "Mention it reduces latency and server load.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Round Robin' scheduling?",
+        "a": "Round Robin is an OS scheduling algorithm where each process is assigned a fixed time slot (quantum) in a cyclic way.",
+        "explain": "It ensures fairness and prevents starvation.",
+        "example": "3 tasks with 2ms quantum; each gets 2ms before switching.",
+        "keywords": "OS, Scheduling, Round Robin, Concurrency",
+        "tip": "The performance depends heavily on the 'time quantum' size.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Data Encapsulation'?",
+        "a": "Encapsulation is wrapping data (variables) and code (methods) together as a single unit and restricting direct access to some of the object's components.",
+        "explain": "It hides internal state and requires interactions through well-defined methods (getters/setters).",
+        "example": "A 'Bank' class with a private 'balance' variable.",
+        "keywords": "OOP, Encapsulation, Access Modifiers",
+        "tip": "This is one of the most fundamental OOP concepts; explain it with a 'Private' variable example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Explain the 'Finalize' method in Java.",
+        "a": "The 'finalize()' method is called by the Garbage Collector before an object is destroyed to perform cleanup operations.",
+        "explain": "It is deprecated in newer Java versions because its execution is not guaranteed.",
+        "example": "Closing a file or network connection before the object is collected.",
+        "keywords": "Java, Garbage Collection, Finalize, Memory",
+        "tip": "Recommend using try-with-resources or 'finally' blocks instead.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is 'Shallow Copy' vs 'Deep Copy'?",
+        "a": "A shallow copy creates a new object but doesn't copy nested objects (it just copies their references). A deep copy creates a new object and recursively copies all nested objects.",
+        "explain": "In shallow copy, changing a nested object in the copy affects the original.",
+        "example": "copy = original.clone() vs manual recursive copying.",
+        "keywords": "Cloning, Memory, Objects, Shallow Copy, Deep Copy",
+        "tip": "Explain this with a 'List inside an Object' scenario.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "How would you design a URL shortener like Bitly?",
+        "a": "You need a database to map long URLs to short IDs, a hash/base62 algorithm for ID generation, and a load-balanced web server for redirection.",
+        "explain": "Key challenges include uniqueness, collision handling, and high availability.",
+        "example": "Input: long-url.com -> Hash -> 'aX3j' -> bit.ly/aX3j.",
+        "keywords": "System Design, URL Shortener, Hashing, Scalability",
+        "tip": "Discuss the 'Base62' encoding for short strings and 'Caching' for popular URLs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'CAP Theorem'.",
+        "a": "CAP stands for Consistency, Availability, and Partition Tolerance. It states that a distributed system can only guarantee two of these three properties at once.",
+        "explain": "In the event of a network partition, you must choose between consistency and availability.",
+        "example": "SQL DBs usually favor Consistency; NoSQL like Cassandra favors Availability.",
+        "keywords": "System Design, CAP Theorem, Distributed Systems",
+        "tip": "Most real-world systems choose 'Partition Tolerance' + one other.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle a production bug that you cannot reproduce locally?",
+        "a": "I would analyze production logs, use monitoring tools (like New Relic or Datadog), check for environmental differences (DB data, OS), and try to simulate the production load.",
+        "explain": "Debugging in production requires a systematic approach without disrupting users.",
+        "example": "Using Logback/Splunk to trace a specific 'Request ID' through the system.",
+        "keywords": "Troubleshooting, Production Support, Logging, Debugging",
+        "tip": "Mention 'Remote Debugging' or 'Canary Deployment' as advanced strategies.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Load Balancing' and what are some strategies?",
+        "a": "Load balancing distributes network traffic across multiple servers to ensure no single server is overwhelmed. Strategies include Round Robin, Least Connections, and IP Hash.",
+        "explain": "It improves reliability and availability (Redundancy).",
+        "example": "NGINX acting as a load balancer for 5 app server instances.",
+        "keywords": "Scalability, Load Balancer, NGINX, System Design",
+        "tip": "Mention 'Sticky Sessions' for apps that store state locally on servers.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Circuit Breaker' pattern in microservices.",
+        "a": "The circuit breaker pattern stops requests to a failing service to prevent a system-wide failure (cascading failure) and allows the service to recover.",
+        "explain": "It has three states: Closed (working), Open (failing), and Half-Open (testing recovery).",
+        "example": "If the Payment service is down, the Order service stops calling it and shows an 'Error' message immediately.",
+        "keywords": "Microservices, Resiliency, Circuit Breaker, Netflix Hystrix",
+        "tip": "Mention it's like an electrical fuse for software.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimize a slow-running SQL query?",
+        "a": "I would start by checking the execution plan (EXPLAIN), adding missing indexes, reducing unnecessary joins, avoiding 'SELECT *', and ensuring data is correctly normalized or denormalized.",
+        "explain": "Query optimization is about reducing disk I/O and CPU usage.",
+        "example": "Replacing a subquery with a JOIN often improves performance.",
+        "keywords": "SQL, Performance Tuning, Database, Execution Plan",
+        "tip": "Mention 'Database Profiling' tools.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Eventual Consistency'?",
+        "a": "It is a consistency model in distributed systems where the system guarantees that if no new updates are made, eventually all accesses will return the last updated value.",
+        "explain": "It prioritizes availability over immediate consistency.",
+        "example": "A Facebook post like count might not be the same for all users instantly, but it syncs eventually.",
+        "keywords": "Distributed Systems, Consistency, NoSQL",
+        "tip": "This is common in large-scale systems like Amazon or Twitter.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a 'Race Condition' and how do you prevent it?",
+        "a": "A race condition occurs when multiple threads/processes access and change shared data at the same time, leading to unpredictable results. It's prevented using Locks, Mutexes, or Semaphores.",
+        "explain": "The result depends on the timing of execution.",
+        "example": "Two threads incrementing a counter 'i++' simultaneously might lose an increment.",
+        "keywords": "Concurrency, Race Condition, Synchronization, Mutex",
+        "tip": "Discuss the 'Check-then-Act' pitfall.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Horizontal' vs 'Vertical' Scaling.",
+        "a": "Vertical scaling (Scaling Up) means adding more power (CPU, RAM) to an existing server; Horizontal scaling (Scaling Out) means adding more servers to your pool.",
+        "explain": "Horizontal scaling is generally preferred for large-scale web applications as it's more flexible and reliable.",
+        "example": "Upgrading a server to 128GB RAM (Vertical) vs adding 10 servers with 16GB RAM each (Horizontal).",
+        "keywords": "Scalability, Cloud Computing, System Design",
+        "tip": "Horizontal scaling requires a load balancer.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'In-Memory Caching' and why is it used?",
+        "a": "Caching stores frequently accessed data in RAM (instead of disk) to reduce latency and database load.",
+        "explain": "RAM access is much faster than database (Disk/Network) access.",
+        "example": "Using Redis or Memcached to store user session data.",
+        "keywords": "Caching, Redis, Performance, System Design",
+        "tip": "Discuss 'Cache Eviction' policies like LRU (Least Recently Used).",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you secure a REST API?",
+        "a": "Security measures include using HTTPS, OAuth2/JWT for authentication, rate limiting, input validation, and hiding internal error messages.",
+        "explain": "API security ensures only authorized users can access specific data.",
+        "example": "Adding an 'Authorization: Bearer <token>' header.",
+        "keywords": "API Security, OAuth2, JWT, Web Security",
+        "tip": "Mention the OWASP Top 10 vulnerabilities.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Database Sharding'?",
+        "a": "Sharding is a method of splitting a large database into smaller, faster, and more manageable parts called 'shards,' distributed across multiple servers.",
+        "explain": "It is a form of horizontal scaling for databases.",
+        "example": "Storing users from 'A-M' on Server 1 and 'N-Z' on Server 2.",
+        "keywords": "Database, Sharding, Scalability, Distributed Systems",
+        "tip": "Sharding adds complexity to joins across different shards.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the 'Service Discovery' pattern?",
+        "a": "In microservices, service discovery is the process of automatically detecting network locations (IP/Port) of service instances.",
+        "explain": "It allows services to find each other in dynamic cloud environments where IPs change frequently.",
+        "example": "Using Netflix Eureka or Consul.",
+        "keywords": "Microservices, Service Discovery, Networking, DevOps",
+        "tip": "Contrast Client-side vs Server-side discovery.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'SOLID' principles.",
+        "a": "SOLID is an acronym for 5 design principles: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+        "explain": "These principles make software more understandable, flexible, and maintainable.",
+        "example": "Single Responsibility: A class should have only one reason to change.",
+        "keywords": "Design Principles, SOLID, Clean Code, OOP",
+        "tip": "Be ready to explain at least two principles in detail with code examples.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle high traffic on a website (like an e-commerce sale)?",
+        "a": "I would use a CDN for static assets, implement horizontal scaling with auto-scaling groups, use caching (Redis), and implement a message queue (Kafka) for async processing.",
+        "explain": "Preparation involves identifying and removing bottlenecks.",
+        "example": "Moving 'Order Placement' to a queue to process it at a steady pace.",
+        "keywords": "Scalability, Performance, Message Queues, Cloud",
+        "tip": "Mention 'Load Testing' using tools like JMeter or Locust.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a 'Message Queue' and name some tools.",
+        "a": "A message queue allows asynchronous communication between services by decoupling the sender and the receiver.",
+        "explain": "It handles high-volume data and ensures message delivery even if the receiver is temporarily offline.",
+        "example": "RabbitMQ, Apache Kafka, Amazon SQS.",
+        "keywords": "Message Queue, Kafka, RabbitMQ, Decoupling",
+        "tip": "Mention use cases like sending emails or processing large image uploads.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'TDD' (Test Driven Development)?",
+        "a": "TDD is a development process where you write a failing test first, then write the minimum code to pass the test, and finally refactor.",
+        "explain": "The cycle is: Red -> Green -> Refactor.",
+        "example": "Write a test for 'sum(2,2)==4', run it (fails), write 'return a+b', run it (passes).",
+        "keywords": "TDD, Testing, Software Development Life Cycle",
+        "tip": "TDD leads to better code coverage and fewer bugs in the long run.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Zero Downtime Deployment'.",
+        "a": "It is a deployment strategy where the application is updated without users experiencing any service interruption. Examples include Blue-Green and Rolling deployments.",
+        "explain": "New version is spun up while the old one is still running.",
+        "example": "Blue-Green Deployment: Routing traffic from Environment A (Old) to B (New) at the Load Balancer.",
+        "keywords": "DevOps, Deployment, Blue-Green, CI/CD",
+        "tip": "Mention Kubernetes as a tool that facilitates this naturally.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Infrastructure as Code' (IaC)?",
+        "a": "IaC is the managing and provisioning of infrastructure through code instead of manual processes.",
+        "explain": "It ensures consistency and allows infrastructure to be version-controlled.",
+        "example": "Using Terraform or AWS CloudFormation scripts to spin up 10 servers.",
+        "keywords": "IaC, Terraform, DevOps, Automation",
+        "tip": "Mention 'idempotency'—running the code multiple times results in the same state.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you approach designing a large-scale real-time Chat application?",
+        "a": "I would use WebSockets for real-time communication, a NoSQL DB (like Cassandra) for message history, and a message queue for scalability.",
+        "explain": "Focus on low latency and persistent connections.",
+        "example": "Using Socket.io on the frontend and Node.js on the backend.",
+        "keywords": "System Design, WebSockets, Real-time, Chat app",
+        "tip": "Discuss 'Presence' (online/offline status) as a specific challenge.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Database Transaction Isolation Levels'.",
+        "a": "Isolation levels (Read Uncommitted, Read Committed, Repeatable Read, Serializable) define how visible changes made by one transaction are to others.",
+        "explain": "Higher isolation prevents anomalies like 'Dirty Reads' but reduces performance.",
+        "example": "Serializable is the highest level where transactions act as if they run sequentially.",
+        "keywords": "DBMS, Transactions, Isolation, SQL",
+        "tip": "Know the 'Read Committed' level as it is often the default in many DBs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Serverless' computing?",
+        "a": "Serverless allows developers to build and run applications without managing servers. The cloud provider handles the infrastructure and scaling automatically.",
+        "explain": "You only pay for the execution time of your code.",
+        "example": "AWS Lambda or Google Cloud Functions.",
+        "keywords": "Serverless, AWS Lambda, Cloud Computing, Scalability",
+        "tip": "Discuss the 'Cold Start' problem in serverless functions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you find a memory leak in a Java application?",
+        "a": "I would use profiling tools like JProfiler, VisualVM, or Eclipse MAT to analyze 'Heap Dumps' and identify objects that are not being garbage collected.",
+        "explain": "Leaks often happen when objects are kept in static collections or listeners are not removed.",
+        "example": "A static 'List' that grows indefinitely with every user request.",
+        "keywords": "Memory Leak, Java, JVM, Profiling",
+        "tip": "Look for high memory usage trends over time.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'OAuth2' flow.",
+        "a": "OAuth2 is an authorization framework that allows a user to grant a third-party application access to their resources without sharing credentials.",
+        "explain": "It uses access tokens for authorization.",
+        "example": "'Login with Google' on a third-party website.",
+        "keywords": "OAuth2, Authentication, Security, Authorization",
+        "tip": "Differentiate between Authentication (who you are) and Authorization (what you can do).",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Prometheus' and 'Grafana'?",
+        "a": "Prometheus is a monitoring and alerting toolkit; Grafana is a visualization platform used to create dashboards from data provided by Prometheus.",
+        "explain": "They are widely used together for system observability.",
+        "example": "Visualizing CPU and RAM usage of microservices on a dashboard.",
+        "keywords": "Monitoring, Observability, DevOps, Grafana",
+        "tip": "Mention 'Metrics' (Counters, Gauges) as the data types collected.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle 'Schema Changes' in a live high-traffic database?",
+        "a": "I would use online schema migration tools, perform changes in small batches, or use 'Expand and Contract' patterns to avoid locking tables.",
+        "explain": "Directly running ALTER TABLE on millions of rows can crash a site.",
+        "example": "Adding a column as nullable first, then populating data, then adding constraints.",
+        "keywords": "Database, Migration, High Availability, DevOps",
+        "tip": "Mention tools like Liquibase or Flyway.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Distributed Locking'?",
+        "a": "Distributed locking is used when multiple processes across different servers need to coordinate access to a shared resource.",
+        "explain": "It ensures that only one instance of a job runs across the cluster.",
+        "example": "Using Redis (Redlock algorithm) or Zookeeper to manage a lock.",
+        "keywords": "Distributed Systems, Locking, Redis, Concurrency",
+        "tip": "Mention it prevents race conditions in multi-server setups.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Micro-frontends'.",
+        "a": "Micro-frontends are an architectural style where a frontend app is broken down into small, independent pieces that can be developed and deployed separately.",
+        "explain": "It brings the benefits of microservices to the frontend.",
+        "example": "A website where the 'Header', 'Search', and 'Profile' are managed by different teams.",
+        "keywords": "Frontend, Architecture, Micro-frontends, Scalability",
+        "tip": "Mention 'Module Federation' in Webpack as a key technology.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a 'Bloom Filter'?",
+        "a": "A Bloom Filter is a space-efficient probabilistic data structure used to test whether an element is a member of a set.",
+        "explain": "It can return 'False Positives' (may be in set) but never 'False Negatives' (definitely not in set).",
+        "example": "Checking if a username is already taken without searching the entire DB.",
+        "keywords": "Data Structures, Probabilistic, Optimization, Algorithms",
+        "tip": "Use it to reduce expensive database lookups for non-existent items.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Idempotency' in APIs.",
+        "a": "An API is idempotent if making multiple identical requests has the same effect as making a single request.",
+        "explain": "It is crucial for handling retries in distributed systems.",
+        "example": "A DELETE request is typically idempotent; a POST request (creating a resource) is often not.",
+        "keywords": "API, REST, Idempotency, Reliability",
+        "tip": "Mention using an 'Idempotency-Key' in headers for critical operations like payments.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you scale a system from 100 to 1,000,000 users?",
+        "a": "I would start with a monolith, then add a Load Balancer, introduce Caching (Redis), use a CDN, transition to Microservices, Shard the Database, and implement Async processing with Message Queues.",
+        "explain": "Scaling is an iterative process of identifying and solving the next bottleneck.",
+        "example": "Moving from a single SQL server to a cluster with Read Replicas.",
+        "keywords": "Scalability, Growth, System Design, Architecture",
+        "tip": "Don't over-engineer early; solve for the next 10x growth, not 1000x.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Log Aggregation' and why is it important?",
+        "a": "Log aggregation is the process of collecting logs from all services in a distributed system into a single searchable location.",
+        "explain": "In microservices, you can't SSH into 100 servers to find an error; you need a central dashboard.",
+        "example": "The ELK Stack (Elasticsearch, Logstash, Kibana).",
+        "keywords": "Logging, ELK, Monitoring, Microservices",
+        "tip": "Correlation IDs are essential for tracing a request across services in logs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Sidecar Pattern' in Kubernetes/Microservices?",
+        "a": "The sidecar pattern involves attaching a helper container to your main application container to handle tasks like logging, monitoring, or networking (Service Mesh).",
+        "explain": "It separates cross-cutting concerns from the main application logic.",
+        "example": "An Envoy proxy running next to a service in Istio Service Mesh.",
+        "keywords": "Kubernetes, Sidecar, Microservices, DevOps",
+        "tip": "It allows adding functionality without changing the app's code.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you ensure data integrity in a high-concurrency system?",
+        "a": "By using Database Transactions (ACID), Optimistic Locking (versioning), Pessimistic Locking (row locks), and careful handling of Distributed Transactions (using Sagas).",
+        "explain": "Data must remain consistent even when thousands of updates happen per second.",
+        "example": "Adding a 'version' column to a table to prevent overwriting someone else's changes.",
+        "keywords": "Concurrency, Data Integrity, Locking, Transactions",
+        "tip": "Explain the 'Saga Pattern' for managing long-lived transactions across microservices.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Graceful Degradation'?",
+        "a": "It is a design philosophy where a system continues to operate in a limited capacity when some of its parts fail, rather than crashing completely.",
+        "explain": "User experience is maintained as much as possible.",
+        "example": "A website showing a static product list when the personalized recommendation engine is down.",
+        "keywords": "Resiliency, System Design, Fault Tolerance",
+        "tip": "It's about prioritizing core functionality over features.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Graph Databases' and when to use them.",
+        "a": "Graph databases (like Neo4j) store data as nodes and edges (relationships) and are optimized for querying complex connections.",
+        "explain": "They are much faster than SQL for many-to-many relationship traversals.",
+        "example": "Social networks (Friend of a Friend) or Fraud detection.",
+        "keywords": "Graph Database, Neo4j, Data Modeling",
+        "tip": "Contrast it with 'Joins' in relational databases which become slow with many levels.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle large file uploads (GBs) in a web app?",
+        "a": "I would use multipart uploads, chunking (splitting files), and upload directly to cloud storage (like S3) using 'Presigned URLs' to bypass the app server.",
+        "explain": "Handling large files on the app server can block threads and consume excessive memory.",
+        "example": "Frontend splits a 1GB file into 10MB chunks and uploads them sequentially.",
+        "keywords": "File Upload, Optimization, Cloud, S3",
+        "tip": "Chunking also allows 'Resumable Uploads' if the connection drops.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Site Reliability Engineering' (SRE)?",
+        "a": "SRE is a discipline that applies software engineering principles to operations and infrastructure to create highly reliable and scalable systems.",
+        "explain": "SREs focus on automation, monitoring, and error budgets.",
+        "example": "Defining an SLA (Service Level Agreement) and maintaining it.",
+        "keywords": "SRE, DevOps, Reliability, Operations",
+        "tip": "SRE is essentially what happens when you ask a software engineer to design an operations team.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Functional Programming' concepts.",
+        "a": "It is a paradigm based on pure functions, immutability, and higher-order functions, avoiding shared state and side effects.",
+        "explain": "Code is more predictable and easier to test.",
+        "example": "Using .map(), .filter(), and .reduce() in JavaScript/Java instead of for-loops.",
+        "keywords": "FP, Immutability, Pure Functions, Paradigms",
+        "tip": "Mention that modern Java and C++ are becoming more 'functional' over time.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Chaos Engineering'?",
+        "a": "Chaos Engineering is the practice of intentionally introducing failures into a system to test its resilience and find weaknesses.",
+        "explain": "The goal is to build confidence that the system can handle unexpected production failures.",
+        "example": "Netflix's 'Chaos Monkey' which randomly kills server instances.",
+        "keywords": "Testing, Resiliency, Chaos Engineering, Netflix",
+        "tip": "It's about breaking things on purpose to learn how to make them stronger.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a rate limiter?",
+        "a": "I would use algorithms like 'Token Bucket' or 'Leaky Bucket' and store request counts in an in-memory store like Redis for high performance.",
+        "explain": "A rate limiter prevents users from making too many requests and overloading the server.",
+        "example": "Allowing only 100 API calls per minute per user.",
+        "keywords": "System Design, Rate Limiting, Redis, Security",
+        "tip": "Explain the trade-off between accuracy and performance in distributed rate limiting.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Blue-Green Deployment' vs 'Canary Release'?",
+        "a": "Blue-Green switches all traffic from old to new version at once; Canary Release rolls out the new version to a small percentage of users first.",
+        "explain": "Canary allows testing for bugs with real users with minimal risk.",
+        "example": "Rolling out a new UI to 5% of users in Mumbai first.",
+        "keywords": "Deployment, DevOps, Canary, Blue-Green",
+        "tip": "Canary releases are great for gathering performance metrics before a full launch.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Polyglot Persistence'.",
+        "a": "It is the practice of using different database technologies for different parts of an application based on the specific data needs.",
+        "explain": "Use the right tool for the right job.",
+        "example": "MySQL for user accounts, MongoDB for product catalogs, and Neo4j for social graphs.",
+        "keywords": "Database, Architecture, System Design",
+        "tip": "It adds complexity to infrastructure but optimizes performance and scalability.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are 'Sticky Sessions' and why are they needed?",
+        "a": "Sticky sessions (Session Affinity) ensure that all requests from a specific user are sent to the same server during their session.",
+        "explain": "They are needed when the application stores user session data in the server's local memory.",
+        "example": "A load balancer tagging a user with a cookie that maps to Server A.",
+        "keywords": "Load Balancing, Session, Scalability",
+        "tip": "Better practice is to store sessions in a shared Redis cache to avoid stickiness.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle 'Clock Skew' in distributed systems?",
+        "a": "Clock skew is the difference in time between different servers. It's handled by using Network Time Protocol (NTP) or logical clocks (Lamport Clocks).",
+        "explain": "Relying on local system time for ordering events in a distributed system is dangerous.",
+        "example": "Server A says T=10:00 and Server B says T=10:01 for the same event.",
+        "keywords": "Distributed Systems, NTP, Time, Synchronization",
+        "tip": "Always mention that time is unreliable across multiple machines.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Domain-Driven Design' (DDD)?",
+        "a": "DDD is an approach to software development that centers the design on a complex domain model and uses a 'Ubiquitous Language' shared by developers and business experts.",
+        "explain": "It helps in building software that matches the business requirements closely.",
+        "example": "Defining 'Bounded Contexts' like 'Shipping' and 'Sales' in an e-commerce system.",
+        "keywords": "Architecture, DDD, Software Engineering",
+        "tip": "It's a high-level concept often used when discussing Microservices boundaries.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Data Partitioning' strategies.",
+        "a": "Strategies include Vertical Partitioning (columns), Horizontal Partitioning (rows), and Directory-based partitioning.",
+        "explain": "Partitioning improves performance by distributing data across multiple disks or servers.",
+        "example": "Storing historical data (archived) in a separate table/partition from active data.",
+        "keywords": "Database, Partitioning, Performance, Scalability",
+        "tip": "Partitioning is often done within a single database instance, unlike Sharding.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is 'Reverse Proxy' and how does it differ from a Forward Proxy?",
+        "a": "A reverse proxy (like NGINX) sits in front of servers and handles requests from clients; a forward proxy sits in front of clients and handles requests to servers.",
+        "explain": "Reverse proxies protect servers; forward proxies protect/hide clients.",
+        "example": "Using NGINX for SSL termination and load balancing.",
+        "keywords": "Networking, NGINX, Proxy, Security",
+        "tip": "Most modern web architectures use a Reverse Proxy.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain 'Consistency Models' in distributed databases.",
+        "a": "Models include Strong Consistency, Eventual Consistency, and Causal Consistency.",
+        "explain": "They define how and when updates made by one user become visible to others.",
+        "example": "In Strong Consistency, all users see the update immediately (like in SQL).",
+        "keywords": "Distributed Systems, Consistency, CAP Theorem",
+        "tip": "Strong consistency often comes at the cost of higher latency.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a system to handle 100k log events per second?",
+        "a": "I would use a distributed message queue (Kafka) to buffer the logs, a stream processing engine (Flink/Spark) to process them, and a scalable storage engine (Elasticsearch).",
+        "explain": "Directly writing to a database would fail; you need a high-throughput pipeline.",
+        "example": "The ELK stack with Kafka in the middle for buffering.",
+        "keywords": "System Design, Big Data, Kafka, Throughput",
+        "tip": "Buffer first, process second, store third.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}
