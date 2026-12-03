@@ -1,0 +1,1676 @@
+{
+"role": "UI/UX Designer",
+"sets": {
+"1": [
+    {
+    "q": "What is UI design?",
+    "a": "UI (User Interface) design focuses on the visual and interactive elements of a digital product, such as buttons, typography, colors, icons, menus, forms and layouts. A UI designer ensures that the interface looks consistent, attractive and easy to interact with. UI design also includes visual hierarchy, spacing, responsiveness and accessibility.",
+    "explain": "UI design determines how a digital product looks and how users interact with its visual elements.",
+    "example": "Designing a login page with a clearly visible email field, password field, brand logo and login button is a UI design task.",
+    "keywords": "UI design, interface, visual design, typography, colors, layout, interaction",
+    "tip": "Explain UI using a familiar application such as Instagram, Amazon or Google Pay.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is UX design?",
+    "a": "UX (User Experience) design focuses on the overall experience a person has while using a website, mobile application or digital product. It involves understanding user needs, conducting research, creating user journeys, developing wireframes, testing prototypes and improving usability. The objective is to make products useful, accessible, efficient and satisfying.",
+    "explain": "UX design makes sure users can achieve their goals easily and comfortably.",
+    "example": "Reducing the number of steps required to complete an online payment improves the user experience.",
+    "keywords": "UX design, user experience, usability, user research, user journey, satisfaction",
+    "tip": "Emphasize that UX is about solving user problems rather than simply making screens attractive.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between UI and UX design?",
+    "a": "UI design focuses on the visual appearance and interactive components of a product, whereas UX design focuses on the complete user journey and overall experience. UX typically involves research, information architecture, wireframing and usability testing. UI involves colors, typography, spacing, icons, buttons and visual consistency. Both disciplines work together to create effective digital products.",
+    "explain": "UX determines how a product works for users, while UI determines how its interface looks and responds.",
+    "example": "For a food delivery application, UX determines how customers find restaurants and place orders, while UI determines the appearance of restaurant cards, filters and checkout buttons.",
+    "keywords": "UI vs UX, usability, visual design, user journey, interface",
+    "tip": "Use a food delivery application as an example to explain the difference clearly.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are the main responsibilities of a UI/UX Designer?",
+    "a": "A UI/UX Designer understands user requirements, researches target audiences, identifies usability problems, creates user personas, develops user flows, prepares wireframes, designs high-fidelity interfaces, creates prototypes and conducts usability testing. The designer also maintains design consistency, collaborates with developers and product managers, and improves products based on feedback and analytics.",
+    "explain": "A UI/UX Designer makes digital products useful, understandable and visually consistent.",
+    "example": "For an e-commerce website, a designer may research shopping behaviour, create product-page wireframes, design checkout screens and test the purchasing flow.",
+    "keywords": "user research, wireframing, prototyping, UI design, usability testing, collaboration",
+    "tip": "Explain the complete design process rather than mentioning only visual design skills.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is user-centered design?",
+    "a": "User-centered design is an approach that places users, their needs, behaviours and limitations at the centre of the design process. Designers involve users through research, testing and feedback throughout product development. Design decisions are based on actual user requirements instead of personal assumptions or preferences.",
+    "explain": "User-centered design means designing products around real user needs.",
+    "example": "If older users struggle with small text, a designer may introduce larger typography and clearer navigation.",
+    "keywords": "user-centered design, user needs, usability, research, accessibility",
+    "tip": "Mention that user feedback should influence design decisions throughout development.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a wireframe in UI/UX design?",
+    "a": "A wireframe is a simplified structural representation of a website or application screen. It shows the placement of important elements such as headers, navigation, images, buttons, forms and content sections without focusing heavily on colors or decorative details. Wireframes help designers communicate structure and functionality before investing time in visual design.",
+    "explain": "A wireframe is the basic blueprint of a digital interface.",
+    "example": "A homepage wireframe may show a header at the top, a hero section below it, product cards in the middle and a footer at the bottom.",
+    "keywords": "wireframe, layout, structure, low fidelity, interface planning",
+    "tip": "Explain the difference between a wireframe and a finished visual design.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are low-fidelity and high-fidelity wireframes?",
+    "a": "Low-fidelity wireframes are basic representations that focus on page structure, content placement and navigation. They usually use simple shapes, placeholder text and minimal styling. High-fidelity wireframes contain more detailed layouts, realistic content, spacing and visual elements. High-fidelity designs are closer to the final interface and are useful for detailed reviews and prototypes.",
+    "explain": "Low-fidelity designs show the basic structure, while high-fidelity designs show more realistic interface details.",
+    "example": "A paper sketch of a login page is low fidelity, while a detailed Figma login screen with actual typography, colors and components is high fidelity.",
+    "keywords": "low fidelity, high fidelity, wireframe, prototype, design detail",
+    "tip": "Mention that low-fidelity designs are useful early because they are faster to change.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a prototype?",
+    "a": "A prototype is an interactive or simulated version of a digital product used to demonstrate how users will navigate and interact with an interface. It connects screens through clickable elements and can simulate transitions, menus, forms and other interactions. Prototypes help stakeholders understand the product before developers build it.",
+    "explain": "A prototype allows people to experience a design before the actual product is developed.",
+    "example": "A Figma prototype can connect login, home, product details and checkout screens to simulate an online shopping journey.",
+    "keywords": "prototype, interaction, clickable screens, Figma, testing",
+    "tip": "Explain that prototypes can be used to test user flows without writing application code.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between a wireframe, mockup and prototype?",
+    "a": "A wireframe represents the basic structure and content arrangement of an interface. A mockup is a static visual representation that includes colors, typography, images and detailed styling. A prototype adds interactive behaviour so users can navigate between screens and experience the proposed functionality. These deliverables are often created progressively during the design process.",
+    "explain": "A wireframe shows structure, a mockup shows appearance and a prototype demonstrates interaction.",
+    "example": "A login-page sketch is a wireframe, its fully styled Figma screen is a mockup, and its clickable login flow is a prototype.",
+    "keywords": "wireframe, mockup, prototype, visual design, interaction",
+    "tip": "Remember the sequence: structure, appearance and interaction.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is Figma, and why is it used?",
+    "a": "Figma is a collaborative interface design and prototyping tool used to create wireframes, mockups, prototypes, design systems and interactive user interfaces. It supports components, auto layout, constraints, shared libraries, comments and developer handoff. Because it works through a browser and desktop application, multiple team members can collaborate on designs.",
+    "explain": "Figma helps designers create, test and share digital interface designs.",
+    "example": "A designer can create a responsive website in Figma, build reusable navigation components and share a prototype with developers.",
+    "keywords": "Figma, UI design, prototyping, components, collaboration, design handoff",
+    "tip": "Practise frames, components, auto layout, variants and prototyping in Figma.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is Adobe XD?",
+    "a": "Adobe XD is a user interface and experience design application used for creating wireframes, visual mockups and interactive prototypes. It supports reusable components, responsive resize features and prototype interactions. It has historically been used for website and mobile application design, although Figma is now a more common choice in many design workflows.",
+    "explain": "Adobe XD is a tool for designing and prototyping digital interfaces.",
+    "example": "A designer can use Adobe XD to create mobile application screens and connect them into a clickable prototype.",
+    "keywords": "Adobe XD, interface design, prototyping, wireframing, components",
+    "tip": "Focus on understanding design concepts rather than depending on knowledge of one specific application.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is visual hierarchy?",
+    "a": "Visual hierarchy is the arrangement of interface elements according to their importance. Designers use size, weight, color, contrast, position, spacing and alignment to guide users toward important information and actions. A strong visual hierarchy helps users scan content and understand what they should notice or do first.",
+    "explain": "Visual hierarchy guides users' attention to the most important elements first.",
+    "example": "On a product page, the product name, price and Add to Cart button should be more noticeable than secondary information.",
+    "keywords": "visual hierarchy, typography, contrast, emphasis, layout",
+    "tip": "Mention at least three techniques: size, contrast and positioning.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is typography in UI design?",
+    "a": "Typography is the selection and arrangement of text within an interface. It includes font family, font size, weight, line height, letter spacing and text alignment. Good typography improves readability, establishes hierarchy and creates a consistent visual identity. Designers generally use a limited number of complementary typefaces and maintain consistent text styles.",
+    "explain": "Typography makes interface text readable, organized and visually consistent.",
+    "example": "A website may use a bold 32-pixel heading, a 16-pixel body font and a smaller 14-pixel caption.",
+    "keywords": "typography, font family, font weight, line height, readability",
+    "tip": "Explain how headings, body text and captions should have distinct roles.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the importance of color theory in UI/UX design?",
+    "a": "Color theory explains how colors relate to one another and how combinations can influence visual communication. UI designers use color to establish brand identity, create hierarchy, communicate status and distinguish interactive elements. They also consider contrast, cultural context and accessibility when selecting color palettes.",
+    "explain": "Color theory helps designers choose effective and consistent color combinations.",
+    "example": "A banking application may use a consistent brand color, green for successful transactions and red for errors.",
+    "keywords": "color theory, color palette, contrast, branding, accessibility",
+    "tip": "Mention primary, secondary, complementary and analogous color combinations.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is white space in UI design?",
+    "a": "White space, also called negative space, is the empty area between or around interface elements. It does not have to be white. It helps separate content, improve readability, establish hierarchy and reduce visual clutter. Proper use of spacing makes interfaces easier to scan and interact with.",
+    "explain": "White space gives interface elements room to breathe and improves clarity.",
+    "example": "Adding sufficient spacing between product cards makes an e-commerce page easier to understand.",
+    "keywords": "white space, negative space, spacing, readability, layout",
+    "tip": "Explain that white space is an intentional design element, not wasted space.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is responsive web design?",
+    "a": "Responsive web design is an approach in which a website automatically adapts its layout and content to different screen sizes and devices. It uses flexible grids, fluid images, CSS media queries and responsive components. Designers consider mobile, tablet and desktop layouts to maintain usability across devices.",
+    "explain": "Responsive design makes a website usable on mobiles, tablets and desktops.",
+    "example": "A three-column product grid on desktop may change into two columns on tablets and one column on smaller mobile screens.",
+    "keywords": "responsive design, mobile-first, breakpoints, media queries, flexible layout",
+    "tip": "Mention that responsive design is more than simply reducing the size of desktop elements.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a user persona?",
+    "a": "A user persona is a research-based fictional representation of an important target-user group. It generally includes relevant demographic context, goals, behaviours, needs, frustrations and motivations. Personas help designers make informed decisions about interface structure and functionality. They should be based on research rather than stereotypes.",
+    "explain": "A persona represents the needs and behaviours of a typical target user.",
+    "example": "An e-learning application might have a persona representing a college student who needs affordable courses and easy mobile access.",
+    "keywords": "user persona, target audience, user goals, pain points, research",
+    "tip": "Include goals and pain points when explaining a persona.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a user journey map?",
+    "a": "A user journey map visually represents the steps a user takes while interacting with a product or service to achieve a particular goal. It can include user actions, thoughts, emotions, touchpoints, problems and opportunities for improvement. It helps teams identify friction across the complete experience rather than examining individual screens in isolation.",
+    "explain": "A journey map shows the user's complete experience while completing a task.",
+    "example": "An online shopping journey may include searching for a product, comparing options, adding an item to the cart, paying and tracking delivery.",
+    "keywords": "user journey, touchpoints, emotions, customer experience, pain points",
+    "tip": "Describe the stages of a real application journey instead of defining the term alone.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is usability in UX design?",
+    "a": "Usability measures how effectively, efficiently and satisfactorily users can achieve specific goals using a product. Important dimensions include learnability, efficiency, memorability, error prevention and user satisfaction. Designers evaluate usability through observation, task completion, usability testing and feedback.",
+    "explain": "Usability measures how easy and effective a product is to use.",
+    "example": "If customers can book a movie ticket quickly without confusion, the booking interface has good usability.",
+    "keywords": "usability, efficiency, effectiveness, learnability, satisfaction",
+    "tip": "Remember the core concepts of effectiveness, efficiency and satisfaction.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is accessibility in UI/UX design?",
+    "a": "Accessibility means designing digital products so people with different abilities can use them. It includes readable text, sufficient color contrast, keyboard navigation, screen-reader support, descriptive labels, alternative text and appropriately sized interactive elements. Designers often refer to WCAG guidelines to evaluate accessibility.",
+    "explain": "Accessibility makes digital products usable by people with different abilities.",
+    "example": "Providing descriptive alternative text for a meaningful product image helps screen-reader users understand its content.",
+    "keywords": "accessibility, WCAG, screen reader, keyboard navigation, inclusive design",
+    "tip": "Mention WCAG and give one example involving keyboard or screen-reader accessibility.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is information architecture?",
+    "a": "Information architecture (IA) is the organization, labelling and structuring of information within a digital product. It helps users understand where content is located and how different sections relate to one another. Common IA deliverables include sitemaps, navigation structures, content hierarchies and categorization systems.",
+    "explain": "Information architecture organizes content so users can find what they need.",
+    "example": "An e-commerce website may organize products into categories such as Electronics, Fashion, Home and Beauty.",
+    "keywords": "information architecture, sitemap, navigation, content hierarchy, categorization",
+    "tip": "Connect information architecture with easy navigation and content discoverability.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a design system?",
+    "a": "A design system is a collection of reusable design standards, components, guidelines and assets used to maintain consistency across digital products. It may include color tokens, typography styles, buttons, forms, icons, spacing rules, interaction patterns and documentation. It helps designers and developers work more efficiently and consistently.",
+    "explain": "A design system provides reusable rules and components for consistent product design.",
+    "example": "A company's design system may define the same button styles, input fields and typography for its website and mobile application.",
+    "keywords": "design system, reusable components, design tokens, consistency, documentation",
+    "tip": "Differentiate a design system from a simple collection of UI screens.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are UI components?",
+    "a": "UI components are reusable interface elements that perform specific functions. Examples include buttons, input fields, navigation bars, cards, dropdowns, checkboxes, modals and tabs. Reusable components reduce repetitive work and help maintain consistent appearance and behaviour across screens.",
+    "explain": "UI components are reusable building blocks of an interface.",
+    "example": "A primary button component can be reused on login, registration and checkout screens.",
+    "keywords": "UI components, reusable elements, buttons, forms, consistency",
+    "tip": "Explain how component reuse saves design and development time.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a grid system in UI design?",
+    "a": "A grid system is a framework of columns, rows, margins and gutters used to organize interface elements. It creates alignment and consistency across different screens and layouts. Common web layouts use 12-column grids, although the exact grid depends on the product and design requirements.",
+    "explain": "A grid system helps designers align content and create structured layouts.",
+    "example": "A desktop website may use a 12-column grid with a main content section occupying eight columns and a sidebar occupying four.",
+    "keywords": "grid system, columns, rows, gutters, alignment, layout",
+    "tip": "Mention that grids improve consistency but should remain flexible when content requires it.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between UX research and usability testing?",
+    "a": "UX research is a broad activity used to understand users, their behaviours, needs and problems. It may include interviews, surveys, observation, competitive analysis and usability studies. Usability testing is a specific research method in which participants attempt tasks using a product or prototype while researchers observe difficulties and success.",
+    "explain": "UX research discovers user needs, while usability testing evaluates how well a design works.",
+    "example": "Interviewing students about online learning habits is UX research, while asking them to find a course in a prototype is usability testing.",
+    "keywords": "UX research, usability testing, interviews, observation, user behaviour",
+    "tip": "Explain that usability testing is one method within the broader UX research process.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a design brief?",
+    "a": "A design brief is a document describing the purpose, scope, target audience, requirements, constraints and expected outcomes of a design project. It helps designers understand what problem needs to be solved and what stakeholders expect. A good brief also identifies important business objectives, timelines and deliverables.",
+    "explain": "A design brief defines what needs to be designed and why.",
+    "example": "A brief for a college website may specify student applicants as the target audience, admission information as a priority and mobile responsiveness as a requirement.",
+    "keywords": "design brief, project scope, requirements, stakeholders, objectives",
+    "tip": "Mention that clarifying requirements early reduces unnecessary redesign.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a mood board in UI/UX design?",
+    "a": "A mood board is a visual collection of references used to communicate the proposed style and visual direction of a project. It may contain colors, typography, images, textures, icons and design references. Mood boards help designers and stakeholders agree on the intended visual personality before detailed interface work begins.",
+    "explain": "A mood board communicates the visual direction of a design project.",
+    "example": "A travel website mood board might include destination photography, natural colors, clean typography and examples of travel-related layouts.",
+    "keywords": "mood board, visual direction, inspiration, typography, color palette",
+    "tip": "Explain that a mood board guides design decisions but is not the final interface.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between UX and graphic design?",
+    "a": "Graphic design focuses primarily on visual communication through typography, imagery, composition, branding and illustrations. UX design focuses on the complete experience of using a product, including research, navigation, workflows, usability and testing. Both can overlap, particularly when designing digital products, but their primary objectives differ.",
+    "explain": "Graphic design communicates visually, while UX design improves how people use a product.",
+    "example": "Creating a promotional poster is graphic design, while simplifying an online ticket-booking process is UX design.",
+    "keywords": "graphic design, UX design, visual communication, usability, branding",
+    "tip": "Explain the difference using a poster and a mobile application.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the importance of consistency in UI design?",
+    "a": "Consistency means using similar visual styles and interaction patterns throughout a product. It includes consistent typography, colors, spacing, icons, button behaviour and navigation. Consistency reduces the effort required to learn an interface and helps users predict how elements will behave.",
+    "explain": "Consistency makes interfaces predictable and easier to understand.",
+    "example": "If all primary action buttons use the same color, shape and interaction behaviour, users can recognize them more easily.",
+    "keywords": "consistency, design patterns, visual language, predictability, design system",
+    "tip": "Explain both visual consistency and behavioural consistency.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is affordance in UI design?",
+    "a": "Affordance refers to the perceived or actual possibilities for interaction that an interface element provides. A button's appearance may suggest that it can be clicked, while an input field suggests that users can type information. Good affordances help users understand how to interact without needing detailed instructions.",
+    "explain": "Affordance helps users recognize what an interface element allows them to do.",
+    "example": "An underlined text link suggests that clicking it will navigate to another page.",
+    "keywords": "affordance, interaction, usability, interface elements, visual cues",
+    "tip": "Use familiar examples such as buttons, sliders and text fields.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a design constraint?",
+    "a": "A design constraint is a limitation or requirement that influences the design solution. Constraints may involve budget, deadlines, screen sizes, technical capabilities, brand guidelines, accessibility, existing systems or regulatory requirements. Designers work within these limitations while trying to provide the best possible user experience.",
+    "explain": "Design constraints define the boundaries within which a designer must work.",
+    "example": "A designer may need to create a mobile interface that works on older smartphones and supports a limited internet connection.",
+    "keywords": "design constraints, technical limitations, budget, requirements, accessibility",
+    "tip": "Show that constraints can guide practical decisions rather than simply restrict creativity.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a call to action (CTA)?",
+    "a": "A call to action is an interface element that encourages users to perform a specific action. It is commonly presented as a button or link with clear action-oriented text. Effective CTAs use clear wording, sufficient visual prominence and appropriate placement without misleading users.",
+    "explain": "A CTA tells users what action to take next.",
+    "example": "Buttons such as Buy Now, Apply for Admission, Book Appointment and Create Account are CTAs.",
+    "keywords": "CTA, call to action, button design, conversion, interaction",
+    "tip": "Use specific action labels instead of vague labels such as Click Here whenever possible.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between mobile-first and desktop-first design?",
+    "a": "Mobile-first design begins with the smallest screen and prioritizes essential content and functionality before expanding the layout for larger screens. Desktop-first design begins with larger screens and adapts the interface to smaller devices. Mobile-first often encourages simpler layouts and prioritization, but the appropriate approach depends on the target audience and product requirements.",
+    "explain": "Mobile-first starts with mobile screens, while desktop-first starts with desktop screens.",
+    "example": "A mobile-first shopping page may show one product per row and later expand into a four-column grid on desktop.",
+    "keywords": "mobile-first, desktop-first, responsive design, breakpoints, content prioritization",
+    "tip": "Mention why mobile-first can help prioritize important content.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are usability heuristics?",
+    "a": "Usability heuristics are general principles used to evaluate interface usability. Nielsen's ten heuristics include visibility of system status, match between the system and real world, user control and freedom, consistency and standards, error prevention, recognition rather than recall, flexibility, minimalist design, error recovery and help documentation.",
+    "explain": "Heuristics are practical principles for identifying usability problems.",
+    "example": "Displaying a loading indicator after a user submits a payment follows the principle of visibility of system status.",
+    "keywords": "Nielsen heuristics, usability evaluation, error prevention, consistency, feedback",
+    "tip": "Learn several of Nielsen's ten heuristics with practical examples.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is user feedback in the design process?",
+    "a": "User feedback is information collected from people who use or evaluate a product or prototype. It can reveal confusing navigation, missing features, accessibility problems and unmet expectations. Designers analyze feedback alongside research and product goals before deciding which changes should be implemented.",
+    "explain": "User feedback helps designers identify and improve problems in an interface.",
+    "example": "If several students report difficulty locating assignment deadlines, the designer may make deadlines more prominent on the dashboard.",
+    "keywords": "user feedback, iteration, usability, improvement, user needs",
+    "tip": "Explain how you would evaluate feedback rather than accepting every suggestion automatically.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a sitemap?",
+    "a": "A sitemap is a structured representation of the pages or sections within a website and their relationships. It helps designers plan navigation, organize content and communicate the website's information architecture. A sitemap may be hierarchical, showing parent pages and their child pages.",
+    "explain": "A sitemap shows how website pages are organized and connected.",
+    "example": "A college website sitemap may include Home, About, Courses, Admissions, Placements and Contact, with additional pages under each section.",
+    "keywords": "sitemap, website structure, information architecture, navigation, hierarchy",
+    "tip": "Explain the relationship between a sitemap and navigation menus.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a user flow?",
+    "a": "A user flow is a visual representation of the steps, decisions and screens a user follows to complete a specific task. It often uses flowchart symbols such as rectangles for actions and diamonds for decisions. User flows help identify unnecessary steps, confusing transitions and missing states before detailed UI design.",
+    "explain": "A user flow shows the path a person follows to complete a task.",
+    "example": "A registration flow may include opening the signup screen, entering details, validating an OTP and reaching the dashboard.",
+    "keywords": "user flow, task flow, flowchart, navigation, decision points",
+    "tip": "Be ready to draw a simple login or registration user flow.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are design tokens?",
+    "a": "Design tokens are named values that represent reusable visual properties such as colors, typography, spacing, border radius, shadows and dimensions. They allow design decisions to be managed centrally and consistently across design files and implementation code.",
+    "explain": "Design tokens store reusable design values so changes can be applied consistently.",
+    "example": "A token named color-primary might contain the hexadecimal value #2563EB and be reused across primary buttons and links.",
+    "keywords": "design tokens, color variables, spacing, typography, design system",
+    "tip": "Mention that design tokens can connect design tools with CSS variables.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a design critique?",
+    "a": "A design critique is a structured discussion in which designers and stakeholders review a design and provide constructive feedback. It evaluates how well the design meets user needs, project requirements and design principles. Good critiques focus on specific observations, evidence and improvements instead of personal opinions.",
+    "explain": "A design critique helps identify strengths and weaknesses in a proposed design.",
+    "example": "A team may review a checkout page and suggest improving error messages and clarifying the delivery-cost information.",
+    "keywords": "design critique, feedback, design review, usability, iteration",
+    "tip": "Show that you can accept feedback professionally and explain your design decisions.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the importance of icons in UI design?",
+    "a": "Icons are visual symbols that communicate actions, categories or information in a compact format. They can make interfaces easier to scan and reduce reliance on lengthy labels. However, icons should be recognizable, consistent in style and appropriately labelled when their meaning is not obvious.",
+    "explain": "Icons help users recognize common actions and information quickly.",
+    "example": "A magnifying glass represents search, a shopping cart represents cart functionality and a house icon commonly represents the homepage.",
+    "keywords": "icons, visual communication, navigation, iconography, usability",
+    "tip": "Mention that unfamiliar icons should have labels or accessible names.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the purpose of onboarding in an application?",
+    "a": "Onboarding introduces new users to a product, its important features and the actions needed to get started. It may include welcome screens, short tutorials, account setup, permission requests and contextual guidance. Good onboarding helps users understand the product without overwhelming them with unnecessary instructions.",
+    "explain": "Onboarding helps new users understand how to start using an application.",
+    "example": "A fitness application may ask users to select fitness goals and explain how to track their daily activity.",
+    "keywords": "onboarding, first-time experience, tutorials, user activation, guidance",
+    "tip": "Emphasize that onboarding should be short, relevant and easy to skip when appropriate.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a dashboard in UI/UX design?",
+    "a": "A dashboard is a screen that presents important information, metrics and actions in an organized format. It commonly includes cards, charts, tables, filters, notifications and navigation. Designers prioritize relevant information based on the user's role and goals while avoiding unnecessary visual complexity.",
+    "explain": "A dashboard provides a central view of important information and activities.",
+    "example": "A student dashboard may show attendance, upcoming assignments, examination results and course progress.",
+    "keywords": "dashboard, data visualization, cards, charts, information hierarchy",
+    "tip": "Explain why different users may require different dashboard information.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is interaction design?",
+    "a": "Interaction design focuses on how users interact with digital products and how interfaces respond to those actions. It covers buttons, gestures, transitions, feedback, navigation, error states and interaction behaviour. The objective is to make interactions understandable, predictable and efficient.",
+    "explain": "Interaction design defines how a product responds when users perform actions.",
+    "example": "When a user clicks Add to Cart, the cart count updates and a confirmation message appears.",
+    "keywords": "interaction design, feedback, transitions, gestures, interface behaviour",
+    "tip": "Describe an action and its corresponding system response.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is microinteraction in UI design?",
+    "a": "A microinteraction is a small, focused interaction that provides feedback or supports a specific task. It typically includes a trigger, rules, feedback and sometimes loops or modes. Microinteractions can improve clarity and make interfaces feel responsive when they are purposeful and not distracting.",
+    "explain": "Microinteractions are small interface responses that make actions understandable.",
+    "example": "A heart icon changing appearance after a user likes a post is a microinteraction.",
+    "keywords": "microinteraction, feedback, animation, triggers, interaction design",
+    "tip": "Use examples such as toggles, button feedback and form validation.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between usability and accessibility?",
+    "a": "Usability concerns how effectively, efficiently and satisfactorily people can complete tasks with a product. Accessibility focuses on ensuring that people with different abilities can perceive, understand, navigate and interact with it. Accessible design often improves usability for everyone, but a product can appear easy for some users while still excluding others.",
+    "explain": "Usability focuses on ease of use, while accessibility focuses on inclusive access.",
+    "example": "A large, clearly labelled button may improve general usability, while keyboard support ensures users who cannot use a mouse can activate it.",
+    "keywords": "usability, accessibility, inclusive design, WCAG, keyboard support",
+    "tip": "Explain why both must be considered during the design process.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the role of empathy in UX design?",
+    "a": "Empathy helps designers understand users' situations, motivations, limitations and frustrations. It encourages designers to investigate real user problems rather than assume that everyone behaves or thinks similarly. Empathy can be developed through interviews, observation, contextual research and feedback.",
+    "explain": "Empathy helps designers understand a problem from the user's perspective.",
+    "example": "A designer observing a person with limited digital experience may discover that unfamiliar technical terms make a registration form confusing.",
+    "keywords": "empathy, user research, pain points, user needs, inclusive design",
+    "tip": "Connect empathy to a practical research activity rather than treating it as simply being kind.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is A/B testing in UX design?",
+    "a": "A/B testing is a controlled experiment that compares two versions of an interface to evaluate which performs better against a defined metric. Users are assigned to different variants, and results are analyzed while considering sample size, experiment duration and statistical uncertainty. It is useful for testing specific changes rather than assuming that one design is better.",
+    "explain": "A/B testing compares two design versions using actual user behaviour.",
+    "example": "An e-commerce company may compare two checkout button labels to determine which produces more completed purchases.",
+    "keywords": "A/B testing, experimentation, conversion rate, metrics, user behaviour",
+    "tip": "Mention that the success metric should be decided before running the experiment.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a heuristic evaluation?",
+    "a": "A heuristic evaluation is an expert-based usability inspection in which reviewers examine an interface against established usability principles. They identify issues such as inconsistent navigation, unclear system feedback, unnecessary complexity and poor error recovery. Findings are usually documented with descriptions, affected screens and severity levels.",
+    "explain": "Heuristic evaluation identifies usability problems by checking an interface against established principles.",
+    "example": "A reviewer may discover that a form displays no explanation when users enter an invalid email address.",
+    "keywords": "heuristic evaluation, Nielsen heuristics, usability inspection, severity, interface review",
+    "tip": "Explain that heuristic evaluation does not replace testing with actual users.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the purpose of a style guide?",
+    "a": "A style guide documents the visual and brand rules used in a product or organization. It may specify colors, fonts, logo usage, icon styles, spacing, image treatments and interface patterns. It helps designers, developers and other contributors maintain a consistent visual identity.",
+    "explain": "A style guide tells teams how to maintain a consistent visual appearance.",
+    "example": "A brand style guide may specify a primary blue color, a particular heading font and approved logo variations.",
+    "keywords": "style guide, branding, typography, colors, visual consistency",
+    "tip": "Differentiate a style guide from a more comprehensive design system.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the difference between a fixed and fluid layout?",
+    "a": "A fixed layout uses predefined dimensions that do not continuously change with the available viewport width. A fluid layout uses relative measurements, such as percentages or flexible sizing, to adapt to available space. Modern responsive interfaces often combine fluid layouts with maximum widths and breakpoints.",
+    "explain": "Fixed layouts use predetermined dimensions, while fluid layouts adapt to available screen space.",
+    "example": "A content section with a fixed width of 960 pixels is fixed, while one using width: 80% is fluid.",
+    "keywords": "fixed layout, fluid layout, responsive design, percentages, viewport",
+    "tip": "Explain why fluid layouts are useful for different device sizes.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a modal in UI design?",
+    "a": "A modal is an interface window that appears above the current content and typically requires users to interact with it before continuing. It is commonly used for confirmations, important information and focused tasks. Modals should have clear headings, accessible focus management, understandable actions and a reliable way to close them when appropriate.",
+    "explain": "A modal displays focused content above the current screen.",
+    "example": "A confirmation dialog asking whether a user wants to delete an account is a modal.",
+    "keywords": "modal, dialog, confirmation, focus management, overlay",
+    "tip": "Mention that modals should not be used for every minor notification.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a portfolio, and why is it important for a UI/UX Designer?",
+    "a": "A UI/UX portfolio is a collection of selected design projects that demonstrates a designer's skills, process and problem-solving ability. It should include case studies explaining the problem, target users, research, design decisions, wireframes, final screens, prototypes and outcomes. For freshers, academic, personal and practice projects can demonstrate practical ability.",
+    "explain": "A portfolio proves what a designer can create and how they approach design problems.",
+    "example": "A fresher can present a food delivery application redesign with research assumptions, user flows, Figma screens and usability improvements.",
+    "keywords": "portfolio, case study, design process, Figma, projects, problem solving",
+    "tip": "Show your thinking and design decisions, not just attractive screenshots.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is the importance of developer handoff in UI/UX design?",
+    "a": "Developer handoff is the process of providing developers with the design assets and specifications required to implement an interface. It includes component states, dimensions, spacing, typography, colors, assets, interaction behaviour and responsive requirements. Clear handoff reduces ambiguity and helps ensure that the developed product matches the intended design.",
+    "explain": "Developer handoff communicates the design details developers need to build the interface.",
+    "example": "A Figma file may contain button variants, SVG icons, typography styles and responsive layouts for implementation.",
+    "keywords": "developer handoff, design specifications, Figma, assets, collaboration",
+    "tip": "Mention that handoff also requires communication and clarification, not just sharing a design link.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What is a design iteration?",
+    "a": "Design iteration is the process of repeatedly improving a design using research, testing, feedback and evaluation. Each iteration may involve changes to layout, navigation, content, visual styling or interactions. Iterative design helps teams identify problems early and improve the solution progressively.",
+    "explain": "Design iteration means improving a design through repeated cycles of feedback and changes.",
+    "example": "After testing a signup screen, a designer may reduce unnecessary fields and then test the updated version.",
+    "keywords": "iteration, feedback, usability testing, continuous improvement, design process",
+    "tip": "Explain that design is rarely a one-time activity.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "What are empty states, loading states and error states?",
+    "a": "These are interface states that communicate different system conditions. An empty state appears when no content is available, a loading state indicates that information is being processed or retrieved, and an error state explains that an operation failed or needs correction. Designing all three makes an interface more predictable and informative.",
+    "explain": "These states tell users what is happening when content is missing, loading or failing.",
+    "example": "A task application may show 'No tasks yet' as an empty state, a spinner while loading and an error message if tasks cannot be retrieved.",
+    "keywords": "empty state, loading state, error state, system feedback, UI states",
+    "tip": "Explain that a good error state should provide a useful next action.",
+    "difficulty": "Beginner"
+    },
+    {
+    "q": "How would you explain your UI/UX design process as a fresher?",
+    "a": "I would begin by understanding the problem, business objective and target audience. Then I would conduct basic user research, identify pain points, organize information, create user flows and wireframes, develop visual designs in Figma, build an interactive prototype and collect feedback through usability testing. Finally, I would refine the design and prepare assets and specifications for developers.",
+    "explain": "A design process moves from understanding the problem to testing and improving a solution.",
+    "example": "For a student portal, I would research student requirements, map login and attendance flows, design dashboard screens and test whether students can find their attendance easily.",
+    "keywords": "design process, research, user flow, wireframe, prototype, testing",
+    "tip": "Present the process in a logical sequence and connect it to a project in your portfolio.",
+    "difficulty": "Beginner"
+    }
+],
+"2": [
+    {
+    "q": "How do you create a complete website wireframe in Figma?",
+    "a": "First, understand the website requirements, audience and important user tasks. Create a Figma page and frames for the required desktop and mobile screen sizes. Establish a grid, define the main sections and arrange navigation, content, images, forms and CTAs using simple shapes and placeholders. Create separate screens for important pages, name layers clearly and connect relevant screens if a basic user-flow prototype is needed.",
+    "explain": "A website wireframe in Figma organizes page structure before detailed visual styling.",
+    "example": "For a business website, create Home, About, Services and Contact frames, then arrange the header, hero section, service cards and footer.",
+    "keywords": "Figma, frames, grids, wireframing, website layout, user flow",
+    "tip": "Use Auto Layout where appropriate and keep your Figma layers organized.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use Auto Layout in Figma?",
+    "a": "Auto Layout automatically arranges child elements according to horizontal or vertical layout rules. Select the relevant elements and apply Auto Layout using Shift+A. Configure direction, spacing, padding, alignment, wrapping and resizing behaviour. It is useful for creating buttons, navigation bars, cards, lists and responsive components that adapt when their content changes.",
+    "explain": "Auto Layout helps interface elements adjust automatically when content or dimensions change.",
+    "example": "A button with Auto Layout can expand horizontally when its label changes from 'Save' to 'Save Changes', while maintaining consistent padding.",
+    "keywords": "Figma, Auto Layout, padding, spacing, responsive components, resizing",
+    "tip": "Practise the difference between Hug Contents, Fill Container and Fixed sizing.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What are components and variants in Figma?",
+    "a": "Components are reusable design elements that can have multiple instances across a design file. Variants group related component configurations into one component set. Properties can represent different states, sizes or styles. When the main component changes, its instances can inherit those updates while allowing appropriate instance-level overrides.",
+    "explain": "Components create reusable elements, while variants organize their different versions.",
+    "example": "A button component set may have Primary, Secondary and Disabled variants, with Small and Large size options.",
+    "keywords": "Figma components, variants, instances, component properties, reusability",
+    "tip": "Demonstrate a reusable button component with default, hover and disabled states.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create an interactive prototype in Figma?",
+    "a": "Create the required screens, select an interactive element and open the Prototype tab. Drag its connection handle to the destination frame, then configure the trigger, action, destination, animation and transition. Common triggers include On Click, On Drag and While Hovering. Preview the prototype to test navigation, interactions and the complete task flow.",
+    "explain": "Figma prototypes connect screens to simulate how an application works.",
+    "example": "Connect a login button to a dashboard frame and a Forgot Password link to a password recovery screen.",
+    "keywords": "Figma prototype, interactions, triggers, transitions, navigation",
+    "tip": "Test the prototype from its actual starting screen rather than checking only individual links.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a responsive interface for mobile, tablet and desktop?",
+    "a": "Start by identifying the content and functionality that must remain available across devices. Define suitable layout breakpoints, use flexible grids and responsive constraints, and create or adapt layouts for different screen sizes. Prioritize important mobile content, maintain readable typography and ensure touch targets are sufficiently large. Test the design at intermediate widths instead of checking only fixed device presets.",
+    "explain": "Responsive design adapts layout and interaction to different screen sizes.",
+    "example": "A desktop navigation bar may become a compact menu on mobile, while a four-column product grid becomes a single-column layout.",
+    "keywords": "responsive UI, mobile-first, breakpoints, constraints, flexible grids",
+    "tip": "Explain what changes between screen sizes and what should remain consistent.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you select suitable typography for a mobile application?",
+    "a": "Choose typefaces that are readable at small sizes, support required languages and work consistently across devices. Establish a type scale for headings, body text, labels and captions. Consider font weight, line height, letter spacing and text length. Test actual content rather than relying only on short placeholder text.",
+    "explain": "Mobile typography should remain readable and organized on small screens.",
+    "example": "A mobile app might use 24-pixel headings, 16-pixel body text and 12-to-14-pixel supporting labels, adjusted after testing.",
+    "keywords": "mobile typography, readability, type scale, line height, font weight",
+    "tip": "Avoid extremely small text for essential information and test longer labels.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you design an accessible form?",
+    "a": "Use persistent labels rather than relying only on placeholder text. Group related fields, provide clear instructions, indicate required fields, support keyboard navigation and use meaningful focus indicators. Error messages should identify the problem and explain how to fix it. Use appropriate input types and ensure that field labels and errors are programmatically associated with controls.",
+    "explain": "An accessible form helps users understand, navigate and complete fields regardless of ability.",
+    "example": "An email field should have a visible Email Address label, suitable input type and a clear message such as 'Enter a valid email address'.",
+    "keywords": "accessible forms, labels, keyboard navigation, validation, WCAG",
+    "tip": "Mention screen-reader labels and not using color as the only error indicator.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you conduct a usability test for a prototype?",
+    "a": "Define the research objective, identify representative participants and prepare realistic tasks. Ask participants to complete tasks using the prototype while observing their actions, hesitation, mistakes and comments. Avoid leading questions. Record task completion, time and recurring problems, then analyze findings and prioritize improvements. Retest the revised design when possible.",
+    "explain": "Usability testing reveals how easily people can complete tasks with a design.",
+    "example": "Ask participants to locate a course and enrol in it using a learning application prototype.",
+    "keywords": "usability testing, prototype, participants, task completion, observations",
+    "tip": "Prepare neutral tasks and observe behaviour instead of explaining how to use the interface.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you choose the correct spacing in a UI design?",
+    "a": "Establish a consistent spacing scale based on the product's visual requirements. A scale using multiples of four or eight pixels is common, although it is not mandatory. Apply spacing consistently to related elements, sections, cards and containers. Use Figma spacing properties or design tokens to reduce arbitrary values and maintain consistency.",
+    "explain": "A spacing system makes layouts balanced and consistent.",
+    "example": "A design may use 8 pixels between an icon and its label, 16 pixels between related fields and 32 pixels between major sections.",
+    "keywords": "spacing scale, padding, margin, alignment, design tokens, layout",
+    "tip": "Explain the relationship between spacing and visual grouping.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the difference between padding and margin?",
+    "a": "Padding is the internal space between an element's content and its border. Margin is the external space outside an element's border, separating it from neighbouring elements. Understanding both helps designers and developers implement layouts accurately.",
+    "explain": "Padding creates space inside an element, while margin creates space outside it.",
+    "example": "A card with 20-pixel padding has room between its text and edges. A 16-pixel margin below the card separates it from the next element.",
+    "keywords": "padding, margin, CSS box model, spacing, layout",
+    "tip": "Be prepared to explain the CSS box model with a simple card example.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use CSS knowledge as a UI/UX Designer?",
+    "a": "Basic CSS knowledge helps a designer understand how visual designs translate into real web interfaces. Important concepts include the box model, flexbox, grid, typography, positioning, media queries, responsive units and pseudo-classes. This knowledge helps designers create realistic specifications, communicate with developers and identify implementation limitations.",
+    "explain": "CSS knowledge helps designers create practical web designs that developers can implement.",
+    "example": "A designer can specify a flexible card layout using CSS Grid and explain that the number of columns should change at smaller breakpoints.",
+    "keywords": "CSS, Flexbox, Grid, media queries, box model, responsive design",
+    "tip": "Learn enough HTML and CSS to understand layout and implementation, even if you are not applying for a developer role.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the CSS box model?",
+    "a": "The CSS box model describes how an element's dimensions are calculated using content, padding, border and margin. By default, width and height generally apply to the content box. With box-sizing: border-box, padding and border are included within the specified dimensions, making layout calculations more predictable.",
+    "explain": "The box model explains how an element's content, spacing and border affect its size.",
+    "example": "CSS: .card { width: 300px; padding: 20px; border: 1px solid; box-sizing: border-box; } The card's total declared width remains 300 pixels.",
+    "keywords": "CSS box model, content, padding, border, margin, box-sizing",
+    "tip": "Understand the difference between content-box and border-box.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a color palette for a website?",
+    "a": "Begin by understanding the brand personality, target audience and product context. Select a primary color and supporting secondary, neutral and semantic colors. Define background, surface, text, border, success, warning and error roles. Check contrast ratios and test combinations in real components, including hover, focus and disabled states.",
+    "explain": "A color palette defines consistent colors for different interface purposes.",
+    "example": "A business website might use navy for primary actions, white and light grey for surfaces, dark grey for text and green for success messages.",
+    "keywords": "color palette, brand identity, semantic colors, contrast, accessibility",
+    "tip": "Create color tokens by purpose instead of using unrelated colors on every screen.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you check color contrast in an interface?",
+    "a": "Use a contrast-checking tool to compare the relative luminance of foreground and background colors. WCAG 2.2 AA generally requires a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text. Certain non-text interface components and graphical objects also have contrast requirements. Check actual states and avoid communicating meaning through color alone.",
+    "explain": "Contrast checking ensures that text and important interface elements are distinguishable.",
+    "example": "A light grey text color on a white background may be difficult to read, so it can be replaced with a darker neutral shade.",
+    "keywords": "WCAG, contrast ratio, accessibility, luminance, color checker",
+    "tip": "Learn the 4.5:1 normal-text and 3:1 large-text AA thresholds.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What are breakpoints in responsive design?",
+    "a": "Breakpoints are viewport widths at which a responsive layout changes to better fit the available screen space. They may change navigation, column counts, typography, spacing and element visibility. Breakpoints should be selected according to content and layout behaviour rather than blindly following a specific device list.",
+    "explain": "Breakpoints define when a design changes its layout for different screen widths.",
+    "example": "A product grid may display four columns on wide screens, two columns on tablets and one column on narrow mobile screens.",
+    "keywords": "breakpoints, media queries, responsive design, viewport, layout",
+    "tip": "Mention that common breakpoint values are starting points, not universal rules.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a login and registration experience?",
+    "a": "Separate sign-in and account creation tasks clearly. Request only necessary information, provide appropriate input labels, explain password requirements, show validation feedback and support password recovery. Consider social sign-in where appropriate, keyboard accessibility, loading feedback and error recovery. Test the complete flow, including incorrect credentials and verification steps.",
+    "explain": "A good authentication experience makes account access clear, secure and efficient.",
+    "example": "A signup flow may request name, email and password, validate the details, send an OTP and then display a success screen.",
+    "keywords": "authentication UI, login, registration, form validation, password recovery",
+    "tip": "Include error, success, loading and password-visibility states in your design.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design an effective e-commerce product page?",
+    "a": "Prioritize product imagery, name, price, availability and the main purchase action. Include useful information such as descriptions, specifications, sizes, reviews, delivery estimates and return policies. Organize content into scannable sections, support image viewing and selection of product variations, and provide clear feedback when an item is added to the cart.",
+    "explain": "An effective product page helps customers understand a product and make an informed purchase.",
+    "example": "A mobile phone product page may include image galleries, storage variants, price, specifications, customer ratings and an Add to Cart button.",
+    "keywords": "e-commerce UI, product page, product cards, CTA, conversion, product information",
+    "tip": "Prioritize purchase-critical information without hiding important conditions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you improve the UX of a food delivery application?",
+    "a": "First identify problems through user research, feedback and observation. Examine important tasks such as location selection, restaurant discovery, filtering, menu browsing, cart management, payment and order tracking. Reduce unnecessary steps, improve search and filters, make prices and delivery charges transparent, and provide clear order-status feedback. Validate changes through prototype testing.",
+    "explain": "Improving food delivery UX means making restaurant discovery and ordering easier.",
+    "example": "Display delivery charges and estimated delivery time before checkout to reduce unexpected costs.",
+    "keywords": "food delivery UX, user journey, search, checkout, usability, order tracking",
+    "tip": "Focus on the complete ordering journey rather than redesigning only the home screen.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is card sorting in UX research?",
+    "a": "Card sorting is a research technique used to understand how users group and categorize information. Participants organize cards representing content items into groups that make sense to them. In open card sorting, participants create their own categories. In closed card sorting, they use predefined categories. Hybrid sorting combines both approaches.",
+    "explain": "Card sorting helps designers create navigation and content categories that match user expectations.",
+    "example": "Participants may group products into categories such as Electronics, Clothing and Home Appliances.",
+    "keywords": "card sorting, information architecture, open sorting, closed sorting, navigation",
+    "tip": "Know when to use open versus closed card sorting.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is tree testing?",
+    "a": "Tree testing is a research technique used to evaluate whether users can find information within a proposed navigation hierarchy. Participants are given tasks and navigate a simplified text-only structure without visual design elements. Researchers measure success, navigation paths and points of confusion.",
+    "explain": "Tree testing checks whether website navigation categories are understandable.",
+    "example": "Ask users to locate a college's scholarship information within a proposed website menu.",
+    "keywords": "tree testing, information architecture, navigation, task success, usability",
+    "tip": "Explain that tree testing evaluates navigation structure rather than visual styling.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a user persona from research data?",
+    "a": "Collect data from relevant user interviews, surveys and behavioural observations. Identify recurring goals, behaviours, needs and frustrations, then group users with similar characteristics into meaningful segments. Develop a concise persona with relevant context, goals, pain points and representative behaviours. Validate it against actual research rather than relying on assumptions.",
+    "explain": "Research-based personas summarize common user needs and behaviour patterns.",
+    "example": "Interviewing college students may reveal a segment that mainly uses mobile devices and needs quick access to assignments and results.",
+    "keywords": "user persona, qualitative research, segmentation, pain points, user goals",
+    "tip": "Avoid adding fictional personal details that do not help design decisions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the difference between qualitative and quantitative UX research?",
+    "a": "Qualitative research explores why users behave in particular ways through interviews, observations and open-ended feedback. Quantitative research measures patterns and outcomes through numerical data such as task completion rates, conversion rates, survey scores and analytics. Both methods provide complementary insights.",
+    "explain": "Qualitative research explains why something happens, while quantitative research measures what happens and how often.",
+    "example": "Interviews may reveal why users abandon a form, while analytics may show that 40% leave at the address field.",
+    "keywords": "qualitative research, quantitative research, interviews, analytics, metrics",
+    "tip": "Use one example to demonstrate how both research methods work together.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you prioritize usability problems?",
+    "a": "Evaluate issues based on severity, frequency, number of affected users, task importance and potential consequences. Problems that prevent task completion, create accessibility barriers or cause serious errors should receive high priority. Document each issue with evidence, affected screens and a suggested improvement. A severity scale can help teams prioritize consistently.",
+    "explain": "Usability problems should be fixed according to their impact on users.",
+    "example": "A broken payment button is more urgent than a slightly inconsistent icon style.",
+    "keywords": "usability issues, severity, prioritization, user impact, accessibility",
+    "tip": "Differentiate between critical functional issues and minor visual improvements.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use FigJam in the UI/UX design process?",
+    "a": "FigJam is a collaborative online whiteboarding tool used for brainstorming, workshops, user-flow mapping, affinity mapping, journey mapping and design discussions. Designers can use sticky notes, connectors, shapes, templates and voting features to organize ideas and collaborate with stakeholders.",
+    "explain": "FigJam helps teams brainstorm, organize research and map design ideas collaboratively.",
+    "example": "A team can use FigJam sticky notes to group student feedback into themes such as navigation, performance and accessibility.",
+    "keywords": "FigJam, brainstorming, affinity mapping, user flows, collaboration",
+    "tip": "Explain how you would move from FigJam research findings into Figma interface designs.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you prepare a developer handoff in Figma?",
+    "a": "Organize pages and frames, use descriptive layer names, create reusable components, document component states and define spacing, colors, typography and responsive behaviour. Include required icons and image assets in suitable formats. Provide prototype links and clarify interactions, validation rules and edge cases. Review the implementation with developers to resolve questions.",
+    "explain": "A good handoff gives developers clear information to implement the design accurately.",
+    "example": "For a signup screen, provide input-field dimensions, error states, button variants, spacing tokens and the expected navigation behaviour.",
+    "keywords": "Figma handoff, design specifications, components, assets, developers, responsive UI",
+    "tip": "Do not assume that developers will automatically understand every design interaction.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the difference between SVG, PNG and JPEG in UI design?",
+    "a": "SVG is a vector format suitable for scalable icons, logos and illustrations. PNG is a raster format that supports transparency and is useful for graphics that require lossless image quality. JPEG is a compressed raster format commonly used for photographs where smaller file sizes are important. Selection depends on the image type, quality requirements and performance.",
+    "explain": "SVG is vector-based, PNG supports transparency and JPEG is commonly used for compressed photographs.",
+    "example": "Use SVG for a website logo, PNG for a transparent illustration and optimized JPEG or WebP for a photographic banner.",
+    "keywords": "SVG, PNG, JPEG, vector, raster, image optimization",
+    "tip": "Mention that SVG is generally preferable for scalable interface icons.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use constraints in Figma?",
+    "a": "Constraints determine how an element behaves relative to its parent frame when the frame is resized. Horizontal constraints include Left, Right, Left and Right, Center and Scale. Vertical constraints include Top, Bottom, Top and Bottom, Center and Scale. Correct constraints help designs adapt more predictably to different frame dimensions.",
+    "explain": "Constraints control how elements remain positioned when a Figma frame changes size.",
+    "example": "A header logo may be constrained to the left, while a profile icon is constrained to the right.",
+    "keywords": "Figma constraints, resizing, alignment, responsive design, frame",
+    "tip": "Practise resizing frames and observing how differently constrained elements behave.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you design an effective navigation menu?",
+    "a": "Start by identifying users' most common destinations and organizing them into understandable categories. Use familiar labels, clear active states and a predictable hierarchy. Avoid overcrowding the menu, provide mobile-friendly navigation and ensure keyboard and screen-reader support. Test whether users can locate important pages without unnecessary navigation.",
+    "explain": "Effective navigation helps users find important information quickly.",
+    "example": "A business website may have Home, About, Services, Portfolio and Contact as its main navigation items.",
+    "keywords": "navigation design, information architecture, menus, hierarchy, usability",
+    "tip": "Explain how navigation changes between desktop and mobile layouts.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the purpose of a design audit?",
+    "a": "A design audit systematically reviews an existing interface to identify inconsistencies, usability problems, accessibility issues, outdated components and deviations from brand guidelines. It usually involves reviewing screens, documenting findings, grouping recurring problems and recommending improvements according to their impact.",
+    "explain": "A design audit identifies areas where an existing product's design can improve.",
+    "example": "An audit may reveal that different pages use inconsistent button colors, heading sizes and form-field spacing.",
+    "keywords": "design audit, consistency, usability, accessibility, UI review",
+    "tip": "Mention that audit findings should be documented and prioritized rather than simply criticized.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design an effective search and filter experience?",
+    "a": "Understand the information users want to find and provide clear search input, useful filters, sorting options and visible active-filter states. Support meaningful empty results, loading feedback and clear-filter actions. Use labels that match user language and make selected filters easy to modify. Consider mobile layouts where filters may appear in a separate panel.",
+    "explain": "Search and filters help users find relevant content without excessive browsing.",
+    "example": "A job portal may let candidates search by role and filter by location, salary, experience and work arrangement.",
+    "keywords": "search UX, filters, sorting, empty results, information discovery",
+    "tip": "Include clear-all functionality and explain what happens when no results match.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you design an effective checkout flow?",
+    "a": "Identify the minimum information required to complete a purchase. Organize the flow into clear stages such as delivery, payment and review, or use a single page if it is more appropriate. Show order details, total costs, delivery information and validation feedback. Support error recovery and provide a confirmation screen after successful payment.",
+    "explain": "A good checkout flow makes purchasing clear, transparent and efficient.",
+    "example": "An online store may show cart items, address, delivery option, payment method and final order confirmation.",
+    "keywords": "checkout UX, payment flow, conversion, form design, order summary",
+    "tip": "Highlight transparent pricing and clear error recovery.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What are design states, and why are they important?",
+    "a": "Design states represent different conditions of an interactive component. A button may have default, hover, focus, pressed, loading and disabled states. An input field may have default, focused, filled, invalid and successful states. Documenting these states ensures that users receive consistent feedback and developers can implement expected behaviour.",
+    "explain": "Component states define how an element looks and behaves in different situations.",
+    "example": "A Submit button becomes disabled while a form is being processed and displays a loading indicator.",
+    "keywords": "component states, hover, focus, disabled, loading, validation",
+    "tip": "Create a state matrix for important reusable components.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design an effective 404 error page?",
+    "a": "Create a clear message explaining that the requested page cannot be found. Avoid technical error details unless relevant, and provide useful recovery actions such as returning to the homepage, using search or exploring popular sections. Maintain brand consistency and ensure the page remains accessible.",
+    "explain": "A 404 page helps users recover when they visit an unavailable webpage.",
+    "example": "A job portal could display 'We couldn't find this page' with buttons for Home and Browse Jobs.",
+    "keywords": "404 page, error handling, recovery, navigation, user experience",
+    "tip": "Focus on helping users continue their task rather than displaying only a large error number.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design an empty state for a new application?",
+    "a": "Identify why the screen is empty and explain what users can do next. Use a concise message, relevant illustration if useful and a clear primary action. Avoid making an empty state look like an error when the user has not yet added any content. Provide contextual instructions when the task may not be obvious.",
+    "explain": "An empty state guides users when no data or activity is available yet.",
+    "example": "A task manager may show 'Your task list is empty' with an Add Your First Task button.",
+    "keywords": "empty state, onboarding, CTA, guidance, user activation",
+    "tip": "Make the next action clear and avoid unnecessary decorative content.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design for users with limited digital experience?",
+    "a": "Use familiar language, recognizable controls, clear navigation and a predictable page structure. Avoid unnecessary technical terms and complex workflows. Provide contextual instructions, meaningful feedback and visible recovery options. Validate the design with people who represent the intended audience instead of assuming what they find difficult.",
+    "explain": "The interface should be understandable even for people who are unfamiliar with digital products.",
+    "example": "A government-service application may use straightforward form labels and a step-by-step application process.",
+    "keywords": "inclusive design, digital literacy, plain language, navigation, usability",
+    "tip": "Mention testing with actual representative users.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the role of analytics in UX design?",
+    "a": "Analytics provides behavioural information about how users interact with a product. Metrics may include page views, task completion, conversion, drop-off, engagement and navigation patterns. Designers use analytics to identify potential problems and form research questions. They should combine quantitative analytics with qualitative research to understand why users behave in certain ways.",
+    "explain": "Analytics helps designers identify where users struggle or successfully complete tasks.",
+    "example": "If analytics shows that many users leave during checkout, designers can investigate payment and form usability.",
+    "keywords": "UX analytics, conversion rate, drop-off, engagement, user behaviour",
+    "tip": "Mention tools such as Google Analytics 4 and Microsoft Clarity, while explaining that metrics need context.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How can Google Analytics 4 help a UI/UX Designer?",
+    "a": "Google Analytics 4 helps designers understand how people interact with websites and applications through events, reports, engagement metrics and conversion tracking. Designers can investigate landing-page performance, navigation patterns and drop-off across key events. Analytics findings should be combined with usability testing because the data alone may not explain user motivations.",
+    "explain": "GA4 provides behavioural data that helps designers identify experience problems.",
+    "example": "A designer can examine how many users view a product, add it to a cart and complete a purchase.",
+    "keywords": "GA4, events, engagement, conversion, analytics, user journey",
+    "tip": "Understand event-based measurement and funnel analysis.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use Microsoft Clarity for UX improvements?",
+    "a": "Microsoft Clarity provides tools such as session recordings, heatmaps and interaction insights that help teams understand how users interact with a website. Designers can identify repeated clicks, confusing sections and scrolling behaviour. Findings should be interpreted carefully, with attention to privacy, consent requirements and representative usage.",
+    "explain": "Clarity helps designers observe how visitors interact with real webpages.",
+    "example": "A heatmap may show that visitors frequently click a non-interactive heading because it looks like a button.",
+    "keywords": "Microsoft Clarity, heatmaps, session recordings, UX analysis, user behaviour",
+    "tip": "Use recordings to investigate specific usability questions, not to make assumptions from isolated sessions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is conversion rate optimization (CRO)?",
+    "a": "Conversion rate optimization is the process of improving the percentage of users who complete a desired action. Designers may investigate page clarity, navigation, forms, trust indicators, checkout steps and CTA placement. Improvements are evaluated using measurable outcomes, ideally through controlled experiments when appropriate.",
+    "explain": "CRO improves how effectively an interface turns visitors into users or customers.",
+    "example": "Simplifying a registration form may increase the percentage of visitors who successfully create accounts.",
+    "keywords": "CRO, conversion rate, CTA, A/B testing, user journey",
+    "tip": "Connect conversion improvements with usability rather than relying only on aggressive visual persuasion.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a reusable design system from scratch?",
+    "a": "Begin with foundational tokens for color, typography, spacing, radii and elevation. Define basic components such as buttons, fields, cards, icons and navigation elements. Create variants for relevant states and sizes, document usage rules and establish naming conventions. Test the components across actual screens and refine the system as requirements evolve.",
+    "explain": "Building a design system means creating shared visual rules and reusable components.",
+    "example": "Create primary, secondary and disabled button variants that can be reused throughout a college portal.",
+    "keywords": "design system, tokens, components, variants, documentation, scalability",
+    "tip": "Start with a small, useful system rather than designing hundreds of components immediately.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you organize a large Figma project?",
+    "a": "Use clearly named pages, frames, sections and layers. Separate research, wireframes, final UI, components and prototypes where appropriate. Use consistent naming conventions, shared styles, component libraries and organized assets. Remove unused explorations from presentation areas while preserving important design history.",
+    "explain": "Organized Figma files help designers and developers find and maintain design information.",
+    "example": "A project can have pages named Research, User Flows, Wireframes, UI Design, Components and Prototype.",
+    "keywords": "Figma organization, layers, pages, components, naming conventions, libraries",
+    "tip": "Show an organized Figma file during your portfolio presentation.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a mobile bottom navigation bar?",
+    "a": "Identify the small number of top-level destinations users access frequently. Use recognizable icons and concise labels, show the active destination clearly and maintain sufficient touch-target size. Consider platform conventions, safe areas and screen-reader labels. Avoid placing temporary or secondary actions in primary navigation.",
+    "explain": "Bottom navigation provides quick access to important sections of a mobile application.",
+    "example": "A learning application may use Home, Courses, Progress and Profile as its four main destinations.",
+    "keywords": "bottom navigation, mobile UI, touch targets, icons, active state",
+    "tip": "Explain why bottom navigation should contain only important top-level destinations.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you choose between tabs, dropdowns and accordions?",
+    "a": "Use tabs to switch between related content sections at the same level, dropdowns to select an option from a list, and accordions to expand or collapse related content. The choice should reflect user tasks, content volume, screen size and accessibility requirements. Avoid using components simply because they look visually attractive.",
+    "explain": "Each component serves a different purpose in organizing and accessing content.",
+    "example": "A profile page may use tabs for Personal Details and Security, a dropdown for country selection and an accordion for FAQs.",
+    "keywords": "tabs, dropdown, accordion, interaction patterns, navigation",
+    "tip": "Explain the purpose of each component with a practical example.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a multilingual website for Indian users?",
+    "a": "Plan for language selection, localization, text expansion, regional formats and suitable fonts. Support the intended scripts, including Devanagari or other Indian scripts, and test line wrapping, alignment and component resizing. Localize dates, numbers, currency and relevant terminology. Avoid embedding text into images when it needs translation.",
+    "explain": "A multilingual website adapts content and layout to users' language and regional requirements.",
+    "example": "A service portal may support English, Hindi and Marathi with a visible language selector.",
+    "keywords": "localization, multilingual UI, Indian languages, typography, text expansion",
+    "tip": "Mention that translated text may be longer and can affect the layout.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design an interface for slow internet connections?",
+    "a": "Prioritize essential content, reduce unnecessary visual assets and provide clear loading feedback. Use optimized image formats, appropriate image dimensions and lightweight interaction patterns. Design graceful failure and retry states for network-dependent actions. Coordinate with developers on performance budgets, caching and progressive loading.",
+    "explain": "A good interface remains understandable and useful when network performance is poor.",
+    "example": "A product listing page can display lightweight placeholders and load optimized product images as they become available.",
+    "keywords": "performance UX, slow network, image optimization, loading states, progressive loading",
+    "tip": "Discuss both design decisions and collaboration with developers.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is progressive disclosure in UX design?",
+    "a": "Progressive disclosure is a design principle in which advanced or less frequently used information is revealed when users need it. It keeps the initial interface simpler while still providing access to detailed options. The hidden information must remain discoverable and should not conceal essential content or important costs.",
+    "explain": "Progressive disclosure shows essential information first and reveals additional details when needed.",
+    "example": "An advanced search panel may initially show a search field and reveal date, category and price filters when expanded.",
+    "keywords": "progressive disclosure, interface simplicity, advanced options, usability",
+    "tip": "Explain how it reduces cognitive load without hiding important information.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you improve the UX of a college admission website?",
+    "a": "Map the admission journey from course discovery to application submission. Make eligibility, fees, deadlines, required documents and contact details easy to find. Use clear progress indicators, save-and-resume functionality where appropriate, accessible forms and understandable validation messages. Test the complete process with prospective students and parents.",
+    "explain": "A good admission website makes the application process understandable and manageable.",
+    "example": "An application form can be divided into Personal Details, Education, Documents and Final Review.",
+    "keywords": "college website UX, admission flow, forms, information architecture, progress indicator",
+    "tip": "Prioritize deadlines, eligibility and document requirements because they strongly affect user decisions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is an empathy map?",
+    "a": "An empathy map is a collaborative research artifact that organizes information about what users say, think, do and feel. Some versions also include pains and gains. It helps teams identify user perspectives and possible experience problems using research evidence.",
+    "explain": "An empathy map helps teams understand the user's perspective in a structured way.",
+    "example": "For a job seeker, the map may show that they say they want easy applications, think about finding suitable roles, do frequent searches and feel frustrated by lengthy forms.",
+    "keywords": "empathy map, user research, say think do feel, pain points, user needs",
+    "tip": "Clearly distinguish observed evidence from assumptions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you document UX research findings?",
+    "a": "Record the research objective, participant profile, methodology, tasks, observations and important findings. Group repeated observations into themes and connect them to user needs or design opportunities. Distinguish direct evidence from interpretation, then prioritize recommendations according to their likely impact.",
+    "explain": "Research documentation turns observations into actionable design improvements.",
+    "example": "A usability report may identify that four out of five participants failed to notice the checkout delivery-cost information.",
+    "keywords": "research documentation, findings, insights, affinity mapping, recommendations",
+    "tip": "Include evidence and actionable recommendations instead of presenting only raw notes.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you collaborate with frontend developers?",
+    "a": "Share organized design files, components, assets, responsive specifications and interaction details. Discuss technical constraints early and clarify expected behaviour for different component states. Review implemented screens against the design, report discrepancies and work with developers to find practical solutions without losing important user requirements.",
+    "explain": "Designer-developer collaboration ensures the implemented interface matches the intended experience.",
+    "example": "A designer and React developer may agree on how a reusable form component handles validation, disabled states and mobile resizing.",
+    "keywords": "frontend collaboration, design handoff, React, CSS, design specifications",
+    "tip": "Show that you understand implementation constraints while protecting important UX decisions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use HTML semantics when reviewing a UI implementation?",
+    "a": "Semantic HTML uses elements according to their meaning and purpose, such as header, nav, main, section, button and footer. A designer who understands semantics can communicate appropriate interface behaviour and accessibility expectations to developers. Correct semantic elements improve document structure, keyboard interaction and assistive-technology interpretation.",
+    "explain": "Semantic HTML gives interface elements meaningful structure and behaviour.",
+    "example": "A navigation menu should use a nav landmark, while an action should generally use a button rather than a clickable div.",
+    "keywords": "HTML semantics, accessibility, landmarks, buttons, navigation",
+    "tip": "Explain the difference between an action button and a navigation link.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the importance of touch target size in mobile UI?",
+    "a": "Touch targets should be sufficiently large and separated to reduce accidental activation. WCAG 2.2 AA includes a 24 by 24 CSS pixel minimum target-size criterion with defined exceptions, while larger targets are often preferable for usability. Designers should also consider spacing, device context and users with motor limitations.",
+    "explain": "Appropriately sized touch targets make mobile controls easier to activate.",
+    "example": "A mobile toolbar should provide sufficient clickable or tappable area around icons rather than making only a tiny graphic interactive.",
+    "keywords": "touch targets, mobile accessibility, WCAG 2.2, motor accessibility, spacing",
+    "tip": "Know the distinction between WCAG minimum requirements and recommended comfortable target sizes.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design notifications and toast messages?",
+    "a": "Choose a notification pattern based on urgency and the action required. Toast messages can communicate brief, non-blocking feedback, while persistent alerts may be necessary for important issues. Use clear wording, appropriate timing, sufficient contrast and accessible announcements. Important information should not disappear before users can understand or act on it.",
+    "explain": "Notifications communicate important system updates and feedback.",
+    "example": "After saving a profile, a short message such as 'Changes saved successfully' can appear near the top of the screen.",
+    "keywords": "notifications, toast, alerts, system feedback, accessibility",
+    "tip": "Do not use temporary toast messages as the only way to communicate critical errors.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a useful error message?",
+    "a": "An effective error message identifies what went wrong, explains how the user can correct it and appears near the relevant context. Use plain language, maintain entered data where possible and provide appropriate recovery actions. Avoid vague messages and technical codes that do not help the user.",
+    "explain": "Good error messages explain the problem and help users recover.",
+    "example": "Instead of 'Invalid input', show 'Enter a 10-digit mobile number without spaces'.",
+    "keywords": "error messages, form validation, error recovery, microcopy, usability",
+    "tip": "Use constructive language and provide a specific correction wherever possible.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is design debt?",
+    "a": "Design debt refers to accumulated inconsistencies, outdated patterns and unresolved design problems that make a product harder to maintain and improve. It can result from rushed decisions, inconsistent components, missing documentation or repeated workarounds. Teams manage design debt by auditing the interface, prioritizing issues and improving shared components.",
+    "explain": "Design debt is the cost of maintaining inconsistent or outdated design decisions.",
+    "example": "A product with five different primary button styles may have design debt that can be reduced by introducing a shared component.",
+    "keywords": "design debt, consistency, design system, maintenance, technical collaboration",
+    "tip": "Explain how a design system can reduce repeated inconsistencies.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you redesign an existing website without losing its brand identity?",
+    "a": "First audit the current interface and understand which brand elements are recognizable and important to users. Identify usability, accessibility and visual inconsistencies, then prioritize improvements. Retain appropriate brand colors, typography and visual assets while improving layout, navigation, responsive behaviour and interaction patterns. Validate the updated design with representative users.",
+    "explain": "A redesign improves the experience while preserving recognizable brand elements.",
+    "example": "A company website can retain its logo and signature colors while introducing clearer navigation, modern typography and responsive service pages.",
+    "keywords": "website redesign, brand identity, design audit, consistency, usability",
+    "tip": "Explain what you would preserve and what you would change, with reasons.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you evaluate whether a design is successful?",
+    "a": "Define success according to the user's task and business objectives before designing. Evaluate usability measures such as task completion, error rate and time on task, along with product metrics such as conversion, retention or engagement when relevant. Collect qualitative feedback and compare results against a baseline or a properly designed experiment.",
+    "explain": "A successful design improves measurable user outcomes while meeting product objectives.",
+    "example": "A revised registration flow may be evaluated by its completion rate and the number of errors users encounter.",
+    "keywords": "design success, usability metrics, conversion, task completion, retention",
+    "tip": "Do not judge success only by whether stakeholders like the visual appearance.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a case study for a UI/UX portfolio?",
+    "a": "Structure the case study around the problem, project context, target users, research, key insights, design goals, user flows, wireframes, iterations, final interface and testing. Clearly explain your personal contribution and decisions. Include outcomes only when supported by real evidence, and disclose when a project is conceptual or based on assumptions.",
+    "explain": "A case study explains the problem-solving process behind a design project.",
+    "example": "A student can document a college portal redesign from initial navigation problems to prototype testing and the final dashboard.",
+    "keywords": "portfolio case study, design process, research, wireframes, outcomes",
+    "tip": "Show your individual contribution honestly, especially in team projects.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is Fitts's Law, and how does it affect interface design?",
+    "a": "Fitts's Law is a model of human movement that relates the time required to reach a target to its distance and size. In general, larger targets and shorter distances are easier and faster to select. Designers use this principle when positioning important buttons, navigation controls and frequently used actions.",
+    "explain": "Large, nearby interactive targets are generally easier to select.",
+    "example": "A prominent checkout button placed near the order summary is easier to reach than a tiny button hidden in a distant corner.",
+    "keywords": "Fitts's Law, target size, interaction design, motor behaviour, accessibility",
+    "tip": "Connect the principle to touch targets and primary actions.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is Hick's Law in UX design?",
+    "a": "Hick's Law describes the relationship between the number and complexity of choices and the time required to make a decision. As choices increase, decision time generally increases, although the exact relationship depends on context and familiarity. Designers use the principle to organize options, group choices and reduce unnecessary decision complexity.",
+    "explain": "Too many choices can make it harder for users to decide what to do.",
+    "example": "A navigation menu with 20 unrelated items may be reorganized into a few clear categories.",
+    "keywords": "Hick's Law, decision time, cognitive load, navigation, choice architecture",
+    "tip": "Explain that reducing unnecessary choices is more useful than simply hiding important options.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a visual hierarchy for a data-heavy dashboard?",
+    "a": "Identify the decisions users need to make and rank information according to importance, urgency and frequency of use. Use consistent typography, spacing, alignment, restrained color emphasis and meaningful chart selection. Group related metrics and provide clear labels, filters and contextual explanations. Test whether users can locate key information quickly.",
+    "explain": "A dashboard hierarchy makes the most important information easy to identify.",
+    "example": "A sales dashboard may highlight total revenue and order trends above secondary regional breakdowns.",
+    "keywords": "dashboard UX, visual hierarchy, data visualization, information prioritization",
+    "tip": "Explain the decisions the dashboard supports before describing its layout.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you handle conflicting feedback from two stakeholders?",
+    "a": "Clarify the goals behind each stakeholder's suggestion and compare them with user needs, research findings, technical constraints and business priorities. Present the trade-offs with examples or prototype alternatives. When necessary, agree on a measurable evaluation method rather than deciding based on personal preference.",
+    "explain": "Conflicting feedback should be resolved through objectives, evidence and collaboration.",
+    "example": "If marketing wants a large promotional banner but users need quicker access to search, test different layouts that balance both requirements.",
+    "keywords": "stakeholder management, feedback, collaboration, prioritization, design decisions",
+    "tip": "Show that you can explain your decisions professionally without becoming defensive.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is the difference between a design system and a component library?",
+    "a": "A component library is a collection of reusable interface elements such as buttons, cards and form fields. A design system is broader and includes design principles, tokens, patterns, accessibility rules, component specifications, documentation and governance. A component library is often one part of a complete design system.",
+    "explain": "A component library contains reusable UI elements, while a design system includes the wider rules governing their use.",
+    "example": "A React button library may provide reusable buttons, while the organization's design system also defines color tokens, typography and accessibility standards.",
+    "keywords": "design system, component library, design tokens, documentation, governance",
+    "tip": "Use a practical example to demonstrate the broader scope of a design system.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a dark mode interface?",
+    "a": "Define a separate semantic color palette for dark surfaces, text, borders and interactive elements. Avoid simply inverting every light-mode color. Maintain readable contrast, control visual emphasis, consider elevation and shadows, and check images and charts. Test component states and provide a predictable way to switch themes.",
+    "explain": "Dark mode uses a carefully designed darker color system while maintaining readability and hierarchy.",
+    "example": "A dashboard may use dark grey surfaces, light text, muted borders and an accent color that remains visible without excessive brightness.",
+    "keywords": "dark mode, color tokens, contrast, accessibility, themes",
+    "tip": "Explain why dark mode needs its own tested palette rather than a simple color inversion.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you test a design across different browsers and devices?",
+    "a": "Identify supported browsers, operating systems, device sizes and input methods. Review important screens on real devices or browser testing environments, check responsive layouts, typography, touch interactions and accessibility. Compare the implementation with the design and record any differences that affect usability or functionality.",
+    "explain": "Cross-device testing ensures that users receive a consistent experience across supported environments.",
+    "example": "Check a registration page on Chrome, Safari, Android and iOS at different viewport widths.",
+    "keywords": "cross-browser testing, responsive testing, devices, compatibility, QA",
+    "tip": "Prioritize supported environments and high-impact user flows.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you use AI tools responsibly in UI/UX design?",
+    "a": "AI tools can assist with brainstorming, research synthesis, draft copy, image exploration and early design concepts. Designers must verify generated information, avoid exposing confidential user data and review outputs for accessibility, bias, originality and usability. AI-generated screens should be treated as starting points that require human evaluation and testing.",
+    "explain": "AI can speed up design work, but designers remain responsible for the final decisions.",
+    "example": "A designer can use AI to generate alternative onboarding headlines and then test the most relevant options with users.",
+    "keywords": "AI in design, design productivity, research synthesis, privacy, human review",
+    "tip": "Discuss AI as an assistant rather than a replacement for user research and design judgment.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a UX experience for a job portal?",
+    "a": "Understand the needs of job seekers and recruiters separately. Organize job discovery, filters, job details, applications, profile management and application tracking into clear journeys. Make requirements and eligibility easy to understand, reduce repetitive form entry and provide confirmation and status updates. Test the application flow with representative candidates.",
+    "explain": "A job portal should make discovering, evaluating and applying for jobs straightforward.",
+    "example": "Candidates can filter jobs by location, experience and remote availability, view requirements and apply using a saved profile.",
+    "keywords": "job portal UX, job search, filters, application flow, candidate experience",
+    "tip": "Explain both candidate and recruiter requirements where relevant.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you design a dashboard for a student management system?",
+    "a": "Identify the information students need frequently, such as attendance, timetable, assignments, examination results and announcements. Prioritize time-sensitive information, use clear navigation and group related functions. Design empty, loading and error states and ensure that important information remains accessible on mobile screens.",
+    "explain": "A student dashboard organizes academic information and important actions in one place.",
+    "example": "The dashboard may display attendance percentage, today's classes, pending assignments and recent notices.",
+    "keywords": "student dashboard, education UX, information hierarchy, cards, responsive design",
+    "tip": "Prioritize the student's most frequent tasks instead of displaying every available metric.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How do you create a prototype for a payment application?",
+    "a": "Map the payment flow, including selecting a recipient or merchant, entering an amount, reviewing details, authenticating and receiving a result. Design confirmation, cancellation, pending and failure states. Connect screens in a prototype and test whether users understand the amount, recipient and transaction status. Use fictional data and never present a prototype as a real payment system.",
+    "explain": "A payment prototype simulates the complete transaction journey and its important states.",
+    "example": "A prototype may connect a payment amount screen to a confirmation screen and then to a transaction-success screen.",
+    "keywords": "payment UX, transaction flow, prototyping, confirmation, error states",
+    "tip": "Pay particular attention to preventing accidental payments and clearly communicating transaction status.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "What is localization versus internationalization in UI design?",
+    "a": "Internationalization prepares a product to support multiple languages, regions and formats without major architectural changes. Localization adapts the product for a particular language or region, including translations, currency, dates, cultural references and appropriate content. Good design considers both during early planning.",
+    "explain": "Internationalization prepares a product for different regions, while localization adapts it to a specific region.",
+    "example": "Internationalization allows a shopping application to support multiple currencies, while localization displays prices in Indian rupees and appropriate regional content for Indian users.",
+    "keywords": "internationalization, localization, i18n, l10n, currency, translation",
+    "tip": "Remember the distinction between preparing for multiple locales and adapting to one locale.",
+    "difficulty": "Intermediate"
+    },
+    {
+    "q": "How would you measure the success of a redesigned checkout page?",
+    "a": "Establish a baseline and define metrics before launching the redesign. Useful measures include checkout completion rate, abandonment rate, form errors, time to complete and payment failures. Use an appropriately designed experiment when possible, segment results carefully and monitor whether improvements in conversion create other problems for users.",
+    "explain": "Checkout success is measured by whether more users complete purchases accurately and comfortably.",
+    "example": "Compare the percentage of users completing checkout before and after a change to the address form.",
+    "keywords": "checkout conversion, abandonment rate, metrics, A/B testing, form usability",
+    "tip": "Consider the quality of completed purchases, not just the number of button clicks.",
+    "difficulty": "Intermediate"
+    }
+],
+"3": [
+    {
+    "q": "How would you redesign a large e-commerce website with thousands of products?",
+    "a": "Start with a discovery phase involving business stakeholders, analytics, customer support data and representative user research. Audit the current information architecture and identify major journeys such as search, category browsing, product evaluation, checkout and returns. Create reusable page templates and a scalable design system. Prioritize search, filtering, comparison and checkout usability. Validate changes through prototypes, accessibility reviews and controlled releases.",
+    "explain": "A large e-commerce redesign requires scalable information architecture, reusable components and research-driven prioritization.",
+    "example": "Create reusable templates for category listings, product details and checkout rather than designing thousands of individual product pages.",
+    "keywords": "e-commerce redesign, scalability, information architecture, design system, research, conversion",
+    "tip": "Explain how you would reduce project risk by auditing and redesigning the most important user journeys first.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you investigate a sudden increase in checkout abandonment?",
+    "a": "First verify the analytics data and determine when the increase began. Segment the data by device, browser, traffic source, payment method and user type. Review recent releases, checkout errors, payment failures, unexpected charges and performance problems. Use session recordings where privacy rules permit, conduct usability testing and inspect relevant technical logs with developers. Prioritize the root cause and validate the fix using appropriate metrics.",
+    "explain": "Checkout abandonment should be investigated through analytics, technical evidence and user behaviour.",
+    "example": "If abandonment rises mainly on mobile after a release, investigate the mobile payment form and browser compatibility.",
+    "keywords": "checkout abandonment, funnel analysis, analytics, payment UX, troubleshooting, root cause",
+    "tip": "Do not immediately redesign the checkout without establishing why abandonment increased.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you handle a design that looks attractive but performs poorly in usability testing?",
+    "a": "Separate visual appeal from task performance and review the actual testing evidence. Identify where participants struggle, what they misunderstand and which design elements create friction. Revisit information hierarchy, labels, navigation and interaction behaviour. Generate alternatives, test them with representative users and retain visual styling that supports rather than interferes with usability.",
+    "explain": "A visually attractive interface must still allow users to complete tasks successfully.",
+    "example": "If users cannot locate the checkout button because it blends into the background, improve its prominence and test the revised layout.",
+    "keywords": "usability testing, visual hierarchy, design iteration, task completion, user evidence",
+    "tip": "Explain how you would balance aesthetics with measurable usability.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you conduct a comprehensive accessibility audit of a website?",
+    "a": "Review the website against the applicable WCAG version and conformance target. Combine automated checks with manual keyboard testing, screen-reader evaluation, zoom and reflow testing, contrast checks and user testing with people with disabilities where possible. Examine headings, landmarks, forms, focus order, error messages, alternative text and interactive controls. Document violations, severity and recommended fixes, then retest after implementation.",
+    "explain": "An accessibility audit checks whether different users can perceive and operate the website.",
+    "example": "Use automated scanning to identify missing labels, then manually test whether a keyboard user can complete the entire checkout flow.",
+    "keywords": "accessibility audit, WCAG 2.2, screen readers, keyboard testing, contrast, reflow",
+    "tip": "Explain why automated accessibility scanners cannot identify every accessibility issue.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you improve an interface that has become inconsistent across multiple product teams?",
+    "a": "Audit the existing interfaces and group recurring patterns, inconsistencies and accessibility problems. Identify shared foundations such as colors, typography, spacing and interaction rules. Establish component ownership and create a documented design system with reusable components and variants. Involve product teams, define contribution guidelines and gradually migrate existing screens without disrupting critical workflows.",
+    "explain": "A shared design system helps multiple teams create consistent product experiences.",
+    "example": "Unify different versions of primary buttons and form fields into approved components used across all product teams.",
+    "keywords": "design governance, design system, component library, consistency, migration, collaboration",
+    "tip": "Discuss adoption, ownership and governance, not just the creation of components.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a complex enterprise dashboard for different user roles?",
+    "a": "Start by identifying each role's responsibilities, tasks, information requirements and access permissions. Conduct interviews and map important workflows. Define a common information architecture with role-specific views where appropriate. Prioritize important metrics, use consistent data visualization and provide filters, drill-downs and contextual explanations. Validate each role's workflows separately and coordinate with developers on permission and data requirements.",
+    "explain": "An enterprise dashboard should present the right information and actions to each user role.",
+    "example": "An administrator may need system-wide statistics, while an employee needs personal tasks, attendance and performance information.",
+    "keywords": "enterprise UX, role-based dashboard, information architecture, data visualization, permissions",
+    "tip": "Avoid showing every metric to every user. Prioritize according to actual responsibilities.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a mobile application for users with visual impairments?",
+    "a": "Research the needs of the intended users and consider different visual impairments. Support screen readers with meaningful labels and semantic structure, maintain sufficient contrast, allow text resizing and avoid relying on color alone. Ensure controls are discoverable, provide clear focus states and test with assistive technologies and representative users. Consider magnification and reflow without losing essential functionality.",
+    "explain": "The application should support visual access through readable content and assistive technologies.",
+    "example": "A transaction history screen should expose transaction details and action labels to a screen reader instead of relying only on colored status icons.",
+    "keywords": "visual accessibility, screen reader, contrast, text resizing, inclusive design, WCAG",
+    "tip": "Do not assume that one accessibility adjustment solves every visual accessibility requirement.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you evaluate whether an A/B test result is statistically meaningful?",
+    "a": "Define a primary metric and hypothesis before the experiment. Ensure appropriate random assignment, adequate sample size and sufficient duration to account for normal usage variation. Examine the observed effect, confidence interval and statistical test while considering the test assumptions. Avoid repeatedly checking results and stopping as soon as a favourable outcome appears. Also examine guardrail metrics and practical significance.",
+    "explain": "A reliable A/B test needs enough evidence to distinguish a real effect from random variation.",
+    "example": "Compare two signup-page variants using account-completion rate while also monitoring error rates and user drop-off.",
+    "keywords": "A/B testing, statistical significance, sample size, confidence interval, experimentation",
+    "tip": "Distinguish statistical significance from practical business or user impact.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you use funnel analysis to improve a multi-step registration flow?",
+    "a": "Define the key events representing each registration stage, such as opening the form, entering details, verifying an OTP and completing registration. Measure the number and proportion of users progressing between stages. Segment by device, acquisition source and other relevant dimensions. Investigate the largest meaningful drop-offs using usability testing and technical data, then test targeted improvements.",
+    "explain": "Funnel analysis identifies the steps where users leave a process.",
+    "example": "If many users leave during OTP verification, investigate delivery delays, unclear instructions and resend behaviour.",
+    "keywords": "funnel analysis, registration UX, drop-off, analytics, OTP, conversion",
+    "tip": "Ensure that events are consistently defined and measured before drawing conclusions.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you redesign a slow-loading website from a UX perspective?",
+    "a": "Identify the user-visible performance problems and work with developers to understand their causes. Prioritize content and actions, use appropriate loading indicators, provide stable placeholders and design useful retry states. Coordinate image optimization, lazy loading, caching and reduced unnecessary assets. Monitor Core Web Vitals and test the experience under realistic network conditions.",
+    "explain": "Performance UX reduces the frustration users experience while waiting for content.",
+    "example": "A product page can display a stable skeleton layout while optimized product images load progressively.",
+    "keywords": "performance UX, Core Web Vitals, lazy loading, skeleton screens, network conditions",
+    "tip": "Understand LCP, INP and CLS, and distinguish perceived performance from actual performance.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you design a useful skeleton loading screen?",
+    "a": "A skeleton screen should reflect the expected structure of the content and appear only when loading takes enough time to justify it. Keep placeholders visually stable, avoid excessive animation and prevent layout shifts when real content arrives. Provide alternative feedback when loading fails or takes unusually long.",
+    "explain": "Skeleton screens show the expected content structure while information loads.",
+    "example": "A product-list skeleton can display placeholder image blocks, titles and prices in the same positions as the eventual product cards.",
+    "keywords": "skeleton screen, loading UX, perceived performance, layout stability, placeholders",
+    "tip": "Use skeletons when they genuinely communicate the upcoming content, not as decoration.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you handle conflicting user research findings?",
+    "a": "First examine whether the findings come from different user segments, tasks, contexts or research methods. Review the sample, research questions and data quality. Avoid treating different preferences as a contradiction when users have different needs. Conduct additional research if necessary and prioritize findings according to the target audience and product objectives.",
+    "explain": "Conflicting research findings should be investigated through context and user segmentation.",
+    "example": "Experienced users may prefer keyboard shortcuts while first-time users need visible navigation controls, so the design can support both.",
+    "keywords": "research analysis, segmentation, qualitative research, conflicting findings, validation",
+    "tip": "Do not selectively use only the research findings that support your preferred design.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design an effective UX for a digital banking application?",
+    "a": "Prioritize trust, clarity, security and error prevention. Organize account balances, transactions, transfers, payments and support into predictable navigation. Clearly display recipients, amounts, charges and transaction status. Include confirmation before high-impact actions, accessible authentication flows and understandable recovery options. Validate critical tasks with users and collaborate with security and compliance teams.",
+    "explain": "Banking UX must make financial actions clear, trustworthy and safe.",
+    "example": "Before confirming a transfer, show the recipient name, account details, amount and applicable charges.",
+    "keywords": "banking UX, trust, financial transactions, authentication, error prevention, security",
+    "tip": "Emphasize prevention of costly mistakes and clear transaction confirmation.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a secure and user-friendly password reset experience?",
+    "a": "Create a clear recovery journey that verifies the user's identity without exposing account information. Use generic responses where appropriate to reduce account enumeration risks, explain verification steps, provide accessible code-entry controls and support expired-code recovery. Coordinate with security teams on authentication requirements and ensure users receive understandable success and failure feedback.",
+    "explain": "Password recovery should be easy to understand without weakening account security.",
+    "example": "A user enters their registered email, receives a verification link and creates a new password after successful verification.",
+    "keywords": "password reset UX, authentication, verification, account security, error recovery",
+    "tip": "Balance usability with security requirements and avoid exposing whether an account exists unnecessarily.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a complex form with 30 or more fields?",
+    "a": "Understand which information is essential and remove unnecessary fields. Group related questions into logical sections and consider progressive disclosure or a multi-step flow. Provide a progress indicator when appropriate, clear instructions, save-and-resume functionality where useful, and inline validation. Preserve entered information after errors and test completion time and abandonment.",
+    "explain": "A complex form should be broken into manageable sections with clear guidance.",
+    "example": "An admission application can separate Personal Information, Academic Details, Address, Documents and Final Review.",
+    "keywords": "complex forms, form UX, progressive disclosure, validation, multi-step form",
+    "tip": "Explain why a long form should not automatically be divided into multiple steps without testing.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a multilingual application supporting Indian regional languages?",
+    "a": "Identify supported languages and scripts, then prepare the layout for variable text lengths, font differences and complex text rendering. Use localization-ready components, avoid fixed-width text containers and test mixed-language content. Adapt dates, numbers, currency and relevant terminology. Include language selection and verify the experience with native or fluent speakers.",
+    "explain": "Multilingual design must support different scripts, content lengths and regional conventions.",
+    "example": "A form designed in English should also accommodate longer Marathi or Hindi labels without overlapping its buttons.",
+    "keywords": "multilingual UX, localization, Indian scripts, text expansion, typography",
+    "tip": "Test real translations instead of relying only on English placeholder content.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you improve the UX of an application with a high user churn rate?",
+    "a": "First define churn and identify when users stop engaging. Segment users by acquisition source, onboarding completion, feature usage and other relevant factors. Analyze retention cohorts, interview former or inactive users and inspect important journeys. Identify whether the problem involves unmet expectations, poor onboarding, missing value or usability barriers. Test targeted improvements and monitor retention alongside satisfaction and task success.",
+    "explain": "Reducing churn requires understanding why users stop receiving value from the product.",
+    "example": "If new users leave because they cannot complete setup, simplify onboarding and provide contextual guidance.",
+    "keywords": "user retention, churn, cohort analysis, onboarding, product analytics, UX research",
+    "tip": "Do not assume that more notifications automatically improve retention.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you conduct a competitive UX analysis?",
+    "a": "Identify direct and indirect competitors and define the tasks to compare. Evaluate their information architecture, onboarding, navigation, content, interactions, accessibility and recovery patterns. Record strengths, weaknesses and differences supported by observations. Use the findings to identify opportunities, not simply copy competitor interfaces.",
+    "explain": "Competitive analysis helps identify common design patterns and opportunities for differentiation.",
+    "example": "Compare how three job portals support job filtering, application tracking and profile creation.",
+    "keywords": "competitive analysis, UX benchmarking, design patterns, market research, differentiation",
+    "tip": "Compare products using consistent tasks and evaluation criteria.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you improve a mobile application with poor navigation?",
+    "a": "Identify the tasks users struggle to complete through interviews, analytics and usability testing. Audit the current information architecture and group destinations according to user mental models. Reduce unnecessary hierarchy, use understandable labels and maintain predictable navigation patterns. Test the revised structure through card sorting, tree testing and task-based prototype testing.",
+    "explain": "Navigation improvements should be based on how users understand and find information.",
+    "example": "Move frequently used sections into bottom navigation while keeping secondary settings in a separate menu.",
+    "keywords": "mobile navigation, information architecture, card sorting, tree testing, usability",
+    "tip": "Investigate navigation problems before changing icons or visual styling.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design an effective healthcare appointment booking application?",
+    "a": "Understand the needs of patients, caregivers and healthcare providers. Make doctor discovery, specialization, location, availability and consultation type easy to compare. Display appointment fees and relevant instructions clearly. Design accessible forms, confirmation, cancellation and rescheduling flows, while protecting sensitive information and coordinating with privacy and security requirements.",
+    "explain": "Healthcare booking UX should help people find and manage appointments clearly and reliably.",
+    "example": "A patient selects a specialty, compares doctors, chooses an available time and receives an appointment confirmation.",
+    "keywords": "healthcare UX, appointment booking, accessibility, privacy, user journey",
+    "tip": "Prioritize clarity and accessibility because users may be under stress or unfamiliar with medical terminology.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you prioritize design work when deadlines are extremely short?",
+    "a": "Clarify the minimum requirements, important user journeys and business risks. Prioritize issues that block essential tasks, create serious errors or affect many users. Reuse existing design-system components and avoid unnecessary exploration. Communicate trade-offs, document deferred improvements and ensure critical accessibility and quality checks are not ignored.",
+    "explain": "Short deadlines require prioritizing high-impact user needs and communicating trade-offs.",
+    "example": "For a release due tomorrow, fixing a broken application submission flow takes priority over refining a minor decorative animation.",
+    "keywords": "design prioritization, deadlines, MVP, impact, collaboration, risk management",
+    "tip": "Explain how you decide what can safely be postponed.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you measure the effectiveness of a new onboarding experience?",
+    "a": "Define the intended onboarding outcome, such as completing setup or reaching the product's core value. Measure completion rate, time to completion, abandonment, error rate and subsequent activation or retention. Compare the results with a baseline or a controlled experiment, and conduct interviews to understand user difficulties. Avoid optimizing completion at the expense of meaningful understanding.",
+    "explain": "Onboarding effectiveness depends on whether users understand and begin using the product successfully.",
+    "example": "Measure the percentage of new learners who finish profile setup and enrol in their first course.",
+    "keywords": "onboarding metrics, activation, completion rate, retention, user testing",
+    "tip": "Choose an activation metric that represents real product value.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a data visualization dashboard for non-technical users?",
+    "a": "Identify the questions users need to answer and choose chart types that communicate the data accurately. Use familiar labels, clear units, appropriate scales and concise descriptions. Avoid unnecessary chart decoration and excessive colors. Include accessible alternatives where useful, explain important changes and allow users to explore detail without overwhelming the primary view.",
+    "explain": "Data visualization should make complex information understandable without requiring technical expertise.",
+    "example": "A student performance dashboard can show attendance trends as a line chart and subject-wise marks as a clearly labelled bar chart.",
+    "keywords": "data visualization, dashboard UX, chart selection, labels, cognitive load",
+    "tip": "Select chart types according to the question the user needs to answer.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you handle a usability issue discovered immediately before product launch?",
+    "a": "Determine the severity, affected users and consequences. A critical issue that prevents essential tasks or exposes users to harm should be escalated immediately. Work with product and engineering teams to assess a fix, rollback or release delay. For lower-severity issues, document a workaround and remediation plan. Verify the resolution through focused testing.",
+    "explain": "Launch decisions should consider the impact and risk of unresolved usability problems.",
+    "example": "If the final payment confirmation is unreadable on mobile, escalate it as a release-blocking issue.",
+    "keywords": "launch readiness, usability defects, severity, risk management, QA, escalation",
+    "tip": "Show that you can make evidence-based decisions under pressure.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you maintain consistency when several designers work on the same product?",
+    "a": "Establish shared design foundations, component libraries, naming conventions and documentation. Agree on ownership, review processes and contribution guidelines. Use shared tokens and components, conduct regular design reviews and communicate changes through versioned documentation. Encourage collaboration while allowing justified product-specific variations.",
+    "explain": "Shared standards and collaboration prevent multiple designers from creating conflicting experiences.",
+    "example": "All designers use the same approved input-field component and document any new variant before adopting it across the product.",
+    "keywords": "design collaboration, governance, components, design system, consistency",
+    "tip": "Explain how you would handle exceptions without creating uncontrolled design variations.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "What is the double diamond design process?",
+    "a": "The Double Diamond is a design framework with four stages: Discover, Define, Develop and Deliver. Discover explores the problem broadly through research. Define narrows the findings into a clear problem statement. Develop explores and tests possible solutions. Deliver evaluates, refines and prepares the chosen solution for implementation. The process encourages teams to understand the problem before selecting a solution.",
+    "explain": "Double Diamond separates understanding the problem from developing and delivering a solution.",
+    "example": "For a job portal, Discover involves interviewing job seekers, Define identifies application difficulties, Develop explores alternative flows and Deliver tests and refines the final experience.",
+    "keywords": "Double Diamond, discover, define, develop, deliver, design thinking",
+    "tip": "Explain why problem discovery should happen before jumping directly into Figma.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you apply design thinking to solve a real user problem?",
+    "a": "Use the stages of empathize, define, ideate, prototype and test. Understand users through research, clearly frame the problem, generate multiple possible solutions, create prototypes and evaluate them with users. Repeat the process as new findings emerge. The stages are flexible and can be revisited rather than treated as a strictly linear sequence.",
+    "explain": "Design thinking uses user understanding, creative exploration and testing to solve problems.",
+    "example": "For students struggling to track assignments, interview students, define the information problem, explore dashboard concepts and test a working prototype.",
+    "keywords": "design thinking, empathy, problem statement, ideation, prototyping, testing",
+    "tip": "Connect each stage to an actual activity from a design project.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you write an effective problem statement for a UX project?",
+    "a": "A problem statement should describe the target user, the unmet need and the reason the problem matters. It should be specific enough to guide research and ideation without prescribing a particular solution. Support it with observations or research evidence and revise it as the team's understanding improves.",
+    "explain": "A problem statement clearly defines whose problem needs to be solved and why.",
+    "example": "College applicants need a clearer way to understand admission requirements because important information is currently spread across multiple pages.",
+    "keywords": "problem statement, user needs, research insights, UX strategy, design thinking",
+    "tip": "Describe the problem without embedding your preferred solution into the statement.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you conduct a UX workshop with stakeholders?",
+    "a": "Define the workshop objective, participants, agenda and expected outputs. Prepare relevant research findings and activities such as journey mapping, brainstorming or prioritization. Facilitate balanced participation, record decisions and separate assumptions from evidence. End with clear owners, actions and follow-up responsibilities.",
+    "explain": "A UX workshop helps stakeholders collaborate on a shared understanding and design direction.",
+    "example": "Run a workshop to map the college admission process and identify the biggest student pain points.",
+    "keywords": "UX workshop, facilitation, stakeholder collaboration, journey mapping, ideation",
+    "tip": "Keep discussions focused and document decisions before ending the workshop.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you investigate why users repeatedly click an element that is not interactive?",
+    "a": "Observe the interaction through session recordings, usability testing and visual inspection. Determine whether the element resembles a button or link through color, underline, shape, placement or hover styling. Check whether users expect an action based on the content. Either implement the expected behaviour if appropriate or change the visual treatment to communicate that it is not interactive.",
+    "explain": "Repeated clicks on a non-interactive element usually indicate a mismatch between visual cues and user expectations.",
+    "example": "If a bold heading looks like a clickable link, remove misleading styling or provide the intended navigation action.",
+    "keywords": "false affordance, interaction design, usability testing, visual cues, user expectations",
+    "tip": "Investigate why users expect the element to work before deciding whether to change the design or functionality.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you prevent cognitive overload in a complex interface?",
+    "a": "Reduce unnecessary information, organize related elements into meaningful groups and establish a clear hierarchy. Use familiar language, consistent interaction patterns and progressive disclosure where appropriate. Make important actions visible and reduce unnecessary memory requirements. Validate whether users can complete realistic tasks without excessive mental effort.",
+    "explain": "Reducing cognitive overload makes complex interfaces easier to understand and use.",
+    "example": "An advanced reporting tool can show essential filters initially and reveal less frequently used settings through an expandable section.",
+    "keywords": "cognitive load, progressive disclosure, visual hierarchy, grouping, usability",
+    "tip": "Do not confuse reducing visual clutter with hiding information users actually need.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a product for users with limited or intermittent internet access?",
+    "a": "Research the network conditions and essential user tasks. Prioritize core content, reduce asset sizes and provide clear network status. Work with developers to determine offline functionality, local data storage, synchronization and conflict handling. Design pending, failed and retry states so users understand whether their actions have been saved.",
+    "explain": "Low-connectivity UX should keep essential tasks understandable and reliable during network interruptions.",
+    "example": "A learning application can allow students to download lessons and show synchronization status when their progress is uploaded later.",
+    "keywords": "offline UX, low connectivity, synchronization, network states, performance",
+    "tip": "Coordinate closely with engineering because offline behaviour depends on technical architecture.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you design for elderly users without making assumptions about their abilities?",
+    "a": "Research the actual audience and consider variations in vision, hearing, motor control, cognition and digital experience. Use readable typography, clear labels, predictable navigation and sufficient touch targets. Avoid unnecessary time pressure and provide clear feedback and recovery. Test with representative older adults instead of relying on stereotypes.",
+    "explain": "Inclusive design should respond to individual needs rather than age-based assumptions.",
+    "example": "A public-service application can provide adjustable text size, clear form labels and straightforward confirmation steps.",
+    "keywords": "inclusive UX, older adults, accessibility, typography, touch targets, user research",
+    "tip": "Avoid treating all older users as having the same abilities or technology experience.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a privacy-conscious consent interface?",
+    "a": "Explain what data is collected, why it is collected and how it will be used in clear language. Separate necessary functionality from optional permissions, provide meaningful choices and avoid manipulative interface patterns. Make privacy settings discoverable and allow users to revise preferences where applicable. Coordinate with legal and privacy teams to ensure the interface reflects actual data practices.",
+    "explain": "A privacy-conscious interface helps users understand and control their data choices.",
+    "example": "A location-based application may request location access when the user starts finding nearby services instead of demanding it immediately at launch.",
+    "keywords": "privacy UX, consent, transparency, user control, dark patterns, data protection",
+    "tip": "Explain why preselected optional consent and misleading button hierarchy can undermine meaningful choice.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "What are dark patterns, and how can a designer avoid them?",
+    "a": "Dark patterns are interface practices that manipulate or mislead users into actions they may not intend, such as difficult cancellation, hidden fees, deceptive consent or confusing unsubscribe controls. Designers should use transparent language, balanced choices, clear pricing and straightforward account-management flows. Ethical design respects user autonomy and makes important consequences understandable.",
+    "explain": "Dark patterns manipulate users instead of helping them make informed decisions.",
+    "example": "A subscription cancellation flow should not hide the cancellation action behind repeated misleading screens.",
+    "keywords": "dark patterns, ethical design, transparency, consent, user autonomy",
+    "tip": "Give examples involving subscriptions, privacy settings and checkout charges.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you assess the impact of a design change on existing users?",
+    "a": "Establish baseline behaviour and identify user groups likely to be affected. Conduct prototype testing or controlled rollout where appropriate. Monitor task completion, errors, support requests, satisfaction and relevant product metrics. Collect feedback from existing users and provide appropriate transition guidance when interaction patterns change significantly.",
+    "explain": "Design changes should be evaluated for their impact on current users, not just new users.",
+    "example": "After changing a dashboard navigation menu, compare task completion and support queries for both existing and new users.",
+    "keywords": "design impact, existing users, usability metrics, rollout, user feedback",
+    "tip": "Consider user familiarity and migration costs when changing established workflows.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you handle a design implementation that does not match the approved Figma design?",
+    "a": "Compare the implementation with the approved design and document specific differences involving layout, typography, spacing, colors, component states and responsive behaviour. Determine whether the difference comes from missing specifications, technical constraints or implementation errors. Discuss priorities with developers, agree on corrections and verify the updated interface across supported devices.",
+    "explain": "Design QA identifies implementation differences and helps teams resolve them.",
+    "example": "If a mobile navigation button overlaps the page content, record the issue with a screenshot, expected behaviour and affected screen size.",
+    "keywords": "design QA, Figma comparison, frontend implementation, visual regression, collaboration",
+    "tip": "Be specific and constructive when reporting design mismatches.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you approach a UI/UX redesign project when there is no existing user research?",
+    "a": "Start with stakeholder discussions, product goals and an audit of the existing interface or comparable products. Identify assumptions and research questions. Conduct interviews, surveys or contextual observation with representative users, then analyze findings to define priorities. Create early prototypes and test them before committing to detailed implementation.",
+    "explain": "When research is missing, the first task is to understand users and validate assumptions.",
+    "example": "Before redesigning a job portal, interview job seekers about how they search, compare and apply for opportunities.",
+    "keywords": "discovery research, UX audit, interviews, assumptions, user needs, prototyping",
+    "tip": "Do not treat stakeholder opinions as a replacement for user evidence.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you create a design system that supports both web and mobile applications?",
+    "a": "Establish shared foundations for brand colors, typography, spacing, semantic tokens and accessibility. Define common patterns while allowing platform-specific components and interaction conventions. Document responsive behaviour, component variants and implementation guidance. Coordinate with web and mobile developers to ensure that tokens and components can be implemented consistently across platforms.",
+    "explain": "A cross-platform design system shares common design foundations while respecting platform differences.",
+    "example": "The same brand color and typography tokens may be used on a website and Android application, while navigation components follow their respective platform requirements.",
+    "keywords": "cross-platform design system, design tokens, web, mobile, components, platform conventions",
+    "tip": "Avoid forcing identical interaction patterns onto platforms that have different conventions.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you manage design versioning and changes in a large project?",
+    "a": "Use clear file naming, organized pages, documented changes and version history. Maintain approved component libraries and record significant design decisions. Communicate breaking changes to stakeholders and developers before implementation. Establish review and approval procedures so teams know which design version is current.",
+    "explain": "Design version management prevents confusion about which screens and components should be implemented.",
+    "example": "A project may maintain a reviewed version of the checkout flow and document changes to the latest approved release.",
+    "keywords": "design versioning, version history, documentation, collaboration, design governance",
+    "tip": "Explain how you would prevent developers from implementing outdated screens.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you prioritize UX improvements using the RICE framework?",
+    "a": "RICE stands for Reach, Impact, Confidence and Effort. Reach estimates how many users or tasks a change affects in a defined period. Impact estimates the benefit per affected user. Confidence represents how certain the estimates are, and Effort estimates the work required. The score is calculated as (Reach × Impact × Confidence) / Effort. It supports comparison but should not replace judgment about accessibility, safety or critical defects.",
+    "explain": "RICE helps compare improvement opportunities based on reach, impact, confidence and effort.",
+    "example": "If a navigation improvement has Reach 500, Impact 2, Confidence 80% and Effort 5 person-days, its score is (500 × 2 × 0.8) / 5 = 160.",
+    "keywords": "RICE, prioritization, reach, impact, confidence, effort",
+    "tip": "Be prepared to calculate a simple RICE score and explain its limitations.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you use the HEART framework to measure UX quality?",
+    "a": "HEART is a user-experience measurement framework developed by Google. It includes Happiness, Engagement, Adoption, Retention and Task Success. Teams select goals for relevant categories, define signals that indicate progress and establish measurable metrics. Not every product needs every category, so metrics should reflect its specific user experience objectives.",
+    "explain": "HEART organizes UX measurement around satisfaction, engagement, adoption, retention and task success.",
+    "example": "For a learning platform, task success may measure course-enrolment completion, while retention may measure returning learners.",
+    "keywords": "HEART framework, happiness, engagement, adoption, retention, task success",
+    "tip": "Know how goals, signals and metrics connect within the framework.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you evaluate the cognitive accessibility of a complex application?",
+    "a": "Review whether instructions, navigation, language and workflows are understandable and predictable. Reduce unnecessary memory requirements, provide consistent patterns, break complex tasks into manageable steps and explain errors clearly. Allow users sufficient time and provide appropriate help. Test with people who have different cognitive and learning needs.",
+    "explain": "Cognitive accessibility makes information and tasks easier to understand and complete.",
+    "example": "A government application may use plain-language instructions and a visible progress indicator for a long application process.",
+    "keywords": "cognitive accessibility, plain language, memory load, predictable navigation, inclusive UX",
+    "tip": "Avoid assuming that simpler visuals alone guarantee cognitive accessibility.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you investigate a form that works on desktop but fails on mobile?",
+    "a": "Reproduce the problem on affected devices and browsers. Inspect viewport behaviour, keyboard overlays, field widths, touch targets, validation messages, fixed-position elements and responsive breakpoints. Determine whether the issue is visual, interaction-related or technical. Coordinate with developers to fix the cause and retest the complete form using realistic mobile conditions.",
+    "explain": "Mobile form problems require testing the actual device and interaction conditions.",
+    "example": "A fixed submit button may cover the final input when the mobile keyboard opens, preventing users from completing the form.",
+    "keywords": "mobile troubleshooting, responsive forms, viewport, keyboard behaviour, QA",
+    "tip": "Test with actual mobile input methods, not only a resized desktop browser.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a useful application notification centre?",
+    "a": "Identify notification categories, urgency and user actions. Organize notifications by time or type, provide readable summaries and distinguish read from unread items without relying on color alone. Support meaningful filtering, notification preferences and direct navigation to relevant content. Avoid overwhelming users with repetitive or low-value messages.",
+    "explain": "A notification centre organizes updates so users can understand and manage them.",
+    "example": "A student portal may group assignment deadlines, examination announcements and payment confirmations into a notification centre.",
+    "keywords": "notification centre, information hierarchy, unread states, preferences, user control",
+    "tip": "Balance visibility with notification fatigue and user control.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design an application for both first-time and expert users?",
+    "a": "Identify the common tasks and differences between user experience levels. Provide a clear default interface for beginners with understandable labels and guidance. Support efficient expert workflows through shortcuts, saved preferences and advanced options. Maintain consistent functionality and allow users to access advanced features without forcing them on new users.",
+    "explain": "A flexible interface supports beginners without slowing down experienced users.",
+    "example": "A reporting tool may provide guided report creation for beginners and reusable templates or keyboard shortcuts for experienced analysts.",
+    "keywords": "progressive disclosure, expert users, beginners, shortcuts, adaptive UX",
+    "tip": "Explain how the interface can support both groups without creating two completely separate products.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design an effective error recovery experience for a failed payment?",
+    "a": "Clearly explain whether the transaction succeeded, failed or remains pending. Avoid suggesting that a payment failed when its status is uncertain. Provide a way to check transaction status, retry safely when appropriate and contact support. Preserve relevant information and prevent accidental duplicate payments by coordinating with the payment and engineering teams.",
+    "explain": "Payment error recovery must clarify transaction status and prevent duplicate charges.",
+    "example": "If the payment gateway times out, show 'We're checking your payment status' instead of immediately encouraging the user to pay again.",
+    "keywords": "payment failure UX, error recovery, transaction status, duplicate payment, trust",
+    "tip": "Never design a retry flow that could unintentionally create a second transaction.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you design a product experience for users who rely on keyboard navigation?",
+    "a": "Ensure all interactive controls can be reached and operated using a keyboard. Define a logical focus order, provide visible focus indicators, avoid keyboard traps and support expected keyboard behaviour. Use semantic controls, appropriate labels and clear focus management for dialogs and dynamic content. Test the complete task flow without a mouse.",
+    "explain": "Keyboard accessibility allows users to operate the product without using a mouse or touchscreen.",
+    "example": "A user should be able to tab through a registration form, select options, submit it and understand validation errors.",
+    "keywords": "keyboard accessibility, focus order, focus indicator, semantic HTML, WCAG",
+    "tip": "Practise testing a complete interface using only Tab, Shift+Tab, Enter, Space and arrow keys where applicable.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you redesign a government service portal for better usability?",
+    "a": "Research the different audiences, including citizens with varying digital literacy and accessibility needs. Organize services around common tasks rather than internal department structures alone. Use plain language, clear eligibility information, searchable services, transparent document requirements and guided forms. Ensure multilingual support, mobile responsiveness, keyboard access and clear application tracking.",
+    "explain": "A government portal should make essential public services understandable and accessible to everyone.",
+    "example": "A citizen may find a certificate service, understand the eligibility conditions, submit documents and track the application from one guided workflow.",
+    "keywords": "government UX, public services, accessibility, multilingual design, forms, service navigation",
+    "tip": "Emphasize inclusive design, trust and task completion for diverse audiences.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you use a service blueprint in a UX project?",
+    "a": "A service blueprint maps the complete service experience, including user actions, visible touchpoints, frontstage employee activities, backstage processes and supporting systems. It helps identify dependencies and problems that cannot be understood by examining interface screens alone. Designers use it to coordinate service improvements across digital and operational teams.",
+    "explain": "A service blueprint connects the user's experience with the processes and systems supporting it.",
+    "example": "For an online doctor appointment, map patient booking, clinic confirmation, doctor availability and notification systems.",
+    "keywords": "service blueprint, frontstage, backstage, touchpoints, service design",
+    "tip": "Differentiate a service blueprint from a user journey map.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you handle a project where stakeholders want a feature that user research suggests is unnecessary?",
+    "a": "Understand the business reason behind the request and review the research evidence. Explain the potential impact on usability, complexity, cost and maintenance. Present alternative approaches that may achieve the business objective with less friction. If uncertainty remains, prototype the feature and test it with representative users before making a final decision.",
+    "explain": "A designer should balance business requirements with evidence about user needs.",
+    "example": "If stakeholders request a mandatory profile questionnaire, research may show that collecting the information progressively is less disruptive.",
+    "keywords": "stakeholder management, research evidence, feature prioritization, trade-offs, UX strategy",
+    "tip": "Avoid simply rejecting the request. Understand its purpose and offer evidence-based alternatives.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How do you determine whether to redesign a component or retain an existing one?",
+    "a": "Evaluate the component's usability, accessibility, consistency, technical cost and performance across its actual use cases. Check whether the issue can be solved through documentation, configuration or a small improvement. Redesign only when the current pattern creates meaningful problems or cannot support new requirements. Consider the impact on all dependent screens.",
+    "explain": "Component redesign should be justified by user needs and measurable limitations.",
+    "example": "A dropdown used across 30 screens may need improvement if it cannot support keyboard navigation or long option lists.",
+    "keywords": "component audit, design system, accessibility, scalability, impact analysis",
+    "tip": "Think about the consequences of a component change across the entire product.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you evaluate the usability of a voice-enabled application?",
+    "a": "Research the context in which users speak and listen, including privacy, noise and accessibility considerations. Design clear prompts, understandable confirmations, error recovery and alternative input methods. Support different accents and speech patterns through appropriate testing with representative users. Make the system's listening and processing state clear and never rely exclusively on voice.",
+    "explain": "Voice UX should make spoken interactions understandable, recoverable and accessible.",
+    "example": "A voice assistant should confirm a requested appointment time before finalizing a booking.",
+    "keywords": "voice UX, conversational design, speech recognition, feedback, error recovery",
+    "tip": "Explain how users can recover when speech recognition misunderstands a request.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you design a conversational chatbot interface?",
+    "a": "Identify the tasks the chatbot should support and the situations where a human alternative is needed. Use clear prompts, concise messages, recognizable response options and visible conversation status. Provide recovery for misunderstood requests, preserve useful context and make escalation easy. Test realistic conversations, including ambiguous, unsupported and sensitive requests.",
+    "explain": "A good chatbot guides users through conversations while allowing recovery when it cannot help.",
+    "example": "A college admission chatbot can answer course questions, explain application requirements and direct complex cases to the admissions team.",
+    "keywords": "conversational UX, chatbot design, conversation flow, fallback, human escalation",
+    "tip": "Design for misunderstood inputs and unsupported questions, not just successful conversations.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you use design metrics to decide between two competing redesign concepts?",
+    "a": "Translate the project objective into measurable outcomes, then create comparable prototypes. Test both with representative users performing the same tasks. Compare task completion, errors, time, satisfaction and accessibility, while considering qualitative observations. If both are viable, conduct a controlled product experiment when appropriate and account for development effort.",
+    "explain": "Design metrics provide evidence for choosing between alternative solutions.",
+    "example": "Compare two job-application flows based on successful completion, form errors and user-reported clarity.",
+    "keywords": "design metrics, concept testing, task success, usability, evidence-based design",
+    "tip": "Choose metrics that reflect the original problem instead of measuring superficial engagement.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you manage a UI/UX project from discovery to final developer handoff?",
+    "a": "Begin with project goals, stakeholders, constraints and user research. Define the problem, information architecture and primary journeys. Develop wireframes, test early concepts and create high-fidelity screens using reusable components. Build and validate prototypes, resolve usability and accessibility issues, document design decisions and prepare assets and specifications. Collaborate with developers during implementation and perform design QA before release.",
+    "explain": "Managing a design project means coordinating research, design, validation and implementation.",
+    "example": "For a student portal, move from student interviews to dashboard wireframes, responsive Figma designs, prototype testing and developer handoff.",
+    "keywords": "end-to-end UX, project management, research, Figma, prototyping, handoff, design QA",
+    "tip": "Show how each phase produces a useful deliverable and informs the next phase.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "What would you do if usability testing repeatedly shows that users misunderstand an important feature?",
+    "a": "Review the feature's purpose, terminology, visual cues, placement and surrounding workflow. Identify whether the problem is a mismatch between user expectations and the product's mental model. Test alternative labels, explanations and interaction patterns. Consider whether the feature itself is necessary or should be simplified. Repeat testing until users can understand and complete the task reliably.",
+    "explain": "Repeated misunderstanding means the feature's design or underlying concept needs reconsideration.",
+    "example": "If users do not understand an unclear 'Sync' action, use a more descriptive label and explain what information will be synchronized.",
+    "keywords": "mental models, usability testing, microcopy, affordance, iterative design",
+    "tip": "Do not keep adding instructions if simplifying the feature would solve the problem more effectively.",
+    "difficulty": "Advanced"
+    },
+    {
+    "q": "How would you prepare for a UI/UX design interview as a fresher with limited professional experience?",
+    "a": "Prepare two or three complete portfolio case studies, including personal or academic projects. Explain the user problem, research approach, user flows, wireframes, Figma components, visual decisions, prototype and testing. Practise explaining design principles, accessibility, responsive design and basic HTML/CSS knowledge. Be transparent about your experience and distinguish actual project results from hypothetical improvements.",
+    "explain": "Freshers can demonstrate their design thinking and practical skills through well-explained projects.",
+    "example": "Present a student portal redesign, a responsive business website and a mobile application prototype, explaining the decisions behind each.",
+    "keywords": "UI/UX portfolio, fresher interview, case study, Figma, design thinking, communication",
+    "tip": "Prepare to explain why you made each important design decision rather than simply showing attractive screens.",
+    "difficulty": "Advanced"
+    }
+]
+}
+}

@@ -1,0 +1,1694 @@
+{
+  "role": "PHP Developer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is PHP, and why is it used for web development?",
+        "a": "PHP (Hypertext Preprocessor) is an open-source, server-side scripting language primarily used to develop dynamic websites and web applications. PHP code executes on the server, generates output such as HTML or JSON, and sends the response to the browser or API client. It integrates with databases such as MySQL and PostgreSQL and supports frameworks such as Laravel and Symfony.",
+        "explain": "PHP runs on the server and helps build dynamic websites, backend applications and APIs.",
+        "example": "<?php\n$name = \"Rahul\";\necho \"Welcome, \" . $name;\n?>",
+        "keywords": "PHP, server-side scripting, dynamic websites, backend development, open source",
+        "tip": "Explain the difference between client-side JavaScript and server-side PHP, and mention a practical use such as processing login forms.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main features of PHP?",
+        "a": "PHP is open source, cross-platform, dynamically typed and suitable for server-side development. It supports procedural and object-oriented programming, database connectivity, sessions, cookies, file handling, exception handling and several web frameworks. PHP can run with web servers such as Apache and Nginx and supports modern application development through Composer and reusable packages.",
+        "explain": "PHP provides the language features and server capabilities required to build database-driven web applications.",
+        "example": "A PHP application can authenticate users, retrieve product information from MySQL, maintain sessions and generate dynamic HTML pages.",
+        "keywords": "PHP features, cross-platform, OOP, database connectivity, sessions, Composer",
+        "tip": "Remember to mention that PHP is open source and supports both procedural and object-oriented programming.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between PHP and HTML?",
+        "a": "HTML is a markup language that defines the structure and content of web pages. PHP is a server-side programming language that executes application logic, processes user input, accesses databases and generates dynamic HTML. HTML is interpreted by the browser, whereas PHP is executed on the server before the response reaches the browser.",
+        "explain": "HTML structures a webpage, while PHP makes the webpage dynamic.",
+        "example": "<h1>Welcome</h1>\n<?php\necho \"Hello from PHP\";\n?>",
+        "keywords": "PHP, HTML, markup language, server-side, dynamic content",
+        "tip": "Explain where each technology executes and how PHP can generate HTML.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between echo and print in PHP?",
+        "a": "Both echo and print are language constructs used to display output. Echo can output multiple comma-separated strings and does not return a value. Print accepts one expression and returns 1, so it can be used in certain expressions. Echo is commonly preferred for ordinary output because it is straightforward and flexible.",
+        "explain": "Both display text, but echo supports multiple arguments while print returns 1.",
+        "example": "<?php\necho \"Hello\", \" PHP\";\nprint \"Welcome\";\n?>",
+        "keywords": "echo, print, output, language constructs, PHP syntax",
+        "tip": "Do not claim that print is a function or that echo is always significantly faster.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are variables in PHP, and how are they declared?",
+        "a": "Variables store data that can be used and modified during program execution. In PHP, a variable starts with the dollar sign ($), followed by a valid identifier. PHP variable names are case-sensitive, and their types are determined dynamically based on assigned values.",
+        "explain": "A variable is a named storage location used to hold information.",
+        "example": "<?php\n$name = \"Amit\";\n$age = 22;\n$salary = 25000.50;\n?>",
+        "keywords": "variables, dollar sign, dynamic typing, identifiers, assignment",
+        "tip": "Explain that PHP variable names are case-sensitive and must begin with a dollar sign.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the different data types available in PHP?",
+        "a": "PHP supports several data types: integer, float, string, boolean, array, object, resource and null. Scalar types include integers, floats, strings and booleans. Compound types include arrays and objects. Resources represent references to external resources, while null represents a variable with no value.",
+        "explain": "PHP data types describe what kind of value a variable stores.",
+        "example": "<?php\n$age = 22;              // Integer\n$price = 99.50;         // Float\n$name = \"Ravi\";         // String\n$active = true;         // Boolean\n$skills = [\"PHP\", \"SQL\"]; // Array\n$value = null;          // Null\n?>",
+        "keywords": "integer, float, string, boolean, array, object, resource, null",
+        "tip": "Be prepared to provide one practical example of each common data type.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between == and === in PHP?",
+        "a": "The == operator compares two values after PHP performs type juggling when necessary. The === operator checks both value and data type without converting types. Strict comparison is generally safer when validating user input or checking values where the data type matters.",
+        "explain": "Double equals checks value equality, while triple equals checks value and type equality.",
+        "example": "<?php\nvar_dump(5 == \"5\");  // true\nvar_dump(5 === \"5\"); // false\n?>",
+        "keywords": "comparison operators, loose comparison, strict comparison, type juggling",
+        "tip": "Use the example with an integer and numeric string to demonstrate the difference clearly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between isset(), empty() and is_null()?",
+        "a": "isset() returns false if a variable is undefined or its value is null; otherwise, it returns true. empty() returns true for values considered empty, including null, false, 0, \"0\", an empty string and an empty array, as well as undefined variables. is_null() checks whether an existing value is exactly null. These functions are useful for input validation and conditional logic.",
+        "explain": "These functions check whether a variable exists, contains an empty value or is specifically null.",
+        "example": "<?php\n$value = 0;\nvar_dump(isset($value));   // true\nvar_dump(empty($value));   // true\nvar_dump(is_null($value)); // false\n?>",
+        "keywords": "isset, empty, is_null, null checking, validation",
+        "tip": "Pay special attention to empty(\"0\"), which returns true even though the string contains a character.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are constants in PHP?",
+        "a": "Constants are identifiers whose values cannot be changed after definition during normal execution. They can be defined using define() or the const keyword. Constants are generally accessed without the dollar sign and are commonly used for configuration values that should remain fixed, such as application settings or version identifiers.",
+        "explain": "Constants store fixed values that should not be reassigned.",
+        "example": "<?php\ndefine(\"SITE_NAME\", \"MyWebsite\");\nconst APP_VERSION = \"1.0.0\";\necho SITE_NAME;\necho APP_VERSION;\n?>",
+        "keywords": "constants, define, const, configuration, immutable values",
+        "tip": "Know that const is resolved at compile time, while define() is evaluated at runtime.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the different types of comments in PHP?",
+        "a": "PHP supports single-line comments using // and #, and multiline comments using /* and */. Comments are ignored by the PHP interpreter and are used to explain logic, document functions and temporarily disable code during development.",
+        "explain": "Comments help developers understand code without affecting program execution.",
+        "example": "<?php\n// Single-line comment\n# Another single-line comment\n/*\nMultiline comment\n*/\necho \"PHP\";\n?>",
+        "keywords": "PHP comments, single-line comments, multiline comments, code documentation",
+        "tip": "Mention PHPDoc comments when discussing documentation for functions, classes and IDE support.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the conditional statements available in PHP?",
+        "a": "PHP supports if, else, elseif and switch statements for decision-making. The if statement executes code when a condition is true, elseif checks additional conditions, else handles remaining cases, and switch selects a branch based on a matching expression. Match expressions are also available in PHP 8 and later.",
+        "explain": "Conditional statements allow a PHP application to execute different code depending on a condition.",
+        "example": "<?php\n$marks = 75;\nif ($marks >= 80) {\n    echo \"Distinction\";\n} elseif ($marks >= 40) {\n    echo \"Pass\";\n} else {\n    echo \"Fail\";\n}\n?>",
+        "keywords": "if, else, elseif, switch, match, conditional statements",
+        "tip": "Use a marks-grading or user-role example to explain conditional execution.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What loops are available in PHP?",
+        "a": "PHP supports for, while, do-while and foreach loops. A for loop is useful when the number of iterations is known. A while loop continues while its condition is true. A do-while loop executes at least once before checking the condition. Foreach is designed for iterating through arrays and iterable objects.",
+        "explain": "Loops repeat a block of code until a condition or iteration sequence is completed.",
+        "example": "<?php\n$fruits = [\"Apple\", \"Mango\", \"Banana\"];\nforeach ($fruits as $fruit) {\n    echo $fruit . \"\\n\";\n}\n?>",
+        "keywords": "for, while, do-while, foreach, iteration, arrays",
+        "tip": "Explain why foreach is usually the clearest option for processing an array.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between break and continue in PHP?",
+        "a": "The break statement terminates the nearest enclosing loop or switch statement. The continue statement skips the remaining statements in the current loop iteration and proceeds to the next iteration. Both help control execution inside loops.",
+        "explain": "Break exits a loop, whereas continue skips the current iteration.",
+        "example": "<?php\nfor ($i = 1; $i <= 5; $i++) {\n    if ($i == 2) continue;\n    if ($i == 4) break;\n    echo $i . \" \";\n}\n// Output: 1 3\n?>",
+        "keywords": "break, continue, loops, iteration control",
+        "tip": "Use a short loop example and clearly explain what happens to the loop after each statement.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are indexed, associative and multidimensional arrays in PHP?",
+        "a": "An indexed array stores elements using numeric keys, usually starting at zero. An associative array uses named keys, such as product names or user attributes. A multidimensional array contains arrays within arrays and is useful for representing structured collections such as lists of employees or orders.",
+        "explain": "PHP arrays can store simple lists, key-value pairs and nested collections.",
+        "example": "<?php\n$colors = [\"Red\", \"Blue\"];\n$user = [\"name\" => \"Amit\", \"age\" => 23];\n$employees = [\n    [\"name\" => \"Amit\", \"role\" => \"Developer\"],\n    [\"name\" => \"Neha\", \"role\" => \"Tester\"]\n];\n?>",
+        "keywords": "indexed array, associative array, multidimensional array, key-value pairs",
+        "tip": "Explain each type using a different practical data structure.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between count() and sizeof() in PHP?",
+        "a": "Both count() and sizeof() return the number of elements in an array or Countable object. In PHP, sizeof() is an alias of count(), so their basic behavior is the same. The count() function is more commonly used because its name clearly communicates its purpose.",
+        "explain": "Both functions count array elements, but count() is the conventional choice.",
+        "example": "<?php\n$skills = [\"PHP\", \"Laravel\", \"MySQL\"];\necho count($skills);  // 3\necho sizeof($skills); // 3\n?>",
+        "keywords": "count, sizeof, array elements, Countable",
+        "tip": "Remember that sizeof() is not a separate array-counting algorithm.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are functions in PHP, and how do you create a user-defined function?",
+        "a": "A function is a reusable block of code that performs a specific task. PHP functions are declared using the function keyword and can accept parameters, return values and define parameter or return types. Functions improve code organization, reusability and maintainability.",
+        "explain": "Functions allow developers to write reusable logic instead of repeating code.",
+        "example": "<?php\nfunction calculateTotal(float $price, int $quantity): float {\n    return $price * $quantity;\n}\necho calculateTotal(100, 3); // 300\n?>",
+        "keywords": "functions, parameters, return values, type declarations, reusability",
+        "tip": "Use a function with parameters and a return type to demonstrate modern PHP coding practices.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between passing arguments by value and by reference?",
+        "a": "By default, PHP passes arguments by value, meaning the function receives its own value and changes to a normal parameter do not modify the caller's variable. Passing by reference uses the ampersand (&) in the parameter declaration, allowing the function to modify the original variable.",
+        "explain": "Pass by value works with a separate value, while pass by reference can modify the original variable.",
+        "example": "<?php\nfunction updateValue(&$number) {\n    $number = 50;\n}\n$value = 10;\nupdateValue($value);\necho $value; // 50\n?>",
+        "keywords": "pass by value, pass by reference, ampersand, function parameters",
+        "tip": "Mention that references should be used only when modifying the original value is intentional.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are local, global and static variables in PHP?",
+        "a": "A local variable is declared inside a function and is normally accessible only within that function. A global variable is declared outside a function and can be accessed inside a function using the global keyword or the $GLOBALS array. A static local variable retains its value between function calls while remaining local to that function.",
+        "explain": "These variable types differ in their scope and how long their values are retained.",
+        "example": "<?php\nfunction counter() {\n    static $count = 0;\n    $count++;\n    return $count;\n}\necho counter(); // 1\necho counter(); // 2\n?>",
+        "keywords": "variable scope, local, global, static, $GLOBALS",
+        "tip": "Use a static counter example to demonstrate how a value survives between function calls.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are superglobal variables in PHP?",
+        "a": "Superglobals are predefined PHP arrays accessible from all scopes without declaring them global. Common superglobals include $_GET, $_POST, $_REQUEST, $_SERVER, $_SESSION, $_COOKIE, $_FILES and $_ENV. They provide access to request parameters, server information, uploaded files and session data.",
+        "explain": "Superglobals provide built-in access to request and server-related information.",
+        "example": "<?php\n$username = $_POST['username'] ?? '';\n$method = $_SERVER['REQUEST_METHOD'];\necho htmlspecialchars($username, ENT_QUOTES, 'UTF-8');\n?>",
+        "keywords": "superglobals, $_GET, $_POST, $_SERVER, $_SESSION, $_FILES",
+        "tip": "Explain the difference between $_GET and $_POST and mention that all incoming data must be validated.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between GET and POST methods in PHP?",
+        "a": "GET sends parameters through the URL query string and is commonly used for retrieving resources, searching and filtering. POST sends data in the HTTP request body and is commonly used for creating resources or submitting forms. GET requests can be bookmarked and cached under appropriate conditions, while POST data is not normally displayed in the URL. Neither method automatically encrypts data; HTTPS is required for transport encryption.",
+        "explain": "GET is commonly used to retrieve data, while POST is commonly used to submit data.",
+        "example": "<?php\n// GET: /products.php?category=mobile\n$category = $_GET['category'] ?? '';\n\n// POST: form submission\n$email = $_POST['email'] ?? '';\n?>",
+        "keywords": "HTTP GET, HTTP POST, request body, query parameters, forms, HTTPS",
+        "tip": "Do not say POST is secure merely because its data is not visible in the URL.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are GET, POST and REQUEST superglobal arrays?",
+        "a": "$_GET contains parameters provided through the URL query string. $_POST contains form data submitted using the POST method, typically with form-encoded or multipart content. $_REQUEST can contain values from GET, POST and COOKIE depending on PHP configuration. It is usually better to access the intended source explicitly to avoid ambiguity.",
+        "explain": "These arrays provide different ways to access data sent with an HTTP request.",
+        "example": "<?php\n$id = $_GET['id'] ?? null;\n$email = $_POST['email'] ?? null;\n$token = $_COOKIE['token'] ?? null;\n?>",
+        "keywords": "$_GET, $_POST, $_REQUEST, HTTP request, form data",
+        "tip": "Explain why explicitly using $_GET or $_POST is generally clearer than relying on $_REQUEST.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between include and require in PHP?",
+        "a": "Both include and require load and evaluate another PHP file. If an include fails, PHP produces a warning and execution generally continues. If a require fails, PHP raises an error that stops normal execution. The include_once and require_once variants prevent the same file from being included more than once in the same execution.",
+        "explain": "Include allows execution to continue after a missing-file warning, while require treats the dependency as essential.",
+        "example": "<?php\nrequire_once __DIR__ . '/config.php';\ninclude __DIR__ . '/footer.php';\n?>",
+        "keywords": "include, require, include_once, require_once, file inclusion",
+        "tip": "Use require_once for essential configuration or application dependencies.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are strings in PHP, and how can you manipulate them?",
+        "a": "A string is a sequence of characters used to represent text. PHP provides functions such as strlen(), strtoupper(), strtolower(), trim(), substr(), str_replace() and strpos() for string operations. String concatenation uses the dot operator, and double-quoted strings can interpolate variables.",
+        "explain": "PHP string functions help developers format, search, extract and replace text.",
+        "example": "<?php\n$name = \"  rahul  \";\n$name = trim($name);\n$name = ucfirst(strtolower($name));\necho $name; // Rahul\n?>",
+        "keywords": "strings, strlen, trim, substr, str_replace, concatenation",
+        "tip": "Explain the dot operator and demonstrate at least three useful string functions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between single-quoted and double-quoted strings in PHP?",
+        "a": "Single-quoted strings generally interpret only escaped single quotes and backslashes, while double-quoted strings support variable interpolation and escape sequences such as newline and tab. Double quotes are useful when building readable output containing variables. Single quotes are often preferred for plain text that does not require interpolation.",
+        "explain": "Double quotes support variable interpolation, while single quotes generally treat variable names as ordinary text.",
+        "example": "<?php\n$name = \"Amit\";\necho 'Hello $name'; // Hello $name\necho \"Hello $name\"; // Hello Amit\n?>",
+        "keywords": "single quotes, double quotes, interpolation, escape sequences, strings",
+        "tip": "Demonstrate the difference with a variable inside both types of strings.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the different types of operators in PHP?",
+        "a": "PHP supports arithmetic operators, assignment operators, comparison operators, logical operators, increment and decrement operators, string operators, array operators, bitwise operators and null coalescing operators. These operators perform calculations, compare values, combine conditions and manipulate data.",
+        "explain": "Operators perform calculations and operations on variables and values.",
+        "example": "<?php\n$a = 10;\n$b = 5;\necho $a + $b;                 // Arithmetic\nvar_dump($a > $b);            // Comparison\nvar_dump($a > 0 && $b > 0);   // Logical\n$name = $input ?? \"Guest\";    // Null coalescing\n?>",
+        "keywords": "arithmetic, assignment, comparison, logical, string, null coalescing",
+        "tip": "Prepare examples for arithmetic, comparison, logical and null coalescing operators.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the ternary operator in PHP?",
+        "a": "The ternary operator is a shorthand conditional expression that evaluates a condition and returns one of two expressions. It is useful for simple conditional assignments or output. For more complex decisions, a normal if-else statement is easier to read.",
+        "explain": "The ternary operator provides a compact alternative to a simple if-else statement.",
+        "example": "<?php\n$age = 20;\n$status = ($age >= 18) ? \"Adult\" : \"Minor\";\necho $status;\n?>",
+        "keywords": "ternary operator, conditional expression, shorthand if-else",
+        "tip": "Avoid deeply nested ternary expressions because they reduce readability.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the null coalescing operator in PHP?",
+        "a": "The null coalescing operator (??), introduced in PHP 7, returns the left operand if it exists and is not null; otherwise, it returns the right operand. It is particularly useful when reading optional request parameters or configuration values without generating undefined-variable or missing-key notices.",
+        "explain": "The ?? operator supplies a fallback when a value is missing or null.",
+        "example": "<?php\n$username = $_GET['username'] ?? 'Guest';\necho $username;\n?>",
+        "keywords": "null coalescing, ??, fallback value, optional parameters, PHP 7",
+        "tip": "Compare ?? with the ternary operator and remember that ?? does not treat an empty string as null.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is type juggling and type casting in PHP?",
+        "a": "Type juggling is PHP's automatic conversion of values between types when an operation requires it. Type casting is an explicit conversion performed by the developer using casts such as (int), (float), (string), (bool) or (array). Explicit conversion can make application behavior more predictable, although validation should happen before trusting user input.",
+        "explain": "Type juggling is automatic conversion, while type casting is conversion requested by the developer.",
+        "example": "<?php\n$value = \"100\";\n$number = (int) $value;\necho $number + 50; // 150\n?>",
+        "keywords": "type juggling, type casting, dynamic typing, integer, float",
+        "tip": "Use a numeric string example and explain why explicit casting may be useful.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a GET request and a POST form in PHP?",
+        "a": "A GET form submits its named fields as URL query parameters, while a POST form sends its fields in the request body. GET is suitable for read-only operations such as search and pagination, whereas POST is generally used for operations that submit or modify data. Server-side validation, authorization and CSRF protection are still required where appropriate.",
+        "explain": "The form method determines where submitted form values are sent.",
+        "example": "<form method=\"post\" action=\"register.php\">\n  <input type=\"text\" name=\"name\">\n  <button type=\"submit\">Register</button>\n</form>",
+        "keywords": "HTML forms, method, GET, POST, request body, form processing",
+        "tip": "Mention that the PHP application must read POST form fields from $_POST.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How do you connect PHP to a MySQL database?",
+        "a": "PHP can connect to MySQL using MySQLi or PDO. MySQLi is specifically designed for MySQL-compatible databases, whereas PDO provides a common interface for multiple database drivers. Database credentials should be stored securely outside public source code. Production applications should handle connection errors and use prepared statements for queries involving user input.",
+        "explain": "PHP uses a database extension such as PDO or MySQLi to communicate with MySQL.",
+        "example": "<?php\n$pdo = new PDO(\n    'mysql:host=localhost;dbname=company;charset=utf8mb4',\n    'app_user',\n    'secret',\n    [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]\n);\necho \"Database connected\";\n?>",
+        "keywords": "PHP MySQL connection, PDO, MySQLi, database credentials, connection",
+        "tip": "Know both PDO and MySQLi, and explain why PDO is useful for applications that may support multiple databases.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between MySQLi and PDO?",
+        "a": "MySQLi is a PHP extension designed specifically for MySQL and supports procedural and object-oriented interfaces. PDO is a database access abstraction layer that supports multiple database systems through drivers and provides a consistent object-oriented interface. Both support prepared statements, transactions and parameter binding.",
+        "explain": "MySQLi is MySQL-specific, while PDO supports several database systems.",
+        "example": "<?php\n// PDO\n$stmt = $pdo->prepare('SELECT * FROM users WHERE id = ?');\n$stmt->execute([1]);\n$user = $stmt->fetch(PDO::FETCH_ASSOC);\n?>",
+        "keywords": "MySQLi, PDO, database abstraction, prepared statements, database drivers",
+        "tip": "Do not claim that PDO is automatically more secure; prepared statements and correct usage matter in both.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are sessions in PHP?",
+        "a": "Sessions store user-specific information across multiple HTTP requests. PHP typically identifies a session using a session ID stored in a cookie, while session data is stored on the server through the configured session handler. Sessions are commonly used for login status, shopping carts and temporary user preferences.",
+        "explain": "Sessions allow a website to remember information about a user between requests.",
+        "example": "<?php\nsession_start();\n$_SESSION['username'] = 'Rahul';\necho $_SESSION['username'];\n?>",
+        "keywords": "PHP sessions, session_start, session ID, server-side storage, authentication",
+        "tip": "Mention that session_start() must be called before output when using the default session handling setup.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are cookies in PHP?",
+        "a": "Cookies are small pieces of data stored by the browser and sent with matching future HTTP requests. PHP can create cookies using setcookie() and read them through $_COOKIE. Cookies are commonly used for preferences and persistent identifiers, but sensitive information should not be stored directly in them without suitable protection.",
+        "explain": "Cookies help websites remember information in the user's browser.",
+        "example": "<?php\nsetcookie('theme', 'dark', [\n    'expires' => time() + 3600,\n    'path' => '/',\n    'secure' => true,\n    'httponly' => true,\n    'samesite' => 'Lax'\n]);\n?>",
+        "keywords": "cookies, setcookie, $_COOKIE, browser storage, SameSite",
+        "tip": "Explain the difference between browser-stored cookies and server-managed sessions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between sessions and cookies?",
+        "a": "Cookies are stored in the browser and may be transmitted to the server with subsequent requests. Session data is usually stored on the server, with a session identifier commonly maintained in a browser cookie. Cookies can persist across browser sessions depending on their expiry settings, while PHP sessions commonly use an expiry policy configured by the application or server.",
+        "explain": "Cookies store information in the browser, whereas sessions usually store information on the server.",
+        "example": "A shopping website may use a session to store the current cart and a cookie to remember a user's display preference.",
+        "keywords": "sessions, cookies, browser storage, server storage, session identifier",
+        "tip": "Explain security implications, especially session ID protection and secure cookie attributes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is file handling in PHP?",
+        "a": "PHP provides file-handling functions for opening, reading, writing, appending, checking and deleting files. Common functions include fopen(), fread(), fwrite(), file_get_contents(), file_put_contents(), fclose() and unlink(). Applications should validate file paths and permissions before performing file operations.",
+        "explain": "PHP file handling allows applications to read from and write to files.",
+        "example": "<?php\nfile_put_contents('notes.txt', \"PHP Developer\\n\");\n$content = file_get_contents('notes.txt');\necho $content;\n?>",
+        "keywords": "file handling, fopen, fread, fwrite, file_get_contents, file_put_contents",
+        "tip": "Understand the difference between write mode and append mode when using file functions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "How do you handle errors in PHP?",
+        "a": "PHP reports different types of errors, including notices, warnings, errors and exceptions. Developers can configure error reporting, log errors and handle exceptions using try-catch-finally blocks. During development, error display can be enabled, but production systems should log detailed errors privately and show users safe error messages.",
+        "explain": "Error handling helps identify problems without exposing sensitive application details.",
+        "example": "<?php\ntry {\n    throw new RuntimeException('Database unavailable');\n} catch (RuntimeException $e) {\n    error_log($e->getMessage());\n    echo 'Something went wrong';\n}\n?>",
+        "keywords": "error handling, exceptions, try, catch, finally, error_log",
+        "tip": "Differentiate between error reporting during development and secure logging in production.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a warning, notice and fatal error in PHP?",
+        "a": "A warning generally indicates a problem that does not necessarily stop script execution. A notice indicates a less severe issue, such as accessing an undefined variable in relevant PHP versions. A fatal error prevents normal continuation of the affected execution. Modern PHP also has throwable error types and exceptions that can be caught where appropriate.",
+        "explain": "These error categories describe the severity and effect of problems during PHP execution.",
+        "example": "<?php\n// Undefined variable can produce a warning in modern PHP versions.\necho $undefinedVariable;\n?>",
+        "keywords": "warnings, notices, fatal errors, PHP errors, Error, Exception",
+        "tip": "Mention that PHP 7 and later introduced the Throwable hierarchy for both Error and Exception.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is OOP in PHP?",
+        "a": "Object-oriented programming is a programming approach that organizes code around classes and objects. PHP supports OOP features such as encapsulation, inheritance, polymorphism and abstraction. OOP helps structure larger applications into reusable and maintainable components.",
+        "explain": "OOP organizes related data and behavior into classes and objects.",
+        "example": "<?php\nclass Car {\n    public string $brand;\n    public function start(): string {\n        return 'Car started';\n    }\n}\n$car = new Car();\necho $car->start();\n?>",
+        "keywords": "OOP, classes, objects, encapsulation, inheritance, polymorphism",
+        "tip": "Explain OOP using a practical example such as a User, Product or Order class.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a class and an object in PHP?",
+        "a": "A class is a blueprint that defines properties and methods. An object is an instance of that class containing its own state and providing access to its behavior. A class can be instantiated using the new keyword, and object properties and methods are normally accessed through the -> operator.",
+        "explain": "A class defines a structure, while an object is an actual instance of that structure.",
+        "example": "<?php\nclass Student {\n    public string $name = 'Neha';\n    public function introduce(): string {\n        return 'I am ' . $this->name;\n    }\n}\n$student = new Student();\necho $student->introduce();\n?>",
+        "keywords": "class, object, instance, properties, methods, new",
+        "tip": "Use a Student or Employee example to explain the relationship between classes and objects.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a constructor in PHP?",
+        "a": "A constructor is a special class method named __construct() that runs automatically when an object is instantiated. It is commonly used to initialize properties, validate required values or inject dependencies. Constructors can accept parameters and support constructor property promotion in PHP 8 and later.",
+        "explain": "A constructor initializes an object when it is created.",
+        "example": "<?php\nclass Employee {\n    public function __construct(\n        public string $name,\n        public int $id\n    ) {}\n}\n$employee = new Employee('Amit', 101);\n?>",
+        "keywords": "constructor, __construct, object initialization, dependency injection",
+        "tip": "Mention that modern PHP supports constructor property promotion from PHP 8.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a destructor in PHP?",
+        "a": "A destructor is a special method named __destruct() that PHP calls when an object is destroyed or during shutdown, subject to object lifecycle and shutdown behavior. It can be used for cleanup tasks, although deterministic resource management should generally be handled explicitly when necessary.",
+        "explain": "A destructor performs cleanup when an object's lifecycle ends.",
+        "example": "<?php\nclass Logger {\n    public function __destruct() {\n        echo 'Logger object destroyed';\n    }\n}\n$logger = new Logger();\nunset($logger);\n?>",
+        "keywords": "destructor, __destruct, object lifecycle, cleanup, memory management",
+        "tip": "Do not rely on destructors for critical application operations that must happen at a guaranteed time.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are access modifiers in PHP?",
+        "a": "PHP provides public, protected and private visibility modifiers. Public members are accessible from anywhere the object or class is available. Protected members are accessible within the declaring class and its subclasses. Private members are accessible only within the class that declares them.",
+        "explain": "Access modifiers control where class properties and methods can be accessed.",
+        "example": "<?php\nclass Account {\n    public string $owner = 'Amit';\n    protected float $balance = 1000;\n    private string $pin = '1234';\n}\n?>",
+        "keywords": "public, protected, private, visibility, encapsulation",
+        "tip": "Explain how private properties help protect internal object state.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is inheritance in PHP?",
+        "a": "Inheritance allows a child class to reuse and extend the properties and methods of a parent class using the extends keyword. A child class can add new methods or override eligible inherited methods. PHP supports single class inheritance, although a class can implement multiple interfaces and use multiple traits.",
+        "explain": "Inheritance allows one class to reuse and extend another class.",
+        "example": "<?php\nclass Animal {\n    public function eat(): string {\n        return 'Eating';\n    }\n}\nclass Dog extends Animal {}\n$dog = new Dog();\necho $dog->eat();\n?>",
+        "keywords": "inheritance, extends, parent class, child class, method overriding",
+        "tip": "Explain inheritance with a parent class such as Animal and a child class such as Dog.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is polymorphism in PHP?",
+        "a": "Polymorphism means different classes can provide different implementations of a common contract or inherited method. In PHP, polymorphism is commonly achieved using interfaces, inheritance and method overriding. It allows application code to work with different implementations through a shared type.",
+        "explain": "Polymorphism allows different objects to respond to the same method call in different ways.",
+        "example": "<?php\ninterface Payment {\n    public function pay(): string;\n}\nclass UpiPayment implements Payment {\n    public function pay(): string {\n        return 'Paid using UPI';\n    }\n}\nclass CardPayment implements Payment {\n    public function pay(): string {\n        return 'Paid using card';\n    }\n}\n?>",
+        "keywords": "polymorphism, interfaces, method overriding, abstraction, implementations",
+        "tip": "Use payment methods such as UPI, card and net banking as a practical example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is encapsulation in PHP?",
+        "a": "Encapsulation combines data and related methods inside a class and controls access to internal state through visibility modifiers. It helps prevent direct modification of sensitive properties and allows validation through public methods or controlled accessors.",
+        "explain": "Encapsulation protects an object's internal data and controls how it is modified.",
+        "example": "<?php\nclass BankAccount {\n    private float $balance = 0;\n    public function deposit(float $amount): void {\n        if ($amount > 0) {\n            $this->balance += $amount;\n        }\n    }\n    public function getBalance(): float {\n        return $this->balance;\n    }\n}\n?>",
+        "keywords": "encapsulation, private properties, getters, setters, data protection",
+        "tip": "Explain why a bank balance should not be changed directly without validation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is abstraction in PHP?",
+        "a": "Abstraction exposes essential functionality while hiding implementation details. PHP supports abstraction through abstract classes and interfaces. An abstract class cannot be instantiated directly and can contain both implemented and abstract methods. Interfaces define method contracts that implementing classes must satisfy.",
+        "explain": "Abstraction defines what an object should do without requiring callers to know every implementation detail.",
+        "example": "<?php\nabstract class Shape {\n    abstract public function area(): float;\n}\nclass Square extends Shape {\n    public function __construct(private float $side) {}\n    public function area(): float {\n        return $this->side * $this->side;\n    }\n}\n?>",
+        "keywords": "abstraction, abstract class, abstract method, interface, implementation",
+        "tip": "Clearly distinguish an abstract class from an interface.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between an abstract class and an interface?",
+        "a": "An abstract class can contain properties, constructors, concrete methods and abstract methods. A class can extend only one class. An interface defines a contract that classes implement, and a class can implement multiple interfaces. Interfaces can also define constants and method signatures, with modern PHP supporting additional interface features such as variance and typed declarations.",
+        "explain": "Abstract classes provide a shared base implementation, while interfaces define contracts.",
+        "example": "<?php\ninterface Exportable {\n    public function export(): string;\n}\nabstract class Report {\n    abstract public function generate(): string;\n}\n?>",
+        "keywords": "abstract class, interface, implements, extends, contracts, multiple interfaces",
+        "tip": "Use a Report base class and multiple export formats to illustrate the difference.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between $this and self in PHP?",
+        "a": "$this refers to the current object instance and is used to access its non-static properties and methods. self refers to the class in which the code is defined and is commonly used to access static members or constants. For late static binding, static:: can be used so that references resolve according to the runtime class.",
+        "explain": "$this refers to an object, while self refers to the class context where code is defined.",
+        "example": "<?php\nclass Demo {\n    public const VERSION = '1.0';\n    public function show(): string {\n        return $this->getName() . ' ' . self::VERSION;\n    }\n    private function getName(): string {\n        return 'Demo';\n    }\n}\n?>",
+        "keywords": "$this, self, static, object context, class context",
+        "tip": "Mention static:: when discussing inheritance and late static binding.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are static properties and static methods in PHP?",
+        "a": "Static properties and methods belong to a class rather than an individual object. They are declared using the static keyword and accessed using the :: operator. Static methods cannot use $this because they do not operate on a particular object instance.",
+        "explain": "Static members can be accessed through a class without creating an object.",
+        "example": "<?php\nclass Calculator {\n    public static function add(int $a, int $b): int {\n        return $a + $b;\n    }\n}\necho Calculator::add(10, 20);\n?>",
+        "keywords": "static, static methods, static properties, scope resolution operator",
+        "tip": "Explain the difference between an instance method and a static method using a calculator example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between == and != when comparing PHP values?",
+        "a": "The == operator checks whether two values are equal after PHP's comparison rules and possible type conversion. The != operator checks whether values are not equal under those rules. Their strict counterparts are === and !==, which also consider data types. Strict comparison is generally preferable when validating identifiers and application state.",
+        "explain": "Use == and != for loose comparisons, and === and !== for strict comparisons.",
+        "example": "<?php\nvar_dump(10 != '10');   // false\nvar_dump(10 !== '10');  // true\n?>",
+        "keywords": "comparison, loose comparison, strict comparison, equality, inequality",
+        "tip": "Show both loose and strict inequality with an integer and a numeric string.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the php.ini file?",
+        "a": "php.ini is the main PHP configuration file used to control runtime settings. It can configure error reporting, memory limits, upload limits, execution time, timezone, session behavior and enabled extensions. Different PHP installations or SAPIs may load different configuration files, so developers should verify the active configuration rather than assuming a specific path.",
+        "explain": "php.ini controls important PHP runtime and application configuration settings.",
+        "example": "Common settings include:\nerror_reporting = E_ALL\nmemory_limit = 256M\nupload_max_filesize = 10M\npost_max_size = 12M\nmax_execution_time = 30",
+        "keywords": "php.ini, PHP configuration, memory_limit, upload_max_filesize, extensions",
+        "tip": "Explain that post_max_size should be greater than upload_max_filesize when handling file uploads.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between PHP and JavaScript?",
+        "a": "PHP is primarily used for server-side execution, while JavaScript is commonly used in browsers for interactive client-side behavior and can also run on servers using environments such as Node.js. PHP handles backend logic, database operations and server-rendered pages, whereas browser JavaScript handles interface interactions and asynchronous requests. Both can be used together in a web application.",
+        "explain": "PHP commonly handles backend processing, while JavaScript commonly handles browser interactions.",
+        "example": "A PHP endpoint can return JSON containing product information, and JavaScript can fetch that endpoint and update the product list without reloading the page.",
+        "keywords": "PHP, JavaScript, frontend, backend, Node.js, API",
+        "tip": "Avoid saying JavaScript is only a frontend language because it can also run on servers.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of phpinfo()?",
+        "a": "The phpinfo() function displays detailed information about the current PHP environment, including PHP version, loaded extensions, configuration directives, server details and environment information. It is useful for diagnosing configuration problems during development. It should never be exposed publicly in production because it may reveal sensitive infrastructure details.",
+        "explain": "phpinfo() helps developers inspect the PHP installation and its configuration.",
+        "example": "<?php\nphpinfo();\n?>",
+        "keywords": "phpinfo, PHP version, configuration, extensions, debugging",
+        "tip": "Always mention that a public phpinfo page should be removed or access-restricted after debugging.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between PHP 7 and PHP 8?",
+        "a": "PHP 8 introduced major features such as named arguments, attributes, constructor property promotion, union types, match expressions, nullsafe property access and JIT compilation. PHP 8 also introduced stricter behavior in several areas and improved type-system capabilities. PHP 7 introduced significant performance improvements compared with PHP 5 and added features such as scalar and return type declarations, anonymous classes and null coalescing.",
+        "explain": "PHP 8 introduced modern language features that improve type safety, readability and development flexibility.",
+        "example": "<?php\n// PHP 8 named arguments\nfunction greet(string $name, string $message): string {\n    return \"$message, $name\";\n}\necho greet(name: 'Amit', message: 'Hello');\n?>",
+        "keywords": "PHP 7, PHP 8, named arguments, union types, match, JIT, nullsafe operator",
+        "tip": "Prepare at least four PHP 8 features and know the minimum PHP version required for each.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Composer in PHP?",
+        "a": "Composer is a dependency manager for PHP. It installs and manages third-party libraries and application packages, records dependencies in composer.json and normally tracks exact installed versions in composer.lock. It also generates an autoloader, making it easier to load application classes and package code without manual require statements.",
+        "explain": "Composer manages PHP project dependencies and automatic class loading.",
+        "example": "composer require monolog/monolog\ncomposer install\ncomposer update",
+        "keywords": "Composer, dependency management, composer.json, composer.lock, autoloading",
+        "tip": "Explain the difference between composer install and composer update, particularly when a lock file exists.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Laravel, and why is it used?",
+        "a": "Laravel is a popular open-source PHP framework designed for building web applications and APIs. It provides routing, controllers, Blade templates, Eloquent ORM, migrations, validation, middleware, authentication integrations, queues and a dependency injection container. Its structure encourages maintainable application development and reduces the need to build common features from scratch.",
+        "explain": "Laravel provides ready-made tools and structure for developing PHP applications efficiently.",
+        "example": "Route::get('/products', [ProductController::class, 'index']);",
+        "keywords": "Laravel, PHP framework, routing, MVC, Eloquent, Blade, middleware",
+        "tip": "Understand Laravel's MVC architecture and explain how a request reaches a controller.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is MVC architecture in PHP?",
+        "a": "MVC stands for Model-View-Controller. The Model manages application data and business-related data operations, the View handles presentation, and the Controller receives requests and coordinates the required actions. Frameworks such as Laravel use MVC concepts to separate responsibilities and improve maintainability.",
+        "explain": "MVC separates data, presentation and request-handling logic.",
+        "example": "In a Laravel product application, Product is the model, products/index.blade.php is the view, and ProductController handles the request.",
+        "keywords": "MVC, Model, View, Controller, separation of concerns, Laravel",
+        "tip": "Explain the complete flow from route to controller, model and view.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a static website and a dynamic website developed using PHP?",
+        "a": "A static website serves predefined content that generally remains unchanged unless its files are edited. A dynamic PHP website generates content based on database records, user input, authentication state or application logic. Dynamic websites can personalize content and support features such as product listings, registration and dashboards.",
+        "explain": "Static websites display predefined content, while dynamic PHP websites generate content according to data and requests.",
+        "example": "A static HTML contact page displays fixed text, whereas a PHP contact page can load a user's saved details from MySQL.",
+        "keywords": "static website, dynamic website, PHP, database, server-side rendering",
+        "tip": "Use an e-commerce website as an example of why dynamic content is necessary.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the header() function in PHP?",
+        "a": "The header() function sends raw HTTP response headers to the browser. It is commonly used for redirects, setting content types and controlling caching. Headers must generally be sent before output is produced. For redirects, applications should normally exit after sending the Location header to prevent subsequent code from running.",
+        "explain": "header() allows PHP to send HTTP metadata and redirect users.",
+        "example": "<?php\nheader('Location: login.php', true, 302);\nexit;\n?>",
+        "keywords": "header, HTTP headers, redirects, Location, content type, response",
+        "tip": "Mention the common 'headers already sent' error and explain why output must not precede header().",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between die() and exit() in PHP?",
+        "a": "die() and exit() are equivalent language constructs that terminate script execution. Both can optionally display a string or use an integer exit status. They are often used after redirects or when a critical operation cannot continue. Structured exception handling is generally preferable for errors that need to be handled by other parts of an application.",
+        "explain": "Both die() and exit() stop the current PHP script.",
+        "example": "<?php\nif (!file_exists('config.php')) {\n    exit('Configuration file missing');\n}\n?>",
+        "keywords": "die, exit, script termination, exit status, error handling",
+        "tip": "Remember that die() and exit() are aliases and do not represent different error-handling mechanisms.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is JSON, and how does PHP work with JSON data?",
+        "a": "JSON is a lightweight data-interchange format used to exchange structured information between applications. PHP provides json_encode() to convert PHP values into JSON and json_decode() to convert JSON into PHP values or objects. These functions are widely used when building REST APIs and communicating with frontend applications.",
+        "explain": "PHP uses JSON encoding and decoding to exchange structured data with other systems.",
+        "example": "<?php\n$user = ['name' => 'Amit', 'age' => 22];\n$json = json_encode($user);\n$data = json_decode($json, true);\necho $data['name'];\n?>",
+        "keywords": "JSON, json_encode, json_decode, REST API, data exchange",
+        "tip": "Explain the second parameter of json_decode(), which determines whether decoded objects become associative arrays.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "How would you create a secure PHP login system?",
+        "a": "A secure login system should validate input, retrieve the account using a prepared database query, and verify the submitted password with password_verify() against a password_hash() value. After successful authentication, regenerate the session ID using session_regenerate_id(true), store the minimum required user information in the session and enforce authorization on protected routes. Use HTTPS, secure cookie attributes, login rate limiting, generic failure messages and CSRF protection for state-changing requests.",
+        "explain": "A secure login system verifies hashed passwords, protects sessions and restricts unauthorized access.",
+        "example": "<?php\n$stmt = $pdo->prepare('SELECT id, password_hash FROM users WHERE email = ?');\n$stmt->execute([$email]);\n$user = $stmt->fetch(PDO::FETCH_ASSOC);\nif ($user && password_verify($password, $user['password_hash'])) {\n    session_regenerate_id(true);\n    $_SESSION['user_id'] = $user['id'];\n}\n?>",
+        "keywords": "authentication, password_hash, password_verify, PDO, sessions, HTTPS, rate limiting",
+        "tip": "Mention session fixation prevention and explain why passwords should never be stored in plain text.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do prepared statements prevent SQL injection in PHP?",
+        "a": "Prepared statements separate SQL structure from user-supplied values. The application prepares a query with placeholders and then binds values through PDO or MySQLi. The database treats bound values as data rather than executable SQL syntax, preventing many injection attacks. Dynamic table names or column names cannot generally be protected using ordinary value placeholders and should be selected through strict allowlists.",
+        "explain": "Prepared statements prevent user input from being interpreted as SQL code.",
+        "example": "<?php\n$stmt = $pdo->prepare('SELECT * FROM users WHERE email = :email');\n$stmt->execute(['email' => $email]);\n?>",
+        "keywords": "SQL injection, prepared statements, PDO, parameter binding, allowlist",
+        "tip": "Compare a directly concatenated SQL query with a parameterized query.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you validate and sanitize user input in PHP?",
+        "a": "Validation checks whether incoming data meets expected rules, such as email format, numeric range, required fields and allowed values. Sanitization transforms data where appropriate, but it is not a substitute for validation or context-specific output encoding. PHP provides filter_var(), filter_input(), regular expressions and application-level validation libraries. Output should be escaped for its destination, such as using htmlspecialchars() for HTML text.",
+        "explain": "Validation checks whether data is acceptable, while escaping protects data when it is displayed.",
+        "example": "<?php\n$email = filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL);\nif ($email === false) {\n    throw new InvalidArgumentException('Invalid email');\n}\n$name = htmlspecialchars($_POST['name'] ?? '', ENT_QUOTES, 'UTF-8');\n?>",
+        "keywords": "input validation, sanitization, filter_var, htmlspecialchars, XSS",
+        "tip": "Clearly distinguish input validation from output escaping and database parameterization.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you prevent cross-site scripting (XSS) in a PHP application?",
+        "a": "XSS occurs when untrusted content is executed as script in another user's browser. Prevention requires context-appropriate output encoding, safe template rendering, avoiding unsafe DOM insertion and validating rich HTML using an appropriate allowlist-based sanitizer when HTML is permitted. In PHP, htmlspecialchars() is commonly used for HTML text and quoted attributes. A Content Security Policy provides an additional defensive layer.",
+        "explain": "XSS prevention ensures untrusted user data is displayed as data rather than executable browser code.",
+        "example": "<?php\necho htmlspecialchars($comment, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');\n?>",
+        "keywords": "XSS, cross-site scripting, htmlspecialchars, output encoding, CSP",
+        "tip": "Explain why escaping must match the output context rather than relying on one generic sanitization function.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is CSRF, and how can you prevent it in PHP?",
+        "a": "Cross-Site Request Forgery is an attack that tricks an authenticated user's browser into submitting an unwanted request to a website. PHP applications can prevent it by generating unpredictable CSRF tokens, storing them in the session and verifying them on state-changing requests. SameSite cookies, origin checks and reauthentication for sensitive actions provide additional protection.",
+        "explain": "CSRF protection ensures that important requests originate from the intended application flow.",
+        "example": "<?php\nsession_start();\n$_SESSION['csrf'] = bin2hex(random_bytes(32));\n\n// During form submission:\nif (!hash_equals($_SESSION['csrf'], $_POST['csrf'] ?? '')) {\n    http_response_code(403);\n    exit('Invalid request');\n}\n?>",
+        "keywords": "CSRF, CSRF token, random_bytes, hash_equals, SameSite, session",
+        "tip": "Mention that GET requests should not perform state-changing operations.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you upload files securely using PHP?",
+        "a": "Secure file uploads require validating the upload error code, enforcing file-size limits, checking the actual file type using finfo, and allowing only permitted extensions and formats. Generate a random server-side filename instead of trusting the original filename. Store uploads outside the public web root where possible, prevent executable files from being served as code, and apply malware scanning when the application requires it.",
+        "explain": "Secure uploads verify file content, control storage and prevent malicious files from executing.",
+        "example": "<?php\nif ($_FILES['document']['error'] !== UPLOAD_ERR_OK) {\n    throw new RuntimeException('Upload failed');\n}\nif ($_FILES['document']['size'] > 2 * 1024 * 1024) {\n    throw new RuntimeException('File too large');\n}\n$finfo = new finfo(FILEINFO_MIME_TYPE);\n$type = $finfo->file($_FILES['document']['tmp_name']);\n$allowed = ['application/pdf'];\nif (!in_array($type, $allowed, true)) {\n    throw new RuntimeException('Invalid file type');\n}\n?>",
+        "keywords": "file upload, $_FILES, finfo, MIME type, upload errors, random filename",
+        "tip": "Explain why checking only the filename extension is insufficient.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement pagination in PHP with MySQL?",
+        "a": "Pagination retrieves a limited number of records per request rather than loading an entire dataset. Calculate the offset as (page - 1) multiplied by the page size, validate the requested page and use LIMIT and OFFSET with a deterministic ORDER BY clause. A separate COUNT query can determine the total number of records. For very large datasets, keyset pagination can be more efficient.",
+        "explain": "Pagination displays database records in smaller groups to improve performance and usability.",
+        "example": "<?php\n$page = max(1, (int)($_GET['page'] ?? 1));\n$limit = 10;\n$offset = ($page - 1) * $limit;\n$stmt = $pdo->prepare('SELECT id, name FROM products ORDER BY id LIMIT :limit OFFSET :offset');\n$stmt->bindValue(':limit', $limit, PDO::PARAM_INT);\n$stmt->bindValue(':offset', $offset, PDO::PARAM_INT);\n$stmt->execute();\n?>",
+        "keywords": "pagination, LIMIT, OFFSET, ORDER BY, database performance, keyset pagination",
+        "tip": "Mention that pagination requires a stable ordering to avoid inconsistent results between pages.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you search and filter records using PHP and MySQL?",
+        "a": "Read filter parameters from the request, validate them, and construct a query using a fixed set of allowed conditions. Use prepared statements for all values and allowlist dynamic sorting columns and directions. Apply LIMIT and pagination for large result sets, and add appropriate indexes to frequently filtered columns.",
+        "explain": "Search and filtering retrieve only records that match validated user-selected criteria.",
+        "example": "<?php\n$sql = 'SELECT id, name, price FROM products WHERE name LIKE :search ORDER BY name LIMIT 20';\n$stmt = $pdo->prepare($sql);\n$stmt->execute(['search' => '%' . $searchTerm . '%']);\n$products = $stmt->fetchAll(PDO::FETCH_ASSOC);\n?>",
+        "keywords": "search, filtering, LIKE, prepared statements, allowlist, indexes",
+        "tip": "Discuss SQL injection prevention and the performance limitations of leading-wildcard LIKE searches.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement CRUD operations in PHP?",
+        "a": "CRUD stands for Create, Read, Update and Delete. A PHP application implements these operations using HTTP requests and database queries. Create commonly uses INSERT, Read uses SELECT, Update uses UPDATE and Delete uses DELETE. Each operation should validate input, use prepared statements, enforce authorization and handle database errors appropriately.",
+        "explain": "CRUD operations allow an application to add, view, modify and remove records.",
+        "example": "<?php\n// Create\n$stmt = $pdo->prepare('INSERT INTO products (name, price) VALUES (?, ?)');\n$stmt->execute([$name, $price]);\n\n// Read\n$stmt = $pdo->query('SELECT id, name FROM products');\n?>",
+        "keywords": "CRUD, INSERT, SELECT, UPDATE, DELETE, PDO, database",
+        "tip": "Be ready to explain one complete CRUD module, such as employee management.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a REST API, and how do you create one using PHP?",
+        "a": "A REST-style API exposes resources through HTTP endpoints and uses standard HTTP methods such as GET, POST, PUT, PATCH and DELETE. PHP can create API endpoints that validate requests, execute business logic, interact with a database and return JSON with suitable HTTP status codes. APIs should also implement authentication, authorization, validation and consistent error handling.",
+        "explain": "A PHP REST API allows other applications to exchange data through HTTP endpoints.",
+        "example": "<?php\nheader('Content-Type: application/json');\nhttp_response_code(200);\necho json_encode([\n    'success' => true,\n    'data' => ['id' => 1, 'name' => 'Laptop']\n]);\n?>",
+        "keywords": "REST API, HTTP methods, JSON, status codes, endpoints, backend",
+        "tip": "Explain the difference between POST, PUT and PATCH and give a resource-based endpoint example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you read JSON data from an API request in PHP?",
+        "a": "For JSON request bodies, PHP applications can read php://input and decode the content using json_decode(). Use JSON_THROW_ON_ERROR when appropriate to detect malformed JSON, and validate the decoded structure before using it. The Content-Type header should be checked when the endpoint expects application/json.",
+        "explain": "PHP reads the raw request body and converts JSON into PHP values.",
+        "example": "<?php\nheader('Content-Type: application/json');\ntry {\n    $data = json_decode(file_get_contents('php://input'), true, 512, JSON_THROW_ON_ERROR);\n    $name = $data['name'] ?? null;\n} catch (JsonException $e) {\n    http_response_code(400);\n    echo json_encode(['error' => 'Invalid JSON']);\n}\n?>",
+        "keywords": "php://input, json_decode, JSON_THROW_ON_ERROR, API request, Content-Type",
+        "tip": "Mention malformed JSON handling and validation of the decoded payload.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you consume an external REST API using PHP?",
+        "a": "PHP can consume external APIs using cURL or suitable HTTP client libraries such as Guzzle. The application sends a request with the required headers and payload, checks the HTTP status code, handles network errors and decodes the response. Timeouts, authentication, retries and rate limits should be handled according to the API's requirements.",
+        "explain": "PHP can communicate with external services by sending HTTP requests and processing their responses.",
+        "example": "<?php\n$ch = curl_init('https://api.example.com/products');\ncurl_setopt_array($ch, [\n    CURLOPT_RETURNTRANSFER => true,\n    CURLOPT_TIMEOUT => 10\n]);\n$response = curl_exec($ch);\nif ($response === false) {\n    throw new RuntimeException(curl_error($ch));\n}\n$status = curl_getinfo($ch, CURLINFO_RESPONSE_CODE);\ncurl_close($ch);\n?>",
+        "keywords": "cURL, Guzzle, external API, HTTP client, timeout, response status",
+        "tip": "Mention that TLS certificate verification should remain enabled.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is middleware in Laravel, and how is it used?",
+        "a": "Middleware is a component that filters or processes HTTP requests before they reach the application handler or after a response is generated. Laravel middleware is commonly used for authentication checks, authorization-related request filtering, logging, request throttling and maintenance mode. Middleware can be registered globally or assigned to routes and route groups.",
+        "explain": "Middleware performs reusable request and response processing around application routes.",
+        "example": "Route::middleware(['auth'])->group(function () {\n    Route::get('/dashboard', [DashboardController::class, 'index']);\n});",
+        "keywords": "Laravel middleware, request lifecycle, authentication, route groups, filtering",
+        "tip": "Explain the order in which middleware processes a request.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Laravel migrations?",
+        "a": "Migrations are version-controlled PHP files that define database schema changes. They allow developers to create, modify and remove tables or columns through a consistent process across development, testing and deployment environments. Common commands include php artisan make:migration and php artisan migrate.",
+        "explain": "Migrations manage database structure changes through reusable and trackable files.",
+        "example": "php artisan make:migration create_products_table\nphp artisan migrate",
+        "keywords": "Laravel migrations, Artisan, database schema, version control, migrate",
+        "tip": "Explain the purpose of the up() and down() methods in a migration.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Eloquent ORM in Laravel?",
+        "a": "Eloquent is Laravel's object-relational mapper. It represents database tables through model classes and provides methods for retrieving, inserting, updating and deleting records. It also supports relationships, scopes, accessors, mutators, eager loading and model events.",
+        "explain": "Eloquent lets developers interact with database records using PHP models instead of writing every query manually.",
+        "example": "$products = Product::where('status', 'active')\n    ->orderBy('name')\n    ->get();",
+        "keywords": "Eloquent ORM, Laravel models, query builder, relationships, model events",
+        "tip": "Understand the difference between get(), first(), find() and paginate().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Eloquent ORM and Laravel Query Builder?",
+        "a": "Eloquent provides model-oriented database access, including relationships, model events, casts and model-specific behavior. Query Builder offers a fluent interface for constructing database queries without requiring model instances. Query Builder is often useful for reporting or complex data retrieval, while Eloquent is convenient for domain-oriented application operations.",
+        "explain": "Eloquent works with models, while Query Builder focuses directly on constructing database queries.",
+        "example": "$users = User::where('active', true)->get();\n\n$users = DB::table('users')\n    ->where('active', true)\n    ->get();",
+        "keywords": "Eloquent, Query Builder, Laravel, models, DB facade",
+        "tip": "Explain that both use Laravel's database infrastructure and can be appropriate depending on the task.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are relationships in Laravel Eloquent?",
+        "a": "Eloquent supports one-to-one, one-to-many, many-to-many, has-one-through, has-many-through and polymorphic relationships. Relationships are defined as methods on models and allow related records to be queried through readable application code. Correct foreign keys and relationship definitions are essential.",
+        "explain": "Eloquent relationships describe how records in different database tables are connected.",
+        "example": "class User extends Model {\n    public function posts() {\n        return $this->hasMany(Post::class);\n    }\n}\n\nclass Post extends Model {\n    public function user() {\n        return $this->belongsTo(User::class);\n    }\n}",
+        "keywords": "Eloquent relationships, hasOne, hasMany, belongsTo, belongsToMany",
+        "tip": "Use User and Post tables to explain a one-to-many relationship.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the N+1 query problem in Laravel?",
+        "a": "The N+1 query problem occurs when an application executes one query to retrieve a collection and then executes an additional query for each item to retrieve related data. This can create many unnecessary database round trips. Eloquent eager loading using with() can reduce the problem by retrieving relationships in a smaller number of queries.",
+        "explain": "N+1 occurs when related records are queried separately for every item in a collection.",
+        "example": "// Potential N+1\n$posts = Post::all();\nforeach ($posts as $post) {\n    echo $post->user->name;\n}\n\n// Eager loading\n$posts = Post::with('user')->get();",
+        "keywords": "N+1 problem, eager loading, lazy loading, with, Eloquent performance",
+        "tip": "Explain how Laravel Debugbar or query logs can help identify repeated database queries.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you validate form requests in Laravel?",
+        "a": "Laravel supports request validation through the validate() method, validator services and dedicated Form Request classes. Validation rules can check required fields, email formats, string lengths, uniqueness and database existence. Form Request classes are useful for separating validation and authorization logic from controllers.",
+        "explain": "Laravel validation checks submitted data before the application processes it.",
+        "example": "$validated = $request->validate([\n    'name' => ['required', 'string', 'max:100'],\n    'email' => ['required', 'email', 'unique:users,email'],\n    'age' => ['nullable', 'integer', 'min:18']\n]);",
+        "keywords": "Laravel validation, Form Request, validate, validation rules, authorization",
+        "tip": "Explain why validated data should be used instead of blindly accepting every request field.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Laravel Blade templates?",
+        "a": "Blade is Laravel's templating engine for creating dynamic views. It supports template inheritance, layouts, sections, components, loops, conditional directives and escaped output. Blade templates are compiled into PHP and cached by the framework when appropriate.",
+        "explain": "Blade helps developers build reusable and dynamic HTML pages using Laravel syntax.",
+        "example": "@extends('layouts.app')\n\n@section('content')\n    <h1>Welcome, {{ $name }}</h1>\n@endsection",
+        "keywords": "Blade, Laravel views, templates, layouts, sections, components",
+        "tip": "Mention that {{ }} escapes output by default, unlike {!! !!}, which outputs unescaped content.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Laravel service providers?",
+        "a": "Service providers are central components used to register and bootstrap application services. Their register() method is intended for binding services into the container, while boot() runs after providers have been registered and can perform initialization that depends on registered services. Providers are commonly used for dependency injection configuration, event registration and package integration.",
+        "explain": "Service providers configure and initialize the services used by a Laravel application.",
+        "example": "public function register(): void {\n    $this->app->singleton(PaymentService::class, function ($app) {\n        return new PaymentService();\n    });\n}",
+        "keywords": "Laravel service providers, register, boot, service container, dependency injection",
+        "tip": "Clearly distinguish the responsibilities of register() and boot().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is dependency injection in PHP?",
+        "a": "Dependency injection is a design technique in which an object receives the services it depends on rather than constructing them internally. Dependencies can be supplied through constructors, methods or setters. It improves testability, loose coupling and maintainability. Laravel's service container can resolve many dependencies automatically.",
+        "explain": "Dependency injection supplies required objects instead of forcing a class to create them itself.",
+        "example": "<?php\nclass OrderService {\n    public function __construct(\n        private PaymentGateway $gateway\n    ) {}\n}\n?>",
+        "keywords": "dependency injection, loose coupling, constructor injection, service container, testing",
+        "tip": "Use an OrderService that receives a PaymentGateway interface as an example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the repository pattern in PHP?",
+        "a": "The repository pattern provides an abstraction between business logic and data-access operations. A repository can expose methods such as findById(), findAll() or save(), while hiding whether the underlying data comes from MySQL, an API or another source. It can improve organization and testability, but unnecessary repositories may introduce additional complexity when an application's existing ORM already meets its needs.",
+        "explain": "A repository centralizes data access behind a consistent interface.",
+        "example": "interface UserRepository {\n    public function findById(int $id): ?User;\n}\n\nclass EloquentUserRepository implements UserRepository {\n    public function findById(int $id): ?User {\n        return User::find($id);\n    }\n}",
+        "keywords": "repository pattern, data access, abstraction, interfaces, Eloquent",
+        "tip": "Explain how a repository interface can be replaced with a mock during unit testing.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Composer autoloading and how does PSR-4 work?",
+        "a": "Composer autoloading automatically loads PHP classes when they are referenced, removing the need for manual include statements. PSR-4 maps namespace prefixes to directory paths. Composer generates an autoloader based on composer.json, which applications load using vendor/autoload.php. Namespace and file naming conventions must match the configured mapping.",
+        "explain": "Autoloading allows PHP to locate class files automatically when they are needed.",
+        "example": "\"autoload\": {\n    \"psr-4\": {\n        \"App\\\\\": \"app/\"\n    }\n}\n\ncomposer dump-autoload",
+        "keywords": "Composer autoload, PSR-4, namespaces, vendor/autoload.php, class loading",
+        "tip": "Be able to explain how the App namespace maps to the app directory.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are namespaces in PHP, and why are they useful?",
+        "a": "Namespaces organize classes, interfaces, functions and constants into logical groups and prevent naming conflicts between different parts of an application or third-party packages. They are declared using the namespace keyword and imported using use statements. Modern PHP projects commonly follow PSR-4 autoloading conventions alongside namespaces.",
+        "explain": "Namespaces organize code and prevent classes with identical short names from conflicting.",
+        "example": "<?php\nnamespace App\\Services;\n\nclass PaymentService {}\n\n// In another file:\nuse App\\Services\\PaymentService;\n?>",
+        "keywords": "namespaces, namespace, use, PSR-4, class naming conflicts",
+        "tip": "Explain fully qualified class names and the purpose of import aliases.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you debug PHP applications using Xdebug?",
+        "a": "Xdebug is a PHP extension that provides debugging, stack traces, profiling and code coverage features. It supports step debugging through IDE integrations such as PhpStorm and Visual Studio Code. Developers can set breakpoints, inspect variables, follow execution and examine call stacks to identify errors. Xdebug configuration must match the PHP runtime used by the application.",
+        "explain": "Xdebug helps developers investigate PHP code execution instead of relying only on print statements.",
+        "example": "Common debugging actions include setting a breakpoint in a controller, starting a debug session, inspecting a variable and stepping into a service method.",
+        "keywords": "Xdebug, breakpoints, stack trace, IDE, step debugging, profiling",
+        "tip": "Mention that Xdebug must be installed and configured for the relevant PHP environment.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test PHP code using PHPUnit?",
+        "a": "PHPUnit is a testing framework for writing automated PHP tests. Developers create test classes and methods to verify expected behavior using assertions. Unit tests usually isolate a small unit of code, while integration tests verify interactions between components such as databases or external services. Dependencies can be mocked to make tests predictable.",
+        "explain": "PHPUnit automatically checks whether PHP code produces the expected results.",
+        "example": "<?php\nuse PHPUnit\\Framework\\TestCase;\n\nfinal class CalculatorTest extends TestCase {\n    public function testAddition(): void {\n        $this->assertSame(5, 2 + 3);\n    }\n}\n?>",
+        "keywords": "PHPUnit, unit testing, assertions, mocks, integration testing",
+        "tip": "Explain the difference between a unit test and an integration test.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between unit testing and integration testing in PHP?",
+        "a": "Unit testing verifies a small component independently, usually with external dependencies mocked or stubbed. Integration testing checks whether multiple components work together, such as a service communicating with a real test database. Unit tests are generally faster and more isolated, while integration tests detect issues at component boundaries.",
+        "explain": "Unit tests check individual components, while integration tests check how components work together.",
+        "example": "A unit test can mock a payment gateway to test OrderService. An integration test can verify that the application stores an order correctly in a test database.",
+        "keywords": "unit testing, integration testing, PHPUnit, mocks, test database",
+        "tip": "Use a payment service and database interaction to demonstrate both testing approaches.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use Git in a PHP development project?",
+        "a": "Git is a distributed version-control system used to track code changes, create branches, review work and collaborate. Developers commonly use git clone, git status, git add, git commit, git pull, git push, git merge and git rebase. A PHP project should generally commit its source code and dependency lock file while excluding generated or environment-specific files such as .env and usually vendor/.",
+        "explain": "Git helps PHP developers manage source-code changes and collaborate safely.",
+        "example": "git checkout -b feature/user-registration\ngit add app/ tests/\ngit commit -m \"Add user registration\"\ngit push -u origin feature/user-registration",
+        "keywords": "Git, GitHub, branches, commits, merge, pull request, version control",
+        "tip": "Explain a typical feature branch workflow and why .env should not be committed.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you configure environment variables in a PHP application?",
+        "a": "Environment variables store configuration outside application source code. PHP can access environment values through getenv(), $_ENV or framework-specific configuration systems. Laravel commonly uses a .env file during development and exposes settings through its config system. Production secrets should be managed securely through deployment infrastructure or a secret manager.",
+        "explain": "Environment variables allow the same PHP application to use different configurations across environments.",
+        "example": "$databaseHost = getenv('DB_HOST') ?: 'localhost';\n$databaseName = getenv('DB_DATABASE') ?: 'app';",
+        "keywords": "environment variables, .env, getenv, configuration, secrets, deployment",
+        "tip": "Explain why production passwords and API keys should not be committed to Git.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement password reset functionality in PHP?",
+        "a": "A secure password reset flow generates a cryptographically random token, stores only its hash along with the user identifier and expiry time, and sends the raw token through a verified account email. When the user submits the token and a new password, the server verifies the token hash, expiry and single-use status, updates the password using password_hash(), and invalidates the reset token. Responses should avoid revealing whether an email address exists.",
+        "explain": "Password reset uses a temporary, single-use token to let users securely create a new password.",
+        "example": "$token = bin2hex(random_bytes(32));\n$tokenHash = hash('sha256', $token);\n$passwordHash = password_hash($newPassword, PASSWORD_DEFAULT);",
+        "keywords": "password reset, random_bytes, token hashing, password_hash, expiry, email verification",
+        "tip": "Mention token expiry, single use and storing only a hash of the reset token.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement role-based access control in PHP?",
+        "a": "Role-based access control assigns permissions to roles such as admin, manager and customer. Users receive one or more roles, and protected application operations check whether the authenticated user has the required permission. Authorization must be enforced on the server for every protected operation rather than relying on hidden buttons or frontend restrictions.",
+        "explain": "RBAC restricts application features according to the roles and permissions assigned to users.",
+        "example": "if (!in_array('manage_products', $userPermissions, true)) {\n    http_response_code(403);\n    exit('Forbidden');\n}",
+        "keywords": "RBAC, authorization, roles, permissions, admin, access control",
+        "tip": "Distinguish authentication, which identifies the user, from authorization, which determines what they can do.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between authentication and authorization in PHP?",
+        "a": "Authentication verifies a user's identity, commonly through credentials or a trusted identity provider. Authorization determines whether that authenticated user is allowed to perform a particular action or access a resource. A PHP application should authenticate users and then check their permissions on each protected request.",
+        "explain": "Authentication checks who the user is, while authorization checks what the user can do.",
+        "example": "A user can successfully log in, but only a user with the admin permission can delete another user's account.",
+        "keywords": "authentication, authorization, identity, permissions, access control",
+        "tip": "Use a customer and administrator example to make the distinction clear.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you send emails using PHP?",
+        "a": "PHP can send emails using mail(), but modern applications generally use an SMTP client library or framework mail service. Libraries such as PHPMailer and Symfony Mailer support SMTP authentication, HTML messages, attachments and error handling. Production systems should use a reliable mail provider, configure SPF, DKIM and DMARC where appropriate, and handle delivery failures.",
+        "explain": "PHP email libraries allow applications to send registration, verification and notification emails.",
+        "example": "composer require phpmailer/phpmailer\n\n$mail->isSMTP();\n$mail->Host = 'smtp.example.com';\n$mail->SMTPAuth = true;\n$mail->Username = getenv('SMTP_USER');\n$mail->Password = getenv('SMTP_PASSWORD');",
+        "keywords": "PHP email, PHPMailer, SMTP, Symfony Mailer, email delivery, SPF, DKIM",
+        "tip": "Explain why SMTP libraries are generally more suitable than directly relying on mail() in production.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle database transactions in PHP?",
+        "a": "Database transactions group multiple database operations into a single logical unit. With PDO, beginTransaction() starts a transaction, commit() saves all changes and rollBack() cancels uncommitted changes. Transactions are important when multiple related operations must succeed together, such as transferring money between accounts. All affected tables must use a transaction-capable storage engine.",
+        "explain": "Transactions ensure related database operations are completed together or rolled back together.",
+        "example": "<?php\ntry {\n    $pdo->beginTransaction();\n    $pdo->prepare('UPDATE accounts SET balance = balance - 500 WHERE id = 1')->execute();\n    $pdo->prepare('UPDATE accounts SET balance = balance + 500 WHERE id = 2')->execute();\n    $pdo->commit();\n} catch (Throwable $e) {\n    if ($pdo->inTransaction()) {\n        $pdo->rollBack();\n    }\n    throw $e;\n}\n?>",
+        "keywords": "database transactions, PDO, beginTransaction, commit, rollBack, ACID",
+        "tip": "Explain the importance of checking sufficient balance and handling concurrent transfers safely.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between DELETE, TRUNCATE and DROP in MySQL?",
+        "a": "DELETE removes selected rows and supports a WHERE condition. TRUNCATE removes all rows from a table and generally resets its auto-increment counter; it is treated as a DDL operation in MySQL. DROP removes the table itself, including its structure. Their transaction and foreign-key behavior differs, so the exact operation should be selected carefully.",
+        "explain": "DELETE removes rows, TRUNCATE clears a table and DROP removes the table structure.",
+        "example": "DELETE FROM employees WHERE id = 10;\nTRUNCATE TABLE employees;\nDROP TABLE employees;",
+        "keywords": "MySQL, DELETE, TRUNCATE, DROP, DDL, DML, foreign keys",
+        "tip": "Warn that TRUNCATE and DROP are destructive operations and should be used carefully in production.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do database indexes improve PHP application performance?",
+        "a": "Indexes help MySQL locate matching rows without scanning the entire table in many query patterns. They are useful on columns frequently used in WHERE, JOIN and ORDER BY conditions, depending on the query plan. Indexes increase storage usage and add overhead to INSERT, UPDATE and DELETE operations. Developers should examine execution plans using EXPLAIN before creating indexes.",
+        "explain": "Indexes help databases find records faster when queries use indexed columns effectively.",
+        "example": "CREATE INDEX idx_users_email ON users(email);\n\nEXPLAIN SELECT * FROM users WHERE email = 'user@example.com';",
+        "keywords": "database indexes, MySQL, EXPLAIN, query optimization, composite indexes",
+        "tip": "Mention the trade-off between faster reads and additional write and storage costs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you optimize a slow MySQL query used by a PHP application?",
+        "a": "First reproduce the slow request and identify the exact query using application logs or database monitoring. Run EXPLAIN or EXPLAIN ANALYZE where supported, inspect indexes, avoid retrieving unnecessary columns, reduce excessive joins and remove N+1 queries. Consider pagination, query restructuring, caching and appropriate schema changes. Measure again to confirm the improvement.",
+        "explain": "Query optimization identifies the database bottleneck and reduces unnecessary work.",
+        "example": "Instead of SELECT * FROM orders, retrieve only required fields:\nSELECT id, total, created_at FROM orders WHERE user_id = 10 ORDER BY created_at DESC LIMIT 20;",
+        "keywords": "MySQL optimization, EXPLAIN, indexing, query profiling, N+1, pagination",
+        "tip": "Describe a measurement-based debugging process rather than randomly adding indexes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is caching in PHP, and why is it useful?",
+        "a": "Caching stores reusable results so an application does not repeatedly perform expensive operations. PHP applications can use OPcache for compiled bytecode and application-level caches such as Redis, Memcached or filesystem caching. Cached data needs appropriate expiration, invalidation and consistency rules to prevent outdated information from being displayed.",
+        "explain": "Caching reduces repeated computation and database requests, improving application performance.",
+        "example": "$products = Cache::remember('active_products', 300, function () {\n    return Product::where('active', true)->get();\n});",
+        "keywords": "caching, OPcache, Redis, Memcached, cache invalidation, TTL",
+        "tip": "Explain the difference between opcode caching and application data caching.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is OPcache in PHP?",
+        "a": "OPcache is a PHP extension that improves performance by storing precompiled PHP bytecode in shared memory. Without it, PHP generally needs to parse and compile source files during requests. OPcache reduces repeated compilation overhead. Its settings, including timestamp validation, should be configured appropriately for the deployment environment.",
+        "explain": "OPcache speeds up PHP applications by reusing compiled bytecode.",
+        "example": "Common configuration:\nopcache.enable=1\nopcache.memory_consumption=128\nopcache.max_accelerated_files=10000",
+        "keywords": "OPcache, bytecode, PHP performance, shared memory, compilation",
+        "tip": "Explain why production OPcache settings may differ from development settings.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between array_map(), array_filter() and array_reduce()?",
+        "a": "array_map() applies a callback to each element and returns a transformed array. array_filter() returns elements that satisfy a callback condition. array_reduce() processes an array into a single accumulated result, such as a total or combined value. These functions support functional-style array processing.",
+        "explain": "Map transforms elements, filter selects elements and reduce combines elements into one result.",
+        "example": "<?php\n$numbers = [1, 2, 3, 4];\n$doubled = array_map(fn($n) => $n * 2, $numbers);\n$even = array_filter($numbers, fn($n) => $n % 2 === 0);\n$total = array_reduce($numbers, fn($sum, $n) => $sum + $n, 0);\n?>",
+        "keywords": "array_map, array_filter, array_reduce, callbacks, functional programming",
+        "tip": "Explain the expected output type of each function.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are traits in PHP?",
+        "a": "Traits allow developers to reuse methods across multiple unrelated classes without using inheritance. They are declared using the trait keyword and included in classes using use. Traits can contain methods and properties, but conflicts between imported methods may need to be resolved using insteadof and as.",
+        "explain": "Traits provide reusable methods that can be shared by multiple classes.",
+        "example": "<?php\ntrait HasTimestamp {\n    public function currentTime(): string {\n        return date('Y-m-d H:i:s');\n    }\n}\nclass Order {\n    use HasTimestamp;\n}\n?>",
+        "keywords": "traits, code reuse, use, insteadof, method conflicts",
+        "tip": "Explain why traits are not the same as multiple inheritance.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are magic methods in PHP?",
+        "a": "Magic methods are special methods beginning with double underscores that PHP invokes automatically in certain situations. Common examples include __construct(), __destruct(), __get(), __set(), __call(), __toString(), __invoke(), __clone() and __serialize(). They allow classes to customize specific object behaviors.",
+        "explain": "Magic methods allow objects to respond automatically to certain PHP operations.",
+        "example": "<?php\nclass Product {\n    public function __toString(): string {\n        return 'Product object';\n    }\n}\necho new Product();\n?>",
+        "keywords": "magic methods, __construct, __get, __set, __call, __toString",
+        "tip": "Prepare at least five magic methods and describe when each is invoked.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are exceptions and how are they handled in PHP?",
+        "a": "Exceptions represent exceptional conditions that interrupt normal program flow. PHP uses throw to raise exceptions and try-catch-finally blocks to handle them. Applications can define custom exception classes and catch specific exception types. Unhandled exceptions can reach the configured exception handler and should be logged appropriately.",
+        "explain": "Exceptions provide a structured way to report and handle failures in PHP applications.",
+        "example": "<?php\ntry {\n    if ($amount <= 0) {\n        throw new InvalidArgumentException('Invalid amount');\n    }\n} catch (InvalidArgumentException $e) {\n    echo $e->getMessage();\n} finally {\n    // Cleanup if required\n}\n?>",
+        "keywords": "exceptions, throw, try, catch, finally, custom exceptions",
+        "tip": "Explain why catching Throwable or Exception indiscriminately can hide programming errors.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Exception and Error in PHP?",
+        "a": "Exception and Error are separate branches of PHP's Throwable hierarchy. Exception represents conditions that application code can deliberately raise and handle. Error represents engine-level or programming-related problems, including TypeError and ParseError. Both can be caught through Throwable when broad handling is appropriate, but catching them should be done thoughtfully.",
+        "explain": "Exception and Error represent different categories of throwable problems in PHP.",
+        "example": "<?php\ntry {\n    strlen([]);\n} catch (TypeError $e) {\n    echo 'Invalid argument type';\n}\n?>",
+        "keywords": "Exception, Error, Throwable, TypeError, ParseError",
+        "tip": "Remember that both Exception and Error implement Throwable in modern PHP.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create and use a custom exception in PHP?",
+        "a": "A custom exception is created by extending Exception or another suitable exception class. It allows the application to represent specific business or technical failure conditions, such as insufficient balance or unavailable inventory. The exception can carry a meaningful message and additional context.",
+        "explain": "Custom exceptions represent application-specific errors in a clear and reusable way.",
+        "example": "<?php\nclass InsufficientBalanceException extends RuntimeException {}\n\nfunction withdraw(float $balance, float $amount): void {\n    if ($amount > $balance) {\n        throw new InsufficientBalanceException('Insufficient balance');\n    }\n}\n?>",
+        "keywords": "custom exception, RuntimeException, business logic, throw, exception handling",
+        "tip": "Use meaningful exception names and avoid exposing sensitive internal details in user-facing messages.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a PHP generator?",
+        "a": "A generator provides an iterable sequence of values using the yield keyword. Unlike building an entire array in memory, a generator can produce values one at a time as they are requested. This is useful for processing large files, database results or streams where holding every item in memory would be inefficient.",
+        "explain": "Generators produce values gradually instead of requiring a complete array in memory.",
+        "example": "<?php\nfunction numbers(int $max): Generator {\n    for ($i = 1; $i <= $max; $i++) {\n        yield $i;\n    }\n}\nforeach (numbers(3) as $number) {\n    echo $number;\n}\n?>",
+        "keywords": "generators, yield, Generator, lazy iteration, memory efficiency",
+        "tip": "Explain why generators are useful for large datasets and file processing.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you process a large CSV file in PHP?",
+        "a": "Use fopen() to open the file and fgetcsv() to read one record at a time instead of loading the complete file into memory. Validate the column structure and each row, process records in batches and log invalid records. For database imports, use transactions or batch inserts as appropriate, and ensure file encoding and delimiter settings are handled correctly.",
+        "explain": "Reading CSV rows incrementally reduces memory usage during large imports.",
+        "example": "<?php\n$handle = fopen('employees.csv', 'r');\nif ($handle === false) {\n    throw new RuntimeException('Cannot open file');\n}\nwhile (($row = fgetcsv($handle)) !== false) {\n    // Validate and process each row\n}\nfclose($handle);\n?>",
+        "keywords": "CSV, fgetcsv, fopen, batch processing, memory optimization, imports",
+        "tip": "Mention malformed rows, duplicate detection and batch database inserts.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you schedule background tasks in a PHP application?",
+        "a": "PHP applications can execute background tasks through operating-system cron jobs, Laravel's scheduler, queue workers or process supervisors. Long-running operations such as report generation, email delivery and large imports should generally run outside the normal HTTP request lifecycle. Tasks should be idempotent where possible and should log failures.",
+        "explain": "Background processing executes time-consuming work separately from user-facing requests.",
+        "example": "A Laravel scheduled command can be defined using the application's scheduling configuration and executed through a system cron entry that runs php artisan schedule:run every minute.",
+        "keywords": "cron, Laravel scheduler, background jobs, queue workers, Supervisor, idempotency",
+        "tip": "Explain the difference between scheduling a task and processing a queued job.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are queues in Laravel?",
+        "a": "Laravel queues allow time-consuming tasks to be processed asynchronously by background workers. Jobs can be dispatched to queue backends such as database, Redis or other supported services. Workers process jobs, and the framework supports retries, failed-job tracking, delays and batching. Queue workers should be supervised in production.",
+        "explain": "Queues move lengthy tasks out of the main request so users receive responses faster.",
+        "example": "SendWelcomeEmail::dispatch($user);\n\nphp artisan queue:work",
+        "keywords": "Laravel queues, jobs, Redis, database queue, queue workers, failed jobs",
+        "tip": "Mention retry policies, job timeouts and idempotent job handling.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Docker, and how can it be used in PHP development?",
+        "a": "Docker packages applications and their dependencies into containers. A PHP development environment can include PHP-FPM, Nginx, MySQL, Redis and Composer through Docker images and Docker Compose. This helps developers maintain consistent environments across machines and deployment stages. Persistent volumes and environment-specific configuration should be managed carefully.",
+        "explain": "Docker makes PHP development environments more consistent and portable.",
+        "example": "docker compose up -d\n\ndocker compose exec app php -v\n\ndocker compose exec app composer install",
+        "keywords": "Docker, containers, Docker Compose, PHP-FPM, Nginx, MySQL",
+        "tip": "Explain the difference between a Docker image and a running container.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Apache and Nginx when hosting PHP applications?",
+        "a": "Apache and Nginx are web servers that can serve static content and forward PHP requests to a PHP runtime. Apache supports several deployment models, including mod_php and PHP-FPM integration. Nginx commonly forwards PHP requests to PHP-FPM through FastCGI. Both can host PHP applications efficiently when configured correctly.",
+        "explain": "Both serve web applications, but they use different architectures and PHP integration approaches.",
+        "example": "A common deployment is Nginx receiving HTTP requests, PHP-FPM executing PHP files and MySQL storing application data.",
+        "keywords": "Apache, Nginx, PHP-FPM, FastCGI, web server, deployment",
+        "tip": "Understand how Nginx communicates with PHP-FPM through FastCGI.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you deploy a PHP application to a Linux server?",
+        "a": "A typical deployment involves preparing the server, installing a compatible PHP runtime and required extensions, configuring Nginx or Apache, installing application dependencies with Composer, setting environment variables, preparing database migrations, configuring file permissions and enabling HTTPS. The web root should point to the application's public directory. Production deployment should include backups, logging, health checks and a rollback strategy.",
+        "explain": "Deployment makes a tested PHP application available through a production server.",
+        "example": "composer install --no-dev --optimize-autoloader\nphp artisan migrate --force\nphp artisan config:cache",
+        "keywords": "PHP deployment, Linux, Nginx, Composer, migrations, HTTPS, production",
+        "tip": "Mention that deployment commands should be executed with appropriate permissions and a backup plan.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use Postman to test PHP APIs?",
+        "a": "Postman is an API development and testing tool. Developers can create requests, select HTTP methods, configure headers, pass query parameters, send JSON bodies, authenticate and inspect responses. It is useful for verifying response status codes, response structure, validation errors and authentication behavior before integrating an API with a frontend.",
+        "explain": "Postman helps test PHP API endpoints independently of the frontend.",
+        "example": "Create a POST request to /api/users, set Content-Type to application/json and send a body such as {\"name\":\"Amit\",\"email\":\"amit@example.com\"}.",
+        "keywords": "Postman, API testing, HTTP methods, JSON, headers, status codes",
+        "tip": "Explain how you would test successful responses, invalid inputs and unauthorized requests.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you troubleshoot a PHP application that returns HTTP 500?",
+        "a": "HTTP 500 indicates that the server encountered an internal error. Check the PHP error log, web server error log and application log, then reproduce the request and identify exceptions, fatal errors, permission problems or dependency failures. Verify environment variables, database connectivity, PHP extensions and deployment compatibility. Fix the root cause and test the endpoint again without exposing stack traces publicly.",
+        "explain": "A 500 error requires checking server and application logs to identify the underlying failure.",
+        "example": "Useful checks include:\nphp -v\nphp -m\nphp -l app.php\nphp artisan about",
+        "keywords": "HTTP 500, PHP error logs, fatal errors, server logs, troubleshooting",
+        "tip": "Describe a step-by-step debugging approach instead of immediately changing server settings.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle different PHP configurations between development and production?",
+        "a": "Use environment-specific configuration, keep secrets outside source control and manage PHP runtime settings separately for each environment. Development can enable detailed errors and debugging tools, while production should disable public error display, enable secure logging and use appropriate performance settings such as OPcache. Composer dependencies and PHP versions should be aligned across environments.",
+        "explain": "Separate configurations ensure development is convenient while production remains secure and stable.",
+        "example": "Development: APP_DEBUG=true\nProduction: APP_DEBUG=false\n\nProduction PHP: display_errors=Off\nProduction PHP: log_errors=On",
+        "keywords": "development, production, environment variables, APP_DEBUG, logging, OPcache",
+        "tip": "Mention that secrets and debug output should never be exposed in production.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between PUT and PATCH in a PHP REST API?",
+        "a": "PUT is generally used to replace a resource representation, while PATCH is used to apply a partial modification. A PUT request commonly supplies the complete resource representation, whereas PATCH can supply only the fields that need to change. The application must validate which fields are allowed and enforce appropriate authorization.",
+        "explain": "PUT generally replaces a resource, while PATCH updates selected fields.",
+        "example": "PUT /api/users/10 with a complete user representation.\nPATCH /api/users/10 with {\"name\":\"Amit\"}.",
+        "keywords": "REST API, PUT, PATCH, resource replacement, partial update",
+        "tip": "Explain idempotency and how your endpoint handles omitted fields.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement soft deletes in Laravel?",
+        "a": "Laravel soft deletes mark a record as deleted by setting its deleted_at timestamp instead of physically removing it. A model uses the SoftDeletes trait, and the corresponding table needs a nullable deleted_at column. Normal Eloquent queries exclude soft-deleted records, while withTrashed(), onlyTrashed() and restore() provide additional operations.",
+        "explain": "Soft deletes hide deleted records without permanently removing their database rows.",
+        "example": "use Illuminate\\Database\\Eloquent\\SoftDeletes;\n\nclass Product extends Model {\n    use SoftDeletes;\n}\n\n$product->delete();\n$product->restore();",
+        "keywords": "Laravel SoftDeletes, deleted_at, withTrashed, restore, data recovery",
+        "tip": "Mention that soft-deleted data still exists and may require retention and privacy policies.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you generate and validate JWT tokens in a PHP API?",
+        "a": "JSON Web Tokens are signed tokens containing claims that a server can verify. A PHP API can use a maintained JWT library to issue a token after successful authentication and validate its signature, expiry, issuer and audience when a protected request arrives. JWTs should use appropriate algorithms and key management, and access tokens should have limited lifetimes and suitable revocation or refresh strategies.",
+        "explain": "JWT allows an API to verify signed authentication information without relying on a traditional server-side session for every request.",
+        "example": "A token can contain claims such as sub, iat and exp, and be sent through the Authorization: Bearer header.",
+        "keywords": "JWT, JSON Web Token, claims, signature, bearer token, expiry, authentication",
+        "tip": "Explain that JWT payloads are encoded, not encrypted by default, and should not contain secrets.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle duplicate form submissions in PHP?",
+        "a": "Duplicate submissions can occur when users refresh pages, double-click buttons or retry requests after network problems. Solutions include Post/Redirect/Get for traditional forms, unique database constraints and idempotency keys for important operations such as payments. The server should verify whether a request has already been processed rather than relying only on disabling a frontend button.",
+        "explain": "Duplicate submission protection prevents the same business operation from being processed multiple times.",
+        "example": "For a payment API, accept an idempotency key, store it with the operation result and return the original result when the same key is submitted again.",
+        "keywords": "duplicate submissions, idempotency, PRG, unique constraints, payments",
+        "tip": "Use a payment or order-creation example and distinguish UI prevention from server-side protection.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement search suggestions or autocomplete in a PHP application?",
+        "a": "Create a PHP endpoint that accepts a validated search term, queries the database using a prepared statement and returns matching suggestions as JSON. Frontend JavaScript can call the endpoint as the user types. Apply minimum query lengths, result limits, debouncing and appropriate indexes to reduce unnecessary requests and database load.",
+        "explain": "Autocomplete combines a PHP search endpoint with frontend asynchronous requests.",
+        "example": "<?php\nheader('Content-Type: application/json');\n$stmt = $pdo->prepare('SELECT id, name FROM products WHERE name LIKE ? LIMIT 10');\n$stmt->execute([$term . '%']);\necho json_encode($stmt->fetchAll(PDO::FETCH_ASSOC));\n?>",
+        "keywords": "autocomplete, AJAX, Fetch API, JSON, prepared statements, debounce",
+        "tip": "Mention debouncing on the frontend and limiting the number of database results.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement a basic shopping cart in PHP?",
+        "a": "A shopping cart can store product identifiers and quantities in a session or a persistent database cart associated with an authenticated user. Product details and prices should always be retrieved and verified on the server rather than trusting submitted browser values. Before checkout, validate stock, calculate totals, apply discounts and create the order inside appropriate database transactions.",
+        "explain": "A shopping cart temporarily stores selected products and quantities before checkout.",
+        "example": "<?php\nsession_start();\n$_SESSION['cart'] ??= [];\n$productId = 101;\n$_SESSION['cart'][$productId] = ($_SESSION['cart'][$productId] ?? 0) + 1;\n?>",
+        "keywords": "shopping cart, sessions, product IDs, quantities, checkout, transactions",
+        "tip": "Emphasize that product prices and totals must be calculated on the server.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you implement an order management module using PHP and MySQL?",
+        "a": "Create related tables such as orders and order_items, with foreign keys connecting orders to customers and products. When a user places an order, validate the cart and stock, calculate totals on the server, create the order and its items within a transaction, and update inventory safely. Maintain order statuses and restrict access according to the authenticated user's permissions.",
+        "explain": "An order module manages purchases, line items, inventory and order status through related database records.",
+        "example": "orders: id, user_id, total, status, created_at\norder_items: id, order_id, product_id, quantity, unit_price",
+        "keywords": "order management, database relationships, transactions, inventory, foreign keys",
+        "tip": "Explain why the order and all order items should be saved within the same transaction.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you integrate a payment gateway into a PHP application?",
+        "a": "Use the payment provider's official SDK or API to create a payment order on the server. Validate the amount and currency against server-side order data, redirect or initialize the payment flow, and verify the provider's signature or webhook authentication before marking an order paid. Handle duplicate callbacks, failed payments, retries and refunds through idempotent business operations.",
+        "explain": "Payment gateway integration connects a PHP application to a payment provider and verifies transaction results.",
+        "example": "A typical flow is: create order on server, initiate provider checkout, receive payment result, verify signature, update order status and store the transaction reference.",
+        "keywords": "payment gateway, API integration, webhook, signature verification, idempotency, refunds",
+        "tip": "Never mark an order paid merely because the browser redirects to a success page.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you manage database schema changes in a team-based PHP project?",
+        "a": "Use version-controlled migration files instead of making undocumented database changes manually. Review migrations, test them on a representative database, back up production data and use backward-compatible changes when deploying applications with active traffic. Coordinate schema changes with application releases and maintain rollback or forward-fix plans.",
+        "explain": "Database migrations keep schema changes consistent and traceable across development and production.",
+        "example": "A safe rollout may add a nullable column first, deploy code that supports both old and new records, backfill the data, and later enforce a constraint.",
+        "keywords": "database migrations, schema versioning, deployment, backward compatibility, rollback",
+        "tip": "Explain why destructive migrations should be planned carefully for live applications.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "A PHP application suddenly becomes very slow after deployment. How would you investigate it?",
+        "a": "First establish the scope by checking request latency, error rates, CPU, memory and whether the issue affects all endpoints or only specific operations. Compare the new release with the previous version, inspect application and web server logs, and profile slow requests. Examine SQL execution plans, repeated queries, external API latency, cache hit rates and PHP-FPM worker utilization. Verify OPcache and configuration changes. Fix the measured bottleneck, test under representative load and monitor after deployment.",
+        "explain": "Performance troubleshooting should identify the actual bottleneck before changing application code or infrastructure.",
+        "example": "If a product listing makes 101 SQL queries for 100 products, inspect its Eloquent relationships and apply eager loading. Then compare query counts and response times.",
+        "keywords": "performance profiling, deployment regression, PHP-FPM, OPcache, SQL optimization, monitoring",
+        "tip": "Explain how you would use logs, APM tools, EXPLAIN and profiling to support your diagnosis.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your PHP application shows an 'Allowed memory size exhausted' error. How would you fix it?",
+        "a": "Identify which operation consumes excessive memory by inspecting the stack trace, logs and memory usage. Common causes include loading huge database result sets, reading large files into memory, creating unnecessary copies of arrays and retaining references. Process data in chunks, use generators or streams, reduce object retention and release large temporary variables when appropriate. Increase memory_limit only when the workload genuinely requires it and the server has sufficient capacity.",
+        "explain": "Memory errors usually indicate that an operation is holding more data in memory than the configured limit allows.",
+        "example": "Instead of loading all records with User::all(), process them in chunks:\nUser::chunkById(500, function ($users) {\n    foreach ($users as $user) {\n        // Process user\n    }\n});",
+        "keywords": "memory exhaustion, memory_limit, chunking, generators, streaming, memory profiling",
+        "tip": "Mention that increasing memory_limit without investigating the cause may only postpone the problem.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot a PHP application that works locally but fails on the production server?",
+        "a": "Compare PHP versions, installed extensions, environment variables, filesystem permissions, web server configuration, database versions, timezone and dependency versions. Inspect production logs and reproduce the deployment environment using Docker or a staging server. Run Composer validation, PHP syntax checks, migration checks and health tests. Check case-sensitive filenames because Linux filesystems commonly behave differently from Windows development environments.",
+        "explain": "Environment differences are a common reason why PHP applications behave differently after deployment.",
+        "example": "Useful commands include php -v, php -m, composer check-platform-reqs, composer validate and php -l.",
+        "keywords": "production troubleshooting, environment parity, PHP version, extensions, Linux permissions, Composer",
+        "tip": "Mention case sensitivity, missing extensions and environment variables as frequent causes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent race conditions when two users purchase the last available product?",
+        "a": "The inventory update must be atomic so two requests cannot both successfully purchase the same remaining unit. Use a database transaction and lock the relevant row with SELECT ... FOR UPDATE, then verify stock and decrement it before committing. Alternatively, use a conditional atomic UPDATE such as UPDATE products SET stock = stock - 1 WHERE id = ? AND stock > 0 and check the affected row count. Use suitable transaction isolation and retry handling for deadlocks.",
+        "explain": "Atomic inventory updates prevent multiple requests from selling stock that is no longer available.",
+        "example": "UPDATE products SET stock = stock - 1 WHERE id = 101 AND stock > 0;\n\nIf affected rows = 1, stock was reserved. If affected rows = 0, the item is unavailable.",
+        "keywords": "race condition, database transactions, row locking, SELECT FOR UPDATE, atomic update, concurrency",
+        "tip": "Explain why checking stock first and updating it later without locking is unsafe.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a reliable money transfer feature using PHP and MySQL?",
+        "a": "Use a database transaction to lock both account rows in a consistent order, validate the source account, verify sufficient funds and ensure both accounts are valid. Debit and credit within the same transaction, record a transfer ledger entry and commit only when every operation succeeds. Use integer minor currency units where suitable, or an appropriate exact decimal representation, and add idempotency protection for retried requests.",
+        "explain": "A reliable transfer must ensure that money is never deducted without being credited to the destination account.",
+        "example": "BEGIN TRANSACTION; lock account rows; validate balances; debit source; credit destination; insert transfer record; COMMIT. On any failure, ROLLBACK.",
+        "keywords": "money transfer, ACID, transactions, row locking, decimal precision, ledger, idempotency",
+        "tip": "Discuss deadlock prevention, duplicate requests and why floating-point arithmetic should not be used for monetary calculations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a scalable PHP application for one million users?",
+        "a": "Start by defining expected concurrent traffic, workload and availability requirements rather than designing only around total registered users. Use stateless application instances behind a load balancer, shared session storage where needed, a suitable database architecture, caching, queues and object storage. Optimize database indexes and queries, paginate large results and use read replicas when appropriate. Introduce observability, automated deployment, security controls, backups and horizontal scaling based on measured demand.",
+        "explain": "Scalability requires designing application, database, caching and infrastructure components to handle increasing workloads.",
+        "example": "A possible architecture is Load Balancer → Multiple PHP-FPM application instances → MySQL primary/read replicas, Redis cache and queue, object storage and background workers.",
+        "keywords": "scalability, horizontal scaling, load balancing, Redis, queues, database replication, PHP-FPM",
+        "tip": "Avoid assuming that one million registered users means one million simultaneous requests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP REST API for an e-commerce platform?",
+        "a": "Organize the API around resources such as products, users, carts, orders and payments. Use versioned endpoints, appropriate HTTP methods, consistent JSON responses and meaningful status codes. Separate controllers, services, repositories or other data-access components as justified by project complexity. Add authentication, authorization, request validation, rate limiting, pagination, caching, idempotency and webhook verification. Document endpoints using OpenAPI and automate functional tests.",
+        "explain": "A scalable e-commerce API separates resource management, business logic, security and data access.",
+        "example": "GET /api/v1/products\nGET /api/v1/products/101\nPOST /api/v1/orders\nGET /api/v1/orders/500\nPOST /api/v1/payments/webhook",
+        "keywords": "REST architecture, API versioning, e-commerce, OpenAPI, authentication, idempotency",
+        "tip": "Walk through a complete product-to-order-to-payment flow and explain the security checks at each stage.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you migrate a legacy procedural PHP application to an object-oriented architecture?",
+        "a": "Start by documenting existing functionality, dependencies and critical workflows. Add automated tests around important behavior before refactoring. Introduce clear boundaries for database access, validation and business logic, then move related functions into focused classes and services. Use dependency injection, interfaces where useful and Composer autoloading. Migrate incrementally, preserving existing behavior and measuring regressions after each step.",
+        "explain": "Incremental refactoring modernizes legacy PHP code without unnecessarily rewriting the entire application.",
+        "example": "Move repeated database functions into a UserRepository and business operations into a UserService while keeping the existing routes operational during the transition.",
+        "keywords": "legacy PHP, refactoring, OOP, dependency injection, Composer, automated tests",
+        "tip": "Emphasize testing and small changes instead of proposing a complete rewrite immediately.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent deadlocks in a PHP application using MySQL transactions?",
+        "a": "Deadlocks occur when transactions wait for locks held by one another in a way that creates a cycle. Reduce their frequency by accessing rows in a consistent order, keeping transactions short, adding appropriate indexes and avoiding unnecessary locking. Handle deadlock errors by rolling back and retrying the entire transaction a limited number of times with a small randomized delay. Ensure retries are safe and idempotent.",
+        "explain": "Deadlock prevention reduces conflicting locks, while retry handling allows temporary transaction conflicts to recover.",
+        "example": "If two transactions update accounts 10 and 20, both should lock account 10 first and account 20 second rather than using opposite orders.",
+        "keywords": "deadlocks, MySQL, transactions, row locks, retry, isolation level, concurrency",
+        "tip": "Explain the difference between preventing deadlocks and safely recovering from them.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot intermittent database connection failures in PHP?",
+        "a": "Inspect database logs, application exceptions, connection pool or PHP-FPM behavior, network latency, firewall rules and database connection limits. Verify credentials, DNS resolution, database availability and TLS configuration. Identify whether failures occur during traffic spikes or long-running jobs. Use connection timeouts, appropriate retry policies and health monitoring without blindly retrying every failed operation.",
+        "explain": "Intermittent database failures require checking network, capacity, credentials and database availability.",
+        "example": "Monitor MySQL connection counts and PHP-FPM worker utilization, then compare timestamps of failed PDO connections with database server logs.",
+        "keywords": "PDO connection errors, MySQL, connection limits, networking, timeout, retry, monitoring",
+        "tip": "Explain why retrying non-idempotent database operations can cause duplicate changes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an SQL query that takes several seconds only in production?",
+        "a": "Collect the exact query and representative parameter values, then inspect EXPLAIN or EXPLAIN ANALYZE, table sizes, indexes and actual execution plans. Check whether production data distribution differs from development, whether statistics are current and whether locks or resource contention are present. Look for unindexed filters, inefficient joins, wildcard searches, unnecessary sorting and large result sets. Apply changes and compare execution time using realistic data.",
+        "explain": "Production-only query slowness often results from larger datasets, different query plans or resource contention.",
+        "example": "Run EXPLAIN ANALYZE on the slow query and inspect whether MySQL performs a full table scan instead of using an appropriate index.",
+        "keywords": "SQL profiling, EXPLAIN ANALYZE, production database, full table scan, indexes, query plans",
+        "tip": "Mention that a query working quickly with 100 development rows may behave very differently with millions of production rows.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a multi-tenant PHP application?",
+        "a": "A multi-tenant system serves multiple organizations while isolating their data. Common strategies include a shared database with tenant_id columns, separate schemas or separate databases. Every tenant-scoped query must enforce tenant isolation, ideally through centralized data-access rules and authorization policies. Add database constraints, audit logging and tests that attempt cross-tenant access. Select the tenancy model based on isolation, compliance, scale and operational requirements.",
+        "explain": "Multi-tenancy allows multiple organizations to use one application without accessing each other's data.",
+        "example": "A shared users table can include tenant_id, and queries must scope records using the authenticated user's authorized tenant.",
+        "keywords": "multi-tenancy, tenant isolation, tenant_id, database architecture, authorization, data security",
+        "tip": "Emphasize that tenant filtering must be enforced on the backend and not just through frontend navigation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement audit logging in a PHP business application?",
+        "a": "Create an audit log that records important business actions, the actor, affected resource, timestamp, operation and relevant before-and-after values. Capture logs through a centralized service or domain events, and store them in a protected database table or suitable logging system. Restrict modification and access, avoid recording passwords or sensitive tokens, and define retention requirements.",
+        "explain": "Audit logging provides a traceable record of important actions performed in the application.",
+        "example": "An audit record might contain user_id=15, action=UPDATE_PRODUCT, resource_id=101, old_price=500 and new_price=450.",
+        "keywords": "audit logging, activity logs, domain events, compliance, traceability, security",
+        "tip": "Mention that audit records should be trustworthy and should not expose sensitive personal or authentication data.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a secure file download system in PHP?",
+        "a": "Store uploaded files outside the public web root or in private object storage. Authenticate the user, verify authorization for the requested file and resolve the file through a trusted database identifier rather than accepting arbitrary filesystem paths. Stream the file with appropriate Content-Type and Content-Disposition headers, validate access and consider short-lived signed URLs when using object storage.",
+        "explain": "A secure download endpoint checks user permissions before delivering a protected file.",
+        "example": "Look up document ID 101, verify that the current user can access it, then stream the stored file using readfile() with a safe filename.",
+        "keywords": "secure downloads, authorization, path traversal, readfile, Content-Disposition, object storage",
+        "tip": "Explain how accepting arbitrary paths can create a directory traversal vulnerability.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a payment gateway webhook that is delivered multiple times?",
+        "a": "Webhook delivery is generally at least once, so duplicate events must be expected. Verify the provider's signature using the exact required raw payload, identify the event using a unique provider event ID and store it with a unique database constraint. Process the event transactionally and make state transitions idempotent. Return the provider's expected acknowledgement after safely recording the event, and retry failed processing through a controlled background mechanism.",
+        "explain": "Idempotent webhook processing ensures repeated payment notifications do not create duplicate transactions.",
+        "example": "Store each provider event ID in a webhook_events table with a UNIQUE constraint before applying the associated payment status update.",
+        "keywords": "webhooks, duplicate events, idempotency, signature verification, unique constraints, payment processing",
+        "tip": "Mention that webhooks can arrive late or out of order, so event status and transition rules matter.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a reliable notification system using PHP and Redis queues?",
+        "a": "Separate notification creation from delivery by dispatching jobs to a queue. Store notification records in the database when delivery history is important, then let workers send email, SMS or push messages. Use retry policies, exponential backoff, dead-letter or failed-job handling, provider rate limits and idempotency keys. Monitor queue length, processing time and delivery failures.",
+        "explain": "A queued notification system delivers messages asynchronously and handles temporary provider failures.",
+        "example": "An order service creates an order and dispatches SendOrderConfirmation. A Redis-backed worker processes the job and records the delivery result.",
+        "keywords": "Redis, Laravel queues, notifications, retries, exponential backoff, failed jobs",
+        "tip": "Explain why notification delivery should not normally delay the main order-creation response.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimize a PHP API that receives thousands of requests per second?",
+        "a": "Measure throughput, p95 and p99 latency, error rates and resource utilization first. Reduce expensive database operations, use suitable indexes and caching, eliminate unnecessary serialization and external calls, and move slow work to queues. Tune PHP-FPM workers based on memory and CPU capacity, enable OPcache, use load balancing and scale stateless application instances. Apply rate limits and load testing before and after changes.",
+        "explain": "High-throughput optimization requires reducing work per request and scaling application resources appropriately.",
+        "example": "Cache frequently requested category data in Redis, use paginated queries and dispatch email delivery to background workers.",
+        "keywords": "high throughput, PHP-FPM tuning, Redis, OPcache, p95 latency, load testing, horizontal scaling",
+        "tip": "Mention that increasing worker counts without checking memory and database capacity can make performance worse.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design database backup and recovery for a PHP application?",
+        "a": "Define recovery point and recovery time objectives based on business requirements. Use automated full backups and, where appropriate, binary log backups for point-in-time recovery. Encrypt backups, store them separately from the production environment, restrict access and monitor backup completion. Regularly test restoration on an isolated environment because a successful backup job alone does not prove recoverability.",
+        "explain": "A reliable backup strategy protects application data and ensures it can be restored after failure.",
+        "example": "A MySQL system may use scheduled full backups combined with binary logs to restore the database to a point immediately before an accidental deletion.",
+        "keywords": "MySQL backup, recovery, point-in-time recovery, binary logs, RPO, RTO, disaster recovery",
+        "tip": "Explain the difference between RPO and RTO and why restore testing is essential.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you upgrade a PHP application from PHP 7.4 to PHP 8.3?",
+        "a": "Start by reviewing application dependencies, Composer platform requirements and framework compatibility. Run the test suite under the target PHP version and use static analysis and migration tools to identify deprecated behavior, incompatible syntax and changed error handling. Update libraries in controlled steps, test extensions and integrations, and validate database and web server compatibility. Deploy to staging before production and retain a rollback strategy.",
+        "explain": "A PHP upgrade requires dependency compatibility checks, code changes and regression testing.",
+        "example": "composer check-platform-reqs\ncomposer update --dry-run\nphp -l app.php",
+        "keywords": "PHP upgrade, PHP 7.4, PHP 8.3, Composer, compatibility, deprecations, regression testing",
+        "tip": "Mention that PHP 7.4 is end-of-life and that upgrading to a supported PHP release should be part of maintenance planning.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you secure a PHP application against common web attacks?",
+        "a": "Use prepared statements for SQL queries, context-specific output escaping for XSS, CSRF tokens for state-changing browser requests, secure password hashing and robust authentication. Enforce authorization on every protected operation, validate uploads, protect session cookies, use HTTPS, configure security headers and apply rate limits. Keep dependencies and PHP versions updated, store secrets securely and monitor suspicious activity.",
+        "explain": "Web application security requires multiple defensive layers rather than a single security feature.",
+        "example": "A secure registration flow validates fields, inserts data with PDO prepared statements, hashes passwords using password_hash() and applies CSRF protection to the browser form.",
+        "keywords": "PHP security, SQL injection, XSS, CSRF, authentication, authorization, HTTPS, session security",
+        "tip": "Organize the answer around input, database, output, authentication and infrastructure security.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a suspected PHP session fixation vulnerability?",
+        "a": "Review the authentication flow to determine whether the session ID remains unchanged after login or privilege changes. Regenerate the session identifier after successful authentication using session_regenerate_id(true), configure cookies with Secure, HttpOnly and appropriate SameSite attributes, and require HTTPS. Ensure session IDs are not accepted through insecure URL parameters and invalidate sessions during logout.",
+        "explain": "Session fixation is prevented by issuing a fresh session identifier when the user's authentication state changes.",
+        "example": "session_start();\n// After successful authentication:\nsession_regenerate_id(true);\n$_SESSION['user_id'] = $userId;",
+        "keywords": "session fixation, session_regenerate_id, session security, cookie attributes, HTTPS",
+        "tip": "Explain the attacker's objective and why regenerating the session ID after login matters.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent path traversal in a PHP file-management module?",
+        "a": "Do not use user-supplied filenames or paths directly with filesystem functions. Resolve files through database identifiers and trusted storage mappings. If user-controlled path components are unavoidable, validate them against an allowlist, normalize paths using suitable filesystem functions, resolve symbolic links where relevant and ensure the resulting path remains within the intended base directory. Restrict filesystem permissions.",
+        "explain": "Path traversal prevention stops attackers from accessing files outside the permitted directory.",
+        "example": "$base = realpath('/var/app/uploads');\n$target = realpath($base . DIRECTORY_SEPARATOR . $filename);\nif ($target === false || !str_starts_with($target, $base . DIRECTORY_SEPARATOR)) {\n    throw new RuntimeException('Invalid path');\n}",
+        "keywords": "path traversal, directory traversal, realpath, filesystem security, allowlist",
+        "tip": "Mention that path checks must also consider symbolic links and race conditions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a high-volume product search feature in PHP?",
+        "a": "Start with database-backed search using suitable indexes, normalized filtering fields, pagination and a well-defined ranking strategy. Use prefix search or full-text indexing when appropriate, and consider a dedicated search engine such as Elasticsearch or OpenSearch for advanced relevance and faceted search at higher scale. Cache popular queries, validate sorting fields and monitor query latency and index freshness.",
+        "explain": "High-volume search requires efficient indexing, controlled result sizes and an appropriate search technology.",
+        "example": "A product endpoint could support GET /api/products?q=phone&category=electronics&sort=price_asc&page=1, with sorting mapped to an allowlisted column.",
+        "keywords": "product search, full-text search, MySQL indexes, Elasticsearch, OpenSearch, caching, pagination",
+        "tip": "Explain when ordinary SQL LIKE queries are sufficient and when a search engine becomes worthwhile.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an N+1 query issue in a large Laravel project?",
+        "a": "Use query logging, Laravel Telescope, Debugbar or an APM tool to identify repeated queries and the route that generates them. Inspect loops, API resource serialization and relationship access in templates. Apply eager loading using with() or load(), select only necessary columns and use withCount() where counts are required. Add tests or query monitoring to prevent regressions.",
+        "explain": "An N+1 investigation identifies repeated relationship queries and replaces them with efficient eager loading.",
+        "example": "Post::with(['user', 'comments'])->paginate(20);",
+        "keywords": "Laravel N+1, eager loading, Telescope, Debugbar, query logging, withCount",
+        "tip": "Mention that eager loading every relationship can also retrieve unnecessary data, so load only what the endpoint needs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement distributed caching for multiple PHP application servers?",
+        "a": "Use a shared cache backend such as Redis so all application instances access the same cached values. Define cache keys carefully, include tenant or user context where required, set suitable TTLs and establish invalidation rules. Protect against cache stampedes with locking or request coalescing, and monitor hit rates, memory use and eviction. Ensure critical correctness does not depend solely on potentially stale cached data.",
+        "explain": "Distributed caching allows multiple PHP servers to reuse shared cached information.",
+        "example": "$products = Cache::remember('catalog:active:v1', 300, function () {\n    return Product::where('active', true)->get();\n});",
+        "keywords": "distributed cache, Redis, TTL, cache invalidation, cache stampede, horizontal scaling",
+        "tip": "Explain cache invalidation and the risk of returning stale information after database updates.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a rate limiter for a PHP API?",
+        "a": "Rate limiting restricts how many requests a client can make within a defined interval. Use a shared store such as Redis when multiple application servers are involved. Common algorithms include fixed windows, sliding windows and token buckets. Identify clients using an appropriate authenticated user or trusted client identifier, return HTTP 429 when limits are exceeded and include Retry-After where suitable.",
+        "explain": "Rate limiting prevents excessive API usage and helps protect application resources.",
+        "example": "A login endpoint might permit five unsuccessful attempts per account within a defined time window before requiring a cooldown or additional verification.",
+        "keywords": "rate limiting, Redis, HTTP 429, token bucket, sliding window, brute force protection",
+        "tip": "Explain why rate limiting should consider both IP addresses and authenticated accounts where appropriate.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP application that supports multiple languages?",
+        "a": "Separate user-facing text from application logic and store translations in language files or a translation management system. Determine locale through user preference or an approved application policy, and use a translation service or framework localization functions. Handle pluralization, date and number formatting, Unicode and right-to-left layouts where required. Store user-generated content separately from translation keys.",
+        "explain": "Internationalization allows one PHP application to display localized content for different languages.",
+        "example": "Laravel: __('messages.welcome')\n\nmessages.php:\nreturn ['welcome' => 'Welcome to our website'];",
+        "keywords": "internationalization, localization, i18n, translation files, locale, Unicode",
+        "tip": "Distinguish internationalization from localization and mention that translation is more than replacing individual words.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement an event-driven architecture in a Laravel application?",
+        "a": "Separate important business events from the actions that respond to them. For example, an OrderPlaced event can trigger listeners for email notifications, analytics and inventory-related workflows. Dispatch synchronous or queued listeners depending on the requirements, maintain transactional consistency and use idempotency where duplicate delivery is possible. Avoid putting unrelated business logic into a single controller.",
+        "explain": "Event-driven architecture lets separate application components react to important business events.",
+        "example": "OrderService creates an order and dispatches OrderPlaced. Separate listeners send a confirmation email and publish an analytics event.",
+        "keywords": "Laravel events, listeners, event-driven architecture, queues, decoupling, idempotency",
+        "tip": "Explain the difference between an event describing something that happened and a command requesting an action.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you maintain consistency between MySQL and an external payment service?",
+        "a": "A MySQL transaction cannot normally include an atomic commit with an independent external payment provider. Use a state-based workflow or saga pattern. Create a pending order transactionally, initiate payment using an idempotency key, and update the order based on verified payment results or webhooks. Implement timeout recovery, reconciliation jobs, compensation actions and clear states such as pending, authorized, paid, failed and refunded.",
+        "explain": "Distributed payment workflows need explicit states and recovery mechanisms because separate systems cannot share one ordinary database transaction.",
+        "example": "Order created as PENDING → Payment initiated → Verified webhook received → Order marked PAID. If payment fails, keep a FAILED state and handle inventory release.",
+        "keywords": "distributed transactions, saga pattern, payment reconciliation, idempotency, webhooks, order states",
+        "tip": "Explain why a successful local database commit does not guarantee that the external payment succeeded.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a zero-downtime deployment for a PHP application?",
+        "a": "Use immutable release directories or container images and deploy a new application version alongside the currently active version. Install dependencies, validate configuration, run compatible database migrations and warm caches before switching traffic. Use a load balancer or atomic symlink switch to direct traffic to the new release. Ensure PHP-FPM workers and OPcache recognize the new code, monitor health and keep the previous release available for rollback.",
+        "explain": "Zero-downtime deployment switches users to a tested release without taking the application offline.",
+        "example": "A deployment pipeline can build release-2026-11-26, run tests, prepare it, update the current symlink and gracefully reload PHP-FPM.",
+        "keywords": "zero-downtime deployment, release management, PHP-FPM, OPcache, migrations, rollback",
+        "tip": "Mention backward-compatible database migrations and graceful handling of long-running requests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle backward compatibility when changing a PHP API response?",
+        "a": "Avoid removing or renaming existing fields unexpectedly because current clients may depend on them. Add new optional fields where possible, maintain existing semantics and document changes. For breaking changes, introduce a new API version or a controlled deprecation period. Use contract tests and monitor client usage before removing old behavior.",
+        "explain": "Backward compatibility ensures existing frontend and third-party clients continue working after API changes.",
+        "example": "Keep the existing total field while introducing total_amount as a new documented field in a versioned endpoint, then deprecate the old field through a planned migration.",
+        "keywords": "API versioning, backward compatibility, deprecation, contract testing, response schema",
+        "tip": "Explain how you would communicate a breaking API change to frontend and mobile teams.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot a PHP-FPM server where requests are waiting even though CPU usage is low?",
+        "a": "Check PHP-FPM status information for active processes, idle processes and listen queue length. Inspect max_children limits, slow logs, worker timeouts and memory usage. Low CPU with queued requests may indicate workers are blocked on database queries, external HTTP calls, file operations or insufficient worker capacity. Profile blocking operations and tune process counts based on available memory rather than increasing max_children blindly.",
+        "explain": "A PHP-FPM queue can grow because workers are blocked or insufficient even when the CPU is not fully utilized.",
+        "example": "Inspect PHP-FPM status and slow logs, then correlate long-running requests with MySQL query times and external API latency.",
+        "keywords": "PHP-FPM, max_children, listen queue, slowlog, worker saturation, blocking I/O",
+        "tip": "Mention the trade-off between increasing worker capacity and the memory consumed by each PHP process.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement observability for a production PHP application?",
+        "a": "Combine structured application logs, infrastructure metrics and distributed tracing where appropriate. Track request rate, latency percentiles, error rates, database query performance, queue depth, PHP-FPM saturation and external dependency failures. Use correlation IDs to connect logs across requests and services. Configure alerts for actionable problems and protect logs from containing credentials or sensitive personal information.",
+        "explain": "Observability helps developers understand application health and investigate production failures.",
+        "example": "A request can carry a correlation ID through the PHP controller, database operation, queue dispatch and external API call.",
+        "keywords": "observability, logging, metrics, tracing, correlation ID, APM, monitoring",
+        "tip": "Explain the three pillars of observability: logs, metrics and traces.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you use static analysis to improve a large PHP codebase?",
+        "a": "Use tools such as PHPStan or Psalm to identify type errors, invalid method calls, unreachable code and potential defects without executing every code path. Add type declarations, improve PHPDoc annotations and gradually increase analysis strictness. Integrate analysis into CI so new problems are detected before merging. Resolve baseline issues incrementally instead of ignoring all existing findings.",
+        "explain": "Static analysis detects many coding problems before the application runs.",
+        "example": "composer require --dev phpstan/phpstan\nvendor/bin/phpstan analyse app --level=5",
+        "keywords": "PHPStan, Psalm, static analysis, type safety, PHPDoc, CI",
+        "tip": "Explain how static analysis complements rather than replaces unit and integration tests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a modular PHP application using SOLID principles?",
+        "a": "Organize application responsibilities into focused components and apply SOLID principles where they improve maintainability. Use single-responsibility classes, abstractions for interchangeable dependencies, interface segregation and dependency inversion. Avoid unnecessary abstractions and ensure modules communicate through clear interfaces. Use dependency injection and automated tests to verify each module independently.",
+        "explain": "SOLID principles help make PHP applications easier to extend, test and maintain.",
+        "example": "An OrderService can depend on a PaymentGateway interface rather than directly constructing a Razorpay or Stripe client.",
+        "keywords": "SOLID, single responsibility, open-closed, Liskov substitution, interface segregation, dependency inversion",
+        "tip": "Prepare one practical PHP example for at least three SOLID principles.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement secure password storage for a large PHP application?",
+        "a": "Use password_hash() with PASSWORD_DEFAULT or an explicitly selected supported password hashing algorithm such as Argon2id when available and appropriate. Verify passwords using password_verify() and rehash them when needed with password_needs_rehash(). Do not store plain-text passwords or use fast general-purpose hashes such as MD5 or SHA-1 for password storage. Protect password reset flows and avoid logging credentials.",
+        "explain": "Secure password storage uses purpose-built adaptive hashing rather than reversible encryption or fast hashes.",
+        "example": "$hash = password_hash($password, PASSWORD_DEFAULT);\n\nif (password_verify($submittedPassword, $hash)) {\n    if (password_needs_rehash($hash, PASSWORD_DEFAULT)) {\n        $hash = password_hash($submittedPassword, PASSWORD_DEFAULT);\n    }\n}",
+        "keywords": "password_hash, password_verify, Argon2id, bcrypt, password_needs_rehash, adaptive hashing",
+        "tip": "Explain why password hashing should be slow and why a separate manual salt is usually unnecessary with password_hash().",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a secure authentication system for both web and mobile clients?",
+        "a": "Use an authentication approach suited to each client. Browser applications can use secure server-side sessions with HttpOnly, Secure and appropriate SameSite cookies, along with CSRF protection. Mobile clients commonly use short-lived access tokens and carefully managed refresh tokens. Enforce authorization on every request, rotate refresh tokens, detect token reuse and provide revocation mechanisms. Use HTTPS and avoid storing sensitive credentials in insecure client storage.",
+        "explain": "Web and mobile authentication require different token and session handling strategies while sharing backend authorization rules.",
+        "example": "A mobile client sends Authorization: Bearer access_token, while a browser client authenticates through a protected session cookie.",
+        "keywords": "web authentication, mobile authentication, sessions, access tokens, refresh tokens, OAuth 2.0",
+        "tip": "Explain why a browser cookie-based session and a mobile bearer-token flow have different security requirements.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement data encryption for sensitive information in a PHP application?",
+        "a": "First determine whether the data needs encryption at rest, in transit or both. Use HTTPS for transport, database or storage encryption for infrastructure-level protection, and authenticated application-level encryption when the threat model requires it. PHP provides OpenSSL functions, but developers should use authenticated encryption modes such as AES-GCM with secure nonce handling and keep encryption keys outside the database in a managed secret or key-management system.",
+        "explain": "Encryption protects sensitive data from unauthorized access when it is stored or transmitted.",
+        "example": "$iv = random_bytes(12);\n$tag = '';\n$ciphertext = openssl_encrypt($plaintext, 'aes-256-gcm', $key, OPENSSL_RAW_DATA, $iv, $tag);",
+        "keywords": "PHP encryption, OpenSSL, AES-GCM, encryption at rest, HTTPS, key management",
+        "tip": "Explain why encryption keys should not be stored alongside the encrypted database values.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a bulk import of one million records in PHP?",
+        "a": "Process the source file incrementally rather than loading it into one large array. Validate rows, normalize data, detect duplicates and insert records in manageable batches using prepared statements or database bulk-loading features where appropriate. Use transactions per batch, track import progress, record rejected rows and allow safe resumption through checkpoints. Move the operation to a background worker and monitor memory, database load and processing time.",
+        "explain": "Large imports require streaming, batching, validation and resumable processing.",
+        "example": "Read 1,000 CSV rows at a time, validate them, insert the valid batch in a transaction and store the last successfully processed row number.",
+        "keywords": "bulk import, CSV, batch inserts, streaming, transactions, background jobs, resumability",
+        "tip": "Mention that one enormous transaction may hold locks too long and consume excessive database resources.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a reporting module that generates large Excel or CSV reports?",
+        "a": "Generate reports asynchronously for large datasets. Query only required fields, process records in chunks or through database cursors where supported, and stream CSV output when possible. For Excel files, use a suitable library such as PhpSpreadsheet while considering its memory usage. Store generated files privately, provide authorized download links and expire temporary report files.",
+        "explain": "Large reports should be generated efficiently in the background instead of blocking a normal HTTP request.",
+        "example": "A queued Laravel job can process orders in batches, write CSV rows to a temporary file and save the report location for the user.",
+        "keywords": "report generation, PhpSpreadsheet, CSV streaming, chunking, queues, file storage",
+        "tip": "Explain why CSV streaming may be more memory-efficient than building a large spreadsheet object.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a reliable inventory reservation system in PHP?",
+        "a": "Separate available stock from reserved stock and define a reservation expiry policy. When a customer begins checkout, atomically reserve inventory using a transaction and row locking or conditional updates. Associate reservations with unique order identifiers and expiration times. Confirm the reservation after verified payment, release expired or failed reservations through background jobs and make each transition idempotent.",
+        "explain": "Inventory reservation temporarily holds stock for a customer and prevents simultaneous purchases from overselling it.",
+        "example": "available_stock = 20, reserved_stock = 3. A new reservation moves one unit from available to reserved, and a successful payment converts the reservation into a completed sale.",
+        "keywords": "inventory reservation, concurrency, transactions, stock management, expiry, background jobs",
+        "tip": "Explain how reservation expiry and payment delays are handled without releasing stock incorrectly.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a memory leak in a long-running PHP queue worker?",
+        "a": "Measure memory usage after each job and identify whether it continually increases. Inspect retained objects, large static collections, unclosed resources, event listeners, accumulated data and third-party libraries. Process jobs in smaller batches, release references, close resources and use worker recycling limits such as Laravel's queue worker memory or job-count options. Reproduce the issue with realistic jobs and confirm memory stabilizes.",
+        "explain": "Long-running PHP workers need careful resource management because objects and references can remain alive across jobs.",
+        "example": "php artisan queue:work --memory=256 --max-jobs=1000",
+        "keywords": "memory leak, queue worker, long-running process, garbage collection, memory profiling, worker recycling",
+        "tip": "Explain that increasing the memory limit does not necessarily fix retained objects or resource leaks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement database read/write separation in a PHP application?",
+        "a": "Configure the application with a primary database connection for writes and one or more read replicas for eligible read operations. Route INSERT, UPDATE, DELETE and consistency-sensitive reads to the primary, while distributing suitable read-only queries across replicas. Account for replication lag, transaction behavior, connection failures and failover. Monitor replica health and avoid assuming that every read can safely use a replica immediately after a write.",
+        "explain": "Read/write separation distributes database workloads between a primary database and read replicas.",
+        "example": "An order-creation operation writes to the primary database, while a historical analytics report reads from a replica.",
+        "keywords": "read replicas, write primary, database replication, replication lag, load distribution",
+        "tip": "Explain the read-after-write consistency problem caused by replication lag.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a secure admin panel for a PHP application?",
+        "a": "Protect admin routes with server-side authentication and explicit authorization policies. Use least-privilege permissions, MFA for privileged users, secure sessions, CSRF protection, rate limits and audit logging. Validate every action on the server, restrict file uploads and exports, protect sensitive configuration and monitor unusual administrative activity. Do not rely on hidden navigation links or frontend role checks.",
+        "explain": "An admin panel needs stronger access controls because it exposes sensitive application operations.",
+        "example": "A Laravel route group can use auth middleware and an authorization middleware or policy that requires the manage-users permission.",
+        "keywords": "admin panel, RBAC, MFA, authorization, audit logs, CSRF, least privilege",
+        "tip": "Discuss the principle of least privilege and the need to audit sensitive administrator actions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP application that integrates with multiple third-party APIs?",
+        "a": "Create separate adapter or client classes for each external provider and expose consistent application-level interfaces. Centralize authentication, timeouts, request validation, response mapping and error handling. Apply retry policies only to suitable transient failures, use circuit breakers where appropriate and record provider latency and failures. Keep credentials in secure configuration and use mock clients for testing.",
+        "explain": "A provider abstraction prevents external API details from spreading throughout the PHP codebase.",
+        "example": "A ShippingProvider interface can be implemented by separate FedExShippingClient and DelhiveryShippingClient classes.",
+        "keywords": "API integration, adapter pattern, external services, timeout, circuit breaker, dependency injection",
+        "tip": "Explain how the application can switch providers without rewriting its order-management business logic.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP application for fault tolerance when Redis becomes unavailable?",
+        "a": "First classify which operations depend on Redis and whether Redis is essential for correctness or only for performance. For optional caches, fall back to the database or recomputation when safe, while protecting the database from sudden load spikes. For queues or distributed locks, use a controlled failure mode rather than silently bypassing important guarantees. Monitor Redis health, configure suitable timeouts and recovery procedures, and test the degraded mode.",
+        "explain": "Fault-tolerant applications continue safely or fail clearly when a supporting service becomes unavailable.",
+        "example": "If a product cache lookup fails, the application may retrieve the product from MySQL and repopulate Redis. It should not bypass a required distributed lock during a critical stock operation.",
+        "keywords": "fault tolerance, Redis outage, graceful degradation, fallback, distributed locks, circuit breaker",
+        "tip": "Distinguish between cache failure, which may permit fallback, and coordination failure, which may require stopping an operation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a database schema change without breaking an older PHP application instance?",
+        "a": "Use an expand-and-contract migration strategy. First add new nullable columns or tables without removing existing structures. Deploy application code that can work with both the old and new schema, backfill data, then switch all application instances to the new fields. Only after confirming compatibility should obsolete columns or constraints be removed in a separate deployment.",
+        "explain": "Backward-compatible migrations allow old and new application versions to run safely during a rolling deployment.",
+        "example": "Add a new full_name column, populate it from first_name and last_name, deploy code that supports both formats, and remove old columns only after all instances have migrated.",
+        "keywords": "expand and contract, schema migration, backward compatibility, rolling deployment, database",
+        "tip": "Explain why application and database changes should not always be deployed as one irreversible operation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a PHP application before releasing it to production?",
+        "a": "Use multiple test levels, including unit tests, integration tests, API tests and end-to-end tests for important user workflows. Run static analysis, coding standards checks, dependency vulnerability scans and database migration tests in CI. Test authentication, authorization, validation, payment flows and failure scenarios. Perform performance and security testing according to risk, then verify deployment health checks and rollback procedures.",
+        "explain": "A release testing strategy checks application behavior, integrations, code quality, security and operational readiness.",
+        "example": "A CI pipeline can run Composer validation, PHPUnit, PHPStan, migration tests and API integration tests before building a release.",
+        "keywords": "PHPUnit, CI/CD, static analysis, integration tests, security testing, regression testing",
+        "tip": "Explain the difference between automated test coverage and actual confidence in application behavior.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP application that processes bank reconciliation files?",
+        "a": "Create a secure import pipeline that accepts authorized files, validates their format and parses records incrementally. Normalize transaction identifiers, dates, amounts and reference fields. Match imported records with internal transactions using reliable identifiers and controlled matching rules. Flag unmatched or duplicate entries for review, maintain audit trails and use database transactions for reconciliation status updates. Protect imported files and retain processing summaries.",
+        "explain": "Bank reconciliation compares external transaction records with internal financial records and identifies differences.",
+        "example": "Match a bank statement transaction reference UPI123 with an internal payment reference UPI123, then mark the internal transaction as reconciled only after validation.",
+        "keywords": "bank reconciliation, CSV import, transaction matching, duplicate detection, audit trail, financial records",
+        "tip": "Mention amount precision, duplicate imports, unmatched transactions and human review for ambiguous matches.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimize a PHP application that generates thousands of PDFs every day?",
+        "a": "Move PDF generation into background workers and use an appropriate library such as Dompdf, TCPDF or mPDF depending on layout and performance requirements. Optimize templates, images, fonts and page complexity. Process jobs in controlled batches, monitor worker memory and timeouts, and store generated documents in private object storage. Avoid regenerating unchanged documents when cached or versioned output is acceptable.",
+        "explain": "PDF generation should be asynchronous and resource-controlled to avoid slowing down normal application requests.",
+        "example": "A queued job receives an invoice ID, retrieves the required data, generates the PDF, uploads it to private storage and saves the document reference.",
+        "keywords": "PDF generation, Dompdf, TCPDF, mPDF, queue workers, memory optimization, object storage",
+        "tip": "Explain how you would select a PDF library based on HTML support, output complexity and performance.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an API endpoint returning incorrect data only for certain users?",
+        "a": "Compare the failing and successful requests, including authentication context, tenant, roles, query parameters, locale and feature flags. Inspect authorization policies, data filters, cached keys and database records. Check for missing tenant scoping, stale cache entries, incorrect joins and timezone-related logic. Reproduce the issue using a test account with the same permissions and add a regression test.",
+        "explain": "User-specific data problems often arise from permissions, filtering, tenant isolation or caching differences.",
+        "example": "If a Redis cache key uses only products:list, users from different tenants may receive the same cached product list. Include the tenant identifier in the key and enforce tenant filtering in the query.",
+        "keywords": "data inconsistency, tenant isolation, authorization, cache keys, debugging, regression tests",
+        "tip": "Mention privacy risks when cached data is accidentally shared across users or tenants.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a production bug that corrupts order totals?",
+        "a": "First stop or limit the affected operation if corruption is ongoing, then preserve relevant logs and identify affected orders. Reproduce the calculation with representative data and inspect rounding, discount, tax, currency and concurrency logic. Correct the underlying code and data through an audited recovery process. Add database and business-rule validation, regression tests and reconciliation checks before restoring full operation.",
+        "explain": "Financial data corruption requires immediate containment, accurate diagnosis and carefully verified data recovery.",
+        "example": "Check whether tax was calculated on the discounted amount or original amount according to the business rule, and compare stored order totals against line-item calculations.",
+        "keywords": "production incident, order totals, decimal precision, tax calculation, data recovery, audit",
+        "tip": "Prioritize containment and data integrity before discussing a code fix.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a role-based approval workflow for employee expense claims using PHP?",
+        "a": "Model the workflow with explicit states such as draft, submitted, manager_approved, finance_approved, rejected and paid. Define which roles can perform each transition and validate those transitions on the server. Store decisions, timestamps and comments in an approval history table. Use transactions when updating claim status and recording approval history, and send notifications asynchronously.",
+        "explain": "An approval workflow manages controlled transitions between claim statuses according to user permissions.",
+        "example": "Employee submits claim → Manager approves → Finance verifies → Payment is recorded. A finance user should not be able to approve a claim outside the permitted workflow state.",
+        "keywords": "approval workflow, state machine, RBAC, audit trail, transactions, notifications",
+        "tip": "Explain why allowed state transitions should be explicitly defined rather than handled through arbitrary status updates.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a distributed lock in PHP when several servers process the same task?",
+        "a": "Use a shared coordination system such as Redis with an atomic lock acquisition operation and a unique owner token. Set a bounded expiry so abandoned locks can eventually be released, and only allow the owner to release its lock. Consider lease renewal and fencing tokens for long-running or critical operations because a lock can expire while a worker is still running. Prefer database constraints or atomic operations when they provide a simpler correctness guarantee.",
+        "explain": "Distributed locks coordinate work across multiple application instances to prevent overlapping execution.",
+        "example": "A worker acquires a Redis lock for generate-monthly-report with a unique token and expiry, performs the task and releases it only if the stored token still matches.",
+        "keywords": "distributed lock, Redis, concurrency, lock expiry, fencing token, atomic operations",
+        "tip": "Mention why a simple lock key without ownership verification can allow one worker to release another worker's lock.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a PHP microservice that communicates with other services?",
+        "a": "Define a clear service boundary and own the data and business rules belonging to that service. Expose versioned APIs or use asynchronous messaging for appropriate workflows. Add timeouts, retries, circuit breakers, authentication, observability and idempotency. Avoid distributed database access and tightly coupled synchronous chains. Document contracts and use integration tests to verify communication between services.",
+        "explain": "A microservice owns a specific business capability and communicates with other services through defined contracts.",
+        "example": "An Order Service can call an Inventory Service to reserve stock and publish an OrderCreated event for notification processing.",
+        "keywords": "microservices, service boundaries, REST, messaging, circuit breaker, distributed systems",
+        "tip": "Explain the trade-off between microservices and a well-structured modular monolith.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle timezone differences in a PHP application used across India and other countries?",
+        "a": "Store timestamps in UTC where practical, convert them to the user's selected timezone for display and accept timezone-aware inputs. Use DateTimeImmutable and DateTimeZone for explicit date handling. Store business dates separately when they represent a local calendar date rather than a global instant. Account for daylight-saving transitions in regions that observe them.",
+        "explain": "Consistent timezone handling prevents incorrect dates and times across different locations.",
+        "example": "<?php\n$date = new DateTimeImmutable('2026-11-26 12:00:00', new DateTimeZone('UTC'));\n$indiaTime = $date->setTimezone(new DateTimeZone('Asia/Kolkata'));\necho $indiaTime->format('Y-m-d H:i:s');\n?>",
+        "keywords": "DateTimeImmutable, DateTimeZone, UTC, Asia/Kolkata, timezone conversion, daylight saving",
+        "tip": "Distinguish a timestamp representing an instant from a business date such as an invoice date.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a secure passwordless login system in PHP?",
+        "a": "Use a secure identity verification mechanism such as magic links or one-time codes sent to a previously verified contact channel. Generate cryptographically random tokens, store their hashes with short expiry times and single-use status, and rate-limit requests and verification attempts. Verify the token before creating an authenticated session, regenerate the session ID and prevent account enumeration through consistent responses.",
+        "explain": "Passwordless authentication verifies account ownership through a secure temporary login mechanism.",
+        "example": "Generate a random token, email the link containing the token, store its hash and expiry in the database, then verify and invalidate it when the link is used.",
+        "keywords": "passwordless authentication, magic links, OTP, random_bytes, token expiry, session security",
+        "tip": "Discuss account enumeration, token replay, rate limiting and protection of email accounts.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement secure logging while complying with privacy requirements?",
+        "a": "Define which events must be logged and classify personal and confidential data. Use structured logs with timestamps, correlation identifiers and relevant technical context. Mask or exclude passwords, access tokens, payment credentials and unnecessary personal information. Restrict access, encrypt log storage where appropriate, define retention periods and support deletion or anonymization requirements according to applicable law and policy.",
+        "explain": "Secure logging provides operational visibility without unnecessarily exposing confidential information.",
+        "example": "Log user_id=101 and action=LOGIN_FAILED rather than logging the submitted password or full authentication token.",
+        "keywords": "privacy, secure logging, data masking, retention, personal information, audit",
+        "tip": "Mention data minimization and explain that application logs should not become an uncontrolled copy of the database.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a high-availability PHP application deployment?",
+        "a": "Run multiple PHP application instances across suitable infrastructure and distribute requests through redundant load balancers. Keep application instances stateless where possible, use shared session and cache services, configure database replication and backups, and deploy health checks and monitoring. Define failover procedures for databases and dependencies, and test infrastructure recovery regularly. Availability targets should guide architecture and operational investment.",
+        "explain": "High availability minimizes downtime by avoiding single points of failure and enabling recovery when components fail.",
+        "example": "Two PHP-FPM application instances behind a load balancer can continue serving requests when one instance becomes unavailable, provided shared dependencies remain healthy.",
+        "keywords": "high availability, load balancer, redundancy, failover, health checks, disaster recovery",
+        "tip": "Explain that multiple PHP servers do not provide full high availability if the database or another critical dependency remains a single point of failure.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you approach a PHP developer project where requirements are incomplete or frequently changing?",
+        "a": "Clarify the core business objective, identify stakeholders and document assumptions and acceptance criteria. Break requirements into small deliverable features, confirm API contracts and data models early, and use version control and automated tests to reduce regression risk. Demonstrate working increments, gather feedback and manage scope changes transparently. For risky requirements, build a small proof of concept before committing to a full implementation.",
+        "explain": "A structured iterative approach helps developers manage changing requirements without losing control of quality or scope.",
+        "example": "For an employee management application, deliver authentication and employee CRUD first, then add approval workflows and reporting after confirming those requirements.",
+        "keywords": "requirements analysis, acceptance criteria, agile development, iterative delivery, testing, scope management",
+        "tip": "Use a PHP project example and explain how you turn an unclear requirement into testable acceptance criteria.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you explain and demonstrate a complete PHP developer project during a technical interview?",
+        "a": "Present the project's business objective, target users, architecture, PHP version, framework, database design and your specific responsibilities. Explain important modules, request flow, authentication, CRUD operations, validation, database relationships and integrations. Discuss one technical challenge, how you diagnosed it and the solution. Finish with testing, deployment and possible improvements. Be prepared to explain the code you personally wrote.",
+        "explain": "A strong project explanation demonstrates practical development skills and the reasoning behind technical decisions.",
+        "example": "For an employee management system, explain how an admin creates employees, how PDO or Eloquent stores records, how role permissions protect routes and how pagination handles employee listings.",
+        "keywords": "PHP project, architecture, database design, CRUD, authentication, deployment, problem solving",
+        "tip": "Be honest about your individual contribution and prepare to explain the database schema and important code paths without relying on memorized descriptions.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1793 @@
+{
+  "role": "Java Developer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is Java?",
+        "a": "Java is a high-level, object-oriented, class-based programming language developed by Sun Microsystems. It is designed to be platform-independent through the Java Virtual Machine (JVM). Java is widely used for enterprise applications, backend development, Android applications, banking systems and web services.",
+        "explain": "Java allows developers to write code once and run it on different platforms that support a JVM.",
+        "example": "A Java application developed on Windows can run on Linux without changing its source code, provided a compatible JVM is available.",
+        "keywords": "Java, object-oriented programming, platform independence, JVM, backend development",
+        "tip": "Mention Java's platform independence, object-oriented nature and JVM when explaining its main features.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main features of Java?",
+        "a": "Java has several important features: platform independence, object-oriented programming, automatic memory management, strong type checking, multithreading, security, exception handling, portability and a large standard library. Its bytecode execution model allows compiled programs to run on different operating systems using compatible JVM implementations.",
+        "explain": "Java provides portability, security, reliability and tools for developing large applications.",
+        "example": "A Java enterprise application can use multithreading to handle multiple customer requests simultaneously.",
+        "keywords": "platform independent, OOP, multithreading, security, garbage collection, portability",
+        "tip": "Explain at least five features and briefly describe how each helps developers.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Why is Java called platform-independent?",
+        "a": "Java is called platform-independent because its source code is compiled into bytecode instead of directly into machine-specific instructions. This bytecode can execute on any operating system that has a compatible Java Virtual Machine. The JVM translates bytecode into instructions suitable for the underlying machine.",
+        "explain": "Java bytecode can run on different operating systems through their respective JVM implementations.",
+        "example": "javac Hello.java generates Hello.class, which can be executed using java Hello on Windows or Linux.",
+        "keywords": "platform independence, bytecode, JVM, compiler, portability",
+        "tip": "Explain the phrase Write Once, Run Anywhere and mention the role of bytecode and JVM.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between JDK, JRE and JVM?",
+        "a": "JDK stands for Java Development Kit and contains development tools such as the compiler, debugger and runtime components. JRE traditionally refers to the runtime environment containing the JVM and libraries required to run Java applications. JVM is the virtual machine that executes Java bytecode. Modern Java distributions may package these components differently, and a separate JRE is not always provided.",
+        "explain": "JDK is used to develop Java applications, while the JVM executes their bytecode.",
+        "example": "The javac command belongs to the development tools, whereas the java command launches a Java application.",
+        "keywords": "JDK, JRE, JVM, compiler, runtime environment, bytecode",
+        "tip": "Remember: JDK is for development, JVM is for execution, and JRE is the traditional runtime package.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the JVM in Java?",
+        "a": "The Java Virtual Machine is an abstract computing machine that executes Java bytecode. It loads class files, verifies bytecode, manages runtime memory, performs execution through an interpreter and Just-In-Time compiler, and supports garbage collection. Different operating systems have JVM implementations designed for their environments.",
+        "explain": "The JVM is responsible for running Java bytecode and managing its execution.",
+        "example": "When you execute java Main, the JVM loads Main.class and executes its bytecode.",
+        "keywords": "JVM, bytecode execution, class loader, JIT compiler, garbage collection",
+        "tip": "Mention class loading, bytecode execution, memory management and garbage collection.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Java and JavaScript?",
+        "a": "Java is a general-purpose, statically typed programming language commonly used for backend systems, enterprise applications and Android development. JavaScript is a dynamically typed language primarily used for browser-based interactions and server-side development through environments such as Node.js. They have different language designs, runtime environments and ecosystems.",
+        "explain": "Java and JavaScript are different programming languages despite having similar names.",
+        "example": "Java with Spring Boot can build REST APIs, while JavaScript can create interactive browser interfaces.",
+        "keywords": "Java, JavaScript, static typing, dynamic typing, backend, frontend",
+        "tip": "Compare their typing systems, common uses and execution environments instead of focusing only on their names.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a class in Java?",
+        "a": "A class is a blueprint or template used to create objects. It defines fields that represent data and methods that describe behaviour. A class can also contain constructors, nested classes, static members and other declarations.",
+        "explain": "A class defines the properties and behaviours that its objects can have.",
+        "example": "class Car { String brand; void start() { System.out.println(\"Car started\"); } }",
+        "keywords": "class, fields, methods, objects, blueprint, Java",
+        "tip": "Explain the relationship between a class and an object with a simple real-world example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an object in Java?",
+        "a": "An object is an instance of a class. It has identity, state and behaviour. Its state is represented by fields, while its behaviour is represented by methods. Objects are typically created using the new keyword, although other creation mechanisms also exist.",
+        "explain": "An object is a usable instance created from a class.",
+        "example": "Car myCar = new Car(); creates a Car object and stores its reference in myCar.",
+        "keywords": "object, instance, state, behaviour, new keyword, reference",
+        "tip": "Use a class as a blueprint and an object as the actual item created from that blueprint.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the four pillars of object-oriented programming?",
+        "a": "The four pillars are encapsulation, inheritance, polymorphism and abstraction. Encapsulation protects data through controlled access. Inheritance allows a class to reuse another class's behaviour. Polymorphism enables different implementations through a common interface or parent type. Abstraction hides implementation details and exposes essential functionality.",
+        "explain": "These four concepts help developers build reusable, maintainable and well-organised applications.",
+        "example": "A Payment interface can have UPI, Card and NetBanking implementations, demonstrating abstraction and polymorphism.",
+        "keywords": "OOP, encapsulation, inheritance, polymorphism, abstraction",
+        "tip": "Prepare one practical example for each pillar rather than memorising only definitions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is encapsulation in Java?",
+        "a": "Encapsulation is the process of combining data and related methods within a class while controlling access to its internal state. It is commonly implemented using private fields and public getter and setter methods. This allows a class to validate changes and maintain data consistency.",
+        "explain": "Encapsulation protects class data by controlling how other classes access or modify it.",
+        "example": "class Employee { private double salary; public void setSalary(double s) { if(s >= 0) salary = s; } public double getSalary() { return salary; } }",
+        "keywords": "encapsulation, private variables, getters, setters, data hiding",
+        "tip": "Explain why private fields are useful and how validation can be performed through methods.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is inheritance in Java?",
+        "a": "Inheritance allows one class to acquire accessible fields and methods from another class. The existing class is called the superclass, and the derived class is called the subclass. Java supports single, multilevel and hierarchical class inheritance, but not multiple inheritance through classes.",
+        "explain": "Inheritance helps reuse and extend existing class functionality.",
+        "example": "class Animal { void eat() {} } class Dog extends Animal { void bark() {} }",
+        "keywords": "inheritance, extends, superclass, subclass, code reusability",
+        "tip": "Explain the extends keyword and clarify that Java classes cannot directly extend multiple classes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is polymorphism in Java?",
+        "a": "Polymorphism means one interface or reference type can represent objects with different behaviours. Java supports compile-time polymorphism through method overloading and runtime polymorphism through method overriding. Runtime polymorphism allows the JVM to select an overridden instance method based on the actual object type.",
+        "explain": "Polymorphism allows the same method call to produce different behaviour depending on the object.",
+        "example": "Animal a = new Dog(); a.sound(); calls Dog's overridden sound() method when Dog provides that implementation.",
+        "keywords": "polymorphism, method overloading, method overriding, runtime binding",
+        "tip": "Clearly distinguish compile-time polymorphism from runtime polymorphism.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is abstraction in Java?",
+        "a": "Abstraction means exposing essential functionality while hiding unnecessary implementation details. Java supports abstraction through abstract classes and interfaces. An abstract class can contain implemented and abstract methods, while interfaces define contracts and can also contain default, static and private methods.",
+        "explain": "Abstraction focuses on what an object does rather than how it performs the operation.",
+        "example": "A Payment interface defines pay(double amount), while UpiPayment implements the actual payment process.",
+        "keywords": "abstraction, abstract class, interface, implementation hiding",
+        "tip": "Use a payment or vehicle example to demonstrate the difference between an interface and its implementation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between an abstract class and an interface?",
+        "a": "An abstract class can maintain instance state, constructors, abstract methods and concrete methods. An interface primarily defines a contract and supports abstract, default, static and private methods. A class can extend only one class but can implement multiple interfaces. Use an abstract class for closely related types sharing state or implementation and interfaces for common capabilities.",
+        "explain": "Abstract classes share a common base, while interfaces define capabilities that different classes can implement.",
+        "example": "abstract class Vehicle { abstract void start(); } interface Electric { void charge(); }",
+        "keywords": "abstract class, interface, implements, extends, multiple inheritance",
+        "tip": "Mention constructors, instance fields, method types and multiple interface implementation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a constructor in Java?",
+        "a": "A constructor is a special class member used to initialise an object when it is created. It has the same name as the class and does not declare a return type. Java supports no-argument and parameterised constructors. Constructors can be overloaded, and constructor chaining can be performed using this() or super().",
+        "explain": "A constructor initialises an object's state during object creation.",
+        "example": "class Student { String name; Student(String n) { name = n; } } Student s = new Student(\"Rahul\");",
+        "keywords": "constructor, initialization, parameterised constructor, this, super",
+        "tip": "Remember that constructors do not have return types, not even void.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a constructor and a method?",
+        "a": "A constructor initialises a newly created object, has the same name as its class and has no return type. A method performs a particular operation, can have any valid method name, may return a value and is called explicitly or through other program execution paths. Methods can be inherited and overridden, whereas constructors are not inherited.",
+        "explain": "Constructors initialise objects, while methods perform operations.",
+        "example": "Student(String name) is a constructor, whereas void display() is a method.",
+        "keywords": "constructor, method, initialization, return type, overriding",
+        "tip": "Compare their names, return types, purpose and inheritance behaviour.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the static keyword in Java?",
+        "a": "The static keyword declares a member that belongs to the class rather than individual instances. It can be used with fields, methods, initialisation blocks and nested classes. Static members are shared at the class level. A static method cannot directly access instance members without an object reference.",
+        "explain": "Static members belong to the class and are shared across its instances.",
+        "example": "class Counter { static int count = 0; Counter() { count++; } }",
+        "keywords": "static keyword, class variable, static method, shared memory",
+        "tip": "Explain the difference between static variables and instance variables.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the final keyword in Java?",
+        "a": "The final keyword restricts modification in different contexts. A final variable can be assigned only once. A final method cannot be overridden. A final class cannot be subclassed. For a final reference variable, the reference cannot be reassigned, but the referenced object's mutable state may still change.",
+        "explain": "Final prevents reassignment, method overriding or class inheritance depending on where it is used.",
+        "example": "final int MAX = 100; A class declared as final cannot be extended.",
+        "keywords": "final keyword, constant, method overriding, inheritance, immutable reference",
+        "tip": "Do not say that final automatically makes every referenced object immutable.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are access modifiers in Java?",
+        "a": "Java provides public, protected, package-private and private access levels. Public members are accessible wherever their containing type is accessible. Protected members are accessible within the same package and through subclass access rules. Package-private members are accessible within their package, while private members are accessible within their declaring top-level class and its permitted nested-class contexts.",
+        "explain": "Access modifiers control where classes, methods and variables can be accessed.",
+        "example": "private double balance; public double getBalance() { return balance; }",
+        "keywords": "public, private, protected, default, access control",
+        "tip": "Prepare a comparison of all four access levels, especially protected access.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are primitive data types in Java?",
+        "a": "Java has eight primitive data types: byte, short, int, long, float, double, char and boolean. Integer types represent whole numbers, floating-point types represent approximate decimal values, char represents a UTF-16 code unit and boolean represents true or false. Their sizes and value ranges are defined by the language, except boolean's storage representation is not specified as a fixed size.",
+        "explain": "Primitive types store basic values directly rather than object references.",
+        "example": "int age = 25; double salary = 25000.50; char grade = 'A'; boolean active = true;",
+        "keywords": "primitive types, int, double, char, boolean, data types",
+        "tip": "Memorise all eight primitive types and their common use cases.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between primitive and non-primitive data types?",
+        "a": "Primitive types represent basic values such as integers, characters and boolean values. Reference types refer to objects or arrays and include classes, interfaces, enums and arrays. Reference variables can hold null, while primitive variables cannot. Reference types can provide methods and behaviour associated with their objects.",
+        "explain": "Primitive variables hold basic values, whereas reference variables refer to objects.",
+        "example": "int number = 10; String name = \"Vishal\";",
+        "keywords": "primitive types, reference types, objects, memory, null",
+        "tip": "Use int and String to explain the distinction clearly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is type casting in Java?",
+        "a": "Type casting converts a value from one data type to another. Widening conversions, such as int to long, are generally automatic because the destination can represent the source range. Narrowing conversions, such as double to int, require explicit casting and may lose precision or information.",
+        "explain": "Type casting changes a value from one compatible data type to another.",
+        "example": "int a = 10; double b = a; double x = 10.8; int y = (int) x; // 10",
+        "keywords": "type casting, widening, narrowing, implicit conversion, explicit conversion",
+        "tip": "Explain why converting double to int can lose the decimal portion.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between == and equals() in Java?",
+        "a": "For primitive values, == compares their values. For reference values, == checks whether both references identify the same object. The equals() method checks logical equality according to the class implementation. Object's default equals() implementation uses identity comparison, but classes such as String override it to compare content.",
+        "explain": "Use == for reference identity and equals() for logical object equality.",
+        "example": "String a = new String(\"Java\"); String b = new String(\"Java\"); a == b is false, but a.equals(b) is true.",
+        "keywords": "equals, equality, reference comparison, object identity, String",
+        "tip": "This is a common source of mistakes. Always explain the difference between identity and content equality.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "Why is String immutable in Java?",
+        "a": "String objects are immutable, meaning their contents cannot be changed after creation. Operations that appear to modify a String create another String. Immutability supports safe sharing, predictable hashing, security and efficient string pooling. It also makes String suitable for use as a key in hash-based collections.",
+        "explain": "Once a String is created, its character content cannot be modified.",
+        "example": "String name = \"Java\"; name.concat(\" Developer\"); does not change name. Assigning the result is necessary.",
+        "keywords": "String, immutability, string pool, hash code, security",
+        "tip": "Explain that String methods return new String objects rather than modifying the original.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between String, StringBuilder and StringBuffer?",
+        "a": "String is immutable, so modifications create new String objects. StringBuilder is mutable and generally faster for repeated modifications in single-threaded code because it does not provide synchronized methods. StringBuffer is mutable and synchronizes its methods for thread-safe individual operations, though compound operations may still require external coordination.",
+        "explain": "Use String for fixed text, StringBuilder for efficient modifications and StringBuffer when synchronized operations are needed.",
+        "example": "StringBuilder sb = new StringBuilder(\"Java\"); sb.append(\" Developer\"); System.out.println(sb);",
+        "keywords": "String, StringBuilder, StringBuffer, mutable, immutable, synchronization",
+        "tip": "Focus on mutability, synchronization and performance differences.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Java String Pool?",
+        "a": "The String Pool is a specialised area of JVM-managed memory used to reuse interned String instances. String literals with the same content generally refer to the same pooled instance. The intern() method can return the canonical pooled representation of a String. Explicitly created strings using new may create separate objects.",
+        "explain": "The String Pool helps reduce duplicate String objects by reusing identical interned values.",
+        "example": "String a = \"Java\"; String b = \"Java\"; System.out.println(a == b); // true",
+        "keywords": "String Pool, intern, string literals, memory optimisation, JVM",
+        "tip": "Explain the difference between String literals and new String(\"Java\").",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an array in Java?",
+        "a": "An array is a fixed-length data structure that stores multiple values of the same component type. Elements are accessed using zero-based indexes. Arrays can store primitive values or references to objects and provide a length field to retrieve their size.",
+        "explain": "An array stores multiple values of one type using indexed positions.",
+        "example": "int[] marks = {80, 90, 75}; System.out.println(marks[0]); // 80",
+        "keywords": "array, indexing, fixed length, elements, length",
+        "tip": "Remember that Java arrays start at index zero and have a fixed length.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between an array and an ArrayList?",
+        "a": "An array has a fixed length after creation and can store primitives or references. ArrayList is a resizable collection from the Java Collections Framework and stores object references, using wrapper classes for primitive values. ArrayList offers methods such as add(), remove() and contains(), while arrays provide direct indexed access.",
+        "explain": "Arrays have fixed sizes, whereas ArrayLists can grow and shrink dynamically.",
+        "example": "int[] numbers = new int[5]; ArrayList<Integer> list = new ArrayList<>(); list.add(10);",
+        "keywords": "array, ArrayList, collections, fixed size, dynamic size, wrapper classes",
+        "tip": "Mention autoboxing when explaining why ArrayList<Integer> can store integer values.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a loop in Java? Explain its types.",
+        "a": "A loop repeatedly executes a block of code while a condition is satisfied or while elements remain in a sequence. Java supports for, enhanced for, while and do-while loops. The for loop is useful when iteration is controlled by a counter, while the enhanced for loop simplifies iteration over arrays and Iterable collections.",
+        "explain": "Loops help execute repetitive tasks without writing the same code multiple times.",
+        "example": "for (int i = 1; i <= 5; i++) { System.out.println(i); }",
+        "keywords": "for loop, while loop, do-while, enhanced for, iteration",
+        "tip": "Know when to use each loop and explain that do-while executes at least once.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between break and continue?",
+        "a": "The break statement immediately exits the nearest enclosing loop or switch statement. The continue statement skips the remaining statements in the current loop iteration and proceeds to the next iteration. Both can also be used with labels to affect an enclosing loop.",
+        "explain": "Break stops a loop, while continue skips one iteration.",
+        "example": "for (int i=1; i<=5; i++) { if(i==3) continue; System.out.println(i); } // Prints 1, 2, 4, 5",
+        "keywords": "break, continue, loops, iteration control",
+        "tip": "Use a short loop example to demonstrate their different execution behaviour.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is exception handling in Java?",
+        "a": "Exception handling is Java's mechanism for managing abnormal conditions during program execution. It uses try, catch, finally, throw and throws. Exceptions allow an application to handle errors gracefully, provide meaningful messages and perform necessary cleanup rather than terminating unexpectedly.",
+        "explain": "Exception handling helps applications respond safely when something goes wrong.",
+        "example": "try { int result = 10 / 0; } catch (ArithmeticException e) { System.out.println(\"Cannot divide by zero\"); }",
+        "keywords": "exception handling, try, catch, finally, throw, throws",
+        "tip": "Explain how exceptions differ from normal control flow and when a catch block is useful.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between checked and unchecked exceptions?",
+        "a": "Checked exceptions are verified by the compiler and must be caught or declared using throws. Unchecked exceptions are subclasses of RuntimeException or Error and do not require mandatory handling or declaration. Checked exceptions often represent recoverable external conditions, while unchecked exceptions frequently indicate programming errors or invalid assumptions.",
+        "explain": "Checked exceptions require compile-time handling, while unchecked exceptions do not.",
+        "example": "IOException is checked, whereas NullPointerException and ArithmeticException are unchecked.",
+        "keywords": "checked exception, unchecked exception, IOException, RuntimeException, compiler",
+        "tip": "Memorise examples from both categories and explain the compiler requirement.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between throw and throws?",
+        "a": "The throw keyword explicitly throws a particular Throwable object from a method or code block. The throws keyword appears in a method or constructor declaration to specify exceptions that may be propagated to the caller. The two keywords serve different purposes in exception handling.",
+        "explain": "Throw actually raises an exception, whereas throws declares possible exceptions.",
+        "example": "void validate(int age) throws Exception { if(age < 18) throw new Exception(\"Not eligible\"); }",
+        "keywords": "throw, throws, exception declaration, exception propagation",
+        "tip": "Remember that throw is used inside executable code and throws is used in a declaration.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a finally block in Java?",
+        "a": "A finally block is used to execute cleanup code after a try-catch structure, whether an exception occurs or not, subject to abnormal JVM termination and other exceptional circumstances. It is commonly used for releasing resources, although try-with-resources is preferred for AutoCloseable resources.",
+        "explain": "Finally is commonly used for cleanup operations after exception handling.",
+        "example": "try { System.out.println(\"Working\"); } finally { System.out.println(\"Cleanup\"); }",
+        "keywords": "finally, cleanup, try-catch, resource management",
+        "tip": "Mention that finally is not guaranteed to execute if the JVM terminates abruptly.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is garbage collection in Java?",
+        "a": "Garbage collection is the JVM's automatic memory-management process that identifies objects that are no longer reachable from active program references and reclaims their memory. The garbage collector decides when to run. Developers can request collection using System.gc(), but the request is not guaranteed to be honoured.",
+        "explain": "Garbage collection automatically reclaims memory occupied by unreachable objects.",
+        "example": "Student s = new Student(); s = null; The original object may become eligible for garbage collection if no other references exist.",
+        "keywords": "garbage collection, JVM, heap, unreachable objects, memory management",
+        "tip": "Explain eligibility for garbage collection rather than claiming that setting a reference to null immediately deletes an object.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the main() method in Java?",
+        "a": "The main() method is the conventional entry point used by the Java launcher to start a traditional Java application. Its common signature is public static void main(String[] args). Public allows the launcher to access it, static allows invocation without creating an instance, void indicates no return value, and args receives command-line arguments.",
+        "explain": "The main method is where a standard Java application begins execution.",
+        "example": "public class Main { public static void main(String[] args) { System.out.println(\"Hello Java\"); } }",
+        "keywords": "main method, application entry point, public, static, String array",
+        "tip": "Explain every keyword in the main method signature separately.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is method overloading in Java?",
+        "a": "Method overloading means defining multiple methods with the same name but different parameter lists within the same class or applicable inheritance context. The difference can be in parameter count, types or order. Changing only the return type does not create a valid overload.",
+        "explain": "Overloading allows methods with the same name to perform related operations using different inputs.",
+        "example": "int add(int a, int b) { return a+b; } double add(double a, double b) { return a+b; }",
+        "keywords": "method overloading, compile-time polymorphism, parameters, method signature",
+        "tip": "Remember that return type alone cannot distinguish overloaded methods.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is method overriding in Java?",
+        "a": "Method overriding occurs when a subclass provides a compatible implementation of an inherited instance method. The overriding method must follow Java's return-type and access rules and cannot reduce visibility. It enables runtime polymorphism. Static methods are hidden rather than overridden, and private methods are not inherited for overriding.",
+        "explain": "Overriding allows a subclass to provide its own implementation of an inherited method.",
+        "example": "class Animal { void sound() {} } class Dog extends Animal { @Override void sound() { System.out.println(\"Bark\"); } }",
+        "keywords": "method overriding, runtime polymorphism, subclass, superclass, Override annotation",
+        "tip": "Explain the purpose of the @Override annotation and mention runtime method dispatch.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the this keyword in Java?",
+        "a": "The this keyword refers to the current object instance within an instance context. It is commonly used to distinguish instance fields from parameters, invoke another constructor using this(), pass the current object as an argument or return the current object. A this() constructor call must be the first statement in a constructor.",
+        "explain": "This refers to the current object.",
+        "example": "class Student { String name; Student(String name) { this.name = name; } }",
+        "keywords": "this keyword, current object, instance variable, constructor chaining",
+        "tip": "Use a constructor example to show why this.name and name are different.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the super keyword in Java?",
+        "a": "The super keyword refers to the immediate superclass portion of the current object. It is used to access accessible superclass members hidden or overridden in a subclass and to invoke superclass constructors using super(). A superclass constructor call must be the first constructor statement unless constructor delegation rules apply through this().",
+        "explain": "Super is used to access superclass members and constructors.",
+        "example": "class Animal { Animal() { System.out.println(\"Animal\"); } } class Dog extends Animal { Dog() { super(); } }",
+        "keywords": "super keyword, superclass, constructor chaining, inheritance",
+        "tip": "Compare this() and super() and explain their different purposes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a package in Java?",
+        "a": "A package is a namespace that groups related classes, interfaces and other types. Packages help organise code, avoid naming conflicts and control package-level access. Java provides built-in packages such as java.util, java.io and java.time, and developers can create their own packages.",
+        "explain": "Packages organise Java classes into logical groups.",
+        "example": "package com.company.employee; public class Employee { }",
+        "keywords": "packages, namespace, import, java.util, code organisation",
+        "tip": "Explain the difference between declaring a package and importing a class.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the import statement in Java?",
+        "a": "The import statement allows source code to refer to accessible types from other packages using their simple names rather than fully qualified names. It can import an individual type, all accessible types in a package or static members. Importing does not copy code or automatically import subpackages.",
+        "explain": "Import makes classes and static members from other packages easier to reference.",
+        "example": "import java.util.ArrayList; ArrayList<String> names = new ArrayList<>();",
+        "keywords": "import, packages, fully qualified name, static import",
+        "tip": "Remember that importing java.util.* does not automatically import java.util's subpackages.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are wrapper classes in Java?",
+        "a": "Wrapper classes represent primitive values as objects. Java provides Byte, Short, Integer, Long, Float, Double, Character and Boolean. They are useful in generic collections, APIs that require objects and operations that use object methods. Java supports autoboxing and unboxing between corresponding primitive and wrapper types.",
+        "explain": "Wrapper classes allow primitive values to be represented as objects.",
+        "example": "int a = 10; Integer b = a; // Autoboxing. int c = b; // Unboxing.",
+        "keywords": "wrapper classes, Integer, Double, autoboxing, unboxing",
+        "tip": "Explain why ArrayList<Integer> is used instead of ArrayList<int>.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Collections Framework in Java?",
+        "a": "The Java Collections Framework provides interfaces, implementations and algorithms for storing and manipulating groups of objects. Important interfaces include List, Set, Queue and Map. Common implementations include ArrayList, LinkedList, HashSet, TreeSet, HashMap and TreeMap. Utility methods in the Collections class support sorting, searching and other operations.",
+        "explain": "The Collections Framework provides reusable data structures and algorithms for handling groups of objects.",
+        "example": "List<String> names = new ArrayList<>(); names.add(\"Amit\"); names.add(\"Ravi\");",
+        "keywords": "Collections Framework, List, Set, Queue, Map, ArrayList, HashMap",
+        "tip": "Know the difference between collection interfaces and their concrete implementations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between List, Set and Map?",
+        "a": "List stores ordered elements and permits duplicates. Set stores unique elements according to its equality rules, with ordering depending on the implementation. Map stores key-value associations and requires unique keys. List and Set extend Collection, whereas Map is a separate interface in the Collections Framework.",
+        "explain": "List allows duplicates, Set prevents duplicate elements, and Map stores key-value pairs.",
+        "example": "List<Integer> a = new ArrayList<>(); Set<Integer> b = new HashSet<>(); Map<Integer,String> c = new HashMap<>();",
+        "keywords": "List, Set, Map, duplicates, key-value pairs, collections",
+        "tip": "Mention whether duplicates are allowed and whether insertion order is preserved by common implementations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is ArrayList in Java?",
+        "a": "ArrayList is a resizable array implementation of the List interface. It maintains insertion order, permits duplicate and null elements, supports efficient indexed access and grows as elements are added. Adding or removing elements in the middle can require shifting subsequent elements.",
+        "explain": "ArrayList is a dynamic list that grows as elements are added.",
+        "example": "ArrayList<String> cities = new ArrayList<>(); cities.add(\"Mumbai\"); cities.add(\"Pune\");",
+        "keywords": "ArrayList, List, dynamic array, indexing, collections",
+        "tip": "Explain its advantages and the cost of inserting or deleting elements in the middle.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is HashMap in Java?",
+        "a": "HashMap is a hash-table-based implementation of the Map interface that stores key-value pairs. It allows one null key and multiple null values, does not guarantee iteration order and provides expected constant-time lookup and insertion under suitable hash distribution. It is not inherently thread-safe.",
+        "explain": "HashMap stores values using unique keys and provides efficient key-based lookup.",
+        "example": "Map<Integer,String> employees = new HashMap<>(); employees.put(101, \"Amit\"); System.out.println(employees.get(101));",
+        "keywords": "HashMap, key-value, hashing, put, get, null key",
+        "tip": "Mention hashing, unique keys and the fact that HashMap does not guarantee insertion order.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between HashSet and TreeSet?",
+        "a": "HashSet stores unique elements using hashing and does not guarantee iteration order. TreeSet stores unique elements in sorted order using natural ordering or a supplied Comparator. HashSet generally provides expected constant-time basic operations, while TreeSet provides logarithmic-time operations.",
+        "explain": "HashSet focuses on efficient uniqueness checks, while TreeSet maintains sorted elements.",
+        "example": "Set<Integer> a = new HashSet<>(); Set<Integer> b = new TreeSet<>();",
+        "keywords": "HashSet, TreeSet, Set, hashing, sorting, Comparator",
+        "tip": "Remember the ordering and typical time-complexity differences.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is multithreading in Java?",
+        "a": "Multithreading allows multiple threads of execution to operate within a single process. Java provides the Thread class, Runnable and Callable interfaces, executors and concurrency utilities to support concurrent programming. Threads can share process resources, which requires careful coordination to avoid race conditions and inconsistent data.",
+        "explain": "Multithreading allows an application to perform multiple tasks concurrently.",
+        "example": "Thread t = new Thread(() -> System.out.println(\"Task running\")); t.start();",
+        "keywords": "multithreading, Thread, Runnable, concurrency, parallelism",
+        "tip": "Distinguish concurrency from parallel execution and explain the importance of thread safety.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between start() and run() in Java threads?",
+        "a": "The start() method schedules a new thread of execution and causes the JVM to invoke its run() method on that thread. Calling run() directly behaves like a normal method call and executes on the current thread. A Thread instance can only be started once.",
+        "explain": "Start creates a separate thread of execution, while run called directly does not.",
+        "example": "Thread t = new Thread(() -> System.out.println(Thread.currentThread().getName())); t.start();",
+        "keywords": "start, run, Thread, execution, concurrency",
+        "tip": "Explain that calling run() directly does not create a new thread.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is synchronization in Java?",
+        "a": "Synchronization controls concurrent access to shared resources. Java's synchronized methods and blocks use an object's monitor lock to ensure that only one thread at a time holds the same monitor. Synchronization also establishes memory-visibility guarantees between threads that acquire and release the same monitor.",
+        "explain": "Synchronization helps prevent multiple threads from modifying shared data unsafely.",
+        "example": "synchronized void increment() { count++; }",
+        "keywords": "synchronization, synchronized, monitor lock, thread safety, race condition",
+        "tip": "Explain both mutual exclusion and memory visibility.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a lambda expression in Java?",
+        "a": "A lambda expression is a concise way to provide an implementation of a functional interface. It was introduced in Java 8 and supports functional-style programming. Lambdas can be used with streams, event handling and APIs that accept functional interfaces.",
+        "explain": "A lambda expression allows behaviour to be written in a shorter form without creating an anonymous class explicitly.",
+        "example": "Runnable task = () -> System.out.println(\"Running task\");",
+        "keywords": "lambda expression, Java 8, functional interface, functional programming",
+        "tip": "Mention the arrow operator and the relationship between lambdas and functional interfaces.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a functional interface in Java?",
+        "a": "A functional interface is an interface with exactly one abstract method, excluding methods that correspond to public Object methods. It may contain default and static methods. The @FunctionalInterface annotation helps the compiler verify the intended design. Functional interfaces are the target types for lambda expressions and method references.",
+        "explain": "A functional interface defines one abstract operation that can be implemented using a lambda.",
+        "example": "@FunctionalInterface interface Calculator { int add(int a, int b); } Calculator c = (a,b) -> a+b;",
+        "keywords": "functional interface, SAM, lambda, FunctionalInterface, Java 8",
+        "tip": "Prepare examples such as Runnable, Predicate, Function and Consumer.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Stream API in Java?",
+        "a": "The Stream API, introduced in Java 8, supports declarative processing of sequences of data. It provides intermediate operations such as filter(), map() and sorted(), and terminal operations such as collect(), count() and forEach(). Streams do not store data and are generally lazy until a terminal operation is executed.",
+        "explain": "Streams help process collections using readable operations such as filtering, mapping and sorting.",
+        "example": "List<Integer> result = numbers.stream().filter(n -> n > 10).collect(Collectors.toList());",
+        "keywords": "Stream API, filter, map, collect, terminal operation, Java 8",
+        "tip": "Explain intermediate versus terminal operations and mention lazy evaluation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is JDBC in Java?",
+        "a": "JDBC stands for Java Database Connectivity. It is a standard Java API for connecting applications to relational databases, executing SQL statements, retrieving results and managing transactions. JDBC uses drivers supplied for specific databases. Common interfaces include Connection, PreparedStatement and ResultSet.",
+        "explain": "JDBC allows Java applications to communicate with databases using SQL.",
+        "example": "Connection con = DriverManager.getConnection(url, username, password);",
+        "keywords": "JDBC, database connectivity, SQL, Connection, PreparedStatement, ResultSet",
+        "tip": "Explain the basic JDBC workflow and the importance of closing database resources.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Statement and PreparedStatement?",
+        "a": "Statement executes SQL statements directly, while PreparedStatement represents a parameterised SQL statement. PreparedStatement supports typed parameter binding, helps prevent SQL injection when values are bound correctly and can improve efficiency when a statement is reused. It is generally preferred for queries containing external input.",
+        "explain": "PreparedStatement safely binds query parameters instead of concatenating user input into SQL.",
+        "example": "PreparedStatement ps = con.prepareStatement(\"SELECT * FROM users WHERE id = ?\"); ps.setInt(1, 10);",
+        "keywords": "Statement, PreparedStatement, JDBC, SQL injection, parameterised query",
+        "tip": "Demonstrate how PreparedStatement avoids unsafe SQL string concatenation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between compile-time and runtime errors in Java?",
+        "a": "Compile-time errors are detected by the compiler and prevent source code from being compiled successfully. They include syntax errors, incompatible types and invalid method calls. Runtime errors occur during execution and include exceptions such as NullPointerException, ArithmeticException and errors such as OutOfMemoryError.",
+        "explain": "Compile-time errors prevent successful compilation, while runtime problems occur during program execution.",
+        "example": "int number = \"Java\"; causes a compile-time error, while calling null.length() causes a NullPointerException.",
+        "keywords": "compile-time error, runtime error, compiler, exception, debugging",
+        "tip": "Give one example of each and explain when each type of problem is detected.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "How does HashMap work internally in Java?",
+        "a": "HashMap uses an array of buckets to store key-value entries. It calculates a hash from the key's hashCode(), processes the hash to determine a bucket index and then uses equals() to identify matching keys. Collisions are handled using linked structures and, under suitable conditions, tree bins. When the number of entries exceeds the capacity threshold determined by its load factor, the table is resized.",
+        "explain": "HashMap uses hashing to find the bucket containing a key and equality checks to identify the correct entry.",
+        "example": "map.put(\"Java\", 10); stores an entry using the hash of Java. map.get(\"Java\") calculates the corresponding bucket and checks the key.",
+        "keywords": "HashMap internals, hashCode, equals, buckets, collision, load factor, resizing",
+        "tip": "Understand hashing, collision handling, the default load factor of 0.75 and why equals() and hashCode() must be consistent.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What happens when two objects have the same hashCode() in a HashMap?",
+        "a": "When two unequal keys produce the same hash, they cause a hash collision. HashMap stores both entries in the same bucket and uses equals() to distinguish them. If equals() returns true, the existing key's value is replaced. If it returns false, both entries can coexist.",
+        "explain": "Hash collisions are resolved using equality checks within the same bucket.",
+        "example": "Two Employee objects may return the same hashCode() but remain different keys if equals() returns false.",
+        "keywords": "hash collision, hashCode, equals, HashMap, bucket",
+        "tip": "Explain why a matching hashCode() does not necessarily mean two objects are equal.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "Why should equals() and hashCode() be overridden together?",
+        "a": "The Java contract requires equal objects to have equal hash codes. If equals() is overridden without a consistent hashCode(), hash-based collections may place logically equal objects in different buckets, causing incorrect lookup or duplicate behaviour. The reverse implication is not required: equal hash codes do not mean objects must be equal.",
+        "explain": "Both methods must follow a consistent contract for HashMap and HashSet to work correctly.",
+        "example": "@Override public boolean equals(Object o) { if (!(o instanceof Employee e)) return false; return id == e.id; } @Override public int hashCode() { return Integer.hashCode(id); }",
+        "keywords": "equals contract, hashCode contract, HashMap, HashSet, object equality",
+        "tip": "Be ready to explain a real bug caused by overriding equals() without hashCode().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does ArrayList work internally?",
+        "a": "ArrayList internally uses a resizable array to store references to elements. It provides constant-time indexed access, while insertion at the end is amortised constant time. When capacity is insufficient, it allocates a larger array and copies existing references. Insertion and removal in the middle require shifting elements.",
+        "explain": "ArrayList uses an internal array that grows when additional capacity is required.",
+        "example": "List<Integer> numbers = new ArrayList<>(); numbers.add(10); numbers.add(20); numbers.get(0);",
+        "keywords": "ArrayList internals, resizable array, capacity, resizing, amortised complexity",
+        "tip": "Understand the difference between size and capacity and explain why middle insertion is slower.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between ArrayList and LinkedList?",
+        "a": "ArrayList uses a resizable array, offering constant-time indexed access and efficient append operations on average. LinkedList uses a doubly linked list, offering constant-time insertion or removal at a known node, but indexed access requires traversal. Locating the position can itself take linear time. ArrayList is often a better default for general-purpose lists.",
+        "explain": "ArrayList is efficient for indexed access, while LinkedList can be useful for operations involving known node positions.",
+        "example": "List<String> a = new ArrayList<>(); List<String> b = new LinkedList<>();",
+        "keywords": "ArrayList, LinkedList, array, doubly linked list, time complexity",
+        "tip": "Do not claim that every LinkedList insertion is constant time. Account for the cost of finding the position.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ConcurrentHashMap and why is it used?",
+        "a": "ConcurrentHashMap is a thread-safe implementation of Map designed for concurrent access. It supports concurrent retrieval and high levels of update concurrency without synchronizing the entire map for every operation. It does not permit null keys or values and provides atomic operations such as putIfAbsent(), compute() and replace().",
+        "explain": "ConcurrentHashMap allows multiple threads to access and update a map safely.",
+        "example": "ConcurrentHashMap<Integer,String> users = new ConcurrentHashMap<>(); users.putIfAbsent(1, \"Amit\");",
+        "keywords": "ConcurrentHashMap, concurrency, thread safety, atomic operations, putIfAbsent",
+        "tip": "Compare it with HashMap and Collections.synchronizedMap().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between HashMap and Hashtable?",
+        "a": "HashMap is generally not thread-safe, allows one null key and multiple null values, and provides unsynchronised operations. Hashtable is a legacy synchronized Map implementation that does not permit null keys or values. For modern concurrent applications, ConcurrentHashMap is usually a better choice than Hashtable.",
+        "explain": "HashMap is unsynchronized and allows nulls, whereas Hashtable synchronizes its methods and rejects nulls.",
+        "example": "Map<Integer,String> map = new HashMap<>(); Map<Integer,String> safeMap = new ConcurrentHashMap<>();",
+        "keywords": "HashMap, Hashtable, synchronization, null values, ConcurrentHashMap",
+        "tip": "Mention that Hashtable is a legacy class and ConcurrentHashMap is generally preferred for concurrent workloads.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Comparable and Comparator?",
+        "a": "Comparable defines a natural ordering through the compareTo() method implemented by the class itself. Comparator defines an external comparison strategy through compare(), allowing multiple sorting rules without changing the original class. Both can be used by sorting methods and ordered collections.",
+        "explain": "Comparable defines a class's natural order, while Comparator provides separate custom sorting rules.",
+        "example": "employees.sort(Comparator.comparing(Employee::getSalary));",
+        "keywords": "Comparable, Comparator, compareTo, compare, sorting, Java Collections",
+        "tip": "Explain a scenario where employees need sorting by salary, name and joining date.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between fail-fast and fail-safe iterators?",
+        "a": "Fail-fast iterators generally detect structural modifications to a collection made outside the iterator during iteration and may throw ConcurrentModificationException. They use best-effort detection and are not a thread-safety guarantee. Concurrent collections may provide weakly consistent iterators that tolerate concurrent changes without the same exception.",
+        "explain": "Fail-fast iterators detect certain unexpected modifications, while concurrent collection iterators are designed to tolerate concurrent changes.",
+        "example": "List<Integer> list = new ArrayList<>(List.of(1,2,3)); for(Integer n : list) { list.add(4); } may throw ConcurrentModificationException.",
+        "keywords": "fail-fast, iterator, ConcurrentModificationException, concurrent collections, iteration",
+        "tip": "Use the term weakly consistent for concurrent collection iterators rather than assuming every fail-safe iterator uses a copied collection.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you remove duplicate elements from an ArrayList?",
+        "a": "Duplicates can be removed by placing the elements into a Set because sets enforce uniqueness according to equality rules. A LinkedHashSet preserves encounter order, whereas a HashSet does not guarantee it. Streams can also use distinct() to remove duplicates while preserving encounter order for ordered streams.",
+        "explain": "Use a Set or Stream.distinct() to remove duplicate values.",
+        "example": "List<Integer> unique = new ArrayList<>(new LinkedHashSet<>(numbers));",
+        "keywords": "ArrayList, duplicate removal, Set, LinkedHashSet, distinct",
+        "tip": "Ask whether the original insertion order must be preserved before choosing a solution.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you sort a list of Employee objects by salary?",
+        "a": "You can sort an employee list using Comparator.comparingDouble() and a salary getter. For descending order, reverse the comparator. If multiple sorting fields are required, use thenComparing(). This approach keeps the sorting logic separate from the Employee class.",
+        "explain": "A Comparator lets you sort custom objects using selected fields.",
+        "example": "employees.sort(Comparator.comparingDouble(Employee::getSalary));",
+        "keywords": "Comparator, Employee, salary sorting, collections, thenComparing",
+        "tip": "Be prepared to implement both ascending and descending salary sorting.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does the Stream API differ from a traditional loop?",
+        "a": "Traditional loops express iteration and control flow explicitly. Streams express data transformations through operations such as filter, map and reduce. Streams support lazy intermediate operations, terminal operations and optional parallel processing. Streams can improve readability but may not always be faster than loops.",
+        "explain": "Loops describe how to iterate, while streams describe the transformations to apply to data.",
+        "example": "List<Integer> even = numbers.stream().filter(n -> n % 2 == 0).toList();",
+        "keywords": "Stream API, loops, declarative programming, lazy evaluation, filter, map",
+        "tip": "Explain readability and lazy execution without claiming streams are always more performant.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between map() and flatMap() in Java Streams?",
+        "a": "map() transforms each stream element into another value, producing one output element per input element. flatMap() transforms each element into a stream and flattens the resulting streams into one stream. It is useful when working with nested collections or one-to-many transformations.",
+        "explain": "Map transforms elements, while flatMap transforms and flattens nested results.",
+        "example": "List<List<Integer>> data = List.of(List.of(1,2), List.of(3,4)); List<Integer> all = data.stream().flatMap(List::stream).toList();",
+        "keywords": "map, flatMap, Stream API, transformation, flattening",
+        "tip": "Practise flattening a List of Lists into a single List.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are intermediate and terminal operations in Java Streams?",
+        "a": "Intermediate operations return another stream and are generally lazy. Examples include filter(), map(), sorted() and distinct(). Terminal operations produce a result or side effect and trigger stream processing. Examples include collect(), count(), reduce() and forEach(). A stream cannot normally be reused after a terminal operation.",
+        "explain": "Intermediate operations build a processing pipeline, while terminal operations execute it.",
+        "example": "long count = names.stream().filter(n -> n.startsWith(\"A\")).count();",
+        "keywords": "intermediate operation, terminal operation, lazy evaluation, Stream pipeline",
+        "tip": "Identify which operations are intermediate and which are terminal in a sample pipeline.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Optional in Java?",
+        "a": "Optional is a container object that may or may not contain a non-null value. It helps APIs represent potentially missing results explicitly and provides methods such as isPresent(), ifPresent(), orElse(), orElseGet() and map(). It should not automatically replace every nullable field or parameter.",
+        "explain": "Optional represents a value that may be absent and encourages explicit handling.",
+        "example": "Optional<String> name = Optional.ofNullable(getName()); String result = name.orElse(\"Guest\");",
+        "keywords": "Optional, null handling, orElse, orElseGet, Java 8",
+        "tip": "Understand the difference between orElse() and orElseGet(), especially their evaluation behaviour.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between orElse() and orElseGet()?",
+        "a": "Both methods provide a fallback value when an Optional is empty. The argument to orElse() is evaluated before the method call, even when the Optional contains a value. The Supplier passed to orElseGet() is evaluated only when the Optional is empty. Therefore, orElseGet() can avoid unnecessary expensive fallback operations.",
+        "explain": "OrElse evaluates its fallback eagerly, whereas orElseGet evaluates it lazily.",
+        "example": "String name = optional.orElseGet(() -> loadDefaultName());",
+        "keywords": "Optional, orElse, orElseGet, Supplier, lazy evaluation",
+        "tip": "Give an example involving an expensive database or service call.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are generics in Java?",
+        "a": "Generics allow classes, interfaces and methods to work with parameterised types. They improve compile-time type safety and reduce explicit casting. Java implements generics primarily through type erasure, meaning most generic type information is removed during compilation, with certain metadata retained.",
+        "explain": "Generics allow reusable code to work safely with different data types.",
+        "example": "List<String> names = new ArrayList<>(); names.add(\"Vishal\");",
+        "keywords": "generics, type safety, type parameters, type erasure, collections",
+        "tip": "Explain why List<String> is safer than using a raw List.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between <? extends T> and <? super T>?",
+        "a": "The wildcard <? extends T> accepts a type that is T or a subtype of T and is useful when reading values as T. The wildcard <? super T> accepts T or a supertype of T and is useful when inserting T values. This principle is commonly called PECS: Producer Extends, Consumer Super.",
+        "explain": "Extends is useful for reading from a generic source, while super is useful for writing to a generic destination.",
+        "example": "void read(List<? extends Number> values) {} void add(List<? super Integer> values) { values.add(10); }",
+        "keywords": "generics, wildcard, extends, super, PECS, type safety",
+        "tip": "Memorise PECS and practise examples with Number and Integer.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is an enum in Java?",
+        "a": "An enum is a special Java type that represents a fixed set of named constants. Enums provide type safety and can contain fields, constructors, methods and implement interfaces. Enum constructors cannot be called directly by application code.",
+        "explain": "Enums represent a predefined collection of valid constant values.",
+        "example": "enum Status { PENDING, APPROVED, REJECTED }",
+        "keywords": "enum, constants, type safety, switch, predefined values",
+        "tip": "Mention how enums prevent invalid string-based status values.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between shallow copy and deep copy?",
+        "a": "A shallow copy duplicates an object's top-level state but shares references to nested mutable objects. A deep copy duplicates the nested objects as well, producing an independent object graph according to the copy strategy. Deep copying requires careful handling of cycles, immutable objects and shared references.",
+        "explain": "A shallow copy shares nested objects, whereas a deep copy creates independent nested objects.",
+        "example": "Copying an Employee object while reusing its Address reference creates a shallow copy; creating a separate Address creates a deeper copy.",
+        "keywords": "shallow copy, deep copy, object references, cloning, mutable objects",
+        "tip": "Use an Employee and Address example and explain what happens when the copied address changes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between stack and heap memory in Java?",
+        "a": "Each thread has its own JVM stack containing method frames, local variables and intermediate execution information. The heap is shared across threads and stores objects and arrays. Garbage collection manages reclaiming eligible heap memory, while stack frames are removed as method calls return.",
+        "explain": "The stack manages method execution, while the heap stores objects and arrays.",
+        "example": "In Employee e = new Employee(); the local reference e is typically stored in the method frame, while the Employee object is allocated on the heap.",
+        "keywords": "stack memory, heap memory, JVM, objects, method frames, garbage collection",
+        "tip": "Explain that local variables and objects have different storage roles without assuming every implementation uses a simplistic fixed allocation model.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a NullPointerException and how can you prevent it?",
+        "a": "NullPointerException is an unchecked exception that occurs when code performs an operation requiring an object reference on a null value. It can be prevented through proper validation, clear object initialisation, null-safe API design, appropriate use of Optional for return values and defensive checks.",
+        "explain": "A NullPointerException occurs when code tries to use a null reference as an object.",
+        "example": "if (name != null) { System.out.println(name.length()); }",
+        "keywords": "NullPointerException, null checking, Optional, defensive programming",
+        "tip": "Explain prevention at the design level rather than adding null checks everywhere.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create a custom exception in Java?",
+        "a": "A custom exception is created by extending Exception for a checked exception or RuntimeException for an unchecked exception. It can provide constructors that accept an error message and an optional cause. Custom exceptions help represent meaningful application-specific failure conditions.",
+        "explain": "Custom exceptions allow developers to describe business-specific errors clearly.",
+        "example": "class InsufficientBalanceException extends RuntimeException { InsufficientBalanceException(String message) { super(message); } }",
+        "keywords": "custom exception, Exception, RuntimeException, business validation, error handling",
+        "tip": "Choose checked or unchecked based on whether callers should be forced to handle the condition.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is try-with-resources in Java?",
+        "a": "Try-with-resources automatically closes objects that implement AutoCloseable when execution leaves the try block. It reduces cleanup code and handles resource closure even when an exception occurs. Resources are closed in reverse order of their declaration, and closing exceptions are managed through suppressed exceptions.",
+        "explain": "Try-with-resources automatically closes files, database connections and other supported resources.",
+        "example": "try (BufferedReader br = Files.newBufferedReader(Path.of(\"data.txt\"))) { System.out.println(br.readLine()); }",
+        "keywords": "try-with-resources, AutoCloseable, resource management, BufferedReader",
+        "tip": "Compare it with manually closing resources in a finally block.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the volatile keyword in Java?",
+        "a": "The volatile keyword provides visibility and ordering guarantees for accesses to a variable across threads. A write to a volatile variable happens-before subsequent reads of that variable. However, volatile does not make compound operations such as count++ atomic.",
+        "explain": "Volatile helps threads observe the latest value of a shared variable.",
+        "example": "private volatile boolean running = true;",
+        "keywords": "volatile, thread visibility, memory model, happens-before, concurrency",
+        "tip": "Clearly explain that volatile guarantees visibility but does not replace synchronization for compound operations.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between synchronized and volatile?",
+        "a": "Volatile provides visibility and ordering guarantees for individual variable accesses but does not provide mutual exclusion. Synchronized provides mutual exclusion through monitor locking and also establishes visibility guarantees when threads acquire and release the same monitor. Synchronized is suitable for protecting compound operations on shared state.",
+        "explain": "Volatile controls visibility, while synchronized also protects critical sections from concurrent execution.",
+        "example": "volatile boolean running; synchronized void increment() { count++; }",
+        "keywords": "volatile, synchronized, visibility, atomicity, monitor lock",
+        "tip": "Use a shared counter example to explain why volatile alone cannot safely implement count++.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is deadlock in Java?",
+        "a": "Deadlock occurs when two or more threads wait indefinitely for locks held by each other. A common situation involves inconsistent lock acquisition order. It can be reduced by enforcing a consistent lock order, limiting nested locking and using timed lock acquisition through suitable concurrency utilities.",
+        "explain": "Deadlock happens when threads permanently wait for resources held by one another.",
+        "example": "Thread A holds Lock1 and waits for Lock2, while Thread B holds Lock2 and waits for Lock1.",
+        "keywords": "deadlock, threads, locks, circular wait, concurrency",
+        "tip": "Explain the circular-wait condition and how consistent lock ordering prevents common deadlocks.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ExecutorService in Java?",
+        "a": "ExecutorService is a concurrency framework interface that manages task execution through a pool of worker threads. It separates task submission from thread creation and provides methods such as submit(), execute(), shutdown() and awaitTermination(). It can also return Future objects for tracking task results.",
+        "explain": "ExecutorService manages threads and executes submitted tasks using a reusable thread pool.",
+        "example": "ExecutorService executor = Executors.newFixedThreadPool(3); executor.submit(() -> System.out.println(\"Task\")); executor.shutdown();",
+        "keywords": "ExecutorService, thread pool, submit, execute, Future, concurrency",
+        "tip": "Explain why creating a thread pool is often better than creating a new thread for every task.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Runnable and Callable?",
+        "a": "Runnable represents a task that does not return a result through its run() method and cannot declare checked exceptions. Callable represents a task that returns a value through call() and can declare checked exceptions. Callable is commonly submitted to an ExecutorService to obtain a Future.",
+        "explain": "Runnable executes a task without a return value, while Callable can return a result.",
+        "example": "Callable<Integer> task = () -> 10 + 20; Future<Integer> result = executor.submit(task);",
+        "keywords": "Runnable, Callable, Future, ExecutorService, asynchronous tasks",
+        "tip": "Compare their method names, return types and exception-handling capabilities.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a race condition in Java?",
+        "a": "A race condition occurs when multiple threads access shared mutable data and the result depends on the timing or interleaving of their operations. It can lead to lost updates and inconsistent state. Synchronization, atomic classes, immutable objects and suitable concurrent data structures can prevent these problems.",
+        "explain": "A race condition occurs when concurrent operations produce unpredictable results.",
+        "example": "Two threads executing count++ at the same time can both read the same old value and overwrite each other's updates.",
+        "keywords": "race condition, shared state, atomicity, synchronization, AtomicInteger",
+        "tip": "Explain why incrementing an integer is not one indivisible operation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Java annotations?",
+        "a": "Annotations provide metadata about program elements such as classes, methods, fields and parameters. They can be processed by the compiler, annotation processors, build tools or runtime frameworks. Common annotations include @Override, @Deprecated, @SuppressWarnings and framework-specific annotations such as @RestController.",
+        "explain": "Annotations provide additional information that tools and frameworks can use.",
+        "example": "@Override public String toString() { return \"Employee\"; }",
+        "keywords": "annotations, metadata, Override, Deprecated, annotation processing",
+        "tip": "Explain the difference between built-in Java annotations and framework annotations.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is reflection in Java?",
+        "a": "Reflection is a Java capability that allows code to inspect classes, constructors, methods, fields and annotations at runtime. The java.lang.reflect package provides reflection APIs. Frameworks use reflection for dependency injection, object mapping and testing, but excessive reflection can reduce performance and complicate access control.",
+        "explain": "Reflection allows a Java application to inspect and interact with classes at runtime.",
+        "example": "Class<?> clazz = Employee.class; System.out.println(clazz.getDeclaredMethods().length);",
+        "keywords": "reflection, Class, Method, Field, runtime inspection, java.lang.reflect",
+        "tip": "Mention how frameworks use reflection and why it should be used carefully.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is serialization in Java?",
+        "a": "Serialization converts an object's state into a format suitable for storage or transfer. Java's traditional object serialization uses ObjectOutputStream and ObjectInputStream, with Serializable marking eligible classes. Deserialization reconstructs objects. Native Java serialization requires careful security controls when processing untrusted input and is not always suitable for modern APIs.",
+        "explain": "Serialization converts object state into a transferable or storable representation.",
+        "example": "class Employee implements Serializable { private static final long serialVersionUID = 1L; int id; }",
+        "keywords": "serialization, deserialization, Serializable, ObjectOutputStream, serialVersionUID",
+        "tip": "Mention transient fields and why untrusted native deserialization can be dangerous.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the transient keyword in Java?",
+        "a": "The transient keyword marks an instance field to be excluded from Java's default serialization mechanism. During ordinary deserialization, a transient field receives its default value unless custom serialization logic restores it. It is useful for values that should not be persisted through default object serialization.",
+        "explain": "Transient prevents a field from being included in default Java object serialization.",
+        "example": "class User implements Serializable { String username; transient String password; }",
+        "keywords": "transient, serialization, sensitive fields, default values",
+        "tip": "Explain that transient is not a complete security mechanism for protecting sensitive data.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Maven and why is it used in Java projects?",
+        "a": "Maven is a Java build and dependency-management tool that uses a Project Object Model file named pom.xml. It manages dependencies, plugins, compilation, testing, packaging and build lifecycles. Maven also supports standard project directory structures, making it easier for teams to build applications consistently.",
+        "explain": "Maven automates Java project builds and manages external libraries.",
+        "example": "mvn clean install cleans previous build output, compiles, tests and packages the project while running the configured lifecycle.",
+        "keywords": "Maven, pom.xml, dependencies, build lifecycle, plugins, JAR",
+        "tip": "Understand dependencies, repositories, plugins and common Maven commands.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Maven and Gradle?",
+        "a": "Maven primarily uses XML-based pom.xml configuration and follows a convention-driven lifecycle. Gradle uses Groovy or Kotlin DSL and provides flexible task configuration, incremental builds and build caching. Both support dependency management, plugins, testing and packaging in Java projects.",
+        "explain": "Maven uses XML configuration, while Gradle provides a programmable build system with Groovy or Kotlin DSL.",
+        "example": "Maven command: mvn clean package. Gradle command: ./gradlew clean build.",
+        "keywords": "Maven, Gradle, build automation, dependency management, pom.xml, build.gradle",
+        "tip": "Compare configuration style, build flexibility and typical project use cases.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you connect a Java application to MySQL using JDBC?",
+        "a": "First, add the MySQL JDBC driver dependency. Then create a database URL and credentials, establish a Connection, prepare parameterised SQL using PreparedStatement, execute the query and process the ResultSet. Use try-with-resources to close resources safely and avoid hardcoding production credentials.",
+        "explain": "JDBC connects Java code to MySQL so the application can execute SQL queries.",
+        "example": "try (Connection con = DriverManager.getConnection(url,user,password); PreparedStatement ps = con.prepareStatement(\"SELECT id,name FROM employees WHERE id=?\")) { ps.setInt(1, 10); try (ResultSet rs = ps.executeQuery()) { while(rs.next()) System.out.println(rs.getString(\"name\")); } }",
+        "keywords": "JDBC, MySQL, DriverManager, Connection, PreparedStatement, ResultSet",
+        "tip": "Be ready to explain driver dependencies, credentials, parameter binding and resource closure.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between execute(), executeQuery() and executeUpdate() in JDBC?",
+        "a": "executeQuery() is used for SQL statements that return a ResultSet, commonly SELECT queries. executeUpdate() is used for statements that modify data or schema and returns an affected-row count or another update result. execute() is more general and indicates whether the first result is a ResultSet, allowing handling of multiple possible result types.",
+        "explain": "Use executeQuery for retrieving rows, executeUpdate for changes and execute for general SQL execution.",
+        "example": "ps.executeQuery(); ps.executeUpdate(); boolean hasResult = ps.execute();",
+        "keywords": "JDBC, execute, executeQuery, executeUpdate, ResultSet, SQL",
+        "tip": "Know which JDBC method is appropriate for SELECT, INSERT, UPDATE and DELETE.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a database transaction in JDBC?",
+        "a": "A transaction is a group of database operations treated as one logical unit. JDBC connections typically begin in auto-commit mode. To manage a transaction manually, disable auto-commit, execute the required statements, commit when successful and roll back when a failure occurs. Transactions support atomicity and consistency when used with appropriate database settings.",
+        "explain": "A transaction ensures that related database changes are committed together or rolled back.",
+        "example": "con.setAutoCommit(false); try { debit(); credit(); con.commit(); } catch(Exception e) { con.rollback(); throw e; }",
+        "keywords": "JDBC transaction, commit, rollback, auto-commit, ACID",
+        "tip": "Use a bank transfer example to explain why two related updates must succeed together.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Spring Framework?",
+        "a": "Spring is a Java application framework that provides infrastructure for building enterprise applications. Its core container supports dependency injection and inversion of control. Additional modules support web development, transaction management, data access, security, testing and integration with other technologies.",
+        "explain": "Spring simplifies building maintainable Java applications by managing common application infrastructure.",
+        "example": "@Service public class EmployeeService { }",
+        "keywords": "Spring Framework, dependency injection, IoC, enterprise Java, application framework",
+        "tip": "Understand the core container and why developers use Spring instead of managing every dependency manually.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is dependency injection in Spring?",
+        "a": "Dependency injection is a design technique in which an object receives its required dependencies from an external container rather than creating them directly. Spring's IoC container manages bean creation and dependency wiring. Constructor injection is generally preferred because it supports immutability and makes required dependencies explicit.",
+        "explain": "Dependency injection allows Spring to provide the objects that a class needs.",
+        "example": "@Service class EmployeeService { private final EmployeeRepository repository; EmployeeService(EmployeeRepository repository) { this.repository = repository; } }",
+        "keywords": "dependency injection, IoC container, Spring beans, constructor injection",
+        "tip": "Explain constructor injection and why it improves testability.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between @Component, @Service and @Repository?",
+        "a": "@Component is a general stereotype annotation for Spring-managed components. @Service represents the service or business-logic layer. @Repository represents the data-access layer and also participates in persistence exception translation when configured appropriately. All three are specialisations of Spring's component stereotype.",
+        "explain": "These annotations identify different roles of Spring-managed classes.",
+        "example": "@Component class EmailValidator {} @Service class EmployeeService {} @Repository interface EmployeeRepository {}",
+        "keywords": "Component, Service, Repository, Spring beans, component scanning",
+        "tip": "Explain that their main difference is semantic responsibility, with additional repository exception-translation behaviour.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Spring Boot?",
+        "a": "Spring Boot simplifies Spring application development through auto-configuration, starter dependencies, externalised configuration and embedded server support. It reduces manual setup and makes applications easier to run and deploy. Developers can create standalone applications without separately configuring a traditional application server.",
+        "explain": "Spring Boot helps developers build and run Spring applications with less configuration.",
+        "example": "@SpringBootApplication public class Application { public static void main(String[] args) { SpringApplication.run(Application.class, args); } }",
+        "keywords": "Spring Boot, auto-configuration, starters, embedded server, standalone application",
+        "tip": "Explain how Spring Boot builds on Spring Framework rather than replacing it.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a REST API in Java development?",
+        "a": "A REST API exposes application resources through HTTP endpoints using methods such as GET, POST, PUT, PATCH and DELETE. Java developers commonly build REST APIs using Spring MVC or Spring Boot. A RESTful API uses resource-oriented URLs, appropriate HTTP methods, status codes and representations such as JSON.",
+        "explain": "A REST API allows frontend applications and other systems to communicate with backend services over HTTP.",
+        "example": "GET /api/employees retrieves employees, while POST /api/employees creates an employee.",
+        "keywords": "REST API, HTTP, GET, POST, PUT, DELETE, JSON, Spring Boot",
+        "tip": "Understand HTTP methods, status codes, request bodies and response bodies.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between GET and POST in REST APIs?",
+        "a": "GET retrieves a representation of a resource and should be safe and idempotent. POST submits data for processing or resource creation and is not generally idempotent. GET parameters are commonly included in the URL, while POST data is commonly sent in the request body.",
+        "explain": "GET is primarily used to retrieve data, while POST submits data for processing or creation.",
+        "example": "GET /api/employees/10 retrieves employee 10. POST /api/employees with a JSON body creates an employee.",
+        "keywords": "HTTP GET, POST, REST, request body, idempotency, resource creation",
+        "tip": "Explain safety and idempotency, not just whether data appears in the URL or body.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between PUT and PATCH?",
+        "a": "PUT generally replaces the target resource's representation and is idempotent. PATCH applies partial modifications to a resource and its idempotency depends on the patch operation. A well-designed API should document how omitted fields, null values and repeated requests are handled.",
+        "explain": "PUT usually replaces a resource, while PATCH modifies selected fields.",
+        "example": "PUT /api/employees/10 sends a complete employee representation; PATCH /api/employees/10 sends only {\"salary\":45000}.",
+        "keywords": "PUT, PATCH, REST API, partial update, resource replacement, idempotency",
+        "tip": "Explain the intended update behaviour and why PATCH is useful for partial modifications.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create a REST controller using Spring Boot?",
+        "a": "Create a class annotated with @RestController, define endpoint methods using annotations such as @GetMapping and @PostMapping, and return appropriate response objects. Spring MVC converts supported return values into HTTP responses. A service layer should handle business logic, while a repository handles persistence.",
+        "explain": "A REST controller maps HTTP requests to Java methods.",
+        "example": "@RestController @RequestMapping(\"/api/employees\") class EmployeeController { @GetMapping public List<Employee> getAll() { return service.findAll(); } }",
+        "keywords": "Spring Boot, RestController, RequestMapping, GetMapping, REST endpoints",
+        "tip": "Explain the controller-service-repository architecture and avoid placing complex business logic inside controllers.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is JPA in Java?",
+        "a": "Java Persistence API, now Jakarta Persistence, is a specification for object-relational mapping and persistence management in Java. It defines entities, entity managers, relationships, queries and persistence contexts. Hibernate is a popular implementation of this specification.",
+        "explain": "JPA allows Java applications to map objects to relational database tables.",
+        "example": "@Entity class Employee { @Id @GeneratedValue private Long id; private String name; }",
+        "keywords": "JPA, Jakarta Persistence, ORM, entity, Hibernate, database mapping",
+        "tip": "Explain the difference between the JPA specification and Hibernate as an implementation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Hibernate?",
+        "a": "Hibernate ORM is a popular Java framework that implements Jakarta Persistence and provides object-relational mapping. It maps Java entity objects to database tables, manages persistence contexts, generates SQL and supports relationships, caching and transaction integration.",
+        "explain": "Hibernate reduces the need to write repetitive SQL for ordinary object persistence operations.",
+        "example": "employeeRepository.save(employee); can persist an Employee entity through a Spring Data JPA repository.",
+        "keywords": "Hibernate, ORM, JPA, entity mapping, persistence context, SQL",
+        "tip": "Know how Hibernate manages entities and how it relates to Spring Data JPA.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between JDBC and Hibernate?",
+        "a": "JDBC provides low-level APIs for executing SQL and processing database results. Hibernate is an ORM framework that maps objects to relational tables and manages much of the persistence workflow. JDBC provides more direct SQL control, while Hibernate offers object-oriented abstractions and relationship management.",
+        "explain": "JDBC works directly with SQL, while Hibernate maps Java objects to database records.",
+        "example": "JDBC uses PreparedStatement to execute SQL; Hibernate can save an Employee entity using a persistence operation.",
+        "keywords": "JDBC, Hibernate, ORM, SQL, database access, persistence",
+        "tip": "Explain when direct SQL control is preferable and when ORM can improve development productivity.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between @OneToOne, @OneToMany and @ManyToMany?",
+        "a": "These JPA relationship annotations describe entity associations. @OneToOne represents one entity associated with one other entity. @OneToMany represents one entity associated with multiple entities. @ManyToMany represents multiple entities on both sides and commonly uses a join table. Relationship ownership and cascade settings must be designed carefully.",
+        "explain": "These annotations define how Java entities are related in the database.",
+        "example": "A Department can have many Employees using @OneToMany, while an Employee can have one Profile using @OneToOne.",
+        "keywords": "JPA relationships, OneToOne, OneToMany, ManyToMany, join table",
+        "tip": "Use practical entity examples and understand the owning side of each relationship.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is application.properties in Spring Boot?",
+        "a": "application.properties is a configuration file used to define Spring Boot application settings. It can configure server ports, database connections, logging, profiles and framework behaviour. YAML can also be used through application.yml. Sensitive production configuration should be supplied through secure environment-specific mechanisms rather than committed as plain text.",
+        "explain": "It stores application configuration outside the Java source code.",
+        "example": "server.port=8081 spring.datasource.url=jdbc:mysql://localhost:3306/company",
+        "keywords": "application.properties, Spring Boot, configuration, server port, datasource",
+        "tip": "Know how to configure a database connection and change the application's port.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Spring Boot profiles?",
+        "a": "Spring profiles allow different application configurations and beans to be activated for different environments. Common profiles include dev, test and prod. Profiles can be activated using configuration properties, environment variables or command-line arguments. Environment-specific settings help separate local development from production.",
+        "explain": "Profiles allow one application to use different settings in different environments.",
+        "example": "@Profile(\"dev\") @Bean DataSource developmentDataSource() { ... }",
+        "keywords": "Spring profiles, dev, test, prod, configuration, environment",
+        "tip": "Explain how you would use separate database settings for development and production.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you validate request data in Spring Boot?",
+        "a": "Spring Boot applications commonly use Jakarta Bean Validation with annotations such as @NotNull, @NotBlank, @Size, @Email and @Min. Add constraints to request DTO fields and use @Valid or @Validated where appropriate. Handle validation failures centrally using exception-handling mechanisms such as @RestControllerAdvice.",
+        "explain": "Request validation checks incoming data before it reaches business logic.",
+        "example": "class EmployeeRequest { @NotBlank private String name; @Email private String email; }",
+        "keywords": "Spring Boot validation, Jakarta Validation, Valid, NotBlank, Email, DTO",
+        "tip": "Explain validation at the API boundary and how you return meaningful validation error messages.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of @Transactional in Spring?",
+        "a": "@Transactional declares that a method or class should execute within a transaction managed by Spring's transaction infrastructure. It supports commit and rollback behaviour, propagation settings and isolation levels. By default, Spring commonly rolls back on unchecked exceptions and Errors, while checked exceptions do not automatically trigger rollback unless configured.",
+        "explain": "Transactional ensures related database operations follow a defined transaction boundary.",
+        "example": "@Transactional public void transfer(long from, long to, BigDecimal amount) { debit(from, amount); credit(to, amount); }",
+        "keywords": "Transactional, Spring transactions, rollback, commit, propagation, isolation",
+        "tip": "Know the default rollback rules and why transaction boundaries often belong in the service layer.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test a Java application using JUnit?",
+        "a": "JUnit is a testing framework used to write and execute automated Java tests. JUnit 5 uses the Jupiter programming model with annotations such as @Test, @BeforeEach and @AfterEach, along with assertions. Tests should verify expected results and important failure conditions. Mockito is often used to isolate dependencies.",
+        "explain": "JUnit helps developers automatically check whether Java methods behave as expected.",
+        "example": "@Test void addTest() { assertEquals(5, Calculator.add(2,3)); }",
+        "keywords": "JUnit, unit testing, Test annotation, assertions, test cases",
+        "tip": "Explain Arrange, Act and Assert when describing how you structure a unit test.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Mockito and why is it used?",
+        "a": "Mockito is a Java mocking framework used to create test doubles for dependencies. It allows developers to define expected behaviour, return values and exceptions, and verify interactions. Mockito helps isolate a class during unit testing without requiring actual database or external service connections.",
+        "explain": "Mockito replaces real dependencies with controlled mock objects during testing.",
+        "example": "when(repository.findById(1L)).thenReturn(Optional.of(employee));",
+        "keywords": "Mockito, mocking, unit testing, when, thenReturn, verify",
+        "tip": "Understand when to mock a dependency and when to use a real object or integration test.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between unit testing and integration testing?",
+        "a": "Unit testing checks a small unit of functionality in isolation, often using mocks for dependencies. Integration testing verifies that multiple components work together, such as a service interacting with a database or an API communicating with another service. Integration tests usually require more setup and run more slowly.",
+        "explain": "Unit tests check individual components, while integration tests check how components work together.",
+        "example": "Testing an EmployeeService calculation with Mockito is a unit test; testing the service with a real test database is an integration test.",
+        "keywords": "unit testing, integration testing, JUnit, Mockito, database testing",
+        "tip": "Give one practical example of each from a Spring Boot application.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you debug a Java application in IntelliJ IDEA or Eclipse?",
+        "a": "Set breakpoints at relevant statements, run the application in debug mode and inspect the call stack, local variables and object state. Use step over, step into and step out to understand execution. Evaluate expressions and inspect exception details to identify the source of unexpected behaviour.",
+        "explain": "A debugger lets developers pause execution and inspect program behaviour step by step.",
+        "example": "If an employee salary is unexpectedly zero, set a breakpoint where the salary is assigned and inspect the input and calculation.",
+        "keywords": "IntelliJ IDEA, Eclipse, debugging, breakpoints, call stack, variables",
+        "tip": "Describe a systematic debugging process rather than saying you only use print statements.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Git and how is it used in Java development?",
+        "a": "Git is a distributed version control system that tracks source-code changes and supports collaboration. Java developers use it to manage branches, review changes, resolve merge conflicts and maintain project history. It works with hosting platforms such as GitHub, GitLab and Bitbucket.",
+        "explain": "Git helps developers track Java code changes and collaborate safely.",
+        "example": "git add .; git commit -m \"Add employee API\"; git push origin feature/employee-api",
+        "keywords": "Git, version control, GitHub, branch, commit, merge",
+        "tip": "Be prepared to explain the difference between clone, pull, fetch, commit, push and merge.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of Postman in Java backend development?",
+        "a": "Postman is an API development and testing tool used to send HTTP requests and inspect responses. Java backend developers use it to test REST endpoints, request headers, query parameters, JSON bodies, authentication and response status codes before integrating the API with a frontend.",
+        "explain": "Postman helps verify whether backend API endpoints work correctly.",
+        "example": "Send POST http://localhost:8080/api/employees with a JSON employee object and verify the response.",
+        "keywords": "Postman, REST API, HTTP request, JSON, API testing, status code",
+        "tip": "Practise GET, POST, PUT, PATCH and DELETE requests against a small Spring Boot application.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "Explain the complete lifecycle of a Java program from source code to execution.",
+        "a": "A Java developer writes source code in .java files. The Java compiler javac checks and compiles it into bytecode stored in .class files. When the application starts, the JVM loads the required classes, verifies bytecode, links and initialises classes, then executes methods through interpretation and Just-In-Time compilation. Runtime memory management and garbage collection operate during execution.",
+        "explain": "Java source code is compiled into bytecode, which is loaded and executed by the JVM.",
+        "example": "javac Main.java followed by java Main compiles and launches a Java application.",
+        "keywords": "Java lifecycle, javac, bytecode, class loader, JVM, JIT, garbage collection",
+        "tip": "Explain the sequence: source code, compiler, bytecode, class loading, verification and execution.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain the internal architecture of the JVM.",
+        "a": "The JVM architecture includes the class loader subsystem, runtime data areas and execution engine. Runtime data areas include the heap, method area, per-thread JVM stacks, program counters and native method stacks. The execution engine uses interpretation and JIT compilation. Garbage collection manages eligible heap objects, while the Java Native Interface supports interaction with native code.",
+        "explain": "The JVM loads classes, allocates runtime memory and executes bytecode.",
+        "example": "When an Employee object is created, its instance data is typically allocated on the heap, while the current method's local reference is held in a stack frame.",
+        "keywords": "JVM architecture, class loader, runtime data areas, heap, stack, execution engine, JNI",
+        "tip": "Practise drawing the JVM architecture and explaining the responsibility of every major component.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain the different class loaders in Java.",
+        "a": "Java uses a class-loading mechanism to locate and load class definitions. Common built-in loaders include the Bootstrap ClassLoader, Platform ClassLoader and Application ClassLoader. The parent delegation model generally asks parent loaders first, although applications and frameworks can use custom class loaders with different behaviour.",
+        "explain": "Class loaders locate and load Java classes when they are needed.",
+        "example": "Class<?> clazz = Class.forName(\"com.example.Employee\"); can trigger loading and initialisation depending on the overload and class state.",
+        "keywords": "class loader, Bootstrap, Platform, Application ClassLoader, parent delegation",
+        "tip": "Understand parent delegation and why application servers and plugin systems may use custom class loaders.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between heap memory and the method area in JVM architecture?",
+        "a": "The heap is a runtime data area shared among threads and used for objects and arrays. The method area is a logical runtime area that stores per-class structures such as runtime constant pools, method data and method code. Its implementation may use different memory mechanisms. In HotSpot, class metadata is commonly stored in native memory through Metaspace.",
+        "explain": "The heap stores objects, while the method area contains class-level runtime information.",
+        "example": "new Employee() creates an object typically on the heap, while metadata describing the Employee class is maintained by the JVM.",
+        "keywords": "heap, method area, Metaspace, class metadata, JVM memory",
+        "tip": "Avoid claiming that the method area and heap are identical or that all class metadata must be stored in the Java heap.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the different types of garbage collectors in Java?",
+        "a": "Common HotSpot garbage collectors include Serial, Parallel, G1, ZGC and Shenandoah, depending on the Java distribution and version. They differ in throughput, pause-time goals, heap size suitability and implementation strategies. G1 is a common general-purpose default in modern HotSpot configurations, while ZGC and Shenandoah target low-latency workloads.",
+        "explain": "Different garbage collectors optimise memory reclamation for different application requirements.",
+        "example": "java -XX:+UseG1GC -jar application.jar explicitly selects G1 on supported HotSpot configurations.",
+        "keywords": "garbage collectors, Serial GC, Parallel GC, G1, ZGC, Shenandoah",
+        "tip": "Compare collectors by throughput, latency and pause-time requirements rather than memorising names alone.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a memory leak in Java if garbage collection is automatic?",
+        "a": "A memory leak occurs when objects are no longer logically needed but remain reachable through references, preventing garbage collection. Common causes include static collections that continually grow, unremoved listeners, caches without eviction and incorrect ThreadLocal usage. Memory leaks can eventually cause excessive garbage collection or OutOfMemoryError.",
+        "explain": "Objects can consume memory unnecessarily when the application accidentally keeps references to them.",
+        "example": "A static List storing every processed request forever can continuously retain objects.",
+        "keywords": "memory leak, garbage collection, static collections, ThreadLocal, OutOfMemoryError",
+        "tip": "Explain that garbage collection removes unreachable objects, not every object the application no longer needs logically.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an OutOfMemoryError in a production Java application?",
+        "a": "First identify the exact OutOfMemoryError type, such as Java heap space, Metaspace or unable to create native thread. Review application logs, memory metrics, GC logs and deployment limits. Capture a heap dump when safe, analyse retained objects and dominator trees using tools such as Eclipse MAT or VisualVM, and identify leaks or excessive allocation. Apply a verified fix and monitor the result.",
+        "explain": "Investigate memory usage and retained objects to identify what is exhausting application resources.",
+        "example": "java -XX:+HeapDumpOnOutOfMemoryError -jar application.jar",
+        "keywords": "OutOfMemoryError, heap dump, Eclipse MAT, VisualVM, GC logs, memory profiling",
+        "tip": "Mention that the fix depends on whether the issue involves heap, Metaspace, native memory or thread creation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot a slow Java application?",
+        "a": "Start by measuring response times and identifying whether the bottleneck is CPU, memory, garbage collection, database access, network latency or lock contention. Use application metrics, Java Flight Recorder, JDK Mission Control, thread dumps, profilers and SQL query analysis. Optimise only after identifying the bottleneck, then compare performance before and after the change.",
+        "explain": "Performance troubleshooting starts with measurements rather than random code optimisation.",
+        "example": "If API response time increases during a report request, inspect slow SQL queries, database connection usage and CPU profiling data.",
+        "keywords": "performance tuning, Java Flight Recorder, JDK Mission Control, profiling, thread dump, SQL",
+        "tip": "Describe a structured process: reproduce, measure, locate, fix and verify.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is Java Flight Recorder?",
+        "a": "Java Flight Recorder is a low-overhead diagnostic and profiling framework available in modern JDKs. It records runtime events such as CPU usage, garbage collection, thread activity, allocations and locks. Developers can analyse recordings using Java Mission Control to investigate performance issues and production incidents.",
+        "explain": "JFR records JVM activity so developers can investigate application performance and behaviour.",
+        "example": "jcmd <pid> JFR.start name=diagnostic duration=60s filename=recording.jfr",
+        "keywords": "Java Flight Recorder, JFR, JDK Mission Control, profiling, JVM diagnostics",
+        "tip": "Understand which events JFR records and how recordings help identify bottlenecks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you analyse a Java thread dump?",
+        "a": "A thread dump captures the state and stack traces of JVM threads at a particular moment. Inspect threads that are BLOCKED, WAITING, TIMED_WAITING or RUNNABLE, identify repeated stack traces, lock ownership and possible deadlocks. Tools such as jstack, jcmd and thread-dump analysers help investigate thread-related performance problems.",
+        "explain": "A thread dump helps identify blocked threads, deadlocks and thread contention.",
+        "example": "jcmd <pid> Thread.print produces a thread dump for the target JVM process.",
+        "keywords": "thread dump, jstack, jcmd, BLOCKED, WAITING, deadlock",
+        "tip": "Explain how you would compare multiple thread dumps taken several seconds apart.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Java Memory Model?",
+        "a": "The Java Memory Model defines how threads interact through memory and which values are visible across threads. It specifies happens-before relationships, synchronisation rules, volatile semantics and other guarantees. Developers use these rules to create thread-safe applications without relying on assumptions about processor caches or instruction ordering.",
+        "explain": "The Java Memory Model defines when changes made by one thread become visible to another.",
+        "example": "A write to a volatile boolean flag happens-before a subsequent read of that same variable.",
+        "keywords": "Java Memory Model, JMM, happens-before, visibility, synchronization, volatile",
+        "tip": "Understand happens-before relationships through synchronized blocks, volatile fields and thread start or join operations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between ReentrantLock and synchronized?",
+        "a": "Both provide mutual exclusion, but ReentrantLock offers additional capabilities such as tryLock(), interruptible lock acquisition, optional fairness and multiple Condition objects. Synchronized uses JVM monitor locking and automatically releases the monitor when the synchronized block exits. ReentrantLock must be released explicitly, usually in a finally block.",
+        "explain": "ReentrantLock offers more flexible locking features, while synchronized provides simpler automatic lock management.",
+        "example": "lock.lock(); try { updateBalance(); } finally { lock.unlock(); }",
+        "keywords": "ReentrantLock, synchronized, tryLock, fairness, Condition, concurrency",
+        "tip": "Explain why explicit unlock in a finally block is essential when using ReentrantLock.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is AtomicInteger and how does it work?",
+        "a": "AtomicInteger is a concurrency utility that supports atomic operations on an integer value. It provides methods such as incrementAndGet(), compareAndSet() and getAndIncrement(). Its implementation uses atomic operations supported by the runtime and hardware, commonly through compare-and-set mechanisms.",
+        "explain": "AtomicInteger allows multiple threads to update an integer safely without using a synchronized block.",
+        "example": "AtomicInteger counter = new AtomicInteger(0); counter.incrementAndGet();",
+        "keywords": "AtomicInteger, atomic operations, CAS, compareAndSet, thread safety",
+        "tip": "Compare AtomicInteger with a normal int protected by synchronization.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the ForkJoinPool framework in Java?",
+        "a": "ForkJoinPool is an executor designed for tasks that can be divided into smaller subtasks. It uses work-stealing, where idle worker threads can take tasks from other workers' queues. It is useful for recursive divide-and-conquer workloads and is also used by common parallel-stream execution in typical Java implementations.",
+        "explain": "ForkJoinPool divides large tasks into smaller tasks that can execute concurrently.",
+        "example": "RecursiveTask<Long> can divide a large array into smaller sections and combine their sums.",
+        "keywords": "ForkJoinPool, work stealing, RecursiveTask, RecursiveAction, parallelism",
+        "tip": "Explain fork, join and work-stealing with a large-array processing example.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you prevent deadlocks in a multithreaded Java application?",
+        "a": "Use a consistent global lock acquisition order, avoid unnecessary nested locking, keep synchronized sections short and avoid holding locks while calling external services. ReentrantLock with tryLock and a timeout can help prevent indefinite waiting. Thread dumps and deadlock detection tools should be used during investigation.",
+        "explain": "Consistent lock ordering and controlled lock acquisition reduce the risk of deadlocks.",
+        "example": "Always acquire account locks in ascending account ID order when transferring between two accounts.",
+        "keywords": "deadlock prevention, lock ordering, tryLock, thread dump, concurrency",
+        "tip": "Use a two-account transfer scenario to explain how inconsistent lock ordering causes deadlock.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between optimistic and pessimistic locking in JPA?",
+        "a": "Optimistic locking assumes conflicts are relatively uncommon and detects conflicting updates using a version field, commonly annotated with @Version. Pessimistic locking acquires database locks to prevent competing transactions from modifying selected records concurrently. Optimistic locking can improve concurrency, while pessimistic locking may be useful for highly contested records.",
+        "explain": "Optimistic locking detects conflicts, while pessimistic locking prevents competing updates through database locks.",
+        "example": "@Version private Long version; enables version-based optimistic locking for a JPA entity.",
+        "keywords": "JPA, optimistic locking, pessimistic locking, Version, database locks",
+        "tip": "Explain how @Version prevents one user's update from silently overwriting another user's changes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the ACID properties of database transactions?",
+        "a": "ACID stands for Atomicity, Consistency, Isolation and Durability. Atomicity ensures all operations succeed or fail as one transaction. Consistency preserves database constraints. Isolation controls interactions between concurrent transactions. Durability ensures committed changes survive failures according to the database's durability guarantees.",
+        "explain": "ACID properties help maintain reliable and consistent database transactions.",
+        "example": "In a bank transfer, money should be deducted from one account and credited to another within one transaction.",
+        "keywords": "ACID, atomicity, consistency, isolation, durability, database transaction",
+        "tip": "Use the banking example and explain all four properties individually.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are transaction isolation levels?",
+        "a": "Transaction isolation levels define how concurrent transactions can observe one another's changes. Standard JDBC levels include READ_UNCOMMITTED, READ_COMMITTED, REPEATABLE_READ and SERIALIZABLE. They differ in the anomalies they permit, such as dirty reads, non-repeatable reads and phantom reads. Actual behaviour also depends on database implementation.",
+        "explain": "Isolation levels control how database transactions interact with concurrent transactions.",
+        "example": "READ_COMMITTED prevents a transaction from reading uncommitted changes made by another transaction.",
+        "keywords": "transaction isolation, dirty read, non-repeatable read, phantom read, JDBC",
+        "tip": "Understand the three common read anomalies and how the standard isolation levels address them.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent SQL injection in a Java application?",
+        "a": "Use PreparedStatement with bound parameters instead of concatenating untrusted input into SQL. Use parameterised ORM queries, validate input according to business rules and apply least-privilege database permissions. Dynamic identifiers such as table or column names require allow-list validation because they generally cannot be safely bound as ordinary SQL parameters.",
+        "explain": "Parameterised queries prevent user input from being interpreted as executable SQL.",
+        "example": "PreparedStatement ps = con.prepareStatement(\"SELECT * FROM users WHERE email = ?\"); ps.setString(1, email);",
+        "keywords": "SQL injection, PreparedStatement, parameterised query, input validation, database security",
+        "tip": "Show an unsafe string-concatenation example and explain how parameter binding fixes it.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a secure authentication system in Spring Boot?",
+        "a": "Use Spring Security to implement authentication and authorisation. Store passwords using a strong adaptive password encoder such as BCrypt or Argon2, enforce HTTPS, validate input, apply rate limiting and manage sessions or tokens securely. Define role-based access controls and avoid exposing sensitive information in logs or API responses.",
+        "explain": "A secure authentication system verifies identity, protects credentials and restricts access to authorised resources.",
+        "example": "Use a PasswordEncoder bean and encode passwords before storing them in the database.",
+        "keywords": "Spring Security, authentication, authorisation, BCrypt, Argon2, HTTPS, RBAC",
+        "tip": "Clearly distinguish authentication, which verifies identity, from authorisation, which controls permissions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is JWT and how is it used in Spring Boot?",
+        "a": "JSON Web Token is a compact token format used to transfer signed claims between parties. A typical JWT has a header, payload and signature. Spring Boot applications can validate token signatures, expiration and relevant claims before authorising requests. A signed JWT is not automatically encrypted, so sensitive information should not be placed in its readable payload.",
+        "explain": "JWT can carry verifiable identity and authorisation information between a client and backend.",
+        "example": "Authorization: Bearer <token>",
+        "keywords": "JWT, JSON Web Token, Spring Security, authentication, claims, signature",
+        "tip": "Explain token validation, expiry, signing and the difference between signing and encryption.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle global exceptions in a Spring Boot REST API?",
+        "a": "Use @RestControllerAdvice with @ExceptionHandler methods to centralise exception handling. Return structured error responses containing a suitable HTTP status, error code, message and optionally a request identifier. Handle validation failures, missing resources and unexpected exceptions separately, while avoiding disclosure of stack traces or internal implementation details.",
+        "explain": "Global exception handling provides consistent and meaningful API error responses.",
+        "example": "@RestControllerAdvice class GlobalHandler { @ExceptionHandler(EntityNotFoundException.class) ResponseEntity<String> handle(EntityNotFoundException e) { return ResponseEntity.status(404).body(e.getMessage()); } }",
+        "keywords": "RestControllerAdvice, ExceptionHandler, HTTP 404, global exception handling, API error",
+        "tip": "Explain how centralised exception handling keeps controllers cleaner and produces consistent responses.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the N+1 query problem in Hibernate?",
+        "a": "The N+1 query problem occurs when an application executes one query to retrieve a collection of parent entities and then executes an additional query for each parent's related data. It commonly occurs with lazy-loaded associations. Solutions include fetch joins, entity graphs, batch fetching and carefully designed projections.",
+        "explain": "N+1 means one main database query is followed by many unnecessary queries for related records.",
+        "example": "Loading 100 departments and accessing each department's employees individually may trigger 101 queries.",
+        "keywords": "Hibernate, N+1 problem, lazy loading, fetch join, EntityGraph, performance",
+        "tip": "Explain how to identify the problem using SQL logs and how fetch joins can reduce query count.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between lazy loading and eager loading in Hibernate?",
+        "a": "Lazy loading delays fetching an association until it is accessed, while eager loading requests the associated data as part of the entity loading operation or through additional fetching. Lazy loading can reduce unnecessary data retrieval but may cause N+1 queries or lazy initialisation issues. Eager loading can retrieve excessive data if used indiscriminately.",
+        "explain": "Lazy loading fetches related data when needed, while eager loading requests it immediately.",
+        "example": "@ManyToOne(fetch = FetchType.LAZY) private Department department;",
+        "keywords": "Hibernate, lazy loading, eager loading, FetchType, database performance",
+        "tip": "Explain why fetching strategy should be selected according to actual use cases.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between save(), saveAndFlush() and flush() in Spring Data JPA?",
+        "a": "save() persists a new entity or merges an existing detached entity according to Spring Data JPA's implementation and may defer SQL execution until flush or transaction commit. saveAndFlush() saves the entity and triggers a flush of the persistence context. flush() synchronises pending persistence-context changes with the database but does not commit the transaction.",
+        "explain": "Saving manages entity persistence, flushing sends pending changes to the database, and committing completes the transaction.",
+        "example": "Employee saved = repository.save(employee); repository.flush();",
+        "keywords": "Spring Data JPA, save, saveAndFlush, flush, persistence context, transaction",
+        "tip": "Clearly distinguish flushing from committing a database transaction.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimise a slow database query in a Java application?",
+        "a": "First inspect the SQL query, execution plan, table size, database indexes and actual query timings. Identify full table scans, inefficient joins, unnecessary columns, repeated queries and missing indexes. Reduce unnecessary data retrieval, introduce suitable indexes, use pagination or projections where appropriate and verify changes through realistic load testing.",
+        "explain": "Optimise database queries by measuring their execution plans and reducing unnecessary database work.",
+        "example": "Use EXPLAIN on a frequently executed SELECT query to determine whether the database uses the expected index.",
+        "keywords": "SQL optimisation, EXPLAIN, database index, query performance, pagination, profiling",
+        "tip": "Explain that adding indexes indiscriminately can slow down writes and increase storage requirements.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement pagination in a Spring Boot REST API?",
+        "a": "Spring Data JPA provides Pageable and PageRequest for requesting a specific page and page size. A repository can return Page<T>, which includes content and pagination metadata. Pagination limits the amount of data transferred and processed. For large datasets or frequently changing records, cursor-based pagination may provide better performance and consistency.",
+        "explain": "Pagination divides large result sets into smaller responses.",
+        "example": "Page<Employee> page = repository.findAll(PageRequest.of(0, 10, Sort.by(\"name\")));",
+        "keywords": "Spring Data JPA, pagination, Pageable, PageRequest, sorting, API performance",
+        "tip": "Understand zero-based page indexes, page size and the difference between Page and Slice.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a Java application using microservices?",
+        "a": "Break the system into independently deployable services based on business capabilities. Give each service a clear responsibility, API contract and suitable data ownership. Use REST or messaging for communication, service discovery or routing where needed, centralised observability, secure authentication and resilience patterns. Avoid creating unnecessary services for a small application.",
+        "explain": "Microservices divide a large application into smaller services that can be developed and deployed independently.",
+        "example": "An e-commerce platform may have separate Product, Order, Payment and Notification services.",
+        "keywords": "microservices, Spring Boot, service boundaries, REST, messaging, deployment",
+        "tip": "Discuss data ownership, service communication and the operational complexity of microservices.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between monolithic and microservices architecture?",
+        "a": "A monolithic application is typically deployed as one unit with components running within a shared application boundary. Microservices divide functionality into independently deployable services communicating through defined interfaces. Monoliths are often simpler to develop and operate initially, while microservices can improve independent scaling and deployment at the cost of distributed-system complexity.",
+        "explain": "A monolith deploys an application as one main unit, while microservices deploy independent services.",
+        "example": "A small employee management system may work well as a monolith, while a large commerce platform may benefit from independently deployed services.",
+        "keywords": "monolithic architecture, microservices, scalability, deployment, distributed systems",
+        "tip": "Explain that microservices are not automatically better and should solve actual organisational or technical needs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Circuit Breaker pattern in Java microservices?",
+        "a": "The Circuit Breaker pattern prevents repeated calls to a failing external service. It typically has closed, open and half-open states. When failures cross a configured threshold, the circuit opens and calls are rejected or handled through a fallback. After a waiting period, half-open requests test whether the service has recovered. Resilience4j is commonly used with Spring Boot.",
+        "explain": "A circuit breaker stops repeated requests to an unhealthy service and gives it time to recover.",
+        "example": "Resilience4j can apply @CircuitBreaker(name = \"paymentService\", fallbackMethod = \"paymentFallback\") to a service method.",
+        "keywords": "Circuit Breaker, Resilience4j, microservices, fallback, fault tolerance",
+        "tip": "Explain all three states and why a fallback should not hide every underlying failure.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the purpose of Kafka in a Java backend application?",
+        "a": "Apache Kafka is a distributed event-streaming platform used to publish, store and consume events. Java applications can use Kafka to exchange messages asynchronously between services, decouple components and process high-volume event streams. Important concepts include topics, partitions, brokers, producers, consumers, offsets and consumer groups.",
+        "explain": "Kafka allows Java services to communicate through distributed event streams without requiring immediate synchronous responses.",
+        "example": "An Order service publishes an OrderCreated event, which a Notification service consumes to send a confirmation.",
+        "keywords": "Apache Kafka, producer, consumer, topic, partition, event streaming",
+        "tip": "Explain why asynchronous messaging is useful and how consumer groups distribute processing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle duplicate messages in a Kafka consumer?",
+        "a": "Design the consumer to be idempotent so processing the same event more than once does not produce duplicate business effects. Use a unique event identifier, an inbox or processed-event table, appropriate database constraints and carefully managed offset commits. Kafka delivery guarantees do not automatically guarantee exactly-once effects across an external database.",
+        "explain": "Idempotent processing prevents repeated messages from creating duplicate business operations.",
+        "example": "Before creating an order payment record, check whether its eventId has already been processed within the same database transaction.",
+        "keywords": "Kafka, duplicate messages, idempotency, event ID, consumer offset, exactly-once",
+        "tip": "Distinguish Kafka's processing guarantees from end-to-end exactly-once business effects.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement caching in a Spring Boot application?",
+        "a": "Spring's caching abstraction supports annotations such as @Cacheable, @CachePut and @CacheEvict. A cache provider such as Caffeine or Redis can store frequently requested results. Define suitable keys, expiration policies, eviction rules and invalidation behaviour. Monitor hit rates and avoid caching sensitive or rapidly changing data without a clear consistency strategy.",
+        "explain": "Caching stores frequently accessed data so the application can avoid repeated expensive operations.",
+        "example": "@Cacheable(value = \"employees\", key = \"#id\") public Employee getEmployee(Long id) { return repository.findById(id).orElseThrow(); }",
+        "keywords": "Spring Cache, Redis, Caffeine, Cacheable, CacheEvict, performance",
+        "tip": "Explain cache invalidation, TTL and how stale data can affect business correctness.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between Redis and an in-memory Java cache?",
+        "a": "An in-memory cache such as Caffeine stores data inside one application process and offers very low access latency but is generally not shared between application instances. Redis is an external data store that can provide shared caching across multiple instances and persistence or replication options depending on configuration. Redis introduces network communication and operational overhead.",
+        "explain": "Local caches are application-specific, while Redis can provide a shared cache for multiple application instances.",
+        "example": "A single Spring Boot instance can use Caffeine, while multiple instances can use Redis to share cached employee records.",
+        "keywords": "Redis, Caffeine, local cache, distributed cache, scalability, cache consistency",
+        "tip": "Compare speed, sharing, consistency, network overhead and deployment complexity.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you manage configuration and secrets in a production Java application?",
+        "a": "Use externalised configuration for environment-specific values and a dedicated secret-management system for credentials, API keys and encryption secrets. Avoid committing secrets to Git or embedding them in application binaries. Apply least-privilege access, rotation policies and audit logging, and ensure sensitive configuration is not exposed in application logs.",
+        "explain": "Production secrets should be stored securely outside source code and accessed only by authorised applications.",
+        "example": "Configure a database password through an environment variable or a managed secret store rather than writing it directly into application.properties.",
+        "keywords": "configuration management, secrets, environment variables, Vault, security, credential rotation",
+        "tip": "Mention secret rotation, restricted access and environment separation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you deploy a Spring Boot application using Docker?",
+        "a": "Package the application as an executable JAR, create a Dockerfile using a suitable Java runtime image, copy the JAR into the image and define the startup command. Build and run the image with Docker, supply external configuration securely and expose the required application port. Use non-root execution and multi-stage builds where appropriate.",
+        "explain": "Docker packages a Java application and its runtime environment into a portable container image.",
+        "example": "FROM eclipse-temurin:21-jre; WORKDIR /app; COPY target/app.jar app.jar; ENTRYPOINT [\"java\",\"-jar\",\"app.jar\"]",
+        "keywords": "Docker, Dockerfile, JAR, containerisation, Java runtime, deployment",
+        "tip": "Understand image layers, exposed ports, environment variables and the difference between an image and a container.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is CI/CD and how is it used in Java development?",
+        "a": "CI/CD stands for Continuous Integration and Continuous Delivery or Deployment. CI automatically builds and tests code changes. Continuous Delivery prepares validated releases for deployment, while Continuous Deployment automatically releases qualifying changes to production. Java projects commonly use Jenkins, GitHub Actions or GitLab CI with Maven or Gradle.",
+        "explain": "CI/CD automates building, testing and releasing Java applications.",
+        "example": "A GitHub Actions workflow can run mvn clean verify whenever a developer pushes code to the main branch.",
+        "keywords": "CI/CD, Jenkins, GitHub Actions, Maven, automated testing, deployment pipeline",
+        "tip": "Describe the pipeline from Git commit to build, test, artifact creation and deployment.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a scalable employee management system using Java and Spring Boot?",
+        "a": "Use a layered architecture with REST controllers, service classes and repository interfaces. Model Employee, Department and Role entities with appropriate relationships. Add request DTOs, validation, centralised exception handling, database constraints, pagination and role-based security. Use transactions for related updates and automated tests for business rules, APIs and database integration.",
+        "explain": "A scalable employee system separates API handling, business logic, data access and security.",
+        "example": "POST /api/employees creates an employee through EmployeeController, EmployeeService and EmployeeRepository.",
+        "keywords": "Spring Boot, employee management, REST API, JPA, layered architecture, validation, security",
+        "tip": "Explain the request flow from controller to database and how you would organise packages.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement role-based access control in Spring Security?",
+        "a": "Define roles or authorities for users and configure security rules that restrict access to endpoints. Authenticate users using an appropriate mechanism, then enforce permissions through request-level rules and method-level annotations such as @PreAuthorize. Store role assignments securely and validate permissions on the server rather than relying on frontend restrictions.",
+        "explain": "Role-based access control ensures users can perform only the operations they are authorised to perform.",
+        "example": "@PreAuthorize(\"hasRole('ADMIN')\") public void deleteEmployee(Long id) { ... }",
+        "keywords": "Spring Security, RBAC, roles, authorities, PreAuthorize, authorisation",
+        "tip": "Explain the difference between hasRole and hasAuthority and how role prefixes are handled.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between authentication and authorisation?",
+        "a": "Authentication verifies the identity of a user or system, while authorisation determines what that authenticated identity is permitted to access or perform. In a Spring Security application, authentication may establish a principal, while role and authority checks determine access to protected endpoints and methods.",
+        "explain": "Authentication checks who you are, while authorisation checks what you can do.",
+        "example": "An employee logs in successfully but cannot access an administrator-only endpoint.",
+        "keywords": "authentication, authorisation, Spring Security, identity, roles, permissions",
+        "tip": "Use the employee and administrator example to make the distinction clear.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle API rate limiting in a Spring Boot application?",
+        "a": "Rate limiting controls how many requests a client can make during a specified period. It can be implemented using a gateway, reverse proxy or application-level library. Algorithms include token bucket, leaky bucket and fixed or sliding windows. Distributed applications often use Redis to coordinate request counters across multiple instances.",
+        "explain": "Rate limiting protects APIs from excessive traffic and resource abuse.",
+        "example": "Resilience4j RateLimiter or a gateway-level Redis-backed token bucket can limit requests per client.",
+        "keywords": "rate limiting, token bucket, Redis, API gateway, throttling, HTTP 429",
+        "tip": "Explain how you identify clients, define limits and return HTTP 429 when the limit is exceeded.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle an external API that frequently times out?",
+        "a": "Set connection and read timeouts, define a limited retry policy with exponential backoff and jitter, and avoid retrying non-idempotent operations without an idempotency strategy. Apply circuit breakers and fallbacks where appropriate. Monitor latency and failure rates, and ensure thread pools and connection pools cannot become exhausted by waiting requests.",
+        "explain": "Timeouts, controlled retries and circuit breakers help an application remain stable when an external API is unreliable.",
+        "example": "A payment service can use a bounded retry policy for safe status lookups and a circuit breaker when the provider becomes unavailable.",
+        "keywords": "API timeout, retry, exponential backoff, circuit breaker, resilience, idempotency",
+        "tip": "Explain why unlimited retries can make an already overloaded external service worse.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between synchronous and asynchronous communication in Java microservices?",
+        "a": "Synchronous communication requires the caller to wait for a response, commonly through REST or HTTP. Asynchronous communication allows the caller to submit a message or event and continue without waiting for the consumer to finish. Messaging systems such as Kafka and RabbitMQ support asynchronous communication and improve decoupling, but introduce eventual consistency and message-processing concerns.",
+        "explain": "Synchronous calls wait for a response, while asynchronous communication allows processing to happen independently.",
+        "example": "An Order service can call Payment synchronously or publish an OrderCreated event for another service to process.",
+        "keywords": "synchronous, asynchronous, REST, Kafka, RabbitMQ, eventual consistency",
+        "tip": "Discuss response latency, service coupling, retries and data consistency.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement file upload functionality in Spring Boot?",
+        "a": "Use Spring MVC's MultipartFile to receive uploaded content. Validate file size, permitted extensions and actual content type, generate safe server-side filenames and store files outside executable application directories or in object storage. Apply authentication, authorisation, virus scanning where appropriate and limits to prevent resource exhaustion.",
+        "explain": "MultipartFile allows a Spring Boot API to receive and process uploaded files.",
+        "example": "@PostMapping(\"/upload\") public ResponseEntity<String> upload(@RequestParam MultipartFile file) { return ResponseEntity.ok(file.getOriginalFilename()); }",
+        "keywords": "Spring Boot, MultipartFile, file upload, validation, object storage, security",
+        "tip": "Discuss filename sanitisation, file size restrictions and why trusting the original filename is unsafe.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement global logging and monitoring in a Java application?",
+        "a": "Use a logging framework such as SLF4J with Logback or Log4j2, and include meaningful contextual information such as request IDs and service names. Integrate structured logs with centralised log platforms and expose application metrics through Micrometer and Spring Boot Actuator. Use dashboards and alerts to monitor latency, traffic, errors, CPU, memory and database performance.",
+        "explain": "Logging records application events, while monitoring measures system health and performance.",
+        "example": "log.error(\"Failed to process employeeId={}\", employeeId, exception);",
+        "keywords": "SLF4J, Logback, Micrometer, Actuator, monitoring, structured logging",
+        "tip": "Mention that passwords, tokens and other sensitive information should never be logged.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle database connection pool exhaustion in Spring Boot?",
+        "a": "Check connection pool metrics, database connection limits, slow SQL queries and transaction duration. Identify connections that remain borrowed for too long, ensure all resources are closed and avoid performing slow external network calls inside database transactions. Configure pool size and timeouts according to actual database capacity and application concurrency.",
+        "explain": "Connection pool exhaustion happens when the application cannot obtain an available database connection.",
+        "example": "Monitor HikariCP active, idle, pending and maximum connection metrics to identify connection pressure.",
+        "keywords": "HikariCP, connection pool, database connections, timeout, transaction management",
+        "tip": "Do not simply increase the pool size. Explain how excessive connections can overload the database.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between REST and GraphQL?",
+        "a": "REST exposes resources through multiple endpoints and standard HTTP methods. GraphQL exposes a schema and usually a single endpoint where clients request the exact fields they need. REST is often simpler for conventional resource APIs, while GraphQL can reduce over-fetching and under-fetching for complex client data requirements. GraphQL also requires careful query complexity and authorisation controls.",
+        "explain": "REST uses resource-oriented endpoints, while GraphQL allows clients to specify the data they need.",
+        "example": "A GraphQL query can request employee name and department name in one operation.",
+        "keywords": "REST, GraphQL, API design, schema, queries, over-fetching",
+        "tip": "Explain the advantages and operational trade-offs of both approaches.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are SOLID principles in Java development?",
+        "a": "SOLID represents five object-oriented design principles: Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation and Dependency Inversion. They encourage focused classes, extensible designs, valid subtype behaviour, smaller interfaces and dependence on abstractions rather than concrete implementations.",
+        "explain": "SOLID principles help create Java code that is easier to extend, test and maintain.",
+        "example": "Instead of a class handling database access, email delivery and invoice calculation, separate those responsibilities into focused classes.",
+        "keywords": "SOLID, SRP, OCP, LSP, ISP, DIP, object-oriented design",
+        "tip": "Prepare one Java example for each principle, particularly dependency inversion and single responsibility.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Singleton design pattern and how can it be implemented safely in Java?",
+        "a": "The Singleton pattern ensures that a class exposes one shared instance within a defined scope. A common robust Java approach is an enum singleton because Java provides built-in guarantees around enum instance creation and serialization. Other approaches include static holder classes. The pattern should be used carefully because excessive global shared state makes testing harder.",
+        "explain": "Singleton provides one shared instance of a class.",
+        "example": "enum AppConfig { INSTANCE; void load() { } }",
+        "keywords": "Singleton, design pattern, enum, static holder, shared instance",
+        "tip": "Explain thread safety and why enum-based Singleton is a strong simple option.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Factory design pattern in Java?",
+        "a": "The Factory pattern centralises object creation and hides the details of choosing and constructing concrete implementations. It allows calling code to depend on an abstraction rather than directly creating specific classes. It is useful when object creation depends on configuration, input or business rules.",
+        "explain": "Factory separates object creation from the code that uses the objects.",
+        "example": "Payment payment = PaymentFactory.create(\"UPI\");",
+        "keywords": "Factory pattern, design patterns, object creation, abstraction, polymorphism",
+        "tip": "Use a payment-method factory example and explain how adding new implementations becomes easier.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Builder design pattern?",
+        "a": "The Builder pattern constructs complex objects step by step, especially when many optional fields are involved. It can improve readability and avoid constructors with many parameters. Builders may be handwritten or generated using tools such as Lombok's @Builder, but validation should still be applied when the final object is created.",
+        "explain": "Builder makes complex object creation more readable and manageable.",
+        "example": "Employee employee = Employee.builder().name(\"Vishal\").department(\"IT\").salary(40000).build();",
+        "keywords": "Builder pattern, object construction, Lombok, immutable objects, optional fields",
+        "tip": "Explain why a builder is often easier to maintain than a constructor with many optional parameters.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Observer design pattern?",
+        "a": "The Observer pattern defines a one-to-many relationship in which changes to a subject can notify registered observers. It supports event-driven designs and reduces direct coupling between the event publisher and consumers. Java applications can implement it using listeners, event systems or framework-specific event mechanisms.",
+        "explain": "Observer allows multiple objects to receive notifications when an event occurs.",
+        "example": "When an order is placed, separate listeners can send an email, update analytics and trigger inventory processing.",
+        "keywords": "Observer pattern, event-driven programming, listeners, publisher, subscribers",
+        "tip": "Explain how event publishing reduces direct dependencies between components.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you refactor a large Java class containing hundreds of lines?",
+        "a": "First understand the class's responsibilities and identify areas of duplication, complex conditionals and tight coupling. Add tests to preserve existing behaviour, then extract cohesive methods and classes, introduce appropriate interfaces and separate business logic from infrastructure concerns. Refactor incrementally and run automated tests after each meaningful change.",
+        "explain": "Refactoring breaks a difficult class into smaller components without changing its intended behaviour.",
+        "example": "Extract database operations into EmployeeRepository, validation into EmployeeValidator and business rules into EmployeeService.",
+        "keywords": "refactoring, clean code, single responsibility, unit testing, maintainability",
+        "tip": "Explain how tests reduce the risk of breaking existing functionality during refactoring.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A REST API works locally but returns HTTP 500 in production. How would you investigate it?",
+        "a": "Check production logs and exception stack traces first, then compare environment configuration, database connectivity, application versions, dependency versions and permissions. Verify whether the failure is caused by missing configuration, invalid data, schema differences or resource constraints. Reproduce the problem in a production-like environment and fix the root cause before deploying a tested correction.",
+        "explain": "A production-only error usually requires comparing runtime conditions and inspecting server-side exceptions.",
+        "example": "The local application uses a valid database URL, but production has an incorrect datasource password.",
+        "keywords": "HTTP 500, production debugging, application logs, environment configuration, database",
+        "tip": "Follow a structured debugging process and avoid changing production settings without evidence.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "An API returns duplicate employee records. How would you find and fix the issue?",
+        "a": "Inspect the database schema, repository query, entity relationships and API mapping. Check whether joins produce duplicate rows, whether pagination interacts with fetch joins, or whether repeated requests create multiple records. Use database uniqueness constraints for business identifiers, correct query logic and appropriate idempotency controls for create operations.",
+        "explain": "Duplicate records may result from incorrect queries, missing constraints or repeated creation requests.",
+        "example": "Add a unique constraint on employee_code and ensure the creation service checks or handles duplicate submissions.",
+        "keywords": "duplicate records, SQL joins, JPA, unique constraints, idempotency, debugging",
+        "tip": "Investigate both application-level logic and database-level integrity constraints.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A Java application becomes slower as the number of users increases. What would you do?",
+        "a": "Run load tests and measure throughput, latency, error rates and resource utilisation. Inspect thread pools, database connections, SQL queries, garbage collection and external service dependencies. Identify the bottleneck before changing infrastructure or code. Apply caching, query optimisation, asynchronous processing or horizontal scaling where measurement supports those changes.",
+        "explain": "Increasing user traffic can expose bottlenecks in application code, databases and infrastructure.",
+        "example": "If database connections are saturated, optimise queries and review HikariCP configuration before adding more application instances.",
+        "keywords": "load testing, scalability, performance, profiling, connection pool, horizontal scaling",
+        "tip": "Mention tools such as JMeter, VisualVM, JFR and application metrics.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a secure password reset feature in a Java application?",
+        "a": "Generate a cryptographically secure, unpredictable, single-use reset token and store only a protected representation of it. Set a short expiry time, associate it with the correct account and invalidate it after successful use. Return generic responses to prevent account enumeration, rate-limit requests and securely hash the new password.",
+        "explain": "Password reset should verify ownership through a secure, temporary and single-use token.",
+        "example": "Generate a random token using SecureRandom, store its hash and send the original token through a verified email channel.",
+        "keywords": "password reset, SecureRandom, token expiry, single-use token, password hashing, security",
+        "tip": "Mention token hashing, expiration, single-use validation and protection against account enumeration.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an online payment processing module in Java?",
+        "a": "Separate payment initiation, provider integration, payment status tracking and reconciliation. Use an external payment gateway through secure HTTPS APIs, validate signed callbacks, store transaction identifiers and implement idempotency keys to prevent duplicate charges. Handle pending, successful and failed states explicitly, and avoid storing sensitive card information unless the system meets applicable security requirements.",
+        "explain": "A payment module must securely process transactions and handle repeated requests and uncertain payment outcomes.",
+        "example": "POST /api/payments creates a payment request using a unique order reference and idempotency key.",
+        "keywords": "payment gateway, idempotency, transaction status, webhook, HTTPS, reconciliation",
+        "tip": "Explain why a timeout does not necessarily mean that a payment failed.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement an order management system using Spring Boot and MySQL?",
+        "a": "Create entities such as Customer, Product, Order and OrderItem with appropriate relationships. Build REST controllers for order operations, services for pricing and business rules, and repositories for persistence. Use transactions to save orders and update inventory consistently. Add validation, pagination, role-based access, integration tests and appropriate database indexes.",
+        "explain": "An order management system coordinates customers, products, orders, payments and inventory.",
+        "example": "POST /api/orders receives product IDs and quantities, validates stock and creates an order within a transaction.",
+        "keywords": "Spring Boot, MySQL, order management, JPA, REST API, transactions, inventory",
+        "tip": "Explain how you would prevent two customers from purchasing the last available item simultaneously.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent concurrent users from booking the same seat?",
+        "a": "Use database transactions with suitable locking or an atomic conditional update to ensure only one booking succeeds. Optimistic locking with @Version can detect conflicting updates, while pessimistic locking can prevent simultaneous modifications. Enforce a unique constraint on the seat and active booking combination and handle conflicts with a clear response.",
+        "explain": "The database must guarantee that two concurrent requests cannot successfully reserve the same seat.",
+        "example": "UPDATE seats SET status='BOOKED' WHERE id=? AND status='AVAILABLE'; accept the booking only if exactly one row was updated.",
+        "keywords": "concurrency, optimistic locking, pessimistic locking, database transaction, unique constraint",
+        "tip": "Discuss the database as the final authority for preventing duplicate bookings.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an audit logging system for a Java enterprise application?",
+        "a": "Capture important business events such as record creation, modification, deletion and permission changes. Record the actor, timestamp, affected entity, operation and relevant before-and-after values while avoiding unnecessary sensitive information. Use immutable or access-controlled audit storage, consistent request identifiers and appropriate retention policies.",
+        "explain": "Audit logging maintains a traceable record of important actions performed within an application.",
+        "example": "An employee salary update can record the user ID, employee ID, previous salary, new salary and update timestamp.",
+        "keywords": "audit logging, accountability, security, entity changes, request ID, compliance",
+        "tip": "Distinguish audit logs from ordinary application debugging logs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you migrate a legacy Java application to a newer Java version?",
+        "a": "Review the current Java version, framework compatibility, third-party dependencies, build plugins and deprecated APIs. Read the relevant JDK migration notes, update dependencies in stages, run unit and integration tests and check changes in JVM behaviour. Validate performance and deployment configuration in a staging environment before releasing the upgraded application.",
+        "explain": "A Java migration updates the runtime and dependencies while preserving application behaviour.",
+        "example": "Before moving an application from Java 8 to Java 21, check Spring, Hibernate, build plugins and removed or changed APIs.",
+        "keywords": "Java migration, JDK upgrade, compatibility, deprecated APIs, Maven, regression testing",
+        "tip": "Mention dependency compatibility and automated regression testing as major migration risks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you write a unit test for a Spring Boot service that depends on a repository?",
+        "a": "Create a JUnit test for the service and use Mockito to mock the repository dependency. Define the repository's expected behaviour using when() and thenReturn(), call the service method and verify the returned result and relevant interactions. Include tests for missing records and exceptional conditions.",
+        "explain": "Mocking the repository allows the service's business logic to be tested independently.",
+        "example": "@ExtendWith(MockitoExtension.class) class EmployeeServiceTest { @Mock EmployeeRepository repository; @InjectMocks EmployeeService service; }",
+        "keywords": "JUnit 5, Mockito, Mock, InjectMocks, unit testing, service layer",
+        "tip": "Test both successful outcomes and failure scenarios without connecting to a real database.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a Spring Boot REST API using MockMvc?",
+        "a": "MockMvc tests Spring MVC request handling without requiring a real HTTP server. Use @WebMvcTest to test a controller slice, provide mock dependencies with @MockitoBean where supported by the Spring version, perform HTTP requests and assert status codes, JSON fields and headers. Use full integration tests separately when actual application wiring or persistence must be verified.",
+        "explain": "MockMvc tests controller endpoints and HTTP responses without starting a real web server.",
+        "example": "mockMvc.perform(get(\"/api/employees\")).andExpect(status().isOk());",
+        "keywords": "MockMvc, Spring Boot testing, WebMvcTest, REST API, JSON, HTTP status",
+        "tip": "Understand the difference between @WebMvcTest and @SpringBootTest.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between @SpringBootTest and @WebMvcTest?",
+        "a": "@SpringBootTest loads the Spring application context for broader integration testing and can start an embedded server when configured. @WebMvcTest focuses on the web layer, loading MVC components while typically mocking service dependencies. The latter is faster and more focused for controller tests, while the former is suitable for broader application integration scenarios.",
+        "explain": "WebMvcTest focuses on controllers, while SpringBootTest loads a broader application context.",
+        "example": "@WebMvcTest(EmployeeController.class) tests controller behaviour; @SpringBootTest can test service, repository and application integration.",
+        "keywords": "SpringBootTest, WebMvcTest, integration testing, controller testing, application context",
+        "tip": "Choose the annotation according to which application layers your test needs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between @Bean and @Component in Spring?",
+        "a": "@Component marks a class for component scanning so Spring can discover and register it as a bean. @Bean is applied to a method, typically inside a @Configuration class, to explicitly register the method's returned object in the Spring container. Use @Component for application classes and @Bean for third-party classes or custom construction logic.",
+        "explain": "Component registers a discovered class, while Bean registers an object returned by a configuration method.",
+        "example": "@Configuration class AppConfig { @Bean ObjectMapper objectMapper() { return new ObjectMapper(); } }",
+        "keywords": "Spring, Bean, Component, Configuration, IoC container, dependency injection",
+        "tip": "Explain why @Bean is useful when you cannot annotate an external library's class.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What happens if a @Transactional method calls another @Transactional method in the same class?",
+        "a": "In Spring's default proxy-based transaction management, self-invocation through this or an ordinary internal method call bypasses the proxy. As a result, the inner method's separate transactional settings may not be applied. The outer transaction may still remain active if the call occurs within it. Solutions include moving the method to another Spring bean or using a different supported transaction mechanism.",
+        "explain": "An internal method call may bypass Spring's transactional proxy and ignore the inner transaction configuration.",
+        "example": "this.updateEmployee() called from another method in the same bean does not normally trigger a new proxy interception.",
+        "keywords": "Transactional, Spring proxy, self-invocation, propagation, transaction management",
+        "tip": "Understand proxy-based AOP and the difference between internal calls and calls through another Spring bean.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot a BeanCreationException in Spring Boot?",
+        "a": "Read the complete exception stack trace and identify the deepest root cause. Check constructor dependencies, component scanning, bean names, configuration properties, conditional bean definitions and circular dependencies. Verify that required dependencies are present and compatible. Use constructor injection and targeted application-context tests to isolate the problem.",
+        "explain": "BeanCreationException indicates that Spring could not create or configure a required bean.",
+        "example": "A service constructor requiring a missing PaymentGateway bean may prevent the application context from starting.",
+        "keywords": "BeanCreationException, Spring beans, dependency injection, circular dependency, application context",
+        "tip": "Always inspect the root cause rather than stopping at the first Spring framework exception.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle circular dependencies in Spring?",
+        "a": "A circular dependency occurs when two or more beans directly or indirectly depend on each other. First redesign the classes to separate responsibilities and introduce a shared abstraction or orchestration service. Constructor injection helps expose such design problems. Lazy injection or other framework mechanisms may resolve some cases, but they should not replace a sound dependency design.",
+        "explain": "Circular dependencies occur when beans require one another in a dependency loop.",
+        "example": "OrderService depends on PaymentService, while PaymentService also depends on OrderService. Extracting shared responsibilities into another service can break the cycle.",
+        "keywords": "circular dependency, Spring IoC, constructor injection, dependency design, refactoring",
+        "tip": "Prefer redesigning the dependency structure instead of immediately adding @Lazy.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between a monolithic Spring Boot deployment and a containerised deployment?",
+        "a": "A monolithic deployment describes how application functionality is organised and packaged, whereas containerisation describes how software and its runtime environment are packaged. A monolithic Spring Boot application can run inside Docker, and individual microservices can also run in containers. These concepts address different architectural concerns.",
+        "explain": "Monolithic architecture describes application structure, while Docker describes application packaging and execution.",
+        "example": "A single employee management JAR can be deployed inside one Docker container.",
+        "keywords": "monolith, Docker, containerisation, architecture, Spring Boot deployment",
+        "tip": "Explain why monolith and container are not opposite architectural choices.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a reliable email notification system in Java?",
+        "a": "Separate notification requests from email delivery, preferably through a message queue or persistent outbox. Store delivery status, retry transient failures with backoff and make processing idempotent. Use an email provider integration, monitor delivery failures and avoid sending duplicate notifications. For important notifications, maintain traceability and retry dead-lettered messages safely.",
+        "explain": "A reliable notification system separates business operations from email delivery and manages failures.",
+        "example": "After an order is committed, publish an OrderCreated event and let a notification consumer send the confirmation email.",
+        "keywords": "email service, message queue, retry, outbox pattern, idempotency, dead-letter queue",
+        "tip": "Explain why an email failure should not necessarily roll back an already successful order.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the transactional outbox pattern?",
+        "a": "The transactional outbox pattern solves the dual-write problem when a service must update a database and publish an event. It stores the business change and an outgoing event in the same database transaction. A separate publisher reads pending events and sends them to a messaging system, using idempotency to handle retries and duplicate publication.",
+        "explain": "The outbox pattern ensures business data and the event to be published are recorded together.",
+        "example": "An order transaction inserts an Order row and an OrderCreated event row before committing.",
+        "keywords": "transactional outbox, dual-write problem, Kafka, database transaction, event-driven architecture",
+        "tip": "Explain why directly updating a database and publishing to Kafka in separate operations can lose events.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is eventual consistency in microservices?",
+        "a": "Eventual consistency means distributed data may temporarily differ between services but is expected to converge when updates and messages are successfully processed. It is common in event-driven systems where services maintain separate data stores. Applications must handle temporary inconsistencies, retries, duplicate events and compensation where required.",
+        "explain": "Distributed services may not update simultaneously, but their data should become consistent over time.",
+        "example": "An order may be created immediately, while the inventory service updates its stock count after consuming an event.",
+        "keywords": "eventual consistency, microservices, distributed systems, messaging, data consistency",
+        "tip": "Use an order and inventory example and explain how the UI should represent pending states.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Saga pattern in microservices?",
+        "a": "The Saga pattern coordinates a business transaction across multiple independent services through a sequence of local transactions. If a step fails, compensating actions may reverse the business effects of previously completed steps. Sagas can be coordinated through orchestration or choreography and are useful when one traditional database transaction cannot span all services.",
+        "explain": "Saga manages multi-service business transactions using local operations and compensating actions.",
+        "example": "An order process reserves stock, processes payment and confirms delivery; if payment fails, stock reservation can be released.",
+        "keywords": "Saga pattern, microservices, compensation, orchestration, choreography, distributed transaction",
+        "tip": "Explain why a compensating transaction is not always a literal rollback.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an API to support backward compatibility?",
+        "a": "Keep existing request and response contracts stable, avoid removing fields or changing their meaning unexpectedly and introduce new optional fields where possible. For breaking changes, use versioned endpoints or another documented versioning strategy. Maintain contract tests, publish deprecation notices and allow consumers enough time to migrate.",
+        "explain": "Backward-compatible API changes allow existing clients to continue working while new features are introduced.",
+        "example": "Add an optional departmentCode field to an employee response without removing existing fields.",
+        "keywords": "API versioning, backward compatibility, REST, contract testing, deprecation",
+        "tip": "Distinguish additive changes from breaking changes and explain how API consumers are protected.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a distributed lock in a Java application?",
+        "a": "A distributed lock coordinates access to a shared resource across multiple application instances. It can be implemented using a suitable database mechanism, Redis or a coordination service. A safe design needs unique lock ownership tokens, expiry or lease management, bounded acquisition time and protection against stale lock holders, often through fencing tokens.",
+        "explain": "A distributed lock prevents multiple application instances from performing the same protected operation simultaneously.",
+        "example": "A Redis-based lock can coordinate scheduled inventory reconciliation across several Spring Boot instances.",
+        "keywords": "distributed lock, Redis, lease, fencing token, concurrency, multi-instance application",
+        "tip": "Discuss lock expiry, crash recovery and why a simple lock key without ownership validation is unsafe.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate intermittent failures in a Java application?",
+        "a": "Collect logs, metrics, traces and request identifiers for failed and successful requests. Check whether failures correlate with traffic, particular inputs, deployments, external services, garbage collection or database contention. Reproduce the issue with realistic workloads and add targeted diagnostics. Use distributed tracing where requests pass through multiple services.",
+        "explain": "Intermittent failures require correlating evidence across requests, application components and infrastructure.",
+        "example": "A request ID can connect an API error log to the related payment-service and database traces.",
+        "keywords": "intermittent failure, distributed tracing, observability, logs, metrics, debugging",
+        "tip": "Explain how correlation IDs and distributed traces help identify failures that cannot be reproduced locally.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimise a Java application that processes millions of records?",
+        "a": "Profile CPU and memory usage, avoid loading all records into memory, process data in batches and use streaming or cursor-based database access where appropriate. Optimise SQL, choose suitable data structures and control concurrency through bounded thread pools. Measure garbage collection and throughput, and validate the result with realistic datasets.",
+        "explain": "Large datasets should be processed efficiently without exhausting memory or overloading the database.",
+        "example": "Process employee records in batches of 1,000 rather than loading millions of entities into one List.",
+        "keywords": "batch processing, streaming, memory optimisation, profiling, database pagination, JVM",
+        "tip": "Mention backpressure, batch size and memory limits when discussing large-scale processing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you explain a Java project you developed during an interview?",
+        "a": "Explain the project's business purpose, the problem it solves, your responsibilities, the technology stack, its architecture and the main implementation challenges. Describe important features, database design, API development, validation, testing and deployment. Be honest about your contribution and distinguish independently developed work from team contributions.",
+        "explain": "A project explanation demonstrates practical Java knowledge and your ability to apply it.",
+        "example": "I developed an employee management application using Java, Spring Boot, MySQL and REST APIs. I implemented employee CRUD operations, database integration, validation and exception handling.",
+        "keywords": "Java project, Spring Boot, MySQL, REST API, project architecture, practical experience",
+        "tip": "Prepare one project thoroughly and be ready to explain its complete request-to-database flow.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "You are asked to add a new feature to an existing Java application. How would you approach it?",
+        "a": "First understand the existing architecture, requirements and current behaviour. Identify the affected layers, review related tests and database dependencies, and clarify expected edge cases. Implement the feature using existing conventions, add unit and integration tests, review backward compatibility and submit the changes through the team's version-control and code-review process.",
+        "explain": "A new feature should fit the existing architecture and be tested without breaking current functionality.",
+        "example": "To add employee search, update the repository query, service method, controller endpoint and corresponding tests.",
+        "keywords": "feature development, existing codebase, Java, architecture, regression testing, code review",
+        "tip": "Explain why understanding existing code and tests should happen before writing new code.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

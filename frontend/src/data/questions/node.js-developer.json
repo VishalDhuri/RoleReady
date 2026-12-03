@@ -1,0 +1,1748 @@
+{
+  "role": "Node.js Developer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is Node.js?",
+        "a": "Node.js is an open-source, cross-platform JavaScript runtime environment built on Chrome's V8 JavaScript engine. It allows developers to execute JavaScript outside the browser, mainly for building backend applications, REST APIs, real-time applications and command-line tools. Node.js uses an event-driven, non-blocking I/O model, making it suitable for applications that handle many concurrent connections.",
+        "explain": "Node.js allows JavaScript to run on the server instead of only in a web browser.",
+        "example": "const http = require('http');\nhttp.createServer((req, res) => {\n  res.end('Hello from Node.js');\n}).listen(3000);",
+        "keywords": "Node.js, JavaScript runtime, V8 engine, backend development, server-side JavaScript",
+        "tip": "Explain that Node.js is a runtime environment, not a programming language or framework.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Node.js and JavaScript?",
+        "a": "JavaScript is a programming language used for web development and other applications. Node.js is a runtime environment that executes JavaScript outside the browser. JavaScript provides language features such as functions, objects and promises, while Node.js provides additional capabilities such as filesystem access, HTTP servers, operating system interaction and networking through built-in modules.",
+        "explain": "JavaScript is the language, whereas Node.js provides an environment to run it on the server.",
+        "example": "JavaScript: document.querySelector('h1') in a browser.\nNode.js: const fs = require('fs');\nfs.readFile('data.txt', 'utf8', console.log);",
+        "keywords": "JavaScript, Node.js, runtime environment, browser, server-side",
+        "tip": "Give examples of browser-specific APIs and Node.js-specific APIs to make the distinction clear.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the V8 JavaScript engine?",
+        "a": "V8 is an open-source JavaScript and WebAssembly engine developed by Google. It compiles and executes JavaScript code using techniques such as just-in-time compilation and optimization. Node.js uses V8 to execute JavaScript, while providing its own runtime APIs for filesystem operations, networking and other server-side functionality.",
+        "explain": "V8 is the engine responsible for executing JavaScript code inside Node.js.",
+        "example": "When Node.js executes console.log('Hello'), V8 processes and executes the JavaScript instruction.",
+        "keywords": "V8, JavaScript engine, Google, compilation, execution",
+        "tip": "Do not confuse V8 with Node.js itself; V8 executes JavaScript, while Node.js supplies the runtime environment.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main features of Node.js?",
+        "a": "Important Node.js features include asynchronous programming, non-blocking I/O, an event-driven architecture, a large npm ecosystem, cross-platform support, built-in modules, scalability for I/O-intensive workloads and the ability to use JavaScript on both frontend and backend. Node.js also supports streams and clustering for building efficient server applications.",
+        "explain": "Node.js is designed to handle many I/O operations efficiently using asynchronous execution.",
+        "example": "A Node.js API can receive several user requests while waiting for database queries to complete.",
+        "keywords": "non-blocking I/O, event-driven, npm, asynchronous, scalability, streams",
+        "tip": "Connect each feature to a practical backend use case instead of simply listing features.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is npm in Node.js?",
+        "a": "npm stands for Node Package Manager. It is the default package manager distributed with Node.js installations and provides access to a large registry of JavaScript packages. Developers use npm to install dependencies, manage project scripts, maintain package versions and share packages. Common commands include npm install, npm init, npm uninstall and npm run.",
+        "explain": "npm helps developers install and manage reusable packages in Node.js projects.",
+        "example": "npm init -y\nnpm install express\nnpm install --save-dev nodemon",
+        "keywords": "npm, package manager, dependencies, package registry, installation",
+        "tip": "Know the difference between dependencies and devDependencies.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Node.js and Express.js?",
+        "a": "Node.js is a JavaScript runtime environment, whereas Express.js is a lightweight web framework that runs on Node.js. Node.js provides low-level APIs for creating HTTP servers, while Express simplifies routing, middleware handling, request processing and response management. Express is commonly used to build REST APIs and web applications.",
+        "explain": "Node.js runs the backend JavaScript code, while Express makes building web servers and APIs easier.",
+        "example": "const express = require('express');\nconst app = express();\napp.get('/', (req, res) => res.send('Welcome'));\napp.listen(3000);",
+        "keywords": "Node.js, Express.js, framework, HTTP server, REST API",
+        "tip": "Explain that Express is optional; Node.js can create HTTP servers without it.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between require() and import in Node.js?",
+        "a": "require() is the CommonJS module-loading function, while import is the syntax used by ECMAScript Modules (ESM). CommonJS modules typically use module.exports and exports, whereas ESM modules use export and import statements. Node.js supports both systems. ESM can be enabled using the .mjs extension or the appropriate type setting in package.json.",
+        "explain": "Both load code from other modules, but they belong to different JavaScript module systems.",
+        "example": "CommonJS:\nconst fs = require('fs');\n\nESM:\nimport fs from 'node:fs';",
+        "keywords": "require, import, CommonJS, ESM, module.exports",
+        "tip": "Mention that mixing CommonJS and ESM requires attention to module compatibility and package configuration.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is package.json?",
+        "a": "package.json is the main project metadata and configuration file in a Node.js application. It contains information such as project name, version, description, scripts, dependencies, development dependencies and module configuration. It allows npm to understand the project and install the required packages.",
+        "explain": "package.json describes a Node.js project and its dependencies and commands.",
+        "example": "{\n  \"name\": \"my-api\",\n  \"version\": \"1.0.0\",\n  \"scripts\": {\"start\": \"node server.js\"},\n  \"dependencies\": {\"express\": \"^5.0.0\"}\n}",
+        "keywords": "package.json, metadata, scripts, dependencies, npm",
+        "tip": "Practise explaining the scripts, dependencies and type fields.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of package-lock.json?",
+        "a": "package-lock.json records the exact dependency tree resolved during installation, including package versions and relevant package metadata. It helps different developers and deployment environments install consistent dependency versions. npm install can update the lockfile when dependencies change, while npm ci installs according to the lockfile and is commonly used in automated builds.",
+        "explain": "It helps ensure that the project installs consistent dependency versions across machines.",
+        "example": "npm ci\nThis installs dependencies based on package-lock.json without updating the lockfile.",
+        "keywords": "package-lock.json, dependency tree, version locking, npm ci, reproducible builds",
+        "tip": "Explain why package-lock.json should generally be committed to application repositories.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are Node.js modules?",
+        "a": "Modules are reusable units of code that divide an application into manageable files or packages. Node.js supports built-in modules, local modules and third-party modules. Built-in modules include fs, http, path and os. Local modules are created by developers, while third-party modules are commonly installed through npm.",
+        "explain": "Modules allow developers to organise code and reuse functionality across files.",
+        "example": "math.js:\nexports.add = (a, b) => a + b;\n\napp.js:\nconst math = require('./math');\nconsole.log(math.add(5, 3));",
+        "keywords": "modules, built-in modules, local modules, npm, code reusability",
+        "tip": "Be ready to explain the three main types of Node.js modules.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between synchronous and asynchronous programming?",
+        "a": "Synchronous programming executes operations sequentially, with the next operation waiting for the current operation to finish. Asynchronous programming allows an operation to start and complete later, enabling other work to continue while waiting. Node.js commonly uses asynchronous APIs for filesystem, networking and database operations to avoid blocking the event loop.",
+        "explain": "Synchronous code waits for an operation to finish, while asynchronous code can continue working during the wait.",
+        "example": "const fs = require('fs');\n\n// Synchronous\nconst data = fs.readFileSync('a.txt', 'utf8');\n\n// Asynchronous\nfs.readFile('a.txt', 'utf8', (err, data) => {\n  if (err) throw err;\n  console.log(data);\n});",
+        "keywords": "synchronous, asynchronous, blocking, non-blocking, callbacks",
+        "tip": "Explain how asynchronous operations improve the responsiveness of an API server.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is non-blocking I/O in Node.js?",
+        "a": "Non-blocking I/O means Node.js can initiate an I/O operation, such as reading a file or accessing a network resource, without waiting synchronously for it to finish. The operation is handled through the operating system or Node.js runtime facilities, and its completion is reported through a callback, promise or event. This allows the event loop to process other available work.",
+        "explain": "Node.js does not need to wait idle while an I/O operation is running.",
+        "example": "fs.readFile('users.json', 'utf8', (err, data) => {\n  if (!err) console.log(data);\n});\nconsole.log('This can execute before the file is read.');",
+        "keywords": "non-blocking I/O, asynchronous operations, event loop, callbacks, concurrency",
+        "tip": "Clarify that non-blocking I/O does not mean every operation runs simultaneously on the JavaScript thread.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the event loop in Node.js?",
+        "a": "The event loop is the mechanism that coordinates JavaScript execution and asynchronous callbacks in Node.js. It processes scheduled work through different phases, including timers, pending callbacks, poll, check and close callbacks. It enables Node.js to manage asynchronous operations without requiring a separate JavaScript thread for each incoming request.",
+        "explain": "The event loop helps Node.js process asynchronous tasks and handle multiple requests efficiently.",
+        "example": "console.log('First');\nsetTimeout(() => console.log('Third'), 0);\nconsole.log('Second');\n// Output: First, Second, Third",
+        "keywords": "event loop, asynchronous execution, timers, callbacks, poll phase",
+        "tip": "Understand the basic phases and why a timer with zero delay does not execute immediately.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a callback function in Node.js?",
+        "a": "A callback is a function passed as an argument to another function so that it can be executed later. Node.js traditionally uses callbacks for asynchronous operations. Many Node.js APIs follow the error-first callback convention, where the first argument represents an error and the second contains the successful result.",
+        "explain": "A callback is a function that runs after another operation reaches a particular point.",
+        "example": "const fs = require('fs');\nfs.readFile('data.txt', 'utf8', (err, data) => {\n  if (err) return console.error(err);\n  console.log(data);\n});",
+        "keywords": "callback, error-first callback, asynchronous programming, fs module",
+        "tip": "Mention the error-first callback pattern: callback(error, result).",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is callback hell?",
+        "a": "Callback hell occurs when multiple dependent asynchronous operations are nested inside one another, resulting in deeply nested and difficult-to-maintain code. It makes error handling and debugging harder. Developers can reduce it by using named functions, promises, async/await and modular code.",
+        "explain": "Callback hell means too many nested callbacks make code difficult to understand.",
+        "example": "Instead of deeply nesting callbacks, use:\nasync function processUser() {\n  const user = await getUser();\n  const orders = await getOrders(user.id);\n  return orders;\n}",
+        "keywords": "callback hell, nested callbacks, promises, async/await, maintainability",
+        "tip": "Explain both the problem and how modern asynchronous JavaScript solves it.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Promise in Node.js?",
+        "a": "A Promise is a JavaScript object representing the eventual success or failure of an asynchronous operation. It has three states: pending, fulfilled and rejected. Promises support chaining through then(), catch() and finally(), and are commonly used with async/await for cleaner asynchronous code.",
+        "explain": "A Promise represents a result that may become available in the future.",
+        "example": "const result = new Promise((resolve, reject) => {\n  resolve('Success');\n});\nresult.then(console.log).catch(console.error);",
+        "keywords": "Promise, pending, fulfilled, rejected, then, catch",
+        "tip": "Remember the three Promise states and explain how errors are handled.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is async/await in Node.js?",
+        "a": "async/await is syntax built on top of Promises that makes asynchronous code easier to read and maintain. An async function always returns a Promise. The await keyword pauses execution of the surrounding async function until a Promise settles, without blocking the Node.js event loop. Errors can be handled using try/catch.",
+        "explain": "async/await makes Promise-based code look similar to sequential code.",
+        "example": "async function getData() {\n  try {\n    const response = await fetch('https://example.com');\n    return await response.json();\n  } catch (error) {\n    console.error(error);\n  }\n}",
+        "keywords": "async, await, Promise, try/catch, asynchronous programming",
+        "tip": "State that await is generally used inside async functions, with modern JavaScript also supporting top-level await in eligible modules.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between null and undefined in JavaScript?",
+        "a": "undefined usually means a variable has been declared but has not been assigned a value, or a property does not exist. null is an intentional assignment representing the absence of a value. Both are falsy, but they have different meanings and types when checked with typeof.",
+        "explain": "undefined generally indicates a missing assignment, while null represents an intentionally empty value.",
+        "example": "let name;\nconst age = null;\nconsole.log(name); // undefined\nconsole.log(age); // null\nconsole.log(typeof age); // object",
+        "keywords": "null, undefined, data types, falsy values, JavaScript",
+        "tip": "Mention the historical typeof null result of object, which is a JavaScript quirk.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between var, let and const?",
+        "a": "var is function-scoped or globally scoped and can be redeclared within the same scope. let is block-scoped and can be reassigned but not redeclared in the same scope. const is also block-scoped and cannot be reassigned after initialization. However, objects and arrays declared with const can still have their contents modified.",
+        "explain": "let and const provide block scope, while var has function-level scope.",
+        "example": "let count = 1;\ncount = 2;\n\nconst user = { name: 'Amit' };\nuser.name = 'Rahul'; // Allowed\n// user = {}; // Not allowed",
+        "keywords": "var, let, const, block scope, reassignment, redeclaration",
+        "tip": "Mention the temporal dead zone for let and const.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between == and ===?",
+        "a": "The == operator compares values after performing type coercion when necessary. The === operator compares both value and type without performing coercion. Strict equality is generally preferred in application code because it avoids unexpected comparisons caused by automatic type conversion.",
+        "explain": "=== checks both type and value, while == may convert types before comparison.",
+        "example": "console.log(5 == '5');  // true\nconsole.log(5 === '5'); // false",
+        "keywords": "equality, strict equality, type coercion, JavaScript operators",
+        "tip": "Recommend === as the normal default and explain any intentional use of ==.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is JSON and why is it used in Node.js?",
+        "a": "JSON stands for JavaScript Object Notation. It is a lightweight text-based data format used to exchange structured information between applications. Node.js provides JSON.parse() to convert JSON strings into JavaScript values and JSON.stringify() to convert JavaScript values into JSON strings.",
+        "explain": "JSON is a common format for transferring data between backend APIs and frontend applications.",
+        "example": "const user = { name: 'Ravi', age: 22 };\nconst json = JSON.stringify(user);\nconst parsed = JSON.parse(json);",
+        "keywords": "JSON, JSON.parse, JSON.stringify, API communication, serialization",
+        "tip": "Explain that JSON is a data format, not a programming language.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are Node.js built-in modules?",
+        "a": "Built-in modules are modules provided directly by Node.js without requiring separate npm installation. Common examples include fs for filesystem operations, path for path manipulation, http for HTTP servers, os for operating-system information, events for event handling and crypto for cryptographic operations.",
+        "explain": "Built-in modules provide common server-side functionality without installing third-party packages.",
+        "example": "const path = require('node:path');\nconsole.log(path.join('uploads', 'photo.png'));",
+        "keywords": "built-in modules, fs, path, http, os, crypto",
+        "tip": "Remember at least five built-in modules and one practical use for each.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the fs module?",
+        "a": "The fs module is a built-in Node.js module used to interact with the file system. It supports reading, writing, updating, deleting and managing files and directories. It provides synchronous, callback-based and Promise-based APIs. For normal server operations, asynchronous methods are generally preferred to avoid blocking the event loop.",
+        "explain": "The fs module allows Node.js applications to work with files and folders.",
+        "example": "const fs = require('node:fs/promises');\nasync function readFile() {\n  const data = await fs.readFile('notes.txt', 'utf8');\n  console.log(data);\n}",
+        "keywords": "fs module, file system, readFile, writeFile, asynchronous file operations",
+        "tip": "Know the difference between readFile(), readFileSync() and their Promise-based alternatives.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the path module?",
+        "a": "The path module is a built-in Node.js module used to work with file and directory paths. It provides methods such as join(), resolve(), basename(), dirname() and extname(). It helps developers construct paths correctly across operating systems with different path separators.",
+        "explain": "The path module helps create and analyse file paths safely and consistently.",
+        "example": "const path = require('node:path');\nconsole.log(path.join(__dirname, 'uploads', 'image.png'));\nconsole.log(path.extname('report.pdf')); // .pdf",
+        "keywords": "path module, join, resolve, basename, dirname, cross-platform",
+        "tip": "Explain why path.join() is generally safer than manually concatenating path strings.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the http module in Node.js?",
+        "a": "The http module is a built-in Node.js module used to create HTTP servers and clients. It provides methods such as createServer() and request(). Developers can handle incoming HTTP requests, inspect request headers and methods, and send responses. Frameworks such as Express build higher-level abstractions on top of Node.js HTTP functionality.",
+        "explain": "The http module allows Node.js to receive and respond to web requests.",
+        "example": "const http = require('node:http');\nconst server = http.createServer((req, res) => {\n  res.writeHead(200, { 'Content-Type': 'text/plain' });\n  res.end('Node server');\n});\nserver.listen(3000);",
+        "keywords": "http module, createServer, request, response, HTTP",
+        "tip": "Understand the purpose of req, res, status codes and response headers.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is an event emitter in Node.js?",
+        "a": "EventEmitter is a class from the built-in events module that implements event-driven communication. Objects can emit named events and register listeners that execute when those events occur. It is useful for decoupling application components, handling notifications and reacting to internal application events.",
+        "explain": "An event emitter allows one part of an application to notify other parts when something happens.",
+        "example": "const EventEmitter = require('node:events');\nconst emitter = new EventEmitter();\nemitter.on('login', user => console.log(user));\nemitter.emit('login', 'Amit');",
+        "keywords": "EventEmitter, events, emit, on, event-driven architecture",
+        "tip": "Explain the difference between registering a listener using on() and triggering an event using emit().",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is middleware in Express.js?",
+        "a": "Middleware is a function that executes during the request-response lifecycle of an Express application. It receives req, res and next arguments. Middleware can perform authentication, logging, request validation, parsing and error handling. It can modify request or response objects, end the response, or pass control to the next middleware.",
+        "explain": "Middleware processes requests before they reach the final route handler or another middleware.",
+        "example": "app.use((req, res, next) => {\n  console.log(req.method, req.url);\n  next();\n});",
+        "keywords": "Express middleware, req, res, next, request lifecycle",
+        "tip": "Always explain why next() is needed and when middleware should end the response instead.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is routing in Express.js?",
+        "a": "Routing determines how an Express application responds to requests for specific URL paths and HTTP methods. Developers define routes using methods such as app.get(), app.post(), app.put(), app.patch() and app.delete(). Routes can also be organised using express.Router() for modular application design.",
+        "explain": "Routing connects an API endpoint to the function responsible for handling its request.",
+        "example": "app.get('/users', getUsers);\napp.post('/users', createUser);\napp.delete('/users/:id', deleteUser);",
+        "keywords": "Express routing, HTTP methods, endpoints, express.Router, API",
+        "tip": "Know the common HTTP methods and their intended purposes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a REST API in Node.js?",
+        "a": "A REST API is an interface designed around resources and standard HTTP methods. Node.js applications commonly use Express to create REST endpoints that support operations such as retrieving, creating, updating and deleting resources. REST APIs typically use JSON for request and response data and appropriate HTTP status codes to communicate outcomes.",
+        "explain": "A REST API allows frontend applications and other systems to communicate with backend services using HTTP.",
+        "example": "GET /api/products\nPOST /api/products\nGET /api/products/10\nPATCH /api/products/10\nDELETE /api/products/10",
+        "keywords": "REST API, HTTP, JSON, resources, CRUD, endpoints",
+        "tip": "Explain CRUD operations and map each operation to an appropriate HTTP method.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are HTTP methods used in Node.js APIs?",
+        "a": "Common HTTP methods include GET for retrieving resources, POST for creating resources or triggering operations, PUT for replacing a resource, PATCH for partially updating a resource and DELETE for deleting a resource. These methods help define the intended behaviour of REST API endpoints.",
+        "explain": "HTTP methods describe what action a client wants the server to perform.",
+        "example": "GET /users/5 - retrieve user\nPOST /users - create user\nPUT /users/5 - replace user\nPATCH /users/5 - update selected fields\nDELETE /users/5 - delete user",
+        "keywords": "GET, POST, PUT, PATCH, DELETE, HTTP methods",
+        "tip": "Mention that PUT is generally idempotent, while POST is not necessarily idempotent.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is CRUD in Node.js development?",
+        "a": "CRUD stands for Create, Read, Update and Delete. These are the four basic operations performed on application data. In Node.js, developers implement CRUD functionality through API endpoints and database operations using tools such as MongoDB with Mongoose or PostgreSQL with a suitable database library.",
+        "explain": "CRUD represents the basic operations required to manage application records.",
+        "example": "Create: POST /products\nRead: GET /products\nUpdate: PATCH /products/1\nDelete: DELETE /products/1",
+        "keywords": "CRUD, create, read, update, delete, database, REST API",
+        "tip": "Prepare one complete CRUD example using Express and a database.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is MongoDB and how is it used with Node.js?",
+        "a": "MongoDB is a document-oriented NoSQL database that stores data in BSON documents organised into collections. Node.js applications can connect to MongoDB using the official MongoDB driver or Mongoose. MongoDB is useful for applications that work with flexible document structures and need to store JSON-like data.",
+        "explain": "MongoDB stores application data as documents instead of traditional relational rows.",
+        "example": "{\n  \"name\": \"Laptop\",\n  \"price\": 45000,\n  \"category\": \"Electronics\"\n}",
+        "keywords": "MongoDB, NoSQL, documents, collections, BSON, Node.js",
+        "tip": "Explain the difference between a MongoDB collection and a relational database table.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Mongoose?",
+        "a": "Mongoose is an Object Data Modeling library for MongoDB and Node.js. It provides schemas, models, validation, middleware, query helpers and document methods. It helps developers define expected document structures and interact with MongoDB using a more structured programming interface.",
+        "explain": "Mongoose provides a schema-based way to work with MongoDB from Node.js.",
+        "example": "const mongoose = require('mongoose');\nconst userSchema = new mongoose.Schema({\n  name: { type: String, required: true },\n  email: { type: String, unique: true }\n});\nconst User = mongoose.model('User', userSchema);",
+        "keywords": "Mongoose, schema, model, MongoDB, validation, ODM",
+        "tip": "Know the distinction between a schema, model and document.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is middleware in Mongoose?",
+        "a": "Mongoose middleware, also called hooks, allows developers to execute functions before or after certain model operations. Examples include pre-save hooks for hashing passwords and post-save hooks for triggering notifications. Middleware can be document, query, model or aggregate middleware depending on the operation.",
+        "explain": "Mongoose middleware runs additional logic around database operations.",
+        "example": "userSchema.pre('save', async function () {\n  if (this.isModified('password')) {\n    this.password = await hashPassword(this.password);\n  }\n});",
+        "keywords": "Mongoose hooks, pre-save, post-save, document middleware, database operations",
+        "tip": "Mention that middleware must be registered before compiling the model.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is SQL and how is it different from NoSQL?",
+        "a": "SQL databases such as PostgreSQL and MySQL generally organise structured data into relational tables with defined schemas and relationships. NoSQL databases such as MongoDB support different data models, including document-oriented storage. SQL databases are often suitable for complex joins and relational consistency, while document databases can be useful for flexible document-based data. The best choice depends on application requirements.",
+        "explain": "SQL databases mainly use relational tables, while NoSQL databases support other data models such as documents.",
+        "example": "SQL: SELECT * FROM users WHERE id = 10;\nMongoDB: db.users.findOne({ _id: 10 });",
+        "keywords": "SQL, NoSQL, PostgreSQL, MySQL, MongoDB, relational database",
+        "tip": "Avoid saying that NoSQL databases never have schemas or that SQL is always slower.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is environment configuration in Node.js?",
+        "a": "Environment configuration stores settings that differ between development, testing and production environments. Examples include database connection strings, port numbers, API URLs and secret keys. Node.js provides process.env to access environment variables. Packages such as dotenv can load values from a local .env file during development.",
+        "explain": "Environment variables let an application use different configuration values without changing its source code.",
+        "example": "require('dotenv').config();\nconst port = process.env.PORT || 3000;\napp.listen(port);",
+        "keywords": "environment variables, process.env, dotenv, configuration, deployment",
+        "tip": "Never commit real passwords, database credentials or secret keys to Git.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is process.env in Node.js?",
+        "a": "process.env is an object containing environment variables available to the running Node.js process. Developers use it to configure application behaviour, including ports, database URLs and environment modes. Environment variable values are generally represented as strings, so applications should validate and convert them when necessary.",
+        "explain": "process.env provides access to configuration supplied to the Node.js process.",
+        "example": "const port = Number(process.env.PORT || 3000);\nconst mode = process.env.NODE_ENV || 'development';",
+        "keywords": "process.env, environment variables, process, configuration, NODE_ENV",
+        "tip": "Explain why environment variables should be validated during application startup.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between development and production environments?",
+        "a": "A development environment is used to write and test code, often with detailed logging, debugging tools and automatic restarts. A production environment serves actual users and should use secure configuration, appropriate logging, monitoring, performance optimisation and reliable process management. Environment-specific configuration helps the same application run safely in both environments.",
+        "explain": "Development is for building and testing, while production is for serving real application users.",
+        "example": "if (process.env.NODE_ENV === 'development') {\n  console.log('Detailed development logging enabled');\n}",
+        "keywords": "development, production, NODE_ENV, deployment, monitoring",
+        "tip": "Mention that production applications should not expose stack traces or sensitive debugging information to users.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is error handling in Node.js?",
+        "a": "Error handling is the process of detecting, reporting and managing failures without allowing an application to behave unpredictably. Node.js applications use try/catch for synchronous exceptions and awaited Promises, .catch() for Promise rejections, error-first callbacks and Express error-handling middleware. Errors should be logged appropriately and translated into safe responses for clients.",
+        "explain": "Error handling prevents failures from becoming uncontrolled application problems.",
+        "example": "try {\n  const user = await User.findById(id);\n  if (!user) throw new Error('User not found');\n} catch (error) {\n  console.error(error.message);\n}",
+        "keywords": "error handling, try/catch, Promise rejection, error middleware, logging",
+        "tip": "Distinguish between operational errors, such as missing records, and unexpected programming errors.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between authentication and authorization?",
+        "a": "Authentication verifies the identity of a user, while authorization determines what an authenticated user is allowed to access or perform. Node.js applications commonly implement authentication using passwords, sessions or tokens, and authorization through roles, permissions or resource-level access checks.",
+        "explain": "Authentication checks who the user is; authorization checks what the user can do.",
+        "example": "Authentication: Verify a user's login credentials.\nAuthorization: Allow an admin to delete users but prevent a normal user from doing so.",
+        "keywords": "authentication, authorization, JWT, sessions, roles, permissions",
+        "tip": "Use a simple login and admin-access example to demonstrate the difference.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is JWT in Node.js?",
+        "a": "JWT stands for JSON Web Token. It is a compact token format commonly used to transmit signed claims between parties. In Node.js applications, JWTs can be used for authentication and authorization workflows. A typical JWT contains a header, payload and signature. Signed JWTs are not automatically encrypted, so sensitive information should not be stored in their payload.",
+        "explain": "JWT allows a server to issue a signed token that a client can present in later requests.",
+        "example": "const token = jwt.sign(\n  { userId: user.id },\n  process.env.JWT_SECRET,\n  { expiresIn: '1h' }\n);",
+        "keywords": "JWT, JSON Web Token, signature, payload, authentication, expiration",
+        "tip": "Explain the three JWT sections and why signing is different from encryption.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is CORS in Node.js?",
+        "a": "CORS stands for Cross-Origin Resource Sharing. It is a browser security mechanism that uses HTTP headers to control whether a web page from one origin can access resources from another origin. Express applications commonly configure CORS using the cors package. The server should allow only the required origins, methods and headers.",
+        "explain": "CORS controls which browser-based origins can access an API.",
+        "example": "const cors = require('cors');\napp.use(cors({ origin: 'https://example.com' }));",
+        "keywords": "CORS, cross-origin, browser security, HTTP headers, Express",
+        "tip": "Clarify that CORS is enforced by browsers and is not a replacement for API authentication.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is nodemon?",
+        "a": "Nodemon is a development utility that monitors files in a Node.js project and automatically restarts the application when relevant files change. It reduces the need to manually stop and restart a server during development. It is generally installed as a development dependency and is not required in production.",
+        "explain": "Nodemon automatically restarts the development server when code changes.",
+        "example": "npm install --save-dev nodemon\n\nIn package.json:\n\"dev\": \"nodemon server.js\"",
+        "keywords": "nodemon, automatic restart, development tools, npm, development workflow",
+        "tip": "Know why nodemon is a development dependency rather than a runtime requirement.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between dependencies and devDependencies?",
+        "a": "Dependencies are packages required by the application to run, such as Express, Mongoose or a production database driver. devDependencies are packages primarily required during development, testing or building, such as nodemon, ESLint and certain testing tools. npm stores them in separate sections of package.json.",
+        "explain": "Dependencies are needed at runtime, while devDependencies support development and testing workflows.",
+        "example": "npm install express\nnpm install --save-dev nodemon eslint",
+        "keywords": "dependencies, devDependencies, npm install, package.json, development tools",
+        "tip": "Explain why an incorrectly classified package can cause deployment problems.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between GET and POST requests?",
+        "a": "GET is intended to retrieve information from a server and should not change server state. POST is generally used to submit data, create resources or trigger processing. GET parameters are commonly passed in the URL, while POST data is commonly sent in the request body. Both methods can return different HTTP status codes depending on the result.",
+        "explain": "GET retrieves data, while POST submits data to the server.",
+        "example": "app.get('/users', getUsers);\napp.post('/users', createUser);",
+        "keywords": "GET, POST, HTTP, request body, query parameters",
+        "tip": "Mention that GET requests are intended to be safe and idempotent, while POST is not necessarily idempotent.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are HTTP status codes commonly used in Node.js APIs?",
+        "a": "HTTP status codes communicate the result of an HTTP request. Common codes include 200 for success, 201 for resource creation, 204 for success without a response body, 400 for invalid client input, 401 for missing or invalid authentication, 403 for insufficient permission, 404 for missing resources, 409 for conflicts, 422 for semantically invalid input, 429 for rate limiting and 500 for unexpected server errors.",
+        "explain": "Status codes help API clients understand whether a request succeeded or failed.",
+        "example": "res.status(201).json({ message: 'User created' });\nres.status(404).json({ message: 'User not found' });",
+        "keywords": "HTTP status codes, 200, 201, 400, 401, 403, 404, 500",
+        "tip": "Memorise common 2xx, 4xx and 5xx responses and when to use them.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between res.send() and res.json() in Express?",
+        "a": "res.send() sends an HTTP response and can handle strings, buffers, objects and other supported response types. res.json() serializes a JavaScript value as JSON and sends it with an appropriate JSON content type. For REST APIs that consistently return JSON, res.json() clearly communicates the intended response format.",
+        "explain": "res.send() is general-purpose, while res.json() is specifically intended for JSON responses.",
+        "example": "res.send('Server is running');\nres.json({ success: true, user: 'Amit' });",
+        "keywords": "Express, res.send, res.json, HTTP response, JSON serialization",
+        "tip": "Explain why consistent JSON responses are useful when building frontend integrations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between req.params, req.query and req.body?",
+        "a": "req.params contains route parameters defined in the URL path, req.query contains query-string parameters and req.body contains request data parsed from the body by suitable middleware. They are used for different purposes: identifying a resource, filtering or pagination, and submitting structured data.",
+        "explain": "These properties provide access to different parts of an incoming HTTP request.",
+        "example": "GET /users/10?active=true\n\nreq.params.id = '10'\nreq.query.active = 'true'\n\nFor POST /users with {\"name\":\"Ravi\"},\nreq.body.name = 'Ravi'.",
+        "keywords": "req.params, req.query, req.body, Express, route parameters",
+        "tip": "Remember to configure express.json() when accepting JSON request bodies.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the role of app.listen() in Express?",
+        "a": "app.listen() starts an HTTP server that listens for incoming requests on the specified port. It is a convenience method provided by Express that internally creates an HTTP server. Once the server starts listening, the application can receive client requests.",
+        "explain": "app.listen() makes an Express application available through a network port.",
+        "example": "const PORT = process.env.PORT || 3000;\napp.listen(PORT, () => {\n  console.log(`Server running on ${PORT}`);\n});",
+        "keywords": "app.listen, port, HTTP server, Express, server startup",
+        "tip": "Explain why production deployments commonly obtain the port from an environment variable.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Node.js and a traditional multithreaded server model?",
+        "a": "Node.js generally executes JavaScript application code on a main thread and uses an event-driven model to manage many I/O operations. Some operations are delegated to operating-system facilities or the libuv thread pool. Traditional server architectures may assign a separate thread or process to each request or connection. Node.js can use worker threads and multiple processes when parallel CPU execution is needed.",
+        "explain": "Node.js relies heavily on asynchronous event handling instead of creating one JavaScript thread for every request.",
+        "example": "A Node.js server can handle many requests while database operations are waiting for responses.",
+        "keywords": "single JavaScript thread, multithreading, libuv, concurrency, worker threads",
+        "tip": "Avoid claiming that Node.js is completely single-threaded; its runtime uses multiple threads for certain operations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between concurrency and parallelism in Node.js?",
+        "a": "Concurrency means managing multiple tasks whose execution can overlap in time, even if they are not executing simultaneously. Parallelism means executing multiple tasks at the same time on different processing resources. Node.js achieves I/O concurrency through asynchronous operations and can achieve CPU parallelism using worker threads or multiple processes.",
+        "explain": "Concurrency is about handling multiple tasks, while parallelism is about executing tasks simultaneously.",
+        "example": "Concurrency: Handling multiple pending API requests.\nParallelism: Processing separate CPU-intensive calculations in worker threads.",
+        "keywords": "concurrency, parallelism, event loop, worker threads, CPU-intensive tasks",
+        "tip": "Use a file download versus image-processing example to explain the distinction.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between an API and a backend?",
+        "a": "A backend is the server-side part of an application responsible for business logic, data processing, authentication and integration with databases or external services. An API is an interface through which other software communicates with functionality or data exposed by a system. A Node.js backend may expose multiple REST or GraphQL APIs.",
+        "explain": "The backend is the server-side system, while an API is one way other applications communicate with it.",
+        "example": "An e-commerce backend manages products, payments and orders. Its API exposes endpoints such as GET /products and POST /orders.",
+        "keywords": "backend, API, server-side, business logic, REST",
+        "tip": "Use an e-commerce application to distinguish the complete backend from its API endpoints.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "Explain the different phases of the Node.js event loop.",
+        "a": "The event loop processes callbacks in phases. Important phases include timers for eligible setTimeout and setInterval callbacks, pending callbacks for certain deferred system operations, idle and prepare for internal use, poll for I/O callbacks and waiting for I/O, check for setImmediate callbacks, and close callbacks for certain closed handles. Promise reactions and queueMicrotask callbacks are processed through the microtask mechanism between relevant execution steps. The precise scheduling behaviour also depends on the Node.js version and execution context.",
+        "explain": "Event-loop phases determine when different categories of asynchronous callbacks can execute.",
+        "example": "setTimeout(() => console.log('timer'), 0);\nsetImmediate(() => console.log('immediate'));\n// Ordering can vary depending on the execution context.",
+        "keywords": "event loop phases, timers, poll, check, setImmediate, microtasks",
+        "tip": "Do not claim that setTimeout(fn, 0) always executes before setImmediate().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between process.nextTick(), Promise.then() and setImmediate()?",
+        "a": "process.nextTick() schedules a callback in Node.js's next-tick queue, which is processed before the event loop continues to another phase. Promise.then() schedules a Promise reaction in the microtask queue. setImmediate() schedules a callback for the check phase of the event loop. Excessive recursive nextTick usage can starve the event loop.",
+        "explain": "These methods schedule callbacks at different points in Node.js asynchronous execution.",
+        "example": "console.log('A');\nprocess.nextTick(() => console.log('B'));\nPromise.resolve().then(() => console.log('C'));\nsetImmediate(() => console.log('D'));\nconsole.log('E');",
+        "keywords": "process.nextTick, Promise microtask, setImmediate, event loop scheduling",
+        "tip": "Understand queue ordering and explain why nextTick should not be used for endless recursive work.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is libuv in Node.js?",
+        "a": "libuv is a cross-platform C library used by Node.js to provide asynchronous I/O support, an event loop, thread-pool functionality and operating-system abstractions. It helps Node.js handle operations such as filesystem access and certain DNS or cryptographic tasks. Network I/O is generally handled through operating-system event notification mechanisms rather than one thread per connection.",
+        "explain": "libuv provides much of the underlying infrastructure that makes Node.js asynchronous.",
+        "example": "When an application calls fs.readFile(), Node.js uses runtime facilities involving libuv to manage the operation and notify JavaScript when it completes.",
+        "keywords": "libuv, event loop, thread pool, asynchronous I/O, operating system",
+        "tip": "Distinguish the V8 JavaScript engine from libuv's asynchronous runtime responsibilities.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does Node.js handle multiple requests using a single JavaScript thread?",
+        "a": "Node.js uses an event-driven architecture. It accepts requests, executes available JavaScript callbacks and delegates suitable I/O operations to the operating system or runtime facilities. While an operation is waiting for completion, the event loop can process other ready callbacks. This allows many connections to be managed without assigning a dedicated JavaScript thread to each connection. CPU-intensive JavaScript can still block the main thread.",
+        "explain": "Node.js manages concurrent I/O by switching between ready tasks instead of waiting synchronously for every operation.",
+        "example": "app.get('/users', async (req, res) => {\n  const users = await User.find();\n  res.json(users);\n});",
+        "keywords": "event-driven, concurrency, non-blocking I/O, event loop, asynchronous requests",
+        "tip": "Explain both the scalability benefit and the limitation of CPU-heavy JavaScript.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Promise.all(), Promise.allSettled(), Promise.race() and Promise.any()?",
+        "a": "Promise.all() fulfills when every input fulfills and rejects when one rejects. Promise.allSettled() waits for every input to settle and returns each outcome. Promise.race() settles as soon as the first input settles, whether fulfilled or rejected. Promise.any() fulfills when the first input fulfills and rejects with AggregateError if all inputs reject.",
+        "explain": "These Promise methods provide different ways to coordinate multiple asynchronous operations.",
+        "example": "const results = await Promise.all([\n  fetchUser(),\n  fetchProducts(),\n  fetchOrders()\n]);",
+        "keywords": "Promise.all, Promise.allSettled, Promise.race, Promise.any, concurrency",
+        "tip": "Explain what happens when one request fails in Promise.all versus Promise.allSettled.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle multiple asynchronous API calls efficiently?",
+        "a": "When independent operations do not depend on each other, run them concurrently using Promise.all() rather than awaiting each operation sequentially. If operations depend on earlier results, execute them in the required order. For large collections, use controlled concurrency with a queue or concurrency-limiting library to avoid overwhelming databases or external services.",
+        "explain": "Independent API calls can run concurrently to reduce total waiting time.",
+        "example": "const [user, products, orders] = await Promise.all([\n  getUser(), getProducts(), getOrders()\n]);",
+        "keywords": "Promise.all, parallel requests, concurrency control, async/await",
+        "tip": "Mention that Promise.all rejects early when an input rejects and consider partial-result requirements.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create a reusable Express middleware for request logging?",
+        "a": "Create a function that accepts req, res and next, records relevant request information and passes control to the next middleware. For accurate response duration and status information, listen to the response's finish event. Avoid logging passwords, authorization headers or other sensitive information.",
+        "explain": "Reusable logging middleware captures request information consistently across API routes.",
+        "example": "app.use((req, res, next) => {\n  const start = Date.now();\n  res.on('finish', () => {\n    console.log(req.method, req.originalUrl,\n      res.statusCode, Date.now() - start);\n  });\n  next();\n});",
+        "keywords": "Express middleware, request logging, response finish, monitoring, next",
+        "tip": "Explain why response status and duration should be recorded after the response finishes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement centralized error handling in Express?",
+        "a": "Create an error-handling middleware with four parameters: err, req, res and next. Register it after application routes. Route handlers can pass errors to next(error), and Express forwards them to the error middleware. In Express 5, rejected Promises returned by route handlers and middleware are automatically forwarded to error handling. The handler should return safe error responses and log internal details appropriately.",
+        "explain": "Centralized error handling manages API failures in one consistent location.",
+        "example": "app.use((err, req, res, next) => {\n  console.error(err);\n  res.status(err.status || 500).json({\n    message: err.status ? err.message : 'Internal server error'\n  });\n});",
+        "keywords": "Express error middleware, next(error), error handling, Express 5, HTTP 500",
+        "tip": "Remember that error middleware must have four parameters and should be registered after routes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you validate incoming API request data in Node.js?",
+        "a": "Validate incoming request data before passing it to business logic or database operations. Validation includes required fields, data types, lengths, formats, allowed values and business rules. Libraries such as Zod, Joi and express-validator can define reusable schemas. Validation failures should return clear client errors, commonly 400 or 422 depending on the API design.",
+        "explain": "Request validation prevents invalid or unexpected data from entering application logic.",
+        "example": "const { z } = require('zod');\nconst schema = z.object({\n  name: z.string().min(2),\n  age: z.number().int().positive()\n});\nconst result = schema.safeParse(req.body);",
+        "keywords": "validation, Zod, Joi, express-validator, request schema",
+        "tip": "Validate on the server even when the frontend already validates the same fields.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement pagination in an Express API?",
+        "a": "Pagination limits the number of records returned in a single API response. A common approach uses page and limit query parameters to calculate the number of records to skip. The API should validate these values, enforce a maximum page size and return pagination metadata. For large datasets, cursor-based pagination can provide more consistent performance.",
+        "explain": "Pagination divides a large result set into smaller manageable responses.",
+        "example": "const page = Math.max(1, Number(req.query.page) || 1);\nconst limit = Math.min(100, Math.max(1, Number(req.query.limit) || 10));\nconst users = await User.find()\n  .skip((page - 1) * limit)\n  .limit(limit);",
+        "keywords": "pagination, page, limit, skip, cursor pagination, MongoDB",
+        "tip": "Mention the performance limitations of large skip values and the benefits of cursor pagination.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is indexing in MongoDB and why is it important?",
+        "a": "An index is a data structure that helps MongoDB locate documents more efficiently without scanning every document in a collection. Indexes can improve query performance for frequently filtered, sorted or joined fields. However, indexes consume storage and increase write overhead because they must be maintained when data changes.",
+        "explain": "Indexes make suitable database queries faster by reducing the amount of data scanned.",
+        "example": "db.users.createIndex({ email: 1 }, { unique: true });",
+        "keywords": "MongoDB index, query performance, unique index, collection scan, database optimisation",
+        "tip": "Mention explain() and execution statistics when discussing index performance.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between find() and findOne() in Mongoose?",
+        "a": "find() returns an array of documents matching the filter, even if no documents match, in which case it returns an empty array. findOne() returns the first matching document or null if no document matches. Both methods can be used with filters and query options.",
+        "explain": "find() returns multiple matching records, while findOne() returns at most one record.",
+        "example": "const users = await User.find({ active: true });\nconst admin = await User.findOne({ role: 'admin' });",
+        "keywords": "Mongoose find, findOne, query, document, MongoDB",
+        "tip": "Remember to handle the null result of findOne() and the empty array result of find().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is populate() in Mongoose?",
+        "a": "populate() replaces referenced document identifiers in a Mongoose document with the corresponding documents from another collection. It is useful for retrieving related information without manually making separate queries. Population should be used carefully because loading large related datasets can increase query cost.",
+        "explain": "populate() helps retrieve related documents using stored references.",
+        "example": "const order = await Order.findById(orderId)\n  .populate('customer', 'name email');",
+        "keywords": "Mongoose populate, references, ObjectId, related documents, MongoDB",
+        "tip": "Explain how populate() differs from MongoDB's aggregation $lookup stage.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is MongoDB aggregation?",
+        "a": "Aggregation is a framework for processing documents through a sequence of stages called a pipeline. Stages such as $match, $group, $project, $sort, $limit and $lookup can filter, group, transform and combine data. It is useful for reports, dashboards and complex database calculations.",
+        "explain": "Aggregation processes database documents to produce calculated or transformed results.",
+        "example": "const result = await Order.aggregate([\n  { $match: { status: 'completed' } },\n  { $group: { _id: '$customerId', total: { $sum: '$amount' } } }\n]);",
+        "keywords": "MongoDB aggregation, pipeline, $match, $group, $lookup, reporting",
+        "tip": "Understand how pipeline stage order affects performance and results.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you connect a Node.js application to MongoDB?",
+        "a": "A Node.js application can connect to MongoDB using the official MongoDB driver or Mongoose. Store the connection string in an environment variable, establish the connection during application startup and handle connection failures. Avoid opening a new database connection for every request. Production applications should configure connection pooling and appropriate timeout settings.",
+        "explain": "A database connection allows the backend to read and write application records.",
+        "example": "const mongoose = require('mongoose');\nasync function connectDB() {\n  await mongoose.connect(process.env.MONGODB_URI);\n  console.log('MongoDB connected');\n}",
+        "keywords": "MongoDB connection, Mongoose, connection string, connection pool, environment variables",
+        "tip": "Explain why the application should not accept traffic before its required database connection is ready.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a connection pool in Node.js database applications?",
+        "a": "A connection pool maintains a reusable collection of database connections. Instead of establishing a new connection for every request, application queries borrow available connections and return them after completing. Pool configuration can improve throughput and reduce connection overhead, but pool sizes must be chosen carefully to avoid overwhelming the database.",
+        "explain": "A connection pool reuses database connections instead of repeatedly creating new ones.",
+        "example": "A PostgreSQL client library can be configured with a maximum pool size of 10 connections.",
+        "keywords": "connection pooling, database connections, PostgreSQL, MongoDB, performance",
+        "tip": "Explain how pool size affects both application throughput and database resource consumption.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between SQL JOIN and MongoDB populate?",
+        "a": "SQL JOIN combines related records from relational tables using matching columns. Mongoose populate() retrieves referenced documents and replaces their identifiers with document data. They serve similar application purposes but use different database mechanisms. MongoDB aggregation's $lookup is another way to perform join-like operations.",
+        "explain": "Both approaches retrieve related information, but they work through different database systems.",
+        "example": "SQL: SELECT orders.id, users.name FROM orders JOIN users ON orders.user_id = users.id;\n\nMongoose: Order.find().populate('user');",
+        "keywords": "SQL JOIN, MongoDB populate, $lookup, relationships, relational database",
+        "tip": "Discuss data modelling trade-offs instead of assuming one database approach is always better.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement file uploads in Node.js?",
+        "a": "File uploads can be handled in Express using multipart/form-data and a middleware package such as Multer. The application should validate file size, permitted file types and content, generate safe filenames and store files in an appropriate location such as object storage. Never trust the original filename or client-supplied MIME type alone.",
+        "explain": "File-upload middleware extracts uploaded files from incoming HTTP requests.",
+        "example": "const multer = require('multer');\nconst upload = multer({\n  storage: multer.memoryStorage(),\n  limits: { fileSize: 2 * 1024 * 1024 }\n});\napp.post('/upload', upload.single('file'), handler);",
+        "keywords": "Multer, multipart/form-data, file upload, validation, object storage",
+        "tip": "Mention upload size limits, content validation and malware scanning for suitable use cases.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are streams in Node.js?",
+        "a": "Streams are an abstraction for processing data incrementally instead of loading an entire dataset into memory. Node.js supports readable, writable, duplex and transform streams. Streams are especially useful for large files, network communication, data compression and pipelines. They support backpressure to help prevent fast producers from overwhelming slower consumers.",
+        "explain": "Streams process data in smaller chunks, which can reduce memory consumption.",
+        "example": "const fs = require('node:fs');\nconst source = fs.createReadStream('large.txt');\nconst destination = fs.createWriteStream('copy.txt');\nsource.pipe(destination);",
+        "keywords": "streams, readable, writable, duplex, transform, backpressure",
+        "tip": "Explain why streams are preferable to readFile() for very large files.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is backpressure in Node.js streams?",
+        "a": "Backpressure occurs when a writable stream or downstream consumer processes data more slowly than a readable stream or producer supplies it. Node.js stream mechanisms allow the producer to slow down when the consumer's internal buffer reaches its high-water mark. The pipe() method handles this flow control automatically for standard stream pipelines.",
+        "explain": "Backpressure prevents a fast data producer from overwhelming a slow data consumer.",
+        "example": "readable.pipe(writable);\n// pipe() manages flow control between the streams.",
+        "keywords": "backpressure, streams, highWaterMark, writable stream, flow control",
+        "tip": "Use a large file transfer example to explain why flow control matters.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Buffer in Node.js?",
+        "a": "Buffer is a built-in Node.js class used to represent binary data as a sequence of bytes. It is commonly used for file operations, network communication, image processing, encryption and stream handling. Buffers allow applications to work with binary data without converting everything into text strings.",
+        "explain": "Buffer stores and processes binary data in Node.js.",
+        "example": "const buffer = Buffer.from('Hello');\nconsole.log(buffer);\nconsole.log(buffer.toString());",
+        "keywords": "Buffer, binary data, bytes, streams, encoding",
+        "tip": "Know the difference between Buffer.from() and Buffer.alloc(), and avoid unsafe uninitialised buffer allocation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between setTimeout() and setInterval()?",
+        "a": "setTimeout() schedules a callback to execute once after at least the specified delay when the event loop can process it. setInterval() repeatedly schedules a callback at approximately the specified interval. Actual timing can be delayed by event-loop workload. Both return timer handles that can be cancelled using clearTimeout() or clearInterval().",
+        "explain": "setTimeout runs once, while setInterval repeatedly schedules a callback.",
+        "example": "const timeout = setTimeout(() => console.log('Once'), 1000);\nconst interval = setInterval(() => console.log('Repeated'), 2000);\nclearInterval(interval);",
+        "keywords": "setTimeout, setInterval, clearTimeout, clearInterval, timers",
+        "tip": "Mention that timers specify a minimum delay rather than an exact execution time.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement JWT authentication in an Express application?",
+        "a": "First, verify the user's credentials using a securely hashed password. Then issue a signed JWT containing appropriate claims and an expiration. On protected routes, middleware extracts the token from the Authorization header, verifies its signature and expiration, and attaches the validated identity to the request. Authorization checks should separately verify roles or resource permissions.",
+        "explain": "JWT authentication verifies a signed token before allowing access to protected API routes.",
+        "example": "const token = jwt.sign(\n  { sub: user.id },\n  process.env.JWT_SECRET,\n  { expiresIn: '15m' }\n);\n\nconst payload = jwt.verify(token, process.env.JWT_SECRET);",
+        "keywords": "JWT, authentication middleware, Authorization header, jwt.verify, expiration",
+        "tip": "Discuss token expiration, refresh-token handling, secret protection and token storage risks.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How should passwords be stored in a Node.js application?",
+        "a": "Passwords should never be stored as plain text or reversibly encrypted for ordinary login authentication. Use a dedicated password-hashing algorithm such as Argon2id or bcrypt with appropriate parameters and a unique salt. During login, verify the supplied password using the library's verification function. Also apply rate limiting and secure account-recovery processes.",
+        "explain": "Password hashing protects stored passwords even if the database is exposed.",
+        "example": "const hash = await bcrypt.hash(password, 12);\nconst valid = await bcrypt.compare(inputPassword, hash);",
+        "keywords": "bcrypt, Argon2id, password hashing, salt, authentication security",
+        "tip": "Explain why ordinary SHA-256 hashing alone is not an appropriate password-storage strategy.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is bcrypt and why is it used?",
+        "a": "bcrypt is a password-hashing algorithm designed to make password guessing computationally expensive. It uses a configurable work factor and incorporates a salt. Node.js applications commonly use bcrypt libraries to hash passwords during registration and compare password attempts during login.",
+        "explain": "bcrypt helps protect passwords by making brute-force guessing more expensive.",
+        "example": "const bcrypt = require('bcrypt');\nconst hash = await bcrypt.hash('StrongPassword123', 12);\nconst valid = await bcrypt.compare('StrongPassword123', hash);",
+        "keywords": "bcrypt, password security, hashing, salt, work factor",
+        "tip": "Explain the difference between hashing and encryption, and mention Argon2id as another modern choice.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is rate limiting in Express.js?",
+        "a": "Rate limiting restricts how frequently a client can make requests within a specified period. It helps protect APIs against brute-force login attempts, accidental excessive requests and some denial-of-service patterns. Express applications can use express-rate-limit or a distributed rate-limiting service. Distributed deployments should use a shared store when limits must apply across multiple server instances.",
+        "explain": "Rate limiting controls request frequency to protect backend resources.",
+        "example": "const rateLimit = require('express-rate-limit');\napp.use('/api', rateLimit({\n  windowMs: 15 * 60 * 1000,\n  limit: 100\n}));",
+        "keywords": "rate limiting, express-rate-limit, API security, brute force, HTTP 429",
+        "tip": "Explain why login endpoints may need stricter limits than ordinary read-only endpoints.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Helmet in Express.js?",
+        "a": "Helmet is an Express middleware package that helps improve HTTP security by setting security-related response headers. Depending on its configuration, it can enable policies such as Content Security Policy and other browser security protections. Helmet is useful as part of a broader security strategy but does not replace authentication, authorization, validation or secure coding practices.",
+        "explain": "Helmet helps protect web applications through safer HTTP response headers.",
+        "example": "const helmet = require('helmet');\napp.use(helmet());",
+        "keywords": "Helmet, HTTP headers, Content Security Policy, Express security, middleware",
+        "tip": "Mention that CSP often requires application-specific configuration rather than blindly accepting defaults.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between cookies and localStorage for authentication?",
+        "a": "Cookies are browser-managed values that can be sent automatically with matching HTTP requests. HttpOnly cookies cannot be accessed by client-side JavaScript, reducing direct token theft through JavaScript access, although XSS remains a threat. localStorage is accessible to JavaScript and is not automatically sent with requests. Authentication cookies need appropriate Secure, HttpOnly and SameSite settings, along with CSRF protections where applicable.",
+        "explain": "Cookies and localStorage store browser data differently and have different security implications.",
+        "example": "res.cookie('session', token, {\n  httpOnly: true,\n  secure: true,\n  sameSite: 'lax'\n});",
+        "keywords": "cookies, localStorage, HttpOnly, Secure, SameSite, CSRF, XSS",
+        "tip": "Avoid claiming that cookies automatically prevent all authentication attacks.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is CSRF and how can a Node.js application prevent it?",
+        "a": "Cross-Site Request Forgery is an attack in which a victim's browser is tricked into sending an unwanted authenticated request to a website. Applications using cookie-based authentication can reduce CSRF risk through SameSite cookie settings, CSRF tokens and Origin or Referer validation where appropriate. State-changing endpoints should not rely on GET requests.",
+        "explain": "CSRF tricks a browser into making an unwanted request using its existing authentication.",
+        "example": "For a cookie-authenticated transfer endpoint, require a valid CSRF token in a custom request header and verify it on the server.",
+        "keywords": "CSRF, CSRF token, SameSite, cookies, Origin validation, browser security",
+        "tip": "Distinguish CSRF from XSS and explain why cookie-based authentication needs careful protection.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between authentication middleware and authorization middleware?",
+        "a": "Authentication middleware verifies the user's identity and establishes a trusted request identity. Authorization middleware checks whether that identity has permission to access a particular resource or operation. Keeping them separate improves reuse and makes access-control logic easier to test and maintain.",
+        "explain": "One middleware establishes identity, while the other checks access permissions.",
+        "example": "app.get('/admin', authenticate, authorize('admin'), adminHandler);",
+        "keywords": "authentication middleware, authorization middleware, RBAC, roles, access control",
+        "tip": "Explain why authentication alone should not grant access to every API endpoint.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test Node.js APIs using Postman?",
+        "a": "Postman allows developers to send HTTP requests and inspect responses without building a frontend. Create requests using the required HTTP methods, configure URLs, headers, query parameters and JSON bodies, then inspect status codes, response content and execution time. Use environment variables and collections to organise and repeat API tests.",
+        "explain": "Postman helps verify that backend endpoints work correctly before frontend integration.",
+        "example": "POST http://localhost:3000/api/users\nHeader: Content-Type: application/json\nBody: { \"name\": \"Amit\", \"email\": \"amit@example.com\" }",
+        "keywords": "Postman, API testing, HTTP methods, request body, response status, collections",
+        "tip": "Demonstrate successful requests, invalid input, missing authentication and nonexistent resources.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you debug a Node.js application using VS Code?",
+        "a": "VS Code provides a JavaScript debugger that supports breakpoints, step-over, step-into, variable inspection, call stacks and watch expressions. Create a launch configuration or use the built-in Node.js debugging support, start the application in debug mode and pause execution at important lines. This helps identify incorrect values and trace application execution.",
+        "explain": "VS Code debugging allows developers to inspect running Node.js code instead of relying only on console.log().",
+        "example": "Set a breakpoint inside:\napp.post('/users', async (req, res) => {\n  const userData = req.body;\n  // Inspect userData here.\n});",
+        "keywords": "VS Code debugger, breakpoints, call stack, variables, launch.json",
+        "tip": "Know the difference between Step Over, Step Into and Continue.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is unit testing in Node.js?",
+        "a": "Unit testing checks individual functions or small components independently from the rest of the application. Popular Node.js testing tools include Node.js's built-in test runner, Jest and Mocha. Tests should cover normal results, edge cases and expected errors. Dependencies can be mocked or stubbed to isolate the unit under test.",
+        "explain": "Unit tests verify that small pieces of backend logic behave as expected.",
+        "example": "const test = require('node:test');\nconst assert = require('node:assert/strict');\nfunction add(a, b) { return a + b; }\ntest('adds two numbers', () => {\n  assert.equal(add(2, 3), 5);\n});",
+        "keywords": "unit testing, Node.js test runner, Jest, Mocha, assertions, mocking",
+        "tip": "Explain the difference between unit tests and integration tests.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you test Express APIs using Supertest?",
+        "a": "Supertest is a library used to test HTTP servers and Express applications by making simulated HTTP requests from tests. It allows developers to verify response status codes, headers and body content. Tests can run without manually starting a server on a fixed port when the application is exported appropriately.",
+        "explain": "Supertest helps automate HTTP endpoint testing in Node.js projects.",
+        "example": "const request = require('supertest');\nconst app = require('./app');\n\ntest('GET users returns 200', async () => {\n  const response = await request(app).get('/users');\n  expect(response.status).toBe(200);\n});",
+        "keywords": "Supertest, Express testing, HTTP assertions, integration testing, Jest",
+        "tip": "Separate application creation from server startup so tests can import the app directly.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between unit testing and integration testing?",
+        "a": "Unit testing checks individual functions or components in isolation, usually with dependencies mocked. Integration testing verifies that multiple components work together, such as an Express route interacting with a database. Both are important because unit tests provide focused feedback, while integration tests detect problems at component boundaries.",
+        "explain": "Unit tests check individual pieces, while integration tests check how those pieces work together.",
+        "example": "Unit test: Verify a calculateTotal() function.\nIntegration test: Send POST /orders and verify the order is stored in a test database.",
+        "keywords": "unit testing, integration testing, mocking, database, automated testing",
+        "tip": "Give one example from a Node.js CRUD application for each testing type.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ESLint and why is it useful in Node.js projects?",
+        "a": "ESLint is a JavaScript and TypeScript linting tool that analyses source code for potential errors, suspicious patterns and style-rule violations. Teams configure rules to maintain consistent coding standards, detect unused variables and enforce practices. ESLint can be integrated into editors, npm scripts and CI pipelines.",
+        "explain": "ESLint detects common code-quality issues before code reaches production.",
+        "example": "npm install --save-dev eslint\nnpx eslint .",
+        "keywords": "ESLint, linting, code quality, coding standards, CI",
+        "tip": "Mention that linting complements testing but does not prove that application logic is correct.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of the .gitignore file in a Node.js project?",
+        "a": ".gitignore specifies files and directories that Git should ignore when tracking untracked files. Node.js projects commonly ignore node_modules, .env files, log files, coverage output and build artifacts. This keeps repositories smaller and helps prevent accidental exposure of sensitive configuration.",
+        "explain": ".gitignore prevents unnecessary or sensitive files from being added to Git.",
+        "example": "node_modules/\n.env\ncoverage/\n*.log\ndist/",
+        "keywords": "Git, .gitignore, node_modules, environment secrets, version control",
+        "tip": "Mention that adding a file to .gitignore does not automatically remove it if Git already tracks it.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you manage different Node.js versions using nvm?",
+        "a": "nvm, or Node Version Manager, allows developers to install and switch between different Node.js versions. It is useful when projects require different runtime versions. A project can document its expected version through a .nvmrc file, allowing developers to select the intended version using nvm use.",
+        "explain": "nvm allows multiple Node.js versions to coexist on one development machine.",
+        "example": "nvm install 22\nnvm use 22\nnode --version",
+        "keywords": "nvm, Node.js version, .nvmrc, runtime compatibility, development environment",
+        "tip": "Mention that nvm variants and installation instructions differ across operating systems.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Docker and how can it be used with Node.js?",
+        "a": "Docker packages an application and its required runtime dependencies into a container image. A Node.js Docker image can specify the Node.js version, install packages and copy application files. Containers make it easier to run applications consistently across development, testing and deployment environments.",
+        "explain": "Docker helps package and run a Node.js application consistently across environments.",
+        "example": "FROM node:22-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nEXPOSE 3000\nCMD [\"node\", \"server.js\"]",
+        "keywords": "Docker, containers, Dockerfile, Node.js image, deployment",
+        "tip": "Mention multi-stage builds, non-root execution and keeping secrets out of container images.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is PM2 in Node.js?",
+        "a": "PM2 is a process manager commonly used to run and manage Node.js applications. It supports process monitoring, automatic restarts, logs, clustering and startup configuration. It is useful for deployments where an application needs to remain running and recover from certain process failures.",
+        "explain": "PM2 helps manage Node.js application processes in production environments.",
+        "example": "npm install -g pm2\npm2 start server.js --name my-api\npm2 status\npm2 logs my-api",
+        "keywords": "PM2, process manager, monitoring, restart, clustering, production",
+        "tip": "Explain that PM2 manages processes but does not replace application-level error handling or monitoring.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you configure CORS for multiple frontend domains?",
+        "a": "Use an explicit origin allowlist and a callback that checks the incoming Origin header against approved domains. Configure allowed methods and headers as needed. If cookies or other credentials are used, enable credentials and return a specific allowed origin rather than a wildcard. Validate that the application handles requests without an Origin header appropriately for its use case.",
+        "explain": "An origin allowlist lets approved frontend domains communicate with the backend.",
+        "example": "const allowed = ['https://app.example.com', 'https://admin.example.com'];\napp.use(cors({\n  origin(origin, callback) {\n    if (!origin || allowed.includes(origin)) return callback(null, true);\n    callback(new Error('Origin not allowed'));\n  },\n  credentials: true\n}));",
+        "keywords": "CORS, origin allowlist, credentials, frontend domains, Express",
+        "tip": "Explain why wildcard origins cannot be used with credentialed CORS requests.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you prevent SQL injection in a Node.js application?",
+        "a": "Use parameterized queries or prepared statements instead of concatenating user input into SQL strings. Validate inputs and restrict database permissions. When using an ORM, use its safe query interfaces and avoid unsafe raw SQL construction. Parameterization ensures user input is treated as data rather than executable SQL.",
+        "explain": "Parameterized queries prevent user input from being interpreted as SQL instructions.",
+        "example": "const result = await pool.query(\n  'SELECT * FROM users WHERE email = $1',\n  [email]\n);",
+        "keywords": "SQL injection, parameterized queries, prepared statements, PostgreSQL, ORM",
+        "tip": "Demonstrate the difference between unsafe string concatenation and a parameterized query.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you prevent NoSQL injection in MongoDB?",
+        "a": "NoSQL injection can occur when untrusted input is interpreted as query operators or expressions. Validate incoming values against expected types and schemas, construct database filters from explicitly permitted fields, and avoid passing arbitrary request objects directly into MongoDB queries. Use suitable security controls and maintain updated database libraries.",
+        "explain": "NoSQL injection prevention ensures user input cannot manipulate MongoDB query behaviour.",
+        "example": "const email = String(req.body.email);\nconst user = await User.findOne({ email });\n// Do not directly use an unvalidated req.body as a query filter.",
+        "keywords": "NoSQL injection, MongoDB, query validation, operator injection, input sanitization",
+        "tip": "Explain why passing an entire client-controlled object into a query is dangerous.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of compression middleware in Express?",
+        "a": "Compression middleware reduces the size of HTTP response bodies using compression algorithms such as gzip or Brotli where supported. This can reduce bandwidth usage and improve transfer times, especially for text-based content. However, compression consumes CPU resources and should be configured according to workload, proxy infrastructure and response size.",
+        "explain": "Compression reduces the amount of data transferred from the backend to clients.",
+        "example": "const compression = require('compression');\napp.use(compression());",
+        "keywords": "compression, gzip, Brotli, response size, bandwidth, Express",
+        "tip": "Mention that static asset compression can also be handled by a reverse proxy or CDN.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is caching in a Node.js application?",
+        "a": "Caching stores frequently accessed or expensive-to-compute data so that future requests can retrieve it faster. Node.js applications may use in-memory caches, Redis or HTTP caching headers. A caching strategy should define expiration, invalidation and consistency rules. Sensitive or user-specific data must not be accidentally shared between users.",
+        "explain": "Caching reduces repeated database queries and improves response times.",
+        "example": "const cached = await redis.get('products');\nif (cached) return res.json(JSON.parse(cached));\nconst products = await Product.find();\nawait redis.set('products', JSON.stringify(products), { EX: 60 });",
+        "keywords": "caching, Redis, TTL, cache invalidation, performance",
+        "tip": "Discuss cache invalidation and why stale data can become a problem.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Redis and how is it used with Node.js?",
+        "a": "Redis is an in-memory data store that supports data structures such as strings, hashes, lists, sets and sorted sets. Node.js applications commonly use Redis for caching, session storage, rate limiting, distributed locks and queue-related workloads. It is often used alongside a persistent database rather than as a complete replacement for one.",
+        "explain": "Redis provides fast in-memory data access for caching and other application needs.",
+        "example": "await redis.set('user:10', JSON.stringify(user), { EX: 300 });\nconst cached = await redis.get('user:10');",
+        "keywords": "Redis, in-memory database, cache, session storage, TTL, Node.js",
+        "tip": "Explain why cached data may need an expiration time and invalidation strategy.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a WebSocket and how is it different from HTTP?",
+        "a": "HTTP normally uses request-response communication, where the client initiates each request. WebSocket begins with an HTTP upgrade handshake and then maintains a persistent, bidirectional connection. It is useful for chat systems, live notifications, collaborative applications and real-time dashboards. Node.js applications commonly implement WebSockets using packages such as ws or Socket.IO.",
+        "explain": "WebSockets allow servers and clients to exchange messages over a persistent connection.",
+        "example": "const WebSocket = require('ws');\nconst wss = new WebSocket.Server({ port: 8080 });\nwss.on('connection', socket => {\n  socket.send('Connected');\n});",
+        "keywords": "WebSocket, bidirectional communication, HTTP upgrade, real-time, Socket.IO",
+        "tip": "Explain connection management, reconnection and authentication for real-time applications.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between WebSocket and Socket.IO?",
+        "a": "WebSocket is a communication protocol that provides bidirectional communication over a persistent connection. Socket.IO is a higher-level library that provides event-based communication, reconnection handling, rooms, namespaces and fallback mechanisms. Socket.IO is not a plain WebSocket implementation, and its clients and servers use the Socket.IO protocol.",
+        "explain": "WebSocket is a protocol, while Socket.IO is a library that adds communication features.",
+        "example": "io.on('connection', socket => {\n  socket.on('message', data => {\n    socket.emit('response', data);\n  });\n});",
+        "keywords": "WebSocket, Socket.IO, rooms, namespaces, reconnection, real-time",
+        "tip": "Do not say that a native WebSocket client can automatically communicate with a Socket.IO server.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement search and filtering in a Node.js API?",
+        "a": "Read search and filter criteria from query parameters, validate them and construct database queries using an explicit allowlist of supported fields. Use case-appropriate indexes, limit result sizes and support pagination. Avoid allowing clients to submit arbitrary query operators or sort expressions.",
+        "explain": "Search and filtering let API clients retrieve records matching specific conditions.",
+        "example": "const filter = {};\nif (req.query.category) filter.category = req.query.category;\nif (req.query.active === 'true') filter.active = true;\nconst products = await Product.find(filter).limit(20);",
+        "keywords": "search, filtering, query parameters, MongoDB, indexing, pagination",
+        "tip": "Explain how indexes and pagination improve search performance on large collections.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement sorting in a Node.js API?",
+        "a": "Accept a sort field and direction from query parameters, validate them against an allowlist and translate them into the database's sort format. Never blindly pass arbitrary client-controlled values into database query construction. Provide a deterministic secondary sort field when necessary for stable pagination.",
+        "explain": "Sorting lets API clients control the order in which records are returned.",
+        "example": "const allowed = ['name', 'price', 'createdAt'];\nconst field = allowed.includes(req.query.sortBy) ? req.query.sortBy : 'createdAt';\nconst direction = req.query.order === 'asc' ? 1 : -1;\nconst products = await Product.find().sort({ [field]: direction });",
+        "keywords": "sorting, sortBy, query parameters, allowlist, MongoDB, pagination",
+        "tip": "Mention stable sorting when combining sorting with pagination.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle database transactions in Node.js?",
+        "a": "Database transactions group multiple database operations into a logical unit that either commits successfully or rolls back on failure. MongoDB supports multi-document transactions on appropriately configured deployments, while relational databases provide transaction support through their database drivers or ORMs. Transactions are important when multiple changes must remain consistent.",
+        "explain": "Transactions prevent related database updates from being left partially completed.",
+        "example": "const session = await mongoose.startSession();\ntry {\n  await session.withTransaction(async () => {\n    await Account.updateOne({ _id: from }, { $inc: { balance: -100 } }, { session });\n    await Account.updateOne({ _id: to }, { $inc: { balance: 100 } }, { session });\n  });\n} finally {\n  await session.endSession();\n}",
+        "keywords": "database transactions, commit, rollback, MongoDB sessions, ACID",
+        "tip": "Explain why transferring money is a practical transaction use case.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are ACID properties in database transactions?",
+        "a": "ACID represents Atomicity, Consistency, Isolation and Durability. Atomicity means a transaction succeeds completely or fails completely. Consistency preserves database rules. Isolation controls interference between concurrent transactions. Durability ensures committed changes survive failures according to the database's guarantees.",
+        "explain": "ACID properties help maintain reliable and consistent database operations.",
+        "example": "In a bank transfer, debiting one account and crediting another should occur within a transaction so that both operations succeed together.",
+        "keywords": "ACID, atomicity, consistency, isolation, durability, transactions",
+        "tip": "Use a money-transfer example to explain all four properties.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between PUT and PATCH in Express APIs?",
+        "a": "PUT is generally used to replace the representation of a resource, while PATCH applies partial modifications. PUT requests should generally be designed to be idempotent. PATCH behaviour depends on the patch format and implementation, but it should also be designed carefully for predictable updates.",
+        "explain": "PUT replaces a resource, while PATCH updates selected parts of it.",
+        "example": "PUT /users/5 with { \"name\": \"Amit\", \"email\": \"amit@example.com\" }\nPATCH /users/5 with { \"name\": \"Rahul\" }",
+        "keywords": "PUT, PATCH, HTTP methods, partial update, idempotency",
+        "tip": "Explain what happens to fields omitted from a PUT request versus a PATCH request.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement soft deletion in MongoDB using Node.js?",
+        "a": "Soft deletion marks a record as deleted instead of physically removing it. A common approach adds fields such as isDeleted and deletedAt. Normal queries exclude deleted records, while administrative or recovery operations can include them. Soft deletion is useful when applications need auditability or recovery, but retention and privacy requirements still need consideration.",
+        "explain": "Soft deletion hides a record without immediately removing it from the database.",
+        "example": "await User.updateOne(\n  { _id: userId },\n  { $set: { isDeleted: true, deletedAt: new Date() } }\n);\nconst users = await User.find({ isDeleted: false });",
+        "keywords": "soft delete, isDeleted, deletedAt, MongoDB, data recovery",
+        "tip": "Explain how all ordinary read queries must consistently exclude deleted records.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement role-based access control in Express?",
+        "a": "Role-based access control assigns roles such as admin, manager and user to identities. After authentication, authorization middleware checks the user's role or permissions before allowing access to protected routes. For complex applications, permission checks should also consider ownership and resource-level rules.",
+        "explain": "RBAC restricts API actions according to a user's assigned role.",
+        "example": "function authorize(...roles) {\n  return (req, res, next) => {\n    if (!roles.includes(req.user.role)) {\n      return res.status(403).json({ message: 'Forbidden' });\n    }\n    next();\n  };\n}\napp.delete('/users/:id', authenticate, authorize('admin'), deleteUser);",
+        "keywords": "RBAC, roles, permissions, authorization, Express middleware",
+        "tip": "Mention that role checks should be performed on the backend, not only in the frontend.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between horizontal and vertical scaling for Node.js?",
+        "a": "Vertical scaling increases the resources of one server, such as CPU and RAM. Horizontal scaling adds more server instances and distributes incoming traffic between them. Node.js applications can scale horizontally using multiple processes, containers, orchestration platforms and load balancers. Shared sessions and externalized state become important when multiple instances are used.",
+        "explain": "Vertical scaling makes one machine stronger, while horizontal scaling adds more machines.",
+        "example": "Vertical: Upgrade a server from 2 CPU cores to 8.\nHorizontal: Run four Node.js containers behind a load balancer.",
+        "keywords": "horizontal scaling, vertical scaling, load balancing, containers, Node.js",
+        "tip": "Discuss why application state should not depend entirely on one server's memory when scaling horizontally.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is clustering in Node.js?",
+        "a": "The cluster module allows Node.js applications to create multiple worker processes that can share a server port through the cluster infrastructure. This can use multiple CPU cores and improve throughput for suitable workloads. Each worker is a separate process with its own JavaScript memory, so workers need an external system for shared application state.",
+        "explain": "Clustering allows a Node.js application to run multiple worker processes on one machine.",
+        "example": "const cluster = require('node:cluster');\nconst os = require('node:os');\nif (cluster.isPrimary) {\n  for (let i = 0; i < os.availableParallelism(); i++) cluster.fork();\n} else {\n  require('./server');\n}",
+        "keywords": "cluster module, worker processes, CPU cores, process isolation, scaling",
+        "tip": "Distinguish cluster processes from worker threads.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are worker threads in Node.js?",
+        "a": "Worker threads allow JavaScript code to run in parallel in separate threads within a Node.js process. Each worker has its own JavaScript execution environment and can communicate with other workers through messages or shared memory. They are useful for CPU-intensive tasks such as image processing, large calculations and data transformations.",
+        "explain": "Worker threads move CPU-heavy JavaScript work away from the main event loop.",
+        "example": "const { Worker } = require('node:worker_threads');\nconst worker = new Worker('./worker.js');\nworker.on('message', result => console.log(result));",
+        "keywords": "worker_threads, CPU-intensive tasks, parallelism, message passing, SharedArrayBuffer",
+        "tip": "Mention that workers have overhead and should generally be managed through a reusable worker pool for repeated tasks.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between worker threads and the cluster module?",
+        "a": "Worker threads execute JavaScript in separate threads within one process and can share memory through supported mechanisms. Cluster creates separate Node.js processes with independent memory spaces. Worker threads are suitable for CPU-intensive tasks within an application, while cluster can distribute incoming server requests across multiple processes.",
+        "explain": "Worker threads use multiple threads, while clustering uses multiple processes.",
+        "example": "Use a worker thread for image resizing calculations and cluster workers for handling requests across CPU cores.",
+        "keywords": "worker threads, cluster, processes, threads, CPU parallelism",
+        "tip": "Explain memory isolation and the use cases for both approaches.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you identify memory leaks in a Node.js application?",
+        "a": "Monitor memory usage over time using process.memoryUsage(), heap snapshots and profiling tools. Look for continuously increasing heap usage after garbage collection, growing caches, retained event listeners, unclosed resources and large objects that remain referenced unnecessarily. Chrome DevTools and Node.js inspector tools can help compare heap snapshots and identify retained objects.",
+        "explain": "Memory leak investigation finds objects that remain in memory even when the application no longer needs them.",
+        "example": "setInterval(() => {\n  console.log(process.memoryUsage());\n}, 10000);",
+        "keywords": "memory leak, heap snapshot, process.memoryUsage, garbage collection, Node.js inspector",
+        "tip": "Explain why steadily increasing memory after repeated workloads is a warning sign.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is garbage collection in Node.js?",
+        "a": "Garbage collection is the automatic process of reclaiming memory used by objects that are no longer reachable by the application. Node.js relies on V8's garbage collector, which uses strategies such as generational collection. Garbage collection reduces manual memory-management requirements, but large allocations and retained references can still cause memory pressure.",
+        "explain": "Garbage collection automatically frees memory that JavaScript objects no longer need.",
+        "example": "let data = { records: new Array(1000).fill('item') };\ndata = null;\n// The old object may become eligible for garbage collection if no references remain.",
+        "keywords": "garbage collection, V8, heap, memory management, unreachable objects",
+        "tip": "Explain the difference between an object being unreachable and being immediately removed from memory.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you optimise the performance of a Node.js API?",
+        "a": "Start by measuring performance using metrics such as latency, throughput, CPU, memory and database query duration. Then optimise slow database queries, add suitable indexes, use pagination, reduce unnecessary network requests, apply caching where appropriate, use streams for large data and avoid blocking the event loop. Load testing helps confirm whether the changes improve real performance.",
+        "explain": "API optimisation focuses on identifying and reducing the biggest performance bottlenecks.",
+        "example": "Instead of Product.find(), use Product.find().select('name price').limit(20) when only a small set of fields and records is needed.",
+        "keywords": "API performance, profiling, indexing, caching, pagination, event loop",
+        "tip": "Say that you would measure before optimising rather than making random performance changes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a reverse proxy and why is it used with Node.js?",
+        "a": "A reverse proxy receives client requests and forwards them to backend application servers. Tools such as Nginx can provide TLS termination, load balancing, compression, caching, routing and protection of internal server details. Node.js applications often run behind a reverse proxy in production.",
+        "explain": "A reverse proxy sits between clients and Node.js servers to manage incoming traffic.",
+        "example": "Client -> Nginx -> Node.js Express server running on port 3000.",
+        "keywords": "reverse proxy, Nginx, load balancing, TLS termination, deployment",
+        "tip": "Explain why Express may need correctly configured proxy trust settings when deployed behind a proxy.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is API versioning and how can it be implemented in Express?",
+        "a": "API versioning allows developers to evolve an API while maintaining compatibility for existing clients. Common approaches include URL-based versioning, such as /api/v1/users and /api/v2/users, and header-based versioning. Express routers can separate version-specific routes and controllers.",
+        "explain": "API versioning allows old and new API clients to work during application changes.",
+        "example": "app.use('/api/v1/users', userRoutesV1);\napp.use('/api/v2/users', userRoutesV2);",
+        "keywords": "API versioning, backward compatibility, Express Router, REST API, migration",
+        "tip": "Mention backward compatibility and a planned deprecation strategy.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is an idempotent API operation?",
+        "a": "An idempotent operation produces the same intended server state when the same request is repeated multiple times. HTTP GET, PUT and DELETE are defined as idempotent in their intended semantics, although responses can differ. POST is not generally idempotent. Idempotency keys can help make payment or order-creation operations safe against duplicate retries.",
+        "explain": "Idempotency prevents repeated requests from causing unintended duplicate changes.",
+        "example": "A payment endpoint can accept an Idempotency-Key header and return the original result when the same key is submitted again.",
+        "keywords": "idempotency, HTTP methods, retries, payment API, idempotency key",
+        "tip": "Use a payment example to explain why idempotency is important in production.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle third-party API failures in Node.js?",
+        "a": "Use appropriate timeouts, error classification, limited retries with exponential backoff and jitter, and circuit-breaking where appropriate. Do not retry non-idempotent operations unless they are protected by an idempotency mechanism. Log failures with correlation information and provide a controlled fallback or error response.",
+        "explain": "Reliable integrations anticipate network errors, slow responses and unavailable external services.",
+        "example": "async function fetchWithRetry() {\n  for (let attempt = 0; attempt < 3; attempt++) {\n    try { return await fetchData(); }\n    catch (error) {\n      if (attempt === 2) throw error;\n      await new Promise(r => setTimeout(r, 500 * 2 ** attempt));\n    }\n  }\n}",
+        "keywords": "third-party API, retry, exponential backoff, timeout, circuit breaker",
+        "tip": "Mention that retries can worsen an overloaded external service if implemented without limits.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is structured logging in Node.js?",
+        "a": "Structured logging records log events as consistently formatted data, commonly JSON. It includes fields such as timestamp, severity, request ID, service name, message and error details. Tools such as Pino and Winston support structured logging and integration with log-management systems.",
+        "explain": "Structured logs make application events easier to search, filter and analyse.",
+        "example": "const logger = require('pino')();\nlogger.info({ userId: 10, action: 'login' }, 'User logged in');",
+        "keywords": "structured logging, Pino, Winston, JSON logs, observability",
+        "tip": "Mention that logs should exclude passwords, tokens and sensitive personal information.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between logging and monitoring in Node.js?",
+        "a": "Logging records individual application events, errors and relevant context. Monitoring tracks system health and performance through metrics such as CPU usage, memory consumption, request latency, error rates and throughput. Logs help investigate what happened, while metrics and alerts help identify when something is going wrong.",
+        "explain": "Logging records events, while monitoring measures application health and behaviour.",
+        "example": "Logging: Record that an order creation failed.\nMonitoring: Alert when the API's 5xx error rate exceeds an agreed threshold.",
+        "keywords": "logging, monitoring, metrics, observability, alerts, performance",
+        "tip": "Explain how logs, metrics and traces complement one another.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a CI/CD pipeline for a Node.js application?",
+        "a": "CI/CD automates parts of the software development and deployment process. A Node.js pipeline may install dependencies, run linting, execute unit and integration tests, build artifacts, scan dependencies and deploy the application. Tools such as GitHub Actions, GitLab CI and Jenkins are commonly used.",
+        "explain": "CI/CD automatically checks and delivers Node.js code through a repeatable workflow.",
+        "example": "A pipeline can run npm ci, npm run lint, npm test and then deploy after successful checks on the main branch.",
+        "keywords": "CI/CD, GitHub Actions, Jenkins, automated testing, deployment",
+        "tip": "Explain the difference between continuous integration and continuous deployment.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you secure environment variables in a Node.js deployment?",
+        "a": "Use the deployment platform's secret manager or secure environment configuration system to supply secrets at runtime. Restrict access to production credentials, rotate compromised secrets, avoid printing them in logs and never commit them to version control. Separate credentials across development, staging and production.",
+        "explain": "Secrets should be managed securely outside the application source code.",
+        "example": "const databaseUrl = process.env.DATABASE_URL;\nif (!databaseUrl) throw new Error('DATABASE_URL is required');",
+        "keywords": "environment secrets, secret manager, credentials, deployment security, process.env",
+        "tip": "Mention secret rotation and least-privilege access.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement a health-check endpoint in Express?",
+        "a": "A health-check endpoint reports whether an application is operating as expected. A liveness check determines whether the process is alive, while a readiness check determines whether it can safely receive traffic, including checking essential dependencies where appropriate. Health endpoints are commonly used by load balancers and container orchestration platforms.",
+        "explain": "Health checks help deployment systems identify whether a Node.js service is ready and functioning.",
+        "example": "app.get('/health/live', (req, res) => res.status(200).json({ status: 'alive' }));\napp.get('/health/ready', async (req, res) => {\n  const ready = databaseConnected;\n  res.status(ready ? 200 : 503).json({ ready });\n});",
+        "keywords": "health check, liveness, readiness, monitoring, deployment",
+        "tip": "Do not make liveness depend on every external service; distinguish it from readiness.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is graceful shutdown in Node.js?",
+        "a": "Graceful shutdown allows an application to stop accepting new requests and complete or safely terminate existing work before exiting. The server can listen for signals such as SIGTERM, close the HTTP server, stop background workers and close database connections. A shutdown timeout should prevent the process from hanging indefinitely.",
+        "explain": "Graceful shutdown prevents unnecessary request failures during application restarts or deployments.",
+        "example": "process.on('SIGTERM', () => {\n  server.close(async () => {\n    await mongoose.disconnect();\n    process.exit(0);\n  });\n});",
+        "keywords": "graceful shutdown, SIGTERM, server.close, database cleanup, deployment",
+        "tip": "Mention connection draining and a timeout for requests that never finish.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "A Node.js API becomes slow when thousands of users access it simultaneously. How would you investigate and resolve the issue?",
+        "a": "Start by measuring request latency, throughput, CPU, memory, event-loop delay and database response times. Use profiling and load-testing tools to identify the bottleneck. If database queries are slow, inspect execution plans and add suitable indexes. If CPU usage is high, profile expensive JavaScript and consider worker threads. Introduce caching where appropriate, enforce pagination, tune connection pools and scale horizontally behind a load balancer. Re-test after each change to confirm improvement.",
+        "explain": "Find the actual bottleneck first, then optimise the database, application and infrastructure.",
+        "example": "Use autocannon for load testing, Node.js profiling for CPU analysis and MongoDB explain('executionStats') for slow queries.",
+        "keywords": "load testing, performance profiling, event-loop delay, indexing, caching, horizontal scaling",
+        "tip": "Present your answer as a systematic investigation rather than immediately suggesting more servers.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your Node.js application suddenly starts consuming excessive memory. How would you troubleshoot it?",
+        "a": "Check process.memoryUsage() and container memory metrics to identify whether heap, external memory or resident memory is increasing. Compare heap snapshots taken at different times and inspect retained objects. Investigate unbounded caches, large in-memory arrays, unremoved event listeners, timers, closures and unfinished requests. Also examine stream handling and database cursors. Reproduce the issue under controlled load and verify the fix through repeated testing.",
+        "explain": "Compare memory behaviour over time and find objects or resources that are not being released.",
+        "example": "node --inspect server.js\nThen connect Chrome DevTools, take heap snapshots and compare retained object counts.",
+        "keywords": "memory leak, heap snapshots, process.memoryUsage, retained objects, garbage collection",
+        "tip": "Differentiate JavaScript heap growth from external Buffer memory and total resident memory.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "An Express API occasionally returns 500 errors, but the issue cannot be reproduced locally. What would you do?",
+        "a": "Collect structured logs with timestamps, request IDs, route information, status codes and safe error details. Check production-only configuration, database connectivity, dependency failures, race conditions and differences between runtime versions. Review distributed traces and deployment changes if available. Reproduce the failure using realistic request data in a safe environment and add a regression test after identifying the root cause.",
+        "explain": "Use production evidence and request tracing to identify intermittent failures.",
+        "example": "Assign a request ID using crypto.randomUUID() and include it in both application logs and error responses where appropriate.",
+        "keywords": "500 errors, production debugging, request tracing, structured logs, root cause analysis",
+        "tip": "Never log authentication tokens, passwords or complete sensitive request bodies while debugging.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A database query takes several seconds in production. How would you optimise it?",
+        "a": "Inspect the actual query, filters, sorting, returned fields and database execution plan. In MongoDB, use explain('executionStats') to inspect documents examined, keys examined and execution behaviour. Add suitable compound or single-field indexes based on actual query patterns. Reduce unnecessary returned fields, paginate results and avoid excessive population or N+1 queries. Measure the query again using representative production-like data.",
+        "explain": "Database query optimisation requires examining execution plans and matching indexes to real query patterns.",
+        "example": "db.orders.createIndex({ customerId: 1, createdAt: -1 });\ndb.orders.find({ customerId: '123' }).sort({ createdAt: -1 }).limit(20).explain('executionStats');",
+        "keywords": "MongoDB explain, compound index, executionStats, query optimisation, N+1 queries",
+        "tip": "Explain the relationship between index field order, filters and sorting.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a scalable Node.js e-commerce backend?",
+        "a": "Separate the application into well-defined modules such as authentication, products, carts, orders, payments and inventory. Use a database design that preserves important relationships and consistency, secure authentication, input validation, pagination, indexes and caching. Use background jobs for non-immediate operations such as notifications. Integrate payment providers through secure, idempotent workflows, and use monitoring, CI/CD, load balancing and horizontal scaling.",
+        "explain": "A scalable e-commerce backend separates responsibilities and handles performance, security and data consistency.",
+        "example": "Client -> API gateway or load balancer -> Node.js services -> Database and Redis -> Message queue -> Email and notification workers.",
+        "keywords": "e-commerce, modular architecture, payments, inventory, Redis, queues, scalability",
+        "tip": "Explain how you would prevent duplicate orders and inconsistent stock updates.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a secure login and registration system using Node.js?",
+        "a": "Validate and normalise user input, enforce unique account identifiers and hash passwords with Argon2id or bcrypt. Use secure authentication sessions or signed tokens with appropriate expiration and revocation strategies. Apply rate limiting, account-recovery protections, secure cookies where applicable, CSRF defences for cookie-based authentication and authorization middleware. Store secrets securely, avoid revealing whether an account exists during sensitive recovery flows and record security-relevant events.",
+        "explain": "A secure authentication system protects user credentials, sessions and account access.",
+        "example": "Registration: validate -> check existing account -> hash password -> store user.\nLogin: find user -> verify password -> create secure session or token.",
+        "keywords": "authentication, password hashing, JWT, sessions, rate limiting, CSRF, account security",
+        "tip": "Discuss both account security and session lifecycle rather than focusing only on JWT creation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a reliable payment workflow in Node.js?",
+        "a": "Use a trusted payment provider and never store raw card details unless the system is specifically designed and certified to handle them. Create an order in a pending state, initiate payment with a unique idempotency key and verify the provider's signed webhook before marking the payment successful. Ensure webhook processing is idempotent because providers may retry events. Use database transactions or a reliable state-transition strategy, and reconcile payment records against provider records.",
+        "explain": "A reliable payment workflow prevents duplicate charges and incorrect order statuses.",
+        "example": "pending -> payment initiated -> provider confirmation verified -> paid -> order fulfilled.\nA repeated webhook for the same payment event should not fulfil the order twice.",
+        "keywords": "payment gateway, idempotency, webhooks, transaction, reconciliation, payment security",
+        "tip": "Explain why the browser redirect alone should not be treated as proof of successful payment.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent duplicate orders when a client retries a request?",
+        "a": "Implement idempotency using a unique key supplied by the client for each logical order-creation attempt. Store the key, associated user, request fingerprint and resulting response or order reference. Enforce uniqueness at the database level and handle simultaneous requests safely. If the same key is received again with an equivalent request, return the original result rather than creating another order.",
+        "explain": "Idempotency ensures that repeated submissions do not create multiple orders.",
+        "example": "Create a unique database index on { userId: 1, idempotencyKey: 1 } and store the completed operation's result.",
+        "keywords": "idempotency key, duplicate orders, unique index, retries, race conditions",
+        "tip": "Mention concurrency and database uniqueness constraints, not just an in-memory check.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a real-time chat application using Node.js?",
+        "a": "Use Express for authentication and standard REST endpoints and WebSockets or Socket.IO for real-time messaging. Store messages persistently in a database, identify users through verified sessions or tokens, and manage conversation membership and permissions. For multiple application instances, use a shared message broker or suitable Socket.IO adapter to distribute events. Add reconnection handling, message acknowledgements, pagination and rate limiting.",
+        "explain": "A real-time chat backend combines persistent message storage with bidirectional communication.",
+        "example": "socket.on('send-message', async data => {\n  const message = await Message.create({\n    conversationId: data.conversationId,\n    senderId: socket.user.id,\n    text: data.text\n  });\n  io.to(data.conversationId).emit('new-message', message);\n});",
+        "keywords": "Socket.IO, WebSocket, chat, rooms, message persistence, Redis adapter",
+        "tip": "Discuss authentication, message authorisation and horizontal scaling for real-time connections.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle background jobs in a Node.js application?",
+        "a": "Move long-running or non-immediate tasks out of HTTP request handlers into a background job system. Use a queue such as BullMQ with Redis or a message broker. Workers process jobs independently, while the API returns a suitable response quickly. Implement retries, backoff, job timeouts, idempotent handlers, dead-letter handling and monitoring.",
+        "explain": "Background jobs allow slow tasks to run without keeping API requests waiting.",
+        "example": "await emailQueue.add('welcome-email', { userId: user.id }, {\n  attempts: 3,\n  backoff: { type: 'exponential', delay: 1000 }\n});",
+        "keywords": "background jobs, BullMQ, Redis, queues, retries, worker processes",
+        "tip": "Use email delivery or report generation as a practical example.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between a message queue and a direct API call?",
+        "a": "A direct API call requires the caller to communicate with the target service and usually wait for its response. A message queue allows the sender to publish work that can be processed asynchronously by one or more consumers. Queues provide decoupling and buffering, but require handling delivery guarantees, duplicate messages, retries and eventual consistency.",
+        "explain": "Direct calls are synchronous interactions, while queues allow services to communicate asynchronously.",
+        "example": "After an order is placed, the API stores the order and publishes an OrderCreated event. A worker later sends the confirmation email.",
+        "keywords": "message queue, asynchronous processing, RabbitMQ, Kafka, eventual consistency, consumers",
+        "tip": "Explain why the order should remain valid even if the email service is temporarily unavailable.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the circuit breaker pattern and how would you use it in Node.js?",
+        "a": "The circuit breaker pattern protects an application from repeatedly calling an unhealthy external service. It commonly uses closed, open and half-open states. In the closed state, requests are allowed. In the open state, requests fail fast. In the half-open state, limited test requests determine whether the service has recovered. It is useful for unstable external APIs and service dependencies.",
+        "explain": "A circuit breaker temporarily stops calls to a failing service so the application can recover.",
+        "example": "If a payment service repeatedly times out, open the circuit for a configured interval, then allow a limited test request before resuming normal traffic.",
+        "keywords": "circuit breaker, closed, open, half-open, external APIs, fault tolerance",
+        "tip": "Distinguish circuit breakers from retries and explain why unlimited retries are harmful.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement retries with exponential backoff and jitter?",
+        "a": "Retry transient failures using a bounded number of attempts and progressively increasing delays. Exponential backoff can calculate delay as baseDelay multiplied by 2 to the power of the attempt number. Add random jitter to avoid many clients retrying simultaneously. Respect provider retry guidance and do not retry permanent failures or unsafe operations without idempotency protection.",
+        "explain": "Exponential backoff slows repeated requests after failures, while jitter spreads them over time.",
+        "example": "const delay = baseDelay * (2 ** attempt) * (0.5 + Math.random());\nawait new Promise(resolve => setTimeout(resolve, delay));",
+        "keywords": "exponential backoff, jitter, retries, transient errors, idempotency",
+        "tip": "Mention maximum attempts, retryable status codes and total request deadlines.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A Node.js service is blocking the event loop during report generation. How would you solve it?",
+        "a": "Profile the report-generation code to identify CPU-heavy calculations, large synchronous file operations or inefficient loops. Move expensive CPU work into worker threads or a background worker process. Stream large input and output data where possible, use pagination and avoid synchronous filesystem methods in request handlers. Return a job identifier if report generation cannot reasonably complete within the HTTP request.",
+        "explain": "Move CPU-intensive work away from the main event loop so normal requests remain responsive.",
+        "example": "Use worker_threads for a CPU-heavy calculation and return its result through the worker's message event.",
+        "keywords": "event-loop blocking, CPU-intensive, worker threads, streams, background jobs",
+        "tip": "Explain how you would measure event-loop delay before and after moving the work.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an API for millions of records?",
+        "a": "Use indexed database queries, cursor-based pagination and field projection to avoid loading unnecessary data. Introduce filters and stable sorting, apply limits and use streaming or asynchronous export jobs for large downloads. Cache frequently requested data where consistency permits. Monitor query execution, memory usage and response latency, and consider read replicas or data partitioning when workload and database capabilities justify them.",
+        "explain": "Large datasets require efficient querying, controlled response sizes and careful resource usage.",
+        "example": "const records = await Order.find({ _id: { $gt: lastId } })\n  .sort({ _id: 1 })\n  .limit(100);",
+        "keywords": "large datasets, cursor pagination, indexing, streaming, query optimisation, read replicas",
+        "tip": "Explain why loading millions of documents into one JavaScript array is unsafe.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a database connection failure in production?",
+        "a": "Configure appropriate connection timeouts and retry policies with bounded backoff. Monitor database connectivity and distinguish temporary outages from permanent configuration errors. Prevent the application from accepting requests that require an unavailable database if it is not ready. Return controlled service errors, preserve useful logs and recover connections safely when the database becomes available.",
+        "explain": "A backend should detect database outages, fail safely and recover without uncontrolled retries.",
+        "example": "Use a database readiness check and return HTTP 503 for requests that require a currently unavailable database.",
+        "keywords": "database outage, connection timeout, readiness, retry, recovery, HTTP 503",
+        "tip": "Avoid retrying every request aggressively during a database outage.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent race conditions when two users update the same record?",
+        "a": "Use an appropriate concurrency-control strategy. Options include database transactions, optimistic concurrency using a version field, conditional atomic updates or pessimistic locking where supported. The update should verify that the record has not changed since it was read. Conflicting operations should be handled explicitly rather than silently overwriting newer data.",
+        "explain": "Concurrency control prevents simultaneous updates from accidentally overwriting each other.",
+        "example": "await Product.updateOne(\n  { _id: id, version: expectedVersion },\n  { $set: { price: newPrice }, $inc: { version: 1 } }\n);",
+        "keywords": "race condition, optimistic locking, versioning, atomic update, transaction",
+        "tip": "Use a limited-stock product example to explain concurrent update problems.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement inventory management to prevent overselling?",
+        "a": "Use atomic conditional database updates or transactions to reserve stock only when sufficient inventory remains. Avoid reading a quantity and later updating it without concurrency control. For complex order workflows, use reservation records with expiration and clear transitions between reserved, confirmed and released stock. Ensure retries and payment callbacks cannot reserve or deduct stock twice.",
+        "explain": "Inventory must be updated atomically so concurrent orders cannot purchase unavailable stock.",
+        "example": "const result = await Product.updateOne(\n  { _id: productId, stock: { $gte: quantity } },\n  { $inc: { stock: -quantity } }\n);\nif (result.modifiedCount === 0) throw new Error('Insufficient stock');",
+        "keywords": "inventory, atomic update, overselling, transactions, reservation, concurrency",
+        "tip": "Discuss what happens when payment succeeds but the order confirmation process fails.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a microservices architecture using Node.js?",
+        "a": "Identify independent business capabilities, such as users, orders, payments and inventory, and assign clear ownership of data and APIs to each service. Services can communicate synchronously through HTTP or asynchronously through message brokers. Implement authentication between services, distributed tracing, centralised logging, retries, timeouts, service discovery and deployment automation. Avoid splitting services unnecessarily when a modular monolith would be simpler.",
+        "explain": "Microservices separate an application into independently deployable services with defined responsibilities.",
+        "example": "Order service -> Payment service -> Inventory service, with events published when an order is created or paid.",
+        "keywords": "microservices, service boundaries, API gateway, message broker, distributed tracing",
+        "tip": "Mention operational complexity and why microservices are not automatically better than a modular monolith.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is eventual consistency in distributed Node.js systems?",
+        "a": "Eventual consistency means that different parts of a distributed system may temporarily contain different versions of data but are expected to converge when updates propagate successfully. It is common when services communicate asynchronously through events. Applications should design clear state transitions, retry mechanisms and reconciliation processes to handle temporary inconsistencies.",
+        "explain": "Different services may temporarily disagree about data before eventually reaching a consistent state.",
+        "example": "An order service records a paid order, and the inventory service updates stock shortly afterward after receiving a payment event.",
+        "keywords": "eventual consistency, distributed systems, events, reconciliation, asynchronous messaging",
+        "tip": "Use an order and inventory example and explain why users may briefly see delayed updates.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Saga pattern in microservices?",
+        "a": "The Saga pattern coordinates a business transaction across multiple services through a sequence of local transactions. If a later step fails, compensating actions are executed to reverse or mitigate earlier completed steps. Sagas are useful when a single distributed database transaction is unavailable or undesirable. They require careful handling of retries, duplicate events and compensation failures.",
+        "explain": "A Saga manages multi-service workflows using local transactions and compensating actions.",
+        "example": "Reserve stock -> charge payment -> create shipment. If payment fails, release the reserved stock.",
+        "keywords": "Saga pattern, distributed transaction, compensating transaction, microservices, workflow",
+        "tip": "Explain that compensation is a business operation, not always a literal rollback of history.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a reliable event-driven system?",
+        "a": "Use a message broker to publish events and process them through independent consumers. Include unique event identifiers, schema versions, timestamps and relevant business references. Make consumers idempotent, configure bounded retries and dead-letter handling, and monitor queue lag. For critical database changes, use the transactional outbox pattern to avoid committing data without reliably publishing the corresponding event.",
+        "explain": "Reliable event-driven systems ensure important events are published and processed safely.",
+        "example": "Store an order and an OrderCreated outbox record in one database transaction, then publish the event from an outbox worker.",
+        "keywords": "event-driven architecture, message broker, transactional outbox, idempotency, dead-letter queue",
+        "tip": "Discuss the difference between at-most-once, at-least-once and effectively-once processing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the transactional outbox pattern?",
+        "a": "The transactional outbox pattern solves the dual-write problem when an application must update a database and publish an event. The application writes both the business change and an outbox record within the same database transaction. A separate worker reads unpublished records and sends events to the broker, marking them as published. Consumers must still handle duplicate delivery safely.",
+        "explain": "The outbox pattern prevents important events from being lost when database updates and message publishing occur together.",
+        "example": "Create an order and an OrderCreated outbox record in one transaction; a background worker later publishes that event.",
+        "keywords": "transactional outbox, dual-write problem, database transaction, message broker, event delivery",
+        "tip": "Explain why publishing an event after committing a database transaction without an outbox can cause lost events.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you secure a Node.js API against common web attacks?",
+        "a": "Apply input validation, parameterized database queries, secure password hashing, authentication and authorization checks, rate limiting, security headers and carefully configured CORS. Protect cookie-based authentication against CSRF, prevent unsafe file uploads and avoid exposing internal errors. Use HTTPS, dependency scanning, least-privilege database credentials, secret management and regular security updates.",
+        "explain": "API security requires several complementary controls rather than one security package.",
+        "example": "Use Helmet, validated request schemas, bcrypt or Argon2id, parameterized queries and an explicit CORS allowlist.",
+        "keywords": "API security, OWASP, XSS, CSRF, injection, authentication, authorization",
+        "tip": "Explain at least five realistic risks and match each with an appropriate defence.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an event-loop delay issue?",
+        "a": "Measure event-loop delay using Node.js performance monitoring facilities such as monitorEventLoopDelay() from node:perf_hooks. Correlate the measurements with CPU profiles, request latency and application logs. Investigate long synchronous loops, expensive JSON serialization, regular expressions, synchronous filesystem operations and CPU-heavy transformations. Move suitable work to worker threads or background workers and measure again.",
+        "explain": "Event-loop monitoring helps identify code that prevents Node.js from processing callbacks on time.",
+        "example": "const { monitorEventLoopDelay } = require('node:perf_hooks');\nconst histogram = monitorEventLoopDelay();\nhistogram.enable();\nsetInterval(() => {\n  console.log('Mean delay in ms:', histogram.mean / 1e6);\n  histogram.reset();\n}, 10000);",
+        "keywords": "event-loop delay, perf_hooks, CPU profiling, synchronous operations, worker threads",
+        "tip": "Connect event-loop delay to slow response times even when database queries are fast.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A production Node.js process crashes unexpectedly. How would you investigate and recover?",
+        "a": "Inspect process exit codes, deployment logs, operating-system logs, container events and memory metrics. Look for unhandled exceptions, out-of-memory termination, native dependency crashes and resource exhaustion. Use process supervision and health checks to restart failed instances, but do not rely on automatic restarts as the permanent fix. Correctly handle known errors, collect crash diagnostics and investigate the underlying cause.",
+        "explain": "Crash investigation combines process diagnostics, resource monitoring and reliable recovery.",
+        "example": "Use PM2 or a container orchestrator to restart a crashed process while retaining logs and exit information for root-cause investigation.",
+        "keywords": "process crash, out of memory, exit code, PM2, container logs, recovery",
+        "tip": "Explain why continuing after an uncaught exception in an unknown application state is generally unsafe.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How should unhandled Promise rejections be handled in a Node.js application?",
+        "a": "Prevent unhandled rejections by awaiting Promises, returning them from asynchronous functions or attaching appropriate rejection handlers. Configure framework error handling correctly and monitor unexpected failures. A process-level unhandledRejection listener may be useful for diagnostics and controlled shutdown policies, but it should not be used as a substitute for local error handling. Use a process manager to support recovery when the application exits.",
+        "explain": "Every asynchronous operation should have a deliberate error-handling path.",
+        "example": "async function createUser(data) {\n  try {\n    return await User.create(data);\n  } catch (error) {\n    logger.error(error);\n    throw error;\n  }\n}",
+        "keywords": "unhandledRejection, Promise, async/await, error handling, process lifecycle",
+        "tip": "Distinguish between handling a rejected request operation and handling a fatal process-level failure.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement distributed rate limiting across multiple Node.js instances?",
+        "a": "Use a shared store such as Redis to maintain request counters and expiration information. Each instance checks and updates the same distributed rate-limit state using atomic operations or an appropriate rate-limiting library. Define limits by identity, IP address or API key as appropriate, and configure trusted proxy behaviour carefully. Consider failure behaviour when Redis is unavailable.",
+        "explain": "A shared store ensures that multiple backend instances apply consistent request limits.",
+        "example": "Three Express instances use one Redis-backed rate limiter so a user cannot bypass a limit by reaching another instance.",
+        "keywords": "distributed rate limiting, Redis, atomic operations, load balancing, HTTP 429",
+        "tip": "Explain why in-memory counters do not provide consistent limits across multiple server processes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you manage user sessions in a horizontally scaled Node.js application?",
+        "a": "Avoid relying on process-local memory as the only session store when multiple application instances serve traffic. Use a shared session store such as Redis or a suitable database-backed store, configure secure cookie attributes and implement session expiration and invalidation. Load-balancer sticky sessions may help in certain configurations but should not replace a reliable shared session strategy.",
+        "explain": "Shared session storage allows users to remain authenticated when requests reach different server instances.",
+        "example": "Express session middleware can use a Redis-backed store to persist session data across multiple Node.js processes.",
+        "keywords": "session management, Redis, horizontal scaling, express-session, cookies, load balancer",
+        "tip": "Explain why a user's next request may reach a different server after load balancing.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design file processing for very large uploads?",
+        "a": "Avoid buffering the entire uploaded file in memory. Stream the upload to object storage or a controlled temporary location, enforce size limits and validate file content. Use checksums or multipart-upload support for large files, and process files asynchronously where necessary. Implement cleanup for incomplete uploads, malware scanning and access controls.",
+        "explain": "Streaming and asynchronous processing allow large files to be handled without exhausting server memory.",
+        "example": "Stream an upload through a validated pipeline to cloud object storage, then enqueue a job to generate a thumbnail.",
+        "keywords": "large file upload, streaming, object storage, multipart upload, memory management, background processing",
+        "tip": "Discuss network interruptions, upload limits and temporary-file cleanup.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement audit logging for sensitive operations?",
+        "a": "Record important security and business events in a dedicated audit trail. Include actor identity, action, affected resource, timestamp, outcome and a correlation identifier. Protect audit records from unauthorised modification and restrict access. Avoid storing unnecessary secrets or sensitive personal data. For critical systems, consider durable event storage and retention policies.",
+        "explain": "Audit logs provide a traceable record of who performed important actions and when.",
+        "example": "When an admin changes a user's role, record actorId, targetUserId, previousRole, newRole, timestamp and requestId.",
+        "keywords": "audit logging, traceability, security events, compliance, immutable records",
+        "tip": "Distinguish audit logs from ordinary debugging logs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a robust notification system in Node.js?",
+        "a": "Separate notification creation from delivery. Store notification events and enqueue delivery jobs for email, SMS or push providers. Use templates, user preferences, retry policies, rate limits and delivery status tracking. Make jobs idempotent, protect provider credentials and handle provider failures without losing important notifications. Use a queue and worker architecture when delivery volume is high.",
+        "explain": "A notification system should deliver messages asynchronously and track whether delivery succeeded.",
+        "example": "OrderCreated event -> notification queue -> email worker -> email provider -> delivery status update.",
+        "keywords": "notifications, email service, message queue, worker, retries, delivery tracking",
+        "tip": "Explain how you prevent duplicate notifications when a queue retries a job.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle database schema changes in a production Node.js application?",
+        "a": "Use version-controlled migration scripts and apply changes through a controlled deployment process. Prefer backward-compatible changes such as adding nullable fields before deploying code that uses them. Backfill data in manageable batches, monitor performance and remove obsolete fields only after all application instances stop depending on them. Maintain backups and a recovery plan.",
+        "explain": "Safe database migrations allow application and database changes without breaking running services.",
+        "example": "First add a nullable phoneNumber field, then deploy code that writes it, backfill existing users and finally enforce any required constraints.",
+        "keywords": "database migration, backward compatibility, schema evolution, backfill, deployment",
+        "tip": "Discuss the expand-and-contract migration strategy for zero-downtime deployments.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you perform a zero-downtime deployment of a Node.js API?",
+        "a": "Use rolling or blue-green deployments behind a load balancer. Start new instances, verify their readiness and route traffic gradually while old instances continue serving requests. Ensure database changes are backward-compatible, implement graceful shutdown and allow active requests to finish. Monitor error rates and latency, and maintain a rollback procedure.",
+        "explain": "Zero-downtime deployment replaces application instances without interrupting users.",
+        "example": "Deploy version 2 instances, verify health checks, shift traffic from version 1, drain old connections and then stop version 1.",
+        "keywords": "zero-downtime deployment, rolling deployment, blue-green, readiness, graceful shutdown",
+        "tip": "Mention database compatibility and rollback planning as important parts of deployment.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you monitor a Node.js application in production?",
+        "a": "Collect infrastructure and application metrics, structured logs and distributed traces. Monitor request throughput, response latency, error rates, CPU, memory, event-loop delay, database performance, queue depth and external-service availability. Tools may include Prometheus, Grafana, OpenTelemetry and centralised log platforms. Define meaningful alerts based on service-level objectives.",
+        "explain": "Production monitoring provides visibility into performance, availability and failures.",
+        "example": "Use OpenTelemetry to trace an incoming request through Express, a database query and an external payment API.",
+        "keywords": "monitoring, Prometheus, Grafana, OpenTelemetry, distributed tracing, SLO",
+        "tip": "Explain the three observability pillars: logs, metrics and traces.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a slow external API dependency?",
+        "a": "Measure connection time, time to first byte and total response time, and inspect DNS, network, TLS and provider latency where possible. Configure explicit timeouts and bounded retries, and check whether requests are being queued because of connection-pool limits. Use caching or asynchronous processing where appropriate. Apply a circuit breaker and fallback only if business requirements allow it.",
+        "explain": "Measure the external dependency separately so its delay is not mistaken for an internal Node.js problem.",
+        "example": "Record the duration of each payment-provider request and correlate it with request IDs and provider status codes.",
+        "keywords": "external API, latency, timeout, connection pooling, circuit breaker, tracing",
+        "tip": "Mention that retrying a slow service without limits may increase the problem.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a secure password-reset workflow?",
+        "a": "Generate a cryptographically secure random reset token, store only its hash and associate it with a user and short expiration time. Send the raw token through a verified recovery channel. On submission, hash and validate the token, enforce expiration and single-use behaviour, update the password using a secure hashing algorithm and invalidate relevant existing sessions or tokens. Apply rate limiting and avoid revealing whether an email address is registered.",
+        "explain": "A password-reset workflow uses short-lived, single-use credentials to recover account access safely.",
+        "example": "const token = crypto.randomBytes(32).toString('hex');\nconst tokenHash = crypto.createHash('sha256').update(token).digest('hex');",
+        "keywords": "password reset, crypto.randomBytes, token hashing, expiration, single-use token",
+        "tip": "Explain why storing the raw reset token in the database creates unnecessary risk.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a sudden increase in API traffic caused by a promotional campaign?",
+        "a": "Review capacity limits and expected traffic patterns, then scale application instances and database resources as required. Use caching for high-demand read endpoints, enforce rate limits and queue non-critical tasks. Check database connection pools, CDN and reverse-proxy caching, and monitor queue lag, latency and errors during the campaign. Prepare a rollback and traffic-management plan.",
+        "explain": "Traffic spikes require capacity planning, caching and controlled use of backend resources.",
+        "example": "Cache product catalogue responses in Redis, serve static assets through a CDN and queue promotional email jobs.",
+        "keywords": "traffic spike, autoscaling, caching, CDN, rate limiting, capacity planning",
+        "tip": "Explain how you would test expected peak traffic before the campaign begins.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an API that works locally but fails after deployment?",
+        "a": "Compare Node.js versions, operating-system differences, environment variables, dependency installation and network access. Check deployment logs, startup commands, file paths, database permissions, CORS configuration and port binding. Verify that production dependencies are installed and secrets are configured. Reproduce the production environment locally using containers or staging infrastructure.",
+        "explain": "Deployment-only failures often come from environment differences rather than application logic.",
+        "example": "Check whether the application binds to process.env.PORT instead of always listening on a hardcoded local port.",
+        "keywords": "deployment debugging, environment variables, Docker, Node.js versions, production configuration",
+        "tip": "Mention configuration parity between local, staging and production environments.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you refactor a large Node.js application with tightly coupled code?",
+        "a": "Start by mapping existing modules, dependencies and business responsibilities. Introduce clear boundaries between routes, controllers, services, repositories and infrastructure integrations. Extract reusable logic gradually, add tests around existing behaviour and use dependency injection where it improves testability. Refactor incrementally rather than rewriting the entire system at once.",
+        "explain": "Refactoring gradually improves maintainability while reducing the risk of breaking existing functionality.",
+        "example": "Move database operations from an Express route handler into a UserRepository and business rules into a UserService.",
+        "keywords": "refactoring, modular architecture, separation of concerns, dependency injection, maintainability",
+        "tip": "Explain how tests help preserve existing behaviour during refactoring.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you structure a maintainable Node.js and Express project?",
+        "a": "Organise code by feature or responsibility, separating routes, controllers, services, data-access logic, models, middleware, configuration and utilities. Keep business logic out of route definitions, centralise validation and error handling, and define clear module boundaries. Use environment-specific configuration, automated tests and consistent naming conventions.",
+        "explain": "A clear project structure makes backend code easier to test, understand and extend.",
+        "example": "src/\n  config/\n  modules/users/\n    user.routes.js\n    user.controller.js\n    user.service.js\n    user.repository.js\n  middleware/\n  app.js\n  server.js",
+        "keywords": "project structure, controllers, services, repositories, modular architecture, Express",
+        "tip": "Explain the responsibility of each layer and avoid unnecessary abstraction in small projects.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you migrate a CommonJS Node.js project to ECMAScript Modules?",
+        "a": "Review the Node.js runtime version and dependency compatibility, then choose an ESM configuration using .mjs files or the type field in package.json. Convert require() to import, module.exports to export, and update file-path handling because CommonJS globals such as __dirname are not directly available in ESM. Test dependencies, scripts and any dynamic loading behaviour carefully.",
+        "explain": "Migration changes the module system while preserving the application's functionality.",
+        "example": "import path from 'node:path';\nimport { fileURLToPath } from 'node:url';\nconst __filename = fileURLToPath(import.meta.url);\nconst __dirname = path.dirname(__filename);",
+        "keywords": "CommonJS, ESM, import, export, package.json, module migration",
+        "tip": "Mention dependency compatibility and differences in module resolution.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement API documentation for a Node.js backend?",
+        "a": "Use OpenAPI to describe endpoints, HTTP methods, request parameters, schemas, authentication requirements and responses. Tools such as Swagger UI can provide interactive documentation. Keep the specification updated alongside the code and validate it in development or CI. Include example requests and common error responses.",
+        "explain": "API documentation helps frontend developers and external consumers understand how to use backend endpoints.",
+        "example": "Document POST /api/users with required name and email fields, a 201 response and validation-error responses.",
+        "keywords": "OpenAPI, Swagger, API documentation, schemas, endpoints, Swagger UI",
+        "tip": "Explain how documentation improves frontend-backend integration and reduces misunderstandings.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an API that supports multiple frontend clients?",
+        "a": "Define stable API contracts that are independent of a particular frontend framework. Use consistent response structures, pagination, validation rules and error formats. Support appropriate authentication methods and CORS policies for browser clients, and version the API when breaking changes are necessary. Consider whether different clients need different response shapes without duplicating core business logic.",
+        "explain": "A well-designed backend API should serve web, mobile and other clients consistently.",
+        "example": "A shared /api/v1/products endpoint can serve a Vue web application and a mobile application.",
+        "keywords": "API contract, frontend integration, REST, response format, versioning, CORS",
+        "tip": "Discuss backward compatibility and why frontend-specific assumptions should be minimised.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement search functionality across a large product catalogue?",
+        "a": "First determine search requirements such as exact matching, partial matching, ranking, filters and typo tolerance. Use database indexes for suitable simple searches or a dedicated search engine such as Elasticsearch or OpenSearch for advanced full-text requirements. Apply pagination, query limits and input validation, and keep the search index updated using reliable events or scheduled synchronisation.",
+        "explain": "Large catalogue searches need suitable indexing and search technology based on the required experience.",
+        "example": "A product search endpoint accepts q=phone, category=electronics and page=1, then queries an indexed search service.",
+        "keywords": "full-text search, Elasticsearch, OpenSearch, indexing, search ranking, pagination",
+        "tip": "Explain when ordinary database indexing is sufficient and when a dedicated search engine is justified.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle sensitive user data in Node.js APIs?",
+        "a": "Collect only the data required for the application's purpose, validate access permissions and restrict database queries to necessary fields. Encrypt data in transit using HTTPS and protect sensitive stored data with appropriate encryption and key management where required. Redact sensitive values from logs, use least-privilege credentials and apply retention and deletion policies based on applicable requirements.",
+        "explain": "Sensitive data should only be collected, accessed, stored and exposed when necessary and authorised.",
+        "example": "Use a response projection to exclude passwordHash and internal security fields from user API responses.",
+        "keywords": "data privacy, encryption, access control, data minimisation, redaction, least privilege",
+        "tip": "Mention India's applicable data-protection requirements where relevant, without assuming every application has identical obligations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a failed deployment that has already affected users?",
+        "a": "Assess the impact using monitoring, logs and error rates. If the new version is causing the issue, initiate a controlled rollback or route traffic to a healthy previous version. Verify database compatibility before rolling back application code. Communicate the incident through the agreed process, preserve diagnostics, identify the root cause and add automated checks to prevent recurrence.",
+        "explain": "Incident response prioritises restoring service safely and then identifying the underlying problem.",
+        "example": "If version 2 causes widespread 500 errors, roll traffic back to version 1 after confirming database changes remain backward-compatible.",
+        "keywords": "deployment rollback, incident response, production monitoring, root cause, recovery",
+        "tip": "Structure your response around detection, mitigation, recovery and prevention.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a booking system that prevents two users from booking the same slot?",
+        "a": "Represent each bookable slot with a well-defined availability state and enforce uniqueness or atomic reservation rules at the database level. A conditional update, transaction or unique constraint can prevent concurrent users from reserving the same slot. Use temporary holds with expiration where appropriate, and make payment confirmation and reservation transitions idempotent.",
+        "explain": "Database-level concurrency controls prevent multiple users from successfully reserving the same resource.",
+        "example": "Create a unique index on { resourceId: 1, slotStart: 1 } for bookings that represent one exclusive slot, or use atomic conditional reservation updates.",
+        "keywords": "booking system, concurrency, unique index, atomic update, reservation, transactions",
+        "tip": "Explain why checking availability first and inserting later without a database constraint creates a race condition.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an order cancellation and refund workflow?",
+        "a": "Define explicit order and payment states, such as pending, paid, cancellation requested, refund pending and refunded. Verify cancellation eligibility, reserve a unique refund operation identifier and call the payment provider through an idempotent workflow. Update internal state based on verified provider responses or webhooks, and use reconciliation to detect incomplete operations. Restore inventory only according to the business rules.",
+        "explain": "A reliable refund workflow tracks order and payment states without processing duplicate refunds.",
+        "example": "Paid -> cancellation requested -> refund initiated -> provider confirms refund -> refunded -> inventory released according to policy.",
+        "keywords": "order cancellation, refund, payment gateway, state machine, idempotency, webhook",
+        "tip": "Explain how to handle a timeout when the provider may have processed the refund but the response was lost.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a Node.js API for an Indian payment or commerce application?",
+        "a": "Design secure payment integrations using supported payment-provider APIs, verify signed webhooks and use idempotency for financial operations. Store monetary values using integer minor units or an appropriate decimal representation instead of relying on floating-point arithmetic. Validate currency, handle payment states and refunds, protect personal data and ensure transaction records are auditable. Apply relevant provider requirements and legal obligations.",
+        "explain": "Financial APIs require accurate monetary calculations, secure payment verification and reliable transaction records.",
+        "example": "For INR 499.50, store the amount as 49950 paise when using integer paise, and format it as INR when presenting the value.",
+        "keywords": "INR, paise, payment gateway, webhooks, idempotency, financial transactions",
+        "tip": "Explain why floating-point calculations can introduce monetary rounding errors.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle time zones and dates in a Node.js backend?",
+        "a": "Store timestamps consistently, commonly as UTC instants, and convert them to the appropriate user or business time zone for display. Use ISO 8601 formats for API communication and libraries or built-in Intl APIs for time-zone-aware formatting. Distinguish between a date-only value and a timestamp representing a precise moment, especially for bookings and billing.",
+        "explain": "Consistent time-zone handling prevents incorrect dates and times across different regions.",
+        "example": "const formatted = new Intl.DateTimeFormat('en-IN', {\n  dateStyle: 'medium',\n  timeStyle: 'short',\n  timeZone: 'Asia/Kolkata'\n}).format(new Date());",
+        "keywords": "UTC, Asia/Kolkata, ISO 8601, Intl, time zones, timestamps",
+        "tip": "Explain why storing local time strings without their time-zone context can cause errors.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a large CSV export in Node.js?",
+        "a": "Use a database cursor or paginated query to retrieve records incrementally, then transform them into CSV rows through streams. Pipe the output to a writable stream or object storage rather than constructing one enormous string in memory. Apply access checks, escaping rules, export limits and asynchronous job processing for very large reports.",
+        "explain": "Streaming CSV exports reduces memory consumption when exporting large datasets.",
+        "example": "Read database records in batches, convert each record into a CSV row and pipe the output to a file or cloud storage stream.",
+        "keywords": "CSV export, streams, database cursor, backpressure, large datasets, background jobs",
+        "tip": "Mention CSV formula injection risks when exporting untrusted values for spreadsheet applications.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a Node.js application that receives repeated requests from bots?",
+        "a": "Identify suspicious traffic using request patterns, IP reputation, account behaviour and rate metrics. Apply rate limiting at the edge or API layer, validate authentication and use bot-management or WAF capabilities where appropriate. Protect expensive endpoints, monitor false positives and avoid relying only on IP addresses because legitimate users may share addresses through networks or proxies.",
+        "explain": "Bot protection combines traffic analysis, request limits and access controls.",
+        "example": "Apply stricter request limits to login and OTP endpoints and challenge suspicious traffic through an appropriate edge security service.",
+        "keywords": "bot traffic, WAF, rate limiting, IP reputation, abuse prevention, API security",
+        "tip": "Discuss how to protect legitimate users while controlling automated abuse.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a reliable OTP verification service?",
+        "a": "Generate OTPs using cryptographically secure random generation, store a protected representation where appropriate and assign a short expiration time. Limit attempts, restrict resend frequency, associate the OTP with the correct user and purpose, and mark it as consumed after successful verification. Protect delivery channels and avoid exposing whether an account exists.",
+        "explain": "OTP verification requires secure generation, short validity, limited attempts and one-time use.",
+        "example": "const otp = crypto.randomInt(100000, 1000000).toString();\n// Store a protected representation with expiry and attempt limits.",
+        "keywords": "OTP, crypto.randomInt, expiration, rate limiting, one-time verification, authentication",
+        "tip": "Mention that OTPs should not be stored or logged in plain text unnecessarily.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot high CPU usage in a Node.js application?",
+        "a": "Check process and container CPU metrics, then capture a CPU profile using the Node.js inspector or profiling tools. Identify long-running JavaScript functions, expensive regular expressions, inefficient loops, excessive serialization and synchronous operations. Optimise algorithms, reduce repeated work, move CPU-heavy tasks into worker threads and validate the improvement under realistic load.",
+        "explain": "CPU profiling identifies which functions are consuming excessive processing time.",
+        "example": "Run node --cpu-prof server.js in a suitable test environment and inspect the generated CPU profile.",
+        "keywords": "CPU profiling, high CPU, inspector, worker threads, algorithm optimisation",
+        "tip": "Explain why adding more database indexes will not solve a CPU bottleneck caused by JavaScript calculations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle untrusted HTML or user-generated content in a Node.js application?",
+        "a": "Validate and sanitise user-generated content according to its intended use. Escape content when rendering it into HTML, use established sanitisation libraries for permitted rich text and apply an appropriate Content Security Policy. Do not assume that removing a few dangerous characters is sufficient. Store original data only when needed and ensure frontend rendering does not interpret untrusted content as executable markup.",
+        "explain": "Untrusted user content must not be allowed to execute scripts in other users' browsers.",
+        "example": "Use a maintained HTML sanitisation library such as DOMPurify in an appropriate sanitisation environment when rich HTML is required.",
+        "keywords": "XSS, HTML sanitization, output encoding, user-generated content, CSP",
+        "tip": "Distinguish input validation from context-aware output encoding.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a multi-tenant Node.js application?",
+        "a": "A multi-tenant application serves multiple organisations while keeping their data isolated. Identify the tenant from a trusted authenticated context, enforce tenant-scoped database queries and verify resource ownership on every relevant operation. Use appropriate database isolation, indexes and tenant-aware caching. Prevent clients from choosing arbitrary tenant identifiers without permission, and test for cross-tenant access vulnerabilities.",
+        "explain": "Multi-tenancy allows many organisations to use one application while keeping their information separate.",
+        "example": "const projects = await Project.find({ tenantId: req.user.tenantId });",
+        "keywords": "multi-tenancy, tenant isolation, data security, authorization, database queries",
+        "tip": "Explain how you would prevent an authenticated user from accessing another organisation's records by changing an ID.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a notification system that supports retries without sending duplicate messages?",
+        "a": "Give each logical notification a unique identifier and persist its delivery state. Queue notification jobs and use an idempotency check before sending or recording completion. If the provider supports idempotency keys, use them. Store provider message IDs and distinguish pending, sent, failed and uncertain delivery states. Reconcile uncertain outcomes instead of blindly resending.",
+        "explain": "Notification idempotency ensures retries do not create repeated messages unnecessarily.",
+        "example": "Create a unique index on notificationId and use the same provider idempotency key for repeated delivery attempts.",
+        "keywords": "notification idempotency, message queues, delivery status, retries, provider API",
+        "tip": "Explain the difficult case where the provider sends the message but the backend times out before recording success.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you approach a Node.js project as a fresher joining an existing development team?",
+        "a": "Start by understanding the repository structure, package scripts, Node.js version, environment setup and application architecture. Read the README and API documentation, run the project locally, inspect existing tests and trace one request from route to database. Ask focused questions about unfamiliar business rules, follow the team's Git workflow and make a small tested change before taking on larger tasks.",
+        "explain": "Understanding the existing codebase and development workflow helps you contribute safely and quickly.",
+        "example": "Trace GET /api/users from the Express route through its controller, service, repository and database model.",
+        "keywords": "codebase understanding, onboarding, debugging, Git workflow, project architecture, teamwork",
+        "tip": "For fresher candidates, explain a practical learning approach rather than claiming experience you do not have.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "You are assigned a Node.js REST API project with no existing documentation. How would you understand it?",
+        "a": "Inspect package.json, the entry point, environment configuration, routes, middleware, models and database connection logic. Run the application locally with safe test credentials and use Postman or curl to explore available endpoints. Review tests, Git history and README files where available. Create an architecture diagram and document important endpoint behaviour as you discover it.",
+        "explain": "Systematic codebase exploration helps you understand an undocumented backend without making assumptions.",
+        "example": "Start with server.js, identify app.use() route registrations, then follow each route into its controller and service.",
+        "keywords": "project analysis, Express routes, Postman, debugging, documentation, architecture",
+        "tip": "Describe the exact files and tools you would inspect first.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you explain the architecture of your Node.js project during a technical discussion?",
+        "a": "Describe the application entry point, request lifecycle, middleware, route definitions, controllers, services, database access and external integrations. Explain how authentication, validation and error handling are implemented. Discuss the database design, deployment approach and one technical challenge you solved. Be clear about which components you personally implemented.",
+        "explain": "A good project explanation shows how backend components work together to deliver functionality.",
+        "example": "Client request -> Express middleware -> route -> controller -> service -> repository -> MongoDB -> JSON response.",
+        "keywords": "project architecture, request lifecycle, controller, service, repository, database",
+        "tip": "Use a simple architecture diagram and prepare to explain one complete API request from beginning to end.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your project API returns correct data but the frontend developer says the integration is failing. How would you investigate?",
+        "a": "Reproduce the request using the exact frontend URL, method, headers, query parameters and body. Check CORS configuration, content types, authentication tokens, expected response structure, status codes and environment URLs. Inspect browser network logs and backend logs using a shared request identifier. Agree on the API contract and fix the mismatch rather than changing response behaviour without coordination.",
+        "explain": "Frontend integration issues often arise from differences in request configuration or API response expectations.",
+        "example": "The backend returns { \"data\": [...] }, but the frontend expects an array directly; agree on one documented response format.",
+        "keywords": "frontend integration, CORS, API contract, Postman, response format, debugging",
+        "tip": "Mention communication with frontend developers and reproducing the exact failing request.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you review a Node.js pull request before merging it?",
+        "a": "Check whether the code meets the requirement, follows project conventions and handles normal and error cases. Review input validation, authentication, authorization, database query efficiency, resource cleanup and security risks. Confirm tests cover relevant scenarios and that the change does not break existing API contracts. Check CI results and request clarification where the implementation is unclear.",
+        "explain": "Code review checks correctness, security, maintainability and compatibility before changes are merged.",
+        "example": "For a new DELETE /users/:id route, verify ownership or admin permissions, missing-user handling, tests and response status.",
+        "keywords": "code review, pull request, testing, security, maintainability, Git",
+        "tip": "Be constructive and focus comments on correctness and maintainability rather than personal coding preferences.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a Node.js API before releasing it to production?",
+        "a": "Use a testing strategy covering unit tests, integration tests, endpoint validation, authentication and authorization, database behaviour and error scenarios. Test performance under representative traffic, check security-sensitive routes and validate configuration in staging. Automate regression tests in CI and verify health checks, logging and rollback procedures before release.",
+        "explain": "Pre-release testing verifies that the application works correctly, securely and reliably under expected conditions.",
+        "example": "Run npm test, API integration tests with Supertest, security checks and a load test with autocannon in staging.",
+        "keywords": "release testing, regression testing, Supertest, load testing, security testing, CI",
+        "tip": "Mention positive tests, negative tests and realistic production-like data.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a critical bug reported by a customer in a live Node.js application?",
+        "a": "First determine severity, affected users and business impact. Collect the relevant request IDs, logs and error details without exposing private information. Reproduce the issue in a controlled environment, then apply a safe mitigation or rollback if necessary. Implement and test the permanent fix, deploy through the established process and monitor the affected functionality. Document the root cause and prevention measures.",
+        "explain": "A critical production bug requires rapid impact assessment, safe mitigation and verified recovery.",
+        "example": "If an order API creates duplicate orders, temporarily disable unsafe retries, protect new requests with an idempotency mechanism and verify existing records.",
+        "keywords": "production bug, incident management, mitigation, rollback, root cause, customer impact",
+        "tip": "Prioritise restoring service and protecting data before discussing long-term code improvements.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you decide between MongoDB and PostgreSQL for a new Node.js project?",
+        "a": "Evaluate the application's data relationships, transaction requirements, query patterns, reporting needs, consistency expectations and operational skills. PostgreSQL is often a strong choice for relational data, complex joins and transactional workloads. MongoDB can suit document-oriented data with flexible structures and appropriate access patterns. Both support production-grade applications, and the decision should be based on workload rather than popularity.",
+        "explain": "Choose a database based on data structure, query requirements and consistency needs.",
+        "example": "A banking ledger with complex relational constraints may favour PostgreSQL, while a flexible document-based content system may suit MongoDB.",
+        "keywords": "MongoDB, PostgreSQL, SQL, NoSQL, ACID, database selection",
+        "tip": "Avoid claiming that one database is universally better or faster than the other.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you manage a Node.js monolith as the application grows?",
+        "a": "Keep the monolith modular by separating business capabilities and enforcing clear boundaries. Improve database access, caching, background processing and observability as needed. Identify actual bottlenecks before extracting services. If independent scaling or deployment requirements emerge, gradually extract well-defined modules while preserving reliable communication and data ownership.",
+        "explain": "A well-structured monolith can scale significantly without immediately requiring microservices.",
+        "example": "Separate orders, payments and users into internal modules first, then extract the payment module only if there is a justified operational need.",
+        "keywords": "monolithic architecture, modular monolith, scalability, service extraction, maintainability",
+        "tip": "Explain why introducing microservices too early can increase operational complexity.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you use Git effectively when working on a Node.js team project?",
+        "a": "Use feature branches, meaningful commits and pull requests. Pull or rebase changes according to team conventions, resolve conflicts carefully and run relevant tests before merging. Keep secrets and generated files out of version control, use code reviews and follow the team's branching and release process.",
+        "explain": "Git enables developers to collaborate safely while tracking changes to the backend codebase.",
+        "example": "git checkout -b feature/user-registration\ngit add src/\ngit commit -m \"Add user registration API\"\ngit push -u origin feature/user-registration",
+        "keywords": "Git, feature branches, pull requests, commits, merge conflicts, collaboration",
+        "tip": "Be ready to explain how you resolve a merge conflict and verify the resulting code.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you explain a technical decision to a non-technical project manager?",
+        "a": "Describe the business problem first, then explain the available options and their impact on delivery time, reliability, cost and user experience. Avoid unnecessary implementation jargon. Explain risks and recommend the option that best fits the project requirements. Use a simple example to show the consequences of the decision.",
+        "explain": "Technical communication connects implementation decisions with business outcomes.",
+        "example": "Explain that adding caching can reduce repeated database work and improve page response times, but cached information may be slightly outdated until refreshed.",
+        "keywords": "technical communication, trade-offs, business requirements, performance, stakeholder management",
+        "tip": "Use plain language and explain the user or business impact before technical details.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

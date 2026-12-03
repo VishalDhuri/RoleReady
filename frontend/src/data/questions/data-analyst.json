@@ -1,0 +1,1359 @@
+{
+  "role": "Data Analyst",
+  "sets": {
+    "1": [
+      {
+        "q": "What is Data Analytics?",
+        "a": "Data Analytics is the process of collecting, cleaning, transforming and analysing data to discover useful insights and support better decisions.",
+        "explain": "It helps organisations understand what is happening in their business and make decisions based on evidence rather than guesswork.",
+        "example": "A retailer analyses monthly sales data to identify its best-selling products and the months with the highest revenue.",
+        "keywords": "data, analysis, insights, business decisions",
+        "tip": "Explain the process briefly and connect it to a practical business decision.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between data and information?",
+        "a": "Data is a collection of raw facts, figures or observations. Information is data that has been processed, organised or interpreted so that it becomes meaningful.",
+        "explain": "Individual sales transactions are data. A report showing total monthly sales is information.",
+        "example": "The values 120, 150 and 180 are raw data. Their total, 450 units sold, is useful information.",
+        "keywords": "raw data, processed data, context, meaning",
+        "tip": "Use a simple example to show how raw values become useful information.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the main types of data analytics?",
+        "a": "The four common types are descriptive analytics, diagnostic analytics, predictive analytics and prescriptive analytics. Descriptive explains what happened, diagnostic explores why it happened, predictive estimates what may happen, and prescriptive recommends what action to take.",
+        "explain": "These types move from understanding the past to recommending future actions.",
+        "example": "A sales team reviews last month's revenue, investigates a decline, forecasts next month's sales and decides which products to promote.",
+        "keywords": "descriptive, diagnostic, predictive, prescriptive",
+        "tip": "Remember the sequence: what happened, why, what may happen, and what should be done.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a dataset?",
+        "a": "A dataset is an organised collection of related data, usually arranged in rows and columns. Each row commonly represents a record, while each column represents an attribute or variable.",
+        "explain": "A dataset is the information an analyst works with, such as customer, employee or sales records.",
+        "example": "A customer dataset may contain Customer_ID, Name, City, Age and Purchase_Amount columns.",
+        "keywords": "dataset, records, rows, columns, variables",
+        "tip": "Mention that datasets can be stored in spreadsheets, CSV files or databases.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is data cleaning, and why is it important?",
+        "a": "Data cleaning is the process of identifying and correcting or handling inaccurate, incomplete, duplicated or inconsistent data. It improves the reliability of analysis and reporting.",
+        "explain": "Incorrect or inconsistent data can lead to misleading conclusions, so it should be checked before analysis.",
+        "example": "An analyst standardises city names such as 'Mumbai', 'mumbai' and 'MUMBAI', removes duplicate customer records and investigates missing dates.",
+        "keywords": "data quality, duplicates, missing values, consistency",
+        "tip": "Describe the checks you would perform before calculating results.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Microsoft Excel used for in data analysis?",
+        "a": "Excel is used to organise, clean, calculate, analyse and visualise data. Analysts commonly use formulas, sorting, filtering, conditional formatting, PivotTables and charts to explore datasets and prepare reports.",
+        "explain": "Excel is useful for working with structured data and creating quick summaries.",
+        "example": "An analyst uses SUMIFS to calculate sales by region and a PivotTable to summarise monthly performance.",
+        "keywords": "Excel, formulas, sorting, filtering, PivotTables, charts",
+        "tip": "Mention only Excel features you can demonstrate confidently.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a PivotTable in Excel?",
+        "a": "A PivotTable is an Excel feature that summarises and analyses a larger dataset by grouping fields and calculating values such as sums, counts and averages without changing the original data.",
+        "explain": "It lets you quickly reorganise data to answer questions from different perspectives.",
+        "example": "A sales PivotTable can show total revenue by region and product category.",
+        "keywords": "PivotTable, summarise, group, aggregate, analyse",
+        "tip": "Explain the Rows, Columns, Values and Filters areas in a simple example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between COUNT, COUNTA and COUNTBLANK in Excel?",
+        "a": "COUNT counts cells containing numbers. COUNTA counts non-empty cells, including text and numbers. COUNTBLANK counts empty cells in a selected range.",
+        "explain": "The functions differ based on whether a cell contains a number, any value or no value.",
+        "example": "If A1:A4 contains 10, 'Sales', a blank cell and 20, COUNT returns 2, COUNTA returns 3 and COUNTBLANK returns 1.",
+        "keywords": "COUNT, COUNTA, COUNTBLANK, Excel functions",
+        "tip": "Be clear that COUNTA includes text, while COUNT counts numeric values.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is SQL and why is it used?",
+        "a": "SQL stands for Structured Query Language. It is used to retrieve, insert, update and manage data stored in relational database systems.",
+        "explain": "SQL allows analysts to ask questions of database tables and return only the records or summaries they need.",
+        "example": "SELECT name, salary FROM employees WHERE department = 'Sales';",
+        "keywords": "SQL, relational database, query, SELECT, data retrieval",
+        "tip": "Explain that SQL is used to work with database data, not just to create reports.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between WHERE and ORDER BY in SQL?",
+        "a": "WHERE filters rows based on a condition. ORDER BY sorts the rows returned by a query in ascending or descending order.",
+        "explain": "WHERE decides which records to include, while ORDER BY decides their sequence.",
+        "example": "SELECT * FROM employees WHERE salary > 30000 ORDER BY salary DESC;",
+        "keywords": "SQL, WHERE, ORDER BY, filtering, sorting",
+        "tip": "Point out that DESC sorts from highest to lowest and ASC sorts from lowest to highest.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a primary key and a foreign key?",
+        "a": "A primary key uniquely identifies each row in a table and cannot contain duplicate or NULL values. A foreign key is a column or group of columns that references a key in another table, helping establish a relationship between tables.",
+        "explain": "A primary key identifies a record; a foreign key connects records across tables.",
+        "example": "Customers may have Customer_ID as their primary key. Orders may contain Customer_ID as a foreign key.",
+        "keywords": "primary key, foreign key, uniqueness, relationships, database",
+        "tip": "Use a Customers and Orders example to explain how the tables are linked.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is data visualization?",
+        "a": "Data visualization is the presentation of data in graphical formats such as charts, graphs, maps and dashboards to make patterns, trends and comparisons easier to understand.",
+        "explain": "A well-chosen visual can communicate a finding faster than a large table of numbers.",
+        "example": "A line chart can show how a company's monthly revenue changes over a year.",
+        "keywords": "visualization, charts, trends, patterns, dashboard",
+        "tip": "Choose a chart based on the question the audience needs answered.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a bar chart and a line chart?",
+        "a": "A bar chart compares values across categories. A line chart connects data points and is commonly used to show changes or trends over an ordered period, such as time.",
+        "explain": "Bar charts are useful for category comparisons, while line charts are useful for trends.",
+        "example": "Use a bar chart to compare sales across regions and a line chart to show monthly sales over a year.",
+        "keywords": "bar chart, line chart, categories, trends, time series",
+        "tip": "State what the x-axis represents and why the chosen chart fits the data.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between mean, median and mode?",
+        "a": "Mean is the arithmetic average. Median is the middle value after sorting the observations. Mode is the value that occurs most frequently.",
+        "explain": "Each measure describes the centre of a dataset in a different way.",
+        "example": "For 2, 3, 3, 4 and 18, the mean is 6, the median is 3 and the mode is 3.",
+        "keywords": "mean, median, mode, central tendency, average",
+        "tip": "Mention that the median is often more representative than the mean when extreme values are present.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a KPI in data analytics?",
+        "a": "A Key Performance Indicator, or KPI, is a measurable value used to evaluate progress toward an important business objective.",
+        "explain": "KPIs help teams monitor whether performance is moving toward a defined goal.",
+        "example": "An e-commerce business may track conversion rate, average order value, monthly revenue and customer retention rate.",
+        "keywords": "KPI, performance, metrics, objectives, measurement",
+        "tip": "A good KPI should connect to a business goal and have a clear definition.",
+        "difficulty": "Beginner"
+      },
+        {
+        "q": "What is a spreadsheet?",
+        "a": "A spreadsheet is an application or file that organises data into rows and columns and supports calculations, analysis and visualisation.",
+        "explain": "Spreadsheets make it easy to store structured information and work with it using formulas.",
+        "example": "An employee attendance sheet can store employee names in rows and dates in columns.",
+        "keywords": "spreadsheet, rows, columns, formulas, data",
+        "tip": "Mention common spreadsheet tools such as Microsoft Excel and Google Sheets.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is a cell in Excel?",
+        "a": "A cell is the intersection of a row and a column in a worksheet. Each cell has an address made from its column letter and row number.",
+        "explain": "Cells are the basic places where spreadsheet values and formulas are stored.",
+        "example": "B3 refers to the cell in column B and row 3.",
+        "keywords": "Excel, cell, cell reference, row, column",
+        "tip": "Be ready to explain the difference between a cell and a cell range.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is a cell range in Excel?",
+        "a": "A cell range is a selection of one or more cells in a worksheet. A range can be used in formulas, formatting and data operations.",
+        "explain": "A range lets you apply an operation to several cells together.",
+        "example": "A1:A10 refers to cells A1 through A10 in column A.",
+        "keywords": "Excel, cell range, reference, worksheet",
+        "tip": "Explain how a range is used in a formula such as SUM(A1:A10).",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the difference between a formula and a function in Excel?",
+        "a": "A formula is an expression created by a user to calculate a result. A function is a predefined formula provided by Excel, such as SUM, AVERAGE or COUNT.",
+        "explain": "Functions are built-in tools that can be used inside formulas.",
+        "example": "=A1+B1 is a formula, while =SUM(A1:B1) uses the SUM function.",
+        "keywords": "Excel, formula, function, calculation, SUM",
+        "tip": "Give one example of a formula you create and one built-in function.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What does the SUM function do in Excel?",
+        "a": "The SUM function adds numbers from individual cells, cell ranges or a combination of values.",
+        "explain": "It is commonly used to calculate totals such as sales, expenses or quantities.",
+        "example": "=SUM(B2:B20) adds all numeric values from B2 to B20.",
+        "keywords": "Excel, SUM, addition, total, range",
+        "tip": "Remember that SUM can accept multiple ranges and individual cell references.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What does the AVERAGE function do in Excel?",
+        "a": "The AVERAGE function calculates the arithmetic mean of numeric values in the selected cells or ranges. Blank cells and text in referenced cells are generally ignored.",
+        "explain": "It helps calculate an average value, such as average sales or marks.",
+        "example": "=AVERAGE(C2:C11) calculates the average of the numeric values in C2 through C11.",
+        "keywords": "Excel, AVERAGE, mean, calculation, numeric data",
+        "tip": "Remember that zero is included in the average, while a blank cell is not.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the IF function in Excel?",
+        "a": "The IF function checks whether a condition is true or false and returns one value when it is true and another when it is false.",
+        "explain": "It allows a spreadsheet to make a simple decision based on a condition.",
+        "example": "=IF(B2>=50,\"Pass\",\"Fail\") returns Pass when B2 is at least 50 and Fail otherwise.",
+        "keywords": "Excel, IF, logical test, condition, true, false",
+        "tip": "Identify the condition, the value if true and the value if false.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is sorting in Excel?",
+        "a": "Sorting arranges rows based on the values in one or more columns, such as alphabetically, numerically or by date.",
+        "explain": "Sorting changes the order in which records appear without necessarily removing any data.",
+        "example": "Sort a sales table by Revenue from largest to smallest to see the highest-value sales first.",
+        "keywords": "Excel, sorting, ascending, descending, records",
+        "tip": "When sorting a table, make sure the entire rows stay together so records are not mismatched.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is filtering in Excel?",
+        "a": "Filtering displays only the rows that meet selected conditions and temporarily hides rows that do not meet those conditions.",
+        "explain": "It helps focus on a subset of records without deleting the other data.",
+        "example": "Filter an employee list to display only employees from the Mumbai location.",
+        "keywords": "Excel, filter, criteria, records, data analysis",
+        "tip": "Explain that clearing a filter makes the hidden rows visible again.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is conditional formatting in Excel?",
+        "a": "Conditional formatting automatically changes the appearance of cells when they meet rules defined by the user.",
+        "explain": "It helps highlight important values, patterns and exceptions in a worksheet.",
+        "example": "Apply a red fill to sales values below a target and a green fill to values that meet or exceed it.",
+        "keywords": "Excel, conditional formatting, rules, highlighting, data patterns",
+        "tip": "Mention colour scales, data bars and icon sets as common conditional formatting options.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the difference between a relative and an absolute cell reference?",
+        "a": "A relative reference changes when a formula is copied to another cell. An absolute reference remains fixed because its column and row are preceded by dollar signs.",
+        "explain": "Absolute references are useful when several formulas need to refer to the same fixed cell.",
+        "example": "A1 is relative, while $A$1 is absolute. If a formula is copied, $A$1 stays fixed.",
+        "keywords": "Excel, relative reference, absolute reference, cell reference, dollar sign",
+        "tip": "Also know that $A1 and A$1 are mixed references.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is a CSV file?",
+        "a": "CSV stands for Comma-Separated Values. It is a plain-text file format used to store tabular data, with records commonly separated by line breaks and fields separated by commas.",
+        "explain": "CSV files are widely used to exchange data between spreadsheets, databases and programming tools.",
+        "example": "name,city,sales\\nAsha,Mumbai,25000\\nRavi,Pune,18000",
+        "keywords": "CSV, file format, comma-separated values, data import, data export",
+        "tip": "Mention that CSV does not preserve spreadsheet formatting, formulas or multiple worksheets.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is a database?",
+        "a": "A database is an organised collection of data that can be stored, accessed, managed and updated using a database management system.",
+        "explain": "Databases help applications and organisations store information in a structured and manageable way.",
+        "example": "A college database may store student details, course information, attendance and examination records.",
+        "keywords": "database, DBMS, storage, records, tables",
+        "tip": "Distinguish a database, which stores organised data, from a DBMS, which manages it.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is a table in a relational database?",
+        "a": "A table is a database structure that stores related records in rows and attributes in columns.",
+        "explain": "Tables organise information about one subject, such as customers, products or orders.",
+        "example": "An Employees table may contain Employee_ID, Name, Department and Joining_Date columns.",
+        "keywords": "SQL, database table, rows, columns, records",
+        "tip": "Explain how a primary key can uniquely identify each row in a table.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What does the SELECT statement do in SQL?",
+        "a": "The SELECT statement retrieves data from one or more database tables or other queryable sources.",
+        "explain": "It lets an analyst choose which columns or expressions should appear in the query result.",
+        "example": "SELECT employee_name, department FROM employees;",
+        "keywords": "SQL, SELECT, query, columns, data retrieval",
+        "tip": "Know how to select specific columns instead of using SELECT * when only a few fields are needed.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What does the DISTINCT keyword do in SQL?",
+        "a": "DISTINCT removes duplicate rows from the selected result columns, returning only unique combinations of those selected values.",
+        "explain": "It is useful when you want to find unique values in a column or combination of columns.",
+        "example": "SELECT DISTINCT city FROM customers;",
+        "keywords": "SQL, DISTINCT, unique values, duplicates, SELECT",
+        "tip": "Remember that DISTINCT applies to the complete set of selected columns, not just the first one.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is NULL in SQL?",
+        "a": "NULL represents a missing, unknown or unavailable value in a database. It is not the same as zero or an empty string.",
+        "explain": "SQL uses special rules for NULL because its actual value is unknown.",
+        "example": "SELECT * FROM employees WHERE manager_id IS NULL;",
+        "keywords": "SQL, NULL, missing value, IS NULL, unknown",
+        "tip": "Use IS NULL or IS NOT NULL to test for NULL rather than using an equals comparison.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the purpose of the ORDER BY clause in SQL?",
+        "a": "ORDER BY sorts query results using one or more columns or expressions. The default sort direction is generally ascending, and DESC specifies descending order.",
+        "explain": "It helps arrange results in a useful sequence, such as newest dates or highest sales first.",
+        "example": "SELECT product_name, sales FROM products ORDER BY sales DESC;",
+        "keywords": "SQL, ORDER BY, sorting, ASC, DESC",
+        "tip": "Know how to sort by more than one column when values in the first column are equal.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the purpose of the LIMIT clause in SQL?",
+        "a": "LIMIT restricts the number of rows returned by a query in database systems that support this syntax.",
+        "explain": "It is useful when previewing data or retrieving a small number of records.",
+        "example": "SELECT * FROM products ORDER BY price DESC LIMIT 5;",
+        "keywords": "SQL, LIMIT, rows, query results, top records",
+        "tip": "Syntax differs across database systems. For example, SQL Server commonly uses TOP or OFFSET and FETCH.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is Python used for in data analytics?",
+        "a": "Python is a programming language used in data analytics for data collection, cleaning, transformation, exploration, visualisation and automation.",
+        "explain": "Its libraries make it possible to analyse datasets and repeat tasks efficiently.",
+        "example": "An analyst can use Pandas to read a CSV file, calculate average sales and prepare a summary.",
+        "keywords": "Python, data analysis, automation, Pandas, visualization",
+        "tip": "Name a few libraries and explain what each one is used for.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is the Pandas library in Python?",
+        "a": "Pandas is a Python library that provides data structures and tools for working with structured data, including reading files, filtering rows, handling missing values and calculating summaries.",
+        "explain": "It makes spreadsheet-like data analysis possible through Python code.",
+        "example": "import pandas as pd\\ndf = pd.read_csv('sales.csv')\\nprint(df.head())",
+        "keywords": "Python, Pandas, DataFrame, CSV, data manipulation",
+        "tip": "Be familiar with read_csv(), head(), info(), describe() and isna().",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is NumPy in Python?",
+        "a": "NumPy is a Python library for numerical computing. It provides efficient multidimensional arrays and mathematical operations on them.",
+        "explain": "It is commonly used for numerical calculations and is a foundation for many scientific Python libraries.",
+        "example": "import numpy as np\\nvalues = np.array([10, 20, 30])\\nprint(np.mean(values))",
+        "keywords": "Python, NumPy, arrays, numerical computing, mathematics",
+        "tip": "Explain that NumPy arrays support efficient vectorised calculations.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is data exploration?",
+        "a": "Data exploration is the initial process of examining a dataset to understand its structure, quality, distributions, relationships and unusual values before deeper analysis.",
+        "explain": "It helps an analyst learn what the data contains and identify issues or useful patterns.",
+        "example": "An analyst checks row counts, column types, missing values and summary statistics before analysing customer purchases.",
+        "keywords": "data exploration, EDA, distributions, data quality, summary statistics",
+        "tip": "Mention that exploration should happen before drawing business conclusions.",
+        "difficulty": "Beginner"
+    },
+    {
+        "q": "What is exploratory data analysis (EDA)?",
+        "a": "Exploratory Data Analysis is the process of summarising and visualising a dataset to understand its main characteristics, detect anomalies, identify patterns and form questions for further analysis.",
+        "explain": "EDA helps analysts understand the data before applying formal statistical methods or building models.",
+        "example": "Use histograms to inspect sales distribution, box plots to flag unusual values and a correlation matrix to explore numeric relationships.",
+        "keywords": "EDA, exploratory analysis, visualization, patterns, anomalies",
+        "tip": "Describe both numerical summaries and visual techniques used during EDA.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a histogram?",
+        "a": "A histogram is a chart that groups numerical observations into intervals called bins and displays the frequency or count in each interval.",
+        "explain": "It helps show the distribution, spread, shape and possible skewness of numeric data.",
+        "example": "A histogram can show how many customers fall into age ranges such as 18–25, 26–35 and 36–45.",
+        "keywords": "histogram, distribution, bins, frequency, numerical data",
+        "tip": "Explain that a histogram is used for numeric distributions, unlike a bar chart that commonly compares categories.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a scatter plot?",
+        "a": "A scatter plot displays paired numerical observations as points on two axes. It helps explore possible relationships, clusters and unusual observations between two variables.",
+        "explain": "The pattern of points can suggest whether two variables are associated, but it does not prove causation.",
+        "example": "Plot advertising spend on the x-axis and sales on the y-axis to explore whether higher spending is associated with higher sales.",
+        "keywords": "scatter plot, variables, relationship, correlation, visualization",
+        "tip": "Mention that each point represents one observation with two numeric values.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a dashboard and a report?",
+        "a": "A dashboard usually presents a focused view of key metrics and trends for monitoring. A report often provides more detailed information, analysis and context, and may cover a wider set of questions.",
+        "explain": "Dashboards support quick monitoring, while reports often support deeper review and explanation.",
+        "example": "A daily sales dashboard shows revenue and order counts, while a monthly sales report explains performance by product, region and channel.",
+        "keywords": "dashboard, report, KPI, monitoring, business intelligence",
+        "tip": "Explain the audience and decision-making purpose of each format.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is business intelligence (BI)?",
+        "a": "Business Intelligence refers to processes and technologies used to collect, organise, analyse and present business data to support informed decisions.",
+        "explain": "BI helps teams monitor performance and understand business operations through reports and dashboards.",
+        "example": "A company uses Power BI to track sales, costs and customer performance across regions.",
+        "keywords": "business intelligence, BI, reporting, dashboards, decision-making",
+        "tip": "Connect BI tools to the business questions they help answer.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a metric and a KPI?",
+        "a": "A metric is a measurable value used to track an activity or outcome. A KPI is a metric selected because it directly indicates progress toward an important business objective.",
+        "explain": "All KPIs are metrics, but not every metric is important enough to be a KPI.",
+        "example": "A website may track page views as a metric and purchase conversion rate as a KPI for an online sales objective.",
+        "keywords": "metric, KPI, performance, objective, measurement",
+        "tip": "Explain why a metric matters to a particular business goal before calling it a KPI.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is sampling in statistics?",
+        "a": "Sampling is the process of selecting a subset of observations from a larger population to study and draw conclusions about that population.",
+        "explain": "A well-designed sample can provide useful information without measuring every member of a population.",
+        "example": "A company surveys 500 customers selected from its customer base to understand satisfaction.",
+        "keywords": "sampling, population, sample, statistics, survey",
+        "tip": "Mention that the sample should represent the population and that sampling bias can distort results.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a population and a sample?",
+        "a": "A population is the entire group of people, items or observations that an analysis is interested in. A sample is a subset selected from that population.",
+        "explain": "Analysts often study a sample when collecting data from the entire population is too costly or impractical.",
+        "example": "All customers of a company form the population, while 500 surveyed customers form a sample.",
+        "keywords": "population, sample, statistics, survey, subset",
+        "tip": "Use a simple survey example and explain why a sample may be needed.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is data integrity?",
+        "a": "Data integrity refers to the accuracy, consistency and reliability of data throughout its lifecycle. It is supported by validation rules, constraints, access controls and well-managed data processes.",
+        "explain": "Reliable data should remain correct and consistent as it is stored, updated and used.",
+        "example": "A database can enforce a unique customer ID and require an order to reference an existing customer.",
+        "keywords": "data integrity, accuracy, consistency, validation, constraints",
+        "tip": "Connect data integrity to practical controls such as unique keys and validation checks.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of LIMIT in SQL?",
+        "a": "LIMIT restricts the number of rows returned by a query in database systems that support this syntax.",
+        "explain": "It is useful when previewing data or retrieving a small number of records.",
+        "example": "SELECT * FROM products ORDER BY price DESC LIMIT 5;",
+        "keywords": "SQL, LIMIT, rows, query results, top records",
+        "tip": "Syntax varies by database; SQL Server commonly uses TOP or OFFSET and FETCH.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Python used for in data analytics?",
+        "a": "Python is used for data collection, cleaning, transformation, exploration, visualisation and automation.",
+        "explain": "Its libraries make it possible to analyse datasets and repeat tasks efficiently.",
+        "example": "An analyst can use Pandas to read a CSV file and calculate average sales.",
+        "keywords": "Python, data analysis, automation, Pandas, visualization",
+        "tip": "Name a few libraries and explain their purpose.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Pandas library in Python?",
+        "a": "Pandas is a Python library that provides tools for working with structured data, including reading files, filtering rows and calculating summaries.",
+        "explain": "It makes spreadsheet-like data analysis possible through Python code.",
+        "example": "import pandas as pd; df = pd.read_csv('sales.csv'); print(df.head())",
+        "keywords": "Python, Pandas, DataFrame, CSV, data manipulation",
+        "tip": "Know read_csv(), head(), info(), describe() and isna().",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is the difference between INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN?",
+        "a": "INNER JOIN returns rows with matching keys in both tables. LEFT JOIN returns every row from the left table and matching rows from the right, using NULL where there is no match. RIGHT JOIN does the equivalent for the right table. FULL OUTER JOIN returns matched rows and unmatched rows from both tables.",
+        "explain": "Joins combine related data from tables, but each join type handles unmatched records differently.",
+        "example": "SELECT c.customer_name, o.order_id FROM customers c LEFT JOIN orders o ON c.customer_id = o.customer_id;",
+        "keywords": "SQL joins, INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN",
+        "tip": "Draw two overlapping sets and explain which unmatched rows each join keeps.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between GROUP BY and HAVING in SQL?",
+        "a": "GROUP BY groups rows that share the same values so aggregate calculations can be performed. HAVING filters those groups after aggregation. WHERE filters individual rows before grouping.",
+        "explain": "Use WHERE for row-level conditions and HAVING for conditions on grouped results.",
+        "example": "SELECT department, AVG(salary) AS avg_salary FROM employees GROUP BY department HAVING AVG(salary) > 50000;",
+        "keywords": "GROUP BY, HAVING, WHERE, aggregation, SQL",
+        "tip": "Explain the order conceptually: filter rows, group them, then filter groups.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you identify and remove duplicate records in Excel?",
+        "a": "You can identify duplicates with Conditional Formatting or formulas such as COUNTIF. Before removing them, decide which columns define a duplicate and keep a backup. Then use Data > Remove Duplicates and select the relevant columns.",
+        "explain": "Duplicate records can inflate totals and counts, but two rows with the same name are not necessarily duplicates if they represent different transactions.",
+        "example": "=COUNTIF($A$2:$A$100,A2)>1 can flag repeated values in column A.",
+        "keywords": "Excel, duplicates, COUNTIF, conditional formatting, data cleaning",
+        "tip": "Always define the duplicate rule and preserve the original data before removing rows.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between VLOOKUP and XLOOKUP?",
+        "a": "VLOOKUP searches for a value in the first column of a table range and returns a value from a specified column to its right. XLOOKUP can search in one range and return a result from another range, including columns to the left, and offers an explicit not-found result and match options.",
+        "explain": "XLOOKUP is more flexible, while VLOOKUP is common in older Excel workbooks.",
+        "example": "=XLOOKUP(E2,A2:A100,C2:C100,\"Not found\")",
+        "keywords": "VLOOKUP, XLOOKUP, lookup, Excel, exact match",
+        "tip": "Mention that XLOOKUP is not available in some older Excel versions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle missing values in a dataset using Python?",
+        "a": "First inspect missingness with methods such as isna() and sum(). Then investigate why values are missing. Depending on the context, you may remove affected rows or columns, fill values with a suitable statistic, use a business rule, or retain a missing indicator.",
+        "explain": "There is no single correct treatment. The choice depends on how much data is missing and why it is missing.",
+        "example": "import pandas as pd\\ndf = pd.read_csv('sales.csv')\\nprint(df.isna().sum())\\ndf['quantity'] = df['quantity'].fillna(df['quantity'].median())",
+        "keywords": "Python, Pandas, missing values, isna, fillna, imputation",
+        "tip": "Do not automatically replace every missing value with zero. Explain the reason for your chosen method.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between a Pandas Series and a DataFrame?",
+        "a": "A Series is a one-dimensional labelled array that can hold values of different supported data types. A DataFrame is a two-dimensional labelled data structure with rows and columns, where each column is a Series.",
+        "explain": "A Series is like one labelled column; a DataFrame is like a complete table.",
+        "example": "import pandas as pd\\ns = pd.Series([10, 20, 30], name='sales')\\ndf = pd.DataFrame({'city': ['Mumbai', 'Pune'], 'sales': [10, 20]})",
+        "keywords": "Pandas, Series, DataFrame, rows, columns",
+        "tip": "Describe the shape of each structure and show a small code example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is correlation, and how is it different from causation?",
+        "a": "Correlation measures the strength and direction of an association between variables. Causation means a change in one variable directly produces a change in another. Correlation alone does not establish causation because other factors may explain the relationship.",
+        "explain": "Two things can move together without one causing the other.",
+        "example": "Ice-cream sales and swimming incidents may both rise in summer. Hot weather can influence both, so the correlation does not prove that ice-cream causes swimming incidents.",
+        "keywords": "correlation, causation, association, confounding variable",
+        "tip": "Give an example of a third variable that could influence both observed variables.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is standard deviation, and what does it tell you?",
+        "a": "Standard deviation measures how spread out values are around their mean. A low standard deviation indicates values are generally close to the mean, while a high standard deviation indicates greater variation.",
+        "explain": "It describes the consistency or variability of observations in a dataset.",
+        "example": "Two sales teams may have the same average monthly sales, but the team with a higher standard deviation has more variable monthly results.",
+        "keywords": "standard deviation, variance, spread, variability, mean",
+        "tip": "Remember that standard deviation is expressed in the same units as the original data.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are calculated columns and measures in Power BI?",
+        "a": "A calculated column is computed row by row and stored in the data model. A measure is calculated when it is used in a visual or query and responds to filter context. Measures are generally preferred for aggregations such as total sales.",
+        "explain": "Calculated columns add row-level values; measures calculate results dynamically for the current report context.",
+        "example": "Calculated column: Profit = Sales[Revenue] - Sales[Cost]. Measure: Total Revenue = SUM(Sales[Revenue]).",
+        "keywords": "Power BI, DAX, calculated column, measure, filter context",
+        "tip": "Explain why a measure changes when a user filters a report by region or month.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you create a sales performance dashboard?",
+        "a": "Start by understanding the audience and business questions. Validate the source data, define metrics such as revenue, orders, average order value and growth, then create clear visuals and filters. Check calculations with the source data and make the dashboard easy to interpret.",
+        "explain": "A dashboard should answer important business questions, not simply display as many charts as possible.",
+        "example": "A sales dashboard could include KPI cards for revenue and orders, a monthly trend line, a regional comparison bar chart and filters for date and product category.",
+        "keywords": "dashboard, sales, KPI, Power BI, visualization, filters",
+        "tip": "Describe the business question first, then explain the metrics and visual choices.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is data normalization in a relational database?",
+        "a": "Database normalization is the process of organising tables and relationships to reduce unnecessary duplication and improve data integrity. Normal forms such as 1NF, 2NF and 3NF provide rules for structuring relational data.",
+        "explain": "Instead of repeating customer details in every order row, customer information can be stored once and referenced by an ID.",
+        "example": "Store customer details in a Customers table and orders in an Orders table linked by Customer_ID.",
+        "keywords": "normalization, 1NF, 2NF, 3NF, data integrity, redundancy",
+        "tip": "Explain the purpose of normalization and be ready to describe a simple table split.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between UNION and UNION ALL in SQL?",
+        "a": "UNION combines the results of compatible SELECT statements and removes duplicate rows. UNION ALL combines the results while retaining duplicates. Both queries must return the same number of columns with compatible data types in corresponding positions.",
+        "explain": "UNION removes duplicate result rows, while UNION ALL keeps every row and is often faster.",
+        "example": "SELECT city FROM customers_2025 UNION ALL SELECT city FROM customers_2026;",
+        "keywords": "SQL, UNION, UNION ALL, duplicates, result sets",
+        "tip": "Mention that UNION can require extra work to eliminate duplicates.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you calculate month-over-month growth?",
+        "a": "Month-over-month growth compares a metric in the current month with the previous month. The percentage change is calculated as (current month value minus previous month value) divided by the previous month value, multiplied by 100. Handle a zero or missing previous value separately.",
+        "explain": "It shows how a metric changes from one month to the next.",
+        "example": "If revenue increases from ₹100,000 to ₹120,000, growth is ((120000 - 100000) / 100000) × 100 = 20%.",
+        "keywords": "month-over-month, MoM, percentage change, revenue, growth",
+        "tip": "State the comparison period clearly and check whether the previous month's value is zero.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is an outlier, and how can you identify one?",
+        "a": "An outlier is an observation that is unusually far from the rest of the data. It can be identified using visual methods such as box plots or analytical methods such as the IQR rule or z-scores. An outlier should be investigated rather than automatically deleted.",
+        "explain": "An unusual value may be an error, a rare but valid event or an important business signal.",
+        "example": "Using the IQR method, values below Q1 - 1.5 × IQR or above Q3 + 1.5 × IQR are commonly flagged for investigation.",
+        "keywords": "outlier, IQR, z-score, box plot, data quality",
+        "tip": "Explain how you would verify whether an outlier is an error or a genuine observation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How would you explain a technical data finding to a non-technical stakeholder?",
+        "a": "Start with the business question and lead with the main finding. Use plain language, a relevant visual and a clear comparison. Explain the business impact, mention important assumptions or limitations and recommend a practical next step.",
+        "explain": "The goal is to help the audience understand the meaning of the analysis and decide what to do.",
+        "example": "Instead of saying 'the conversion rate decreased by 2.4 percentage points', explain that fewer website visitors are completing purchases and show the change over time.",
+        "keywords": "communication, storytelling, stakeholders, business impact, insights",
+        "tip": "Avoid unnecessary technical terms and connect every finding to a business outcome.",
+        "difficulty": "Intermediate"
+      },{
+        "q": "What is the difference between INNER JOIN and LEFT JOIN?",
+        "a": "INNER JOIN returns only the rows that match in both tables, while LEFT JOIN returns all rows from the left table and the matching rows from the right table, with NULLs where there is no match.",
+        "explain": "Use INNER JOIN when you need only matching records and LEFT JOIN when you must keep every record from the main table.",
+        "example": "SELECT c.name, o.order_id FROM customers c LEFT JOIN orders o ON c.id = o.customer_id; also shows customers who never ordered.",
+        "keywords": "INNER JOIN, LEFT JOIN, matching rows, NULL",
+        "tip": "Also mention RIGHT JOIN and FULL JOIN to show complete knowledge.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between WHERE and HAVING?",
+        "a": "WHERE filters individual rows before grouping, while HAVING filters groups after aggregation.",
+        "explain": "Aggregate functions like COUNT or SUM can be used in HAVING but not in WHERE.",
+        "example": "SELECT dept, COUNT(*) FROM employees WHERE active = 1 GROUP BY dept HAVING COUNT(*) > 10;",
+        "keywords": "WHERE, HAVING, GROUP BY, aggregation",
+        "tip": "Mention the order: WHERE, then GROUP BY, then HAVING.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How does GROUP BY work?",
+        "a": "GROUP BY groups rows that have the same values in specified columns so aggregate functions can be applied to each group.",
+        "explain": "Every selected column must either be in the GROUP BY clause or inside an aggregate function.",
+        "example": "SELECT region, SUM(sales) FROM orders GROUP BY region;",
+        "keywords": "GROUP BY, aggregate, SUM, COUNT",
+        "tip": "Mention that GROUP BY collapses rows into one row per group.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you find the second highest salary in SQL?",
+        "a": "Use a subquery with MAX, or use DENSE_RANK() and pick rank 2.",
+        "explain": "DENSE_RANK handles ties correctly and is easy to extend to the Nth highest.",
+        "example": "SELECT MAX(salary) FROM employees WHERE salary < (SELECT MAX(salary) FROM employees);",
+        "keywords": "second highest, subquery, DENSE_RANK, salary",
+        "tip": "Show both methods and mention how ties are handled.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you find duplicate records in a table?",
+        "a": "Group by the columns that should be unique and keep groups having a count greater than one.",
+        "explain": "This highlights values that appear more than once so they can be reviewed or removed.",
+        "example": "SELECT email, COUNT(*) FROM customers GROUP BY email HAVING COUNT(*) > 1;",
+        "keywords": "duplicates, GROUP BY, HAVING, COUNT",
+        "tip": "Mention ROW_NUMBER() to delete duplicates while keeping one row.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between DELETE, TRUNCATE and DROP?",
+        "a": "DELETE removes selected rows and can be rolled back, TRUNCATE removes all rows quickly while keeping the table structure, and DROP removes the entire table.",
+        "explain": "DELETE supports a WHERE clause, while TRUNCATE and DROP do not filter rows.",
+        "example": "DELETE FROM orders WHERE status = 'cancelled'; TRUNCATE TABLE temp_orders; DROP TABLE old_orders;",
+        "keywords": "DELETE, TRUNCATE, DROP, DML, DDL",
+        "tip": "Classify DELETE as DML and TRUNCATE and DROP as DDL.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between UNION and UNION ALL?",
+        "a": "UNION combines results from two queries and removes duplicates, while UNION ALL combines them and keeps all duplicates.",
+        "explain": "UNION ALL is faster because it does not need to check for duplicates.",
+        "example": "SELECT city FROM customers UNION SELECT city FROM suppliers;",
+        "keywords": "UNION, UNION ALL, duplicates, combine",
+        "tip": "Mention that both queries must have the same number of columns and compatible types.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a CTE and how is it different from a subquery?",
+        "a": "A CTE (Common Table Expression) is a named temporary result defined with the WITH clause that can be referenced in the main query, while a subquery is nested inside another query.",
+        "explain": "CTEs make complex queries easier to read and can be reused within the same query.",
+        "example": "WITH monthly AS (SELECT month, SUM(sales) AS total FROM orders GROUP BY month) SELECT * FROM monthly WHERE total > 100000;",
+        "keywords": "CTE, WITH, subquery, readability",
+        "tip": "Say that CTEs improve readability and support recursion.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between COUNT(*), COUNT(column) and COUNT(DISTINCT column)?",
+        "a": "COUNT(*) counts all rows, COUNT(column) counts non-NULL values in that column, and COUNT(DISTINCT column) counts unique non-NULL values.",
+        "explain": "The three can give different results when a column has NULLs or repeated values.",
+        "example": "SELECT COUNT(*), COUNT(email), COUNT(DISTINCT email) FROM customers;",
+        "keywords": "COUNT, DISTINCT, NULL, aggregate",
+        "tip": "Highlight that COUNT(column) ignores NULLs.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle NULL values in SQL?",
+        "a": "Use IS NULL or IS NOT NULL to test for them and functions like COALESCE or IFNULL to replace them with a default value.",
+        "explain": "NULL means unknown, so comparisons like = NULL do not work and NULLs are ignored by most aggregate functions.",
+        "example": "SELECT COALESCE(phone, 'Not provided') FROM customers;",
+        "keywords": "NULL, COALESCE, IS NULL, IFNULL",
+        "tip": "Remember that NULL is not equal to zero or an empty string.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is normalization?",
+        "a": "Normalization is organising data into related tables to reduce redundancy and improve data integrity.",
+        "explain": "It splits data so each fact is stored only once, which avoids update and delete anomalies.",
+        "example": "Storing customer details in a customers table and referencing them in orders by customer_id instead of repeating them.",
+        "keywords": "normalization, redundancy, 1NF, 2NF, 3NF",
+        "tip": "Mention that analytical systems often denormalize for speed.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is an index and how does it help?",
+        "a": "An index is a database structure that speeds up data retrieval on one or more columns, similar to the index of a book.",
+        "explain": "Indexes make searches and joins faster but slow down inserts and updates and use extra storage.",
+        "example": "CREATE INDEX idx_orders_date ON orders(order_date); speeds up date-based filters.",
+        "keywords": "index, performance, query speed, trade-off",
+        "tip": "Always mention the trade-off with write performance.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use CASE WHEN in SQL?",
+        "a": "CASE WHEN applies if-then-else logic inside a query to create new values or categories based on conditions.",
+        "explain": "It is useful for bucketing data and creating conditional calculations.",
+        "example": "SELECT order_id, CASE WHEN amount >= 1000 THEN 'High' WHEN amount >= 500 THEN 'Medium' ELSE 'Low' END AS order_size FROM orders;",
+        "keywords": "CASE WHEN, conditional, categories, bucketing",
+        "tip": "Mention using CASE inside aggregates for conditional counts.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between ROW_NUMBER, RANK and DENSE_RANK?",
+        "a": "ROW_NUMBER gives a unique number to each row, RANK gives the same rank to ties and skips the next numbers, and DENSE_RANK gives the same rank to ties without skipping numbers.",
+        "explain": "The three differ only in how they treat tied values.",
+        "example": "For salaries 100, 100, 90: ROW_NUMBER = 1,2,3; RANK = 1,1,3; DENSE_RANK = 1,1,2.",
+        "keywords": "window functions, ROW_NUMBER, RANK, DENSE_RANK",
+        "tip": "Use the salary tie example to make the difference clear.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between VLOOKUP, INDEX-MATCH and XLOOKUP?",
+        "a": "VLOOKUP searches only the first column and returns values to the right, INDEX-MATCH can look up in any direction, and XLOOKUP is a newer function that is simpler and more flexible than both.",
+        "explain": "XLOOKUP defaults to exact match, can look left, and has a built-in not-found option.",
+        "example": "=XLOOKUP(A2, Products[ID], Products[Price], 'Not found')",
+        "keywords": "VLOOKUP, INDEX MATCH, XLOOKUP, lookup",
+        "tip": "Say you prefer XLOOKUP or INDEX-MATCH for flexibility.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do SUMIFS and COUNTIFS work in Excel?",
+        "a": "SUMIFS adds values that meet multiple conditions and COUNTIFS counts the rows that meet multiple conditions.",
+        "explain": "They allow conditional summaries without using a pivot table.",
+        "example": "=SUMIFS(C:C, A:A, 'North', B:B, '>=2025-01-01') adds sales for the North region from 2025.",
+        "keywords": "SUMIFS, COUNTIFS, conditions, Excel",
+        "tip": "Mention that the sum range comes first in SUMIFS.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you build a report using Pivot Tables and slicers?",
+        "a": "Select the data, insert a Pivot Table, drag fields into rows, columns, values and filters, and add slicers for interactive filtering.",
+        "explain": "Pivot Tables summarise data quickly and slicers let users filter without editing the table.",
+        "example": "Total sales by region and month with a slicer for product category.",
+        "keywords": "pivot table, slicer, summary, interactive",
+        "tip": "Convert the source range to an Excel Table so the Pivot updates with new data.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle missing values in pandas?",
+        "a": "Use isnull().sum() to find them, then dropna() to remove them or fillna() to replace them with a value such as the mean, median or a constant.",
+        "explain": "The choice depends on how much data is missing and how important the column is.",
+        "example": "df['age'] = df['age'].fillna(df['age'].median())",
+        "keywords": "pandas, isnull, fillna, dropna",
+        "tip": "Mention checking missing percentages before deciding.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between merge and concat in pandas?",
+        "a": "merge joins two DataFrames on common keys like a SQL join, while concat stacks DataFrames together vertically or horizontally.",
+        "explain": "Use merge to combine related data by key and concat to append rows or columns.",
+        "example": "pd.merge(orders, customers, on='customer_id', how='left')",
+        "keywords": "pandas, merge, concat, join",
+        "tip": "Relate merge to SQL joins to show you connect both skills.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you use groupby in pandas?",
+        "a": "groupby splits the data into groups based on one or more columns and applies an aggregate function such as sum, mean or count to each group.",
+        "explain": "It is the pandas equivalent of SQL GROUP BY.",
+        "example": "df.groupby('region')['sales'].sum().reset_index()",
+        "keywords": "pandas, groupby, agg, aggregation",
+        "tip": "Mention agg() for applying multiple functions at once.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between loc and iloc in pandas?",
+        "a": "loc selects data by labels (row and column names), while iloc selects data by integer position.",
+        "explain": "Use loc when you know names or conditions and iloc when you want rows or columns by index position.",
+        "example": "df.loc[df['sales'] > 1000, 'region'] and df.iloc[0:5, 0:3]",
+        "keywords": "pandas, loc, iloc, indexing",
+        "tip": "Note that iloc excludes the end position while loc includes the end label in slices.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are variance and standard deviation?",
+        "a": "Variance measures how far values are spread from the mean, and standard deviation is the square root of variance, expressed in the same units as the data.",
+        "explain": "A larger standard deviation means the data is more spread out.",
+        "example": "Delivery times with a mean of 30 minutes and a standard deviation of 2 are more consistent than those with a standard deviation of 10.",
+        "keywords": "variance, standard deviation, spread, dispersion",
+        "tip": "Say that standard deviation is easier to interpret because it uses the original units.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a normal distribution?",
+        "a": "A normal distribution is a symmetric bell-shaped distribution where the mean, median and mode are equal and most values lie close to the mean.",
+        "explain": "About 68 percent of values fall within one standard deviation, 95 percent within two and 99.7 percent within three.",
+        "example": "Heights of adults in a population often follow a normal distribution.",
+        "keywords": "normal distribution, bell curve, 68-95-99.7, symmetry",
+        "tip": "Remember the 68-95-99.7 rule.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is hypothesis testing and what is a p-value?",
+        "a": "Hypothesis testing is a method to decide whether sample data provides enough evidence to reject a null hypothesis, and the p-value is the probability of seeing results at least as extreme if the null hypothesis were true.",
+        "explain": "A small p-value (commonly below 0.05) suggests the result is unlikely to be due to chance alone.",
+        "example": "Testing whether a new website design changes the average purchase value.",
+        "keywords": "hypothesis testing, null hypothesis, p-value, significance",
+        "tip": "Never say that the p-value is the probability that the null hypothesis is true.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between correlation and causation?",
+        "a": "Correlation means two variables move together, while causation means one variable directly causes a change in the other.",
+        "explain": "A hidden third factor or coincidence can create correlation without causation.",
+        "example": "Ice cream sales and drowning incidents rise together because of hot weather, not because one causes the other.",
+        "keywords": "correlation, causation, confounding, experiment",
+        "tip": "Mention that controlled experiments such as A/B tests help prove causation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Type I and Type II errors?",
+        "a": "A Type I error is rejecting a true null hypothesis (false positive), and a Type II error is failing to reject a false null hypothesis (false negative).",
+        "explain": "The significance level controls the Type I error rate, while sample size and power affect Type II errors.",
+        "example": "Type I: concluding a new feature increases sales when it does not. Type II: missing a real improvement.",
+        "keywords": "Type I error, Type II error, false positive, false negative",
+        "tip": "Use the fire alarm analogy: false alarm versus missed fire.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between a calculated column and a measure in Power BI?",
+        "a": "A calculated column is computed row by row and stored in the table, while a measure is calculated at query time based on the filters in the report.",
+        "explain": "Measures are more memory-efficient and respond to slicers, so they are preferred for aggregations.",
+        "example": "Total Sales = SUM(Sales[Amount]) is a measure; Profit Margin per row can be a calculated column.",
+        "keywords": "Power BI, DAX, measure, calculated column",
+        "tip": "Say that you use measures for aggregations and columns for row-level attributes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Import and DirectQuery modes in Power BI?",
+        "a": "Import mode loads a copy of the data into Power BI for fast performance, while DirectQuery leaves the data at the source and queries it live.",
+        "explain": "Import is faster but needs scheduled refresh, while DirectQuery gives near real-time data but can be slower.",
+        "example": "Use Import for a monthly sales report and DirectQuery for a live operations monitor.",
+        "keywords": "Import, DirectQuery, refresh, performance",
+        "tip": "Mention that composite models can mix both.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a star schema?",
+        "a": "A star schema is a data model with a central fact table connected directly to several dimension tables.",
+        "explain": "It is simple, fast for analytical queries and is the recommended model for BI tools like Power BI.",
+        "example": "A Sales fact table linked to Date, Product, Customer and Store dimension tables.",
+        "keywords": "star schema, fact table, dimension table, data model",
+        "tip": "Contrast it with the snowflake schema.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between a fact table and a dimension table?",
+        "a": "A fact table stores measurable numeric events such as sales amounts, while a dimension table stores descriptive attributes such as product, customer or date.",
+        "explain": "Facts are what you measure and dimensions are how you slice the measurements.",
+        "example": "Fact: order amount and quantity. Dimension: product name, category and customer city.",
+        "keywords": "fact table, dimension table, measures, attributes",
+        "tip": "Mention foreign keys in the fact table pointing to dimensions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you detect outliers using the IQR method?",
+        "a": "Calculate Q1 and Q3, find IQR = Q3 - Q1, and treat values below Q1 - 1.5 x IQR or above Q3 + 1.5 x IQR as outliers.",
+        "explain": "This method is robust because it is based on quartiles and not affected much by extreme values.",
+        "example": "If Q1 = 40, Q3 = 60 then IQR = 20 and anything above 90 or below 10 is an outlier.",
+        "keywords": "outlier, IQR, quartiles, box plot",
+        "tip": "Mention that box plots show these outliers visually.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you choose the right chart for your data?",
+        "a": "Choose based on the question: line charts for trends, bar charts for comparisons, scatter plots for relationships, histograms for distributions and tables for exact values.",
+        "explain": "The right chart makes the message obvious while the wrong chart confuses the audience.",
+        "example": "Use a scatter plot to show the relationship between ad spend and sales.",
+        "keywords": "chart selection, line, bar, scatter, histogram",
+        "tip": "Start with the question you want to answer, then pick the chart.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between OLTP and OLAP?",
+        "a": "OLTP systems handle day-to-day transactions with many small reads and writes, while OLAP systems are built for complex analytical queries on large historical data.",
+        "explain": "OLTP focuses on speed and accuracy of transactions; OLAP focuses on reporting and analysis.",
+        "example": "A banking app is OLTP; a data warehouse used for quarterly reports is OLAP.",
+        "keywords": "OLTP, OLAP, transactions, analytics",
+        "tip": "Give one example for each system.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What steps do you follow to clean a messy dataset?",
+        "a": "Inspect the data, remove duplicates, handle missing values, fix data types, standardise formats and text, treat outliers and validate the result.",
+        "explain": "A repeatable process keeps cleaning consistent and documented.",
+        "example": "Converting date text to a real date type, trimming spaces in names and standardising country names.",
+        "keywords": "data cleaning, duplicates, standardise, validation",
+        "tip": "Mention documenting every cleaning step for reproducibility.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a SQL view and when would you use it?",
+        "a": "A view is a saved SQL query that behaves like a virtual table and does not store data itself.",
+        "explain": "Views simplify complex queries, provide a consistent logic layer and can restrict access to certain columns.",
+        "example": "CREATE VIEW monthly_sales AS SELECT month, SUM(amount) AS total FROM orders GROUP BY month;",
+        "keywords": "view, virtual table, reusable query, security",
+        "tip": "Mention materialized views for stored, faster results.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "How would you optimise a SQL query that takes too long to execute?",
+        "a": "Start by examining the execution plan to identify expensive scans, joins, sorts or aggregations. Check indexes, filter early where appropriate, select only required columns, avoid unnecessary functions on indexed columns, review join conditions and verify table statistics. Measure performance before and after each change.",
+        "explain": "Optimisation should be based on the database's execution plan and measured bottlenecks, not guesswork.",
+        "example": "Instead of SELECT * FROM orders WHERE YEAR(order_date) = 2026, a range filter such as WHERE order_date >= '2026-01-01' AND order_date < '2027-01-01' may allow more effective index use, depending on the database and index.",
+        "keywords": "SQL optimisation, execution plan, indexes, query performance, joins",
+        "tip": "Discuss the execution plan first and avoid claiming that adding indexes always improves performance.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are SQL window functions, and when would you use them?",
+        "a": "Window functions perform calculations across a set of related rows while retaining each row in the result. They use an OVER clause with optional PARTITION BY and ORDER BY clauses. Common examples include ROW_NUMBER, RANK, LAG, LEAD and running aggregates.",
+        "explain": "Unlike GROUP BY, window functions can calculate group-level context without collapsing the individual rows.",
+        "example": "SELECT employee_id, department, salary, RANK() OVER (PARTITION BY department ORDER BY salary DESC) AS salary_rank FROM employees;",
+        "keywords": "window functions, OVER, PARTITION BY, ORDER BY, ranking",
+        "tip": "Explain how PARTITION BY divides the calculation into groups while preserving each record.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between ROW_NUMBER(), RANK() and DENSE_RANK()?",
+        "a": "ROW_NUMBER assigns a unique sequential number to each row, even when values tie. RANK assigns the same rank to tied values and leaves gaps after ties. DENSE_RANK also assigns the same rank to ties but does not leave gaps.",
+        "explain": "The key difference is how each function handles tied values.",
+        "example": "For scores 100, 90, 90, 80, ROW_NUMBER may return 1, 2, 3, 4; RANK returns 1, 2, 2, 4; DENSE_RANK returns 1, 2, 2, 3.",
+        "keywords": "ROW_NUMBER, RANK, DENSE_RANK, ties, SQL window functions",
+        "tip": "Use a small list with tied scores to demonstrate the gap in RANK.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you detect and handle outliers in a large dataset?",
+        "a": "First understand the data distribution and business context. Use summaries and visualisations, then apply suitable methods such as IQR, z-scores or domain-specific thresholds. Investigate flagged records, check for data-entry or measurement errors, and decide whether to correct, exclude, cap or retain them. Document the decision and assess its effect on results.",
+        "explain": "Outlier treatment depends on the data and analysis objective. Removing every extreme value can hide important events.",
+        "example": "In transaction data, an unusually large purchase could be a valid bulk order. Verify it against transaction details before deciding how to treat it.",
+        "keywords": "outlier detection, IQR, z-score, anomaly, data validation",
+        "tip": "Compare results with and without flagged values to show whether the conclusion changes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain hypothesis testing and p-values.",
+        "a": "Hypothesis testing uses sample data to evaluate a claim about a population. The null hypothesis represents a baseline claim, while the alternative hypothesis represents the competing claim. A p-value is the probability, assuming the null hypothesis and model assumptions are true, of observing results at least as extreme as those obtained. It is compared with a chosen significance level.",
+        "explain": "A small p-value can provide evidence against the null hypothesis, but it does not measure the probability that the null hypothesis is true.",
+        "example": "A company tests whether a new website layout changes the average purchase conversion rate compared with the existing layout.",
+        "keywords": "hypothesis testing, null hypothesis, alternative hypothesis, p-value, significance level",
+        "tip": "Do not say that a p-value is the probability that the result happened by chance or that the null hypothesis is true.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between a star schema and a snowflake schema?",
+        "a": "A star schema has a central fact table connected directly to denormalized dimension tables. A snowflake schema further normalizes dimension tables into related sub-dimension tables. Star schemas are usually simpler to query, while snowflake schemas can reduce repeated dimension data but require more joins.",
+        "explain": "Both are dimensional modelling approaches used in analytical data warehouses.",
+        "example": "A sales fact table may connect to Date, Product, Customer and Store dimensions in a star schema. In a snowflake design, Product may connect to separate Brand and Category tables.",
+        "keywords": "star schema, snowflake schema, fact table, dimension table, data warehouse",
+        "tip": "Describe the fact table and dimensions before comparing the two designs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you improve the performance of a Power BI dashboard?",
+        "a": "Review model design, data volume, DAX calculations and report visuals. Prefer a well-structured star schema, remove unused columns, use appropriate data types, reduce unnecessary high-cardinality fields, optimise expensive measures, limit excessive visuals and use Performance Analyzer to locate slow components. Validate that changes preserve correct results.",
+        "explain": "Dashboard performance depends on the data model, calculations, queries and visual design together.",
+        "example": "If a report is slow, use Performance Analyzer to identify a slow visual, inspect its DAX measure and simplify the calculation or model where appropriate.",
+        "keywords": "Power BI, performance, star schema, DAX, Performance Analyzer",
+        "tip": "Name the diagnostic tool you would use before describing the optimisation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Explain ETL and ELT processes.",
+        "a": "ETL stands for Extract, Transform, Load. Data is extracted from sources, transformed before loading and then stored in the destination. ELT stands for Extract, Load, Transform. Data is first loaded into the destination platform and transformed there, often using its processing capabilities.",
+        "explain": "The main difference is when and where transformation happens.",
+        "example": "An ETL pipeline may clean source files before loading a warehouse. An ELT pipeline may load raw data into a cloud warehouse and transform it using SQL models.",
+        "keywords": "ETL, ELT, extract, transform, load, data pipeline",
+        "tip": "Mention that the right approach depends on the data platform, governance and processing requirements.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A company's sales dropped by 20%. How would you investigate the reason?",
+        "a": "First validate the metric, time period and data quality. Compare sales with the previous period and the same period last year. Break the change down by product, region, channel, customer segment and price or volume. Check stock availability, pricing, promotions, website performance and external factors. Quantify the main contributors and present evidence-based recommendations.",
+        "explain": "The aim is to find which components contributed to the decline and distinguish correlation from a proven cause.",
+        "example": "A breakdown may show that most of the decline came from one region where a popular product was out of stock.",
+        "keywords": "sales analysis, root cause analysis, segmentation, revenue, business insights",
+        "tip": "Start by validating the 20% figure, then use a structured breakdown to isolate contributors.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a predictive model to forecast monthly sales?",
+        "a": "Define the target and forecast horizon, collect historical sales and relevant explanatory data, and inspect trends, seasonality and missing values. Create time-based training and validation splits, establish a baseline, train suitable forecasting models and evaluate them with appropriate metrics. Compare predictions with actual results and monitor model performance over time.",
+        "explain": "Time-series data must be split chronologically so future information does not leak into training.",
+        "example": "Use historical monthly sales and calendar features to forecast the next three months, then compare the forecast with a simple seasonal-naive baseline.",
+        "keywords": "forecasting, time series, seasonality, training data, validation, MAE",
+        "tip": "Mention a baseline and chronological validation. Do not randomly shuffle time-series observations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is data leakage in machine learning, and why is it a problem?",
+        "a": "Data leakage occurs when information unavailable at prediction time enters model training or evaluation. It can make performance metrics look unrealistically good and cause poor results in real use. Leakage can come from future information, target-derived features or preprocessing performed using the full dataset before splitting.",
+        "explain": "A model must only learn from information that would genuinely be available when a prediction is made.",
+        "example": "A model predicting whether a customer will cancel should not use a cancellation date recorded after the prediction date.",
+        "keywords": "data leakage, machine learning, target leakage, train-test split, evaluation",
+        "tip": "Explain the prediction timeline and check when each feature becomes available.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you choose an appropriate metric to evaluate a regression model?",
+        "a": "Choose a metric based on the business cost of prediction errors and the distribution of the target. MAE measures average absolute error and is easy to interpret. RMSE penalises larger errors more strongly. R-squared describes the proportion of variance explained relative to a mean baseline, but it does not directly measure error size.",
+        "explain": "No single metric is best for every problem. Consider interpretability, outliers and the impact of large errors.",
+        "example": "For sales forecasting, MAE can express the typical absolute error in currency units, while RMSE can highlight models that make occasional very large mistakes.",
+        "keywords": "regression, MAE, RMSE, R-squared, model evaluation",
+        "tip": "Explain the unit of the metric and why it matches the business problem.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between a clustered index and a nonclustered index?",
+        "a": "A clustered index determines how table rows are organised in the database according to the index key, where supported by the database engine. A nonclustered index is a separate index structure that stores key values and row locators or references to the underlying data. The exact implementation and limits vary by database system.",
+        "explain": "A clustered index is closely tied to the table's row organisation, while a nonclustered index provides an additional lookup structure.",
+        "example": "An index on Order_ID may help locate orders efficiently. A separate index on Customer_ID may help queries that filter orders by customer.",
+        "keywords": "clustered index, nonclustered index, database indexing, query performance",
+        "tip": "Mention that index behaviour differs between database products and that indexes add storage and write overhead.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a data quality monitoring process?",
+        "a": "Define quality dimensions such as accuracy, completeness, validity, consistency, uniqueness and timeliness. Create checks and thresholds for important fields, run them during data ingestion and refreshes, log failures, alert responsible owners and track recurring issues. Document rules and review them as business requirements change.",
+        "explain": "Monitoring catches problems early and makes data reliability measurable over time.",
+        "example": "A daily sales pipeline can check that Order_ID is unique, Order_Date is valid, Revenue is non-negative where appropriate and the latest expected data has arrived.",
+        "keywords": "data quality, validation, monitoring, completeness, accuracy, alerts",
+        "tip": "Include ownership and alert handling, not just the list of technical checks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Walk me through an end-to-end data analysis project.",
+        "a": "Begin with the business problem and stakeholder requirements. Identify data sources, collect and validate the data, clean and transform it, explore patterns, perform the required analysis and build clear visualisations. Communicate findings and recommendations, document assumptions and limitations, and monitor whether the actions produce the intended outcome.",
+        "explain": "An end-to-end project connects a business question to trustworthy analysis and an actionable result.",
+        "example": "For a customer retention project, define churn, combine customer and transaction data, clean records, analyse churn patterns by segment, build a dashboard and recommend retention actions.",
+        "keywords": "project lifecycle, requirements, data cleaning, EDA, visualization, recommendations",
+        "tip": "Use a real project and explain your own contribution, tools, challenges and measurable outcome honestly.",
+        "difficulty": "Advanced"
+      },{
+        "q": "How do you calculate a running total in SQL?",
+        "a": "Use the SUM() window function with an ORDER BY inside OVER() to accumulate values row by row.",
+        "explain": "Window functions keep the individual rows while adding a cumulative calculation.",
+        "example": "SELECT order_date, amount, SUM(amount) OVER (ORDER BY order_date) AS running_total FROM orders;",
+        "keywords": "running total, window function, SUM OVER, cumulative",
+        "tip": "Mention PARTITION BY to restart the total for each group.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you calculate month-over-month growth using LAG?",
+        "a": "Use LAG() to get the previous month's value and compute (current - previous) / previous.",
+        "explain": "LAG lets you compare each row with an earlier row without a self join.",
+        "example": "SELECT month, revenue, (revenue - LAG(revenue) OVER (ORDER BY month)) * 100.0 / LAG(revenue) OVER (ORDER BY month) AS mom_growth FROM monthly_revenue;",
+        "keywords": "LAG, LEAD, growth, window function",
+        "tip": "Handle the first row where the previous value is NULL and avoid division by zero.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a recursive CTE and when is it useful?",
+        "a": "A recursive CTE is a CTE that refers to itself to repeatedly process hierarchical or sequential data until a stopping condition is met.",
+        "explain": "It is used for hierarchies such as org charts, category trees and generating date sequences.",
+        "example": "Finding all employees who report directly or indirectly to a given manager.",
+        "keywords": "recursive CTE, hierarchy, anchor, termination",
+        "tip": "Explain the anchor member, the recursive member and the termination condition.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you optimise a slow SQL query?",
+        "a": "Check the execution plan, add suitable indexes, select only the needed columns, filter early, avoid unnecessary subqueries and functions on indexed columns, and review join logic.",
+        "explain": "Optimisation starts with finding the bottleneck rather than guessing.",
+        "example": "Replacing SELECT * with required columns and adding an index on the join column cut runtime from minutes to seconds.",
+        "keywords": "query optimisation, execution plan, index, performance",
+        "tip": "Always start your answer with reading the execution plan.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is cohort analysis and how would you do it?",
+        "a": "Cohort analysis groups users by a shared starting event, such as signup month, and tracks their behaviour over time.",
+        "explain": "It shows retention and engagement patterns that overall averages hide.",
+        "example": "Tracking what percentage of users who signed up in January are still active in months 1, 2 and 3.",
+        "keywords": "cohort, retention, signup month, behaviour over time",
+        "tip": "Describe the steps: define the cohort, define the activity, and build a retention matrix.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is funnel analysis?",
+        "a": "Funnel analysis measures how many users move through each step of a process and where they drop off.",
+        "explain": "It helps find the weakest step so the team can improve conversion.",
+        "example": "Visit, add to cart, checkout and purchase: if 60 percent drop at checkout, that step needs attention.",
+        "keywords": "funnel, conversion, drop-off, steps",
+        "tip": "Mention calculating both step-wise and overall conversion rates.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you design and run an A/B test?",
+        "a": "Define a hypothesis and a primary metric, randomly split users into control and variant, decide the sample size and duration in advance, run the test, then check statistical significance.",
+        "explain": "Random assignment lets you attribute differences to the change itself.",
+        "example": "Testing a new checkout button colour to see whether conversion rate increases.",
+        "keywords": "A/B test, hypothesis, randomisation, sample size, significance",
+        "tip": "Mention not stopping the test early just because the results look good.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between statistical significance and practical significance?",
+        "a": "Statistical significance means a result is unlikely due to chance, while practical significance means the effect is large enough to matter for the business.",
+        "explain": "With very large samples even tiny, meaningless differences can be statistically significant.",
+        "example": "A 0.01 percent lift in conversion may be significant statistically but not worth the cost to implement.",
+        "keywords": "statistical significance, practical significance, effect size",
+        "tip": "Always report effect size and confidence intervals along with the p-value.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you decide the sample size for an experiment and what is statistical power?",
+        "a": "Sample size depends on the baseline rate, the minimum detectable effect, the significance level and the desired power, which is the probability of detecting a real effect (commonly 80 percent).",
+        "explain": "Smaller effects and higher confidence require larger samples.",
+        "example": "Detecting a 2 percent lift on a 10 percent conversion rate needs far more users than detecting a 10 percent lift.",
+        "keywords": "sample size, power, minimum detectable effect, alpha",
+        "tip": "Mention using a sample size calculator before the test starts.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is a confidence interval?",
+        "a": "A confidence interval is a range of values that is likely to contain the true population value at a stated confidence level, such as 95 percent.",
+        "explain": "It shows both the estimate and the uncertainty around it.",
+        "example": "An average order value of 500 with a 95 percent confidence interval of 480 to 520.",
+        "keywords": "confidence interval, uncertainty, estimate, 95 percent",
+        "tip": "Avoid saying there is a 95 percent chance the true value is in this specific interval; explain that the method captures the true value 95 percent of the time.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the Central Limit Theorem and why does it matter?",
+        "a": "The Central Limit Theorem states that the distribution of sample means approaches a normal distribution as the sample size grows, regardless of the original distribution.",
+        "explain": "It allows us to use normal-based methods such as confidence intervals and t-tests even when the data itself is not normal.",
+        "example": "Average daily spend from many random samples of customers forms a bell curve even if individual spend is skewed.",
+        "keywords": "central limit theorem, sampling distribution, normal, sample mean",
+        "tip": "Link it to why hypothesis tests work.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the assumptions of linear regression?",
+        "a": "The main assumptions are linearity, independence of errors, constant variance of errors (homoscedasticity), normally distributed errors and no severe multicollinearity.",
+        "explain": "Violating these assumptions can make coefficients and p-values unreliable.",
+        "example": "Plotting residuals against fitted values to check for constant variance.",
+        "keywords": "linear regression, assumptions, homoscedasticity, residuals",
+        "tip": "Mention how you would check each assumption using residual plots.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is multicollinearity and how do you detect it?",
+        "a": "Multicollinearity occurs when predictor variables are highly correlated with each other, making coefficient estimates unstable.",
+        "explain": "You can detect it using a correlation matrix or Variance Inflation Factor (VIF), where a VIF above about 5 to 10 is a concern.",
+        "example": "Using both house size in square feet and number of rooms, which move together, as predictors of price.",
+        "keywords": "multicollinearity, VIF, correlation, regression",
+        "tip": "Mention solutions: drop or combine variables, or use regularisation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is logistic regression and how do you interpret its output?",
+        "a": "Logistic regression predicts the probability of a binary outcome, and its coefficients show how each variable changes the log-odds of that outcome.",
+        "explain": "Exponentiating a coefficient gives the odds ratio, which is easier to interpret.",
+        "example": "Predicting whether a customer will churn (yes or no) from usage and tenure.",
+        "keywords": "logistic regression, binary, odds ratio, probability",
+        "tip": "Explain it in business terms using odds ratios.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are precision, recall and F1-score and when do you use each?",
+        "a": "Precision is the share of predicted positives that are correct, recall is the share of actual positives that are found, and F1 is the harmonic mean of the two.",
+        "explain": "Use precision when false positives are costly and recall when missing a positive is costly.",
+        "example": "For fraud detection, high recall is important so that fraud is not missed; for spam filtering, high precision avoids blocking real emails.",
+        "keywords": "precision, recall, F1, confusion matrix",
+        "tip": "Mention accuracy can be misleading on imbalanced data.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are the components of a time series?",
+        "a": "A time series typically has trend, seasonality, cyclical patterns and random noise.",
+        "explain": "Separating these components helps in understanding patterns and building better forecasts.",
+        "example": "Retail sales show a long-term upward trend, a festive-season spike each year and random daily variation.",
+        "keywords": "time series, trend, seasonality, noise, decomposition",
+        "tip": "Mention moving averages and decomposition as basic tools.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is RFM analysis?",
+        "a": "RFM analysis segments customers using Recency (how recently they bought), Frequency (how often they buy) and Monetary value (how much they spend).",
+        "explain": "It helps target marketing by identifying best, loyal, at-risk and lost customers.",
+        "example": "Customers with recent, frequent and high-value purchases are champions, while those who have not bought for months are at risk.",
+        "keywords": "RFM, segmentation, recency, frequency, monetary",
+        "tip": "Explain scoring each customer from 1 to 5 on the three dimensions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is K-means clustering and how do you choose K?",
+        "a": "K-means is an unsupervised algorithm that groups data into K clusters by assigning points to the nearest centroid and updating centroids until stable.",
+        "explain": "K can be chosen with the elbow method or silhouette score.",
+        "example": "Grouping customers into segments based on spend and visit frequency.",
+        "keywords": "K-means, clustering, elbow method, silhouette",
+        "tip": "Mention scaling features before clustering.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between ETL and ELT?",
+        "a": "In ETL data is transformed before loading into the destination, while in ELT raw data is loaded first and transformed inside the destination, such as a cloud data warehouse.",
+        "explain": "ELT takes advantage of the processing power of modern warehouses and keeps raw data available.",
+        "example": "Loading raw files into BigQuery or Snowflake and then transforming them with SQL.",
+        "keywords": "ETL, ELT, data pipeline, cloud warehouse",
+        "tip": "Say that ELT is common with modern cloud platforms.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are Slowly Changing Dimensions (SCD)?",
+        "a": "Slowly Changing Dimensions are techniques for handling changes in dimension attributes over time, such as overwriting the value (Type 1) or adding a new row to keep history (Type 2).",
+        "explain": "Type 2 preserves history so past reports still show the correct attribute at that time.",
+        "example": "When a customer moves city, Type 2 keeps the old record with its dates and adds a new one.",
+        "keywords": "SCD, Type 1, Type 2, history, dimension",
+        "tip": "Explain Type 1 and Type 2 with the customer address example.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you design a data model for analytics and BI?",
+        "a": "Identify business processes and questions, define the grain of the fact table, build a star schema with conformed dimensions and create consistent measures.",
+        "explain": "A good model makes reports fast, accurate and easy to understand.",
+        "example": "A sales model with one row per order line, linked to date, product, customer and store dimensions.",
+        "keywords": "data modelling, grain, star schema, conformed dimensions",
+        "tip": "Always mention defining the grain first.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you handle very large datasets in pandas?",
+        "a": "Load only the needed columns, use efficient data types, read data in chunks, filter early, and move to tools such as SQL, Dask or Spark when data no longer fits in memory.",
+        "explain": "Reducing memory use and processing in pieces keeps analysis fast and prevents crashes.",
+        "example": "pd.read_csv('big.csv', usecols=['date','sales'], dtype={'sales':'float32'}, chunksize=100000)",
+        "keywords": "pandas, large data, chunks, memory, Dask",
+        "tip": "Mention pushing heavy aggregation to the database.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is Simpson's Paradox?",
+        "a": "Simpson's Paradox is when a trend that appears in several separate groups reverses or disappears when the groups are combined.",
+        "explain": "It happens when a hidden variable affects group sizes, so aggregated data can mislead.",
+        "example": "A treatment looks better in each hospital separately but worse overall because of different patient mixes.",
+        "keywords": "Simpson's paradox, aggregation, confounding, segmentation",
+        "tip": "Use it to show why you segment data before concluding.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are selection bias and survivorship bias?",
+        "a": "Selection bias occurs when the sample is not representative of the population, and survivorship bias occurs when only the successful or remaining cases are analysed while failures are ignored.",
+        "explain": "Both can lead to overly optimistic or wrong conclusions.",
+        "example": "Analysing only current customers to learn why people buy ignores those who left.",
+        "keywords": "selection bias, survivorship bias, sampling, representativeness",
+        "tip": "Explain how you would check that your sample represents the full population.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you define a good metric or North Star metric?",
+        "a": "A good metric is clear, measurable, tied to business goals, actionable and hard to game, and a North Star metric captures the core value delivered to customers.",
+        "explain": "The right metric aligns teams, while the wrong one can drive harmful behaviour.",
+        "example": "For a streaming service, weekly hours watched may be the North Star metric.",
+        "keywords": "metric design, North Star, actionable, goals",
+        "tip": "Mention guardrail metrics that protect against unwanted side effects.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Revenue suddenly dropped 20 percent. How would you investigate?",
+        "a": "First validate that the data and tracking are correct, then break the drop down by time, region, product, channel and customer segment, check for external or internal changes, and form and test hypotheses.",
+        "explain": "A structured approach narrows down the cause quickly and avoids jumping to conclusions.",
+        "example": "Finding that the drop comes only from mobile users after an app release that broke checkout.",
+        "keywords": "root cause analysis, segmentation, validation, hypothesis",
+        "tip": "Start with data validation, then drill down from the top level to specific segments.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you ensure data quality in a reporting pipeline?",
+        "a": "Add validation checks for completeness, uniqueness, valid ranges and referential integrity, reconcile totals with the source, monitor for anomalies and set up alerts.",
+        "explain": "Automated checks catch problems before wrong numbers reach stakeholders.",
+        "example": "A daily check that row counts match the source and that no order has a negative amount.",
+        "keywords": "data quality, validation, reconciliation, monitoring",
+        "tip": "Mention reconciling dashboard totals with a trusted source.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you improve the performance of a slow Power BI report?",
+        "a": "Use a star schema, remove unused columns and tables, prefer measures over calculated columns, reduce visuals per page, optimise DAX and use incremental refresh or aggregations for large data.",
+        "explain": "A smaller, cleaner model and efficient DAX reduce load and render times.",
+        "example": "Removing unused high-cardinality columns reduced the model size and sped up the report.",
+        "keywords": "Power BI, performance, DAX, incremental refresh, model size",
+        "tip": "Mention using Performance Analyzer to find slow visuals.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is Row-Level Security (RLS)?",
+        "a": "Row-Level Security restricts which rows of data a user can see based on their role or identity.",
+        "explain": "It lets you publish one report to many users while each sees only their allowed data.",
+        "example": "A regional manager sees only the sales of their own region in the same dashboard.",
+        "keywords": "RLS, security, roles, access control",
+        "tip": "Mention defining roles with DAX filters and testing them using View as role.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do columnar storage and partitioning improve analytical performance?",
+        "a": "Columnar storage reads only the columns a query needs and compresses well, while partitioning splits large tables by a key such as date so queries scan only the relevant parts.",
+        "explain": "Both reduce the amount of data scanned, which makes large analytical queries faster and cheaper.",
+        "example": "Partitioning an events table by date so a query for last week scans only seven partitions.",
+        "keywords": "columnar storage, partitioning, data scanning, warehouse",
+        "tip": "Mention that filtering on the partition column is essential to benefit.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is bootstrapping in statistics?",
+        "a": "Bootstrapping is a resampling method where you repeatedly draw samples with replacement from your data to estimate the variability of a statistic.",
+        "explain": "It lets you build confidence intervals without strong assumptions about the distribution.",
+        "example": "Resampling order values 10,000 times to get a confidence interval for the median order value.",
+        "keywords": "bootstrapping, resampling, confidence interval, with replacement",
+        "tip": "Highlight that it is useful when the formula is complex or the data is not normal.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is marketing attribution and what are common models?",
+        "a": "Marketing attribution assigns credit for a conversion to the marketing touchpoints a customer interacted with, using models such as first-touch, last-touch, linear and time-decay.",
+        "explain": "The model chosen changes which channels appear most valuable.",
+        "example": "A customer clicks an ad, reads an email and then buys through a search click; last-touch gives all credit to search.",
+        "keywords": "attribution, first-touch, last-touch, multi-touch, channels",
+        "tip": "Mention that no model is perfect and incrementality tests help validate them.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you evaluate the accuracy of a forecast?",
+        "a": "Compare predictions with actual values using error metrics such as MAE, RMSE and MAPE, and validate on data the model has not seen.",
+        "explain": "MAPE gives error as a percentage, while RMSE penalises large errors more.",
+        "example": "A sales forecast with a MAPE of 8 percent is off by about 8 percent on average.",
+        "keywords": "forecast accuracy, MAE, RMSE, MAPE, validation",
+        "tip": "Mention comparing against a simple baseline such as last period's value.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you prioritise requests and align analysis with business goals?",
+        "a": "Clarify the business question and decision to be made, estimate impact and effort, agree on success metrics with stakeholders and focus on the work that drives the most value.",
+        "explain": "Analysts often receive many requests, so prioritisation ensures time goes to high-impact work.",
+        "example": "Choosing a churn analysis that affects millions in revenue over a low-value ad-hoc report.",
+        "keywords": "prioritisation, stakeholders, impact, business goals",
+        "tip": "Show that you ask why the data is needed, not just what is needed.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are data governance, data lineage and PII, and why do they matter?",
+        "a": "Data governance is the set of policies for managing data quality, access and compliance, data lineage tracks where data comes from and how it changes, and PII is personally identifiable information that must be protected.",
+        "explain": "Together they make data trustworthy, traceable and compliant with privacy regulations.",
+        "example": "Masking customer phone numbers and documenting the source of every dashboard metric.",
+        "keywords": "data governance, lineage, PII, compliance, privacy",
+        "tip": "Mention applying the principle of least privilege when sharing data.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1811 @@
+{
+  "role": "Flutter Developer",
+  "sets": {
+    "1": [
+      {
+        "q": "What is Flutter?",
+        "a": "Flutter is an open-source UI software development framework created by Google. It allows developers to build cross-platform applications for Android, iOS, web, desktop and embedded platforms using a single codebase. Flutter uses the Dart programming language and provides its own rendering engine and widget-based UI system.",
+        "explain": "Flutter helps developers create applications for multiple platforms using one codebase.",
+        "example": "A developer can create a shopping application in Flutter and use most of the same Dart code for both Android and iOS.",
+        "keywords": "Flutter, Google, cross-platform, Dart, widgets, UI framework",
+        "tip": "Mention cross-platform development, Dart and Flutter's widget-based architecture.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Dart, and why is it used in Flutter?",
+        "a": "Dart is an object-oriented, class-based programming language developed by Google. Flutter uses Dart because it supports fast compilation, asynchronous programming, null safety, object-oriented programming and efficient UI development. Dart provides Just-In-Time compilation during development and Ahead-Of-Time compilation for production builds.",
+        "explain": "Dart is the programming language used to write Flutter applications.",
+        "example": "void main() { print('Hello Flutter'); }",
+        "keywords": "Dart, programming language, JIT, AOT, null safety, asynchronous programming",
+        "tip": "Explain the difference between JIT and AOT compilation and why Dart suits Flutter development.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are widgets in Flutter?",
+        "a": "Widgets are the fundamental building blocks of Flutter applications. Almost everything visible in a Flutter application, including text, buttons, images, layouts and spacing, is represented by a widget. Widgets describe the configuration of the user interface and are composed together to create application screens.",
+        "explain": "Widgets are reusable components used to build Flutter user interfaces.",
+        "example": "Text('Welcome'), Icon(Icons.home), and ElevatedButton(onPressed: () {}, child: Text('Login')) are widgets.",
+        "keywords": "widgets, UI components, composition, reusable components, Flutter UI",
+        "tip": "Give examples of commonly used widgets such as Text, Container, Row and Column.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between StatelessWidget and StatefulWidget?",
+        "a": "StatelessWidget represents a widget whose configuration does not change during its lifetime. It does not maintain mutable state internally. StatefulWidget is used when a widget needs mutable state that can change during runtime. Its associated State object stores the state, and calling setState() requests a rebuild to reflect changes.",
+        "explain": "StatelessWidget is used for UI without changing internal state, while StatefulWidget manages changing UI state.",
+        "example": "class Welcome extends StatelessWidget { const Welcome({super.key}); @override Widget build(BuildContext context) => const Text('Hello'); }",
+        "keywords": "StatelessWidget, StatefulWidget, State, setState, UI updates",
+        "tip": "Explain that StatefulWidget itself is immutable; its associated State object holds mutable state.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the main() function in Flutter?",
+        "a": "The main() function is the entry point of a Dart application. In Flutter, it commonly calls runApp(), which attaches the given root widget to the screen and starts building the widget tree.",
+        "explain": "main() starts the Flutter application.",
+        "example": "void main() { runApp(const MyApp()); }",
+        "keywords": "main, runApp, entry point, root widget, application startup",
+        "tip": "Remember that runApp() receives the root widget of the application.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of runApp() in Flutter?",
+        "a": "runApp() takes a widget and makes it the root of the Flutter widget tree. Flutter inflates the widget configuration into the element tree and renders the resulting interface. It is generally called inside main() to start the application.",
+        "explain": "runApp() starts displaying the root widget of a Flutter application.",
+        "example": "runApp(const MaterialApp(home: Scaffold(body: Center(child: Text('Hello')))));",
+        "keywords": "runApp, root widget, widget tree, MaterialApp, application launch",
+        "tip": "Differentiate runApp() from main(): main() is the Dart entry point, while runApp() starts the Flutter UI.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the widget tree in Flutter?",
+        "a": "The widget tree is the hierarchical structure of widgets that describes the user interface. Parent widgets contain child widgets, allowing complex interfaces to be composed from smaller components. Flutter also maintains element and render-object trees to manage widget instances and layout and painting operations.",
+        "explain": "The widget tree represents how UI components are arranged and nested.",
+        "example": "MaterialApp → Scaffold → AppBar and Body → Column → Text and ElevatedButton.",
+        "keywords": "widget tree, hierarchy, parent, child, element tree, render tree",
+        "tip": "Explain the relationship between widget, element and render-object trees.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is MaterialApp in Flutter?",
+        "a": "MaterialApp is a convenience widget that configures an application using Material Design conventions. It provides features such as themes, navigation configuration, localization support, route handling and a home screen.",
+        "explain": "MaterialApp provides the basic application structure and Material Design configuration.",
+        "example": "MaterialApp(title: 'My App', theme: ThemeData(primarySwatch: Colors.blue), home: const HomePage())",
+        "keywords": "MaterialApp, Material Design, theme, navigation, home",
+        "tip": "Mention that MaterialApp is commonly used as the root widget of Material Design applications.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Scaffold in Flutter?",
+        "a": "Scaffold implements the basic visual layout structure of a Material Design screen. It provides standard areas for an AppBar, body, floating action button, drawer, bottom navigation bar and bottom sheet.",
+        "explain": "Scaffold provides the basic layout structure for an application screen.",
+        "example": "Scaffold(appBar: AppBar(title: const Text('Home')), body: const Center(child: Text('Welcome')))",
+        "keywords": "Scaffold, AppBar, body, drawer, floatingActionButton, layout",
+        "tip": "Explain the purpose of at least three Scaffold properties.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between hot reload and hot restart?",
+        "a": "Hot reload injects updated source code into the running Dart virtual machine and rebuilds affected widgets while generally preserving the existing application state. Hot restart restarts the Dart application and resets its in-memory state. Neither operation replaces a full native rebuild when native platform configuration or certain native code changes are involved.",
+        "explain": "Hot reload updates code quickly, while hot restart starts the Dart application again.",
+        "example": "Changing a Text widget's color can usually be checked with hot reload. Changing main() initialization or resetting application state may require hot restart.",
+        "keywords": "hot reload, hot restart, development, application state, Dart VM",
+        "tip": "Clearly explain that hot reload normally preserves state but hot restart resets it.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Row and Column?",
+        "a": "Row arranges its children horizontally along the main axis, while Column arranges its children vertically. Both support properties such as mainAxisAlignment, crossAxisAlignment, mainAxisSize and children.",
+        "explain": "Row places widgets side by side, while Column places widgets one below another.",
+        "example": "Row(children: [Icon(Icons.home), Text('Home')])",
+        "keywords": "Row, Column, horizontal layout, vertical layout, mainAxisAlignment",
+        "tip": "Mention the main axis and cross axis when explaining alignment.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the Container widget?",
+        "a": "Container is a convenience widget that combines common layout, painting, positioning and sizing capabilities. It can provide padding, margin, width, height, alignment, decoration, constraints and transformation. Internally, it composes other widgets to implement these features.",
+        "explain": "Container is used to create and customize rectangular UI areas.",
+        "example": "Container(width: 150, height: 100, padding: const EdgeInsets.all(10), color: Colors.blue, child: const Text('Flutter'))",
+        "keywords": "Container, padding, margin, decoration, width, height",
+        "tip": "Differentiate padding, margin and decoration with a small UI example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between padding and margin in Flutter?",
+        "a": "Padding is the space between a widget's content and its boundary. Margin is external spacing around a widget. Padding is generally implemented using Padding or Container padding, while external spacing can be implemented using Container margin or layout widgets.",
+        "explain": "Padding creates space inside a widget, while margin creates space outside it.",
+        "example": "Container(margin: const EdgeInsets.all(10), padding: const EdgeInsets.all(15), child: const Text('Hello'))",
+        "keywords": "padding, margin, spacing, EdgeInsets, layout",
+        "tip": "Use a box-model explanation to make the difference clear.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the Text widget?",
+        "a": "The Text widget displays a string of text in a Flutter application. Its TextStyle property controls font size, weight, color, letter spacing and decoration. Other properties control alignment, overflow, maximum lines, text direction and scaling.",
+        "explain": "Text displays information such as headings, labels and descriptions.",
+        "example": "const Text('Welcome', style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold))",
+        "keywords": "Text, TextStyle, fontSize, fontWeight, overflow, textAlign",
+        "tip": "Mention TextStyle and maxLines when discussing text customization.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between mainAxisAlignment and crossAxisAlignment?",
+        "a": "mainAxisAlignment controls how children are distributed along the primary direction of a Row or Column. crossAxisAlignment controls their positioning along the perpendicular direction. The main axis is horizontal for Row and vertical for Column.",
+        "explain": "Main-axis alignment controls the primary direction, while cross-axis alignment controls the perpendicular direction.",
+        "example": "Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.start, children: [Text('Name'), Text('Email')])",
+        "keywords": "mainAxisAlignment, crossAxisAlignment, Row, Column, alignment",
+        "tip": "Remember that the axes change direction depending on whether you use Row or Column.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between ListView and Column?",
+        "a": "Column lays out all its children vertically but does not provide scrolling by itself. ListView provides a scrollable list and can efficiently build children lazily through constructors such as ListView.builder. A large list should generally use a lazy list rather than creating every item at once.",
+        "explain": "Column arranges children vertically, while ListView supports scrolling through a list.",
+        "example": "ListView.builder(itemCount: 100, itemBuilder: (context, index) => ListTile(title: Text('Item $index')))",
+        "keywords": "ListView, Column, scrolling, ListView.builder, lazy loading",
+        "tip": "Explain why ListView.builder is preferable for large datasets.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the Image widget?",
+        "a": "The Image widget displays images from different sources, including assets, network URLs, memory and files. Flutter provides constructors such as Image.asset(), Image.network(), Image.memory() and Image.file(). Developers can also configure dimensions, fit, alignment and error handling.",
+        "explain": "Image displays pictures and graphics inside Flutter applications.",
+        "example": "Image.asset('assets/images/logo.png', width: 120, fit: BoxFit.contain)",
+        "keywords": "Image, Image.asset, Image.network, BoxFit, image loading",
+        "tip": "Explain the difference between asset images and network images.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are assets in Flutter?",
+        "a": "Assets are files bundled with an application, such as images, fonts, JSON files, icons and other static resources. They are declared in pubspec.yaml so Flutter can include them in the application bundle.",
+        "explain": "Assets are static files packaged with the Flutter application.",
+        "example": "flutter: assets: - assets/images/logo.png",
+        "keywords": "assets, pubspec.yaml, images, fonts, application bundle",
+        "tip": "Remember to maintain correct YAML indentation and run Flutter package commands after changing dependencies or asset configuration.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is pubspec.yaml in Flutter?",
+        "a": "pubspec.yaml is the main project configuration file for a Flutter and Dart project. It defines project metadata, dependencies, development dependencies, asset paths, fonts, SDK constraints and other package settings. Flutter and Dart use it to resolve and configure project packages.",
+        "explain": "pubspec.yaml manages project dependencies and resources.",
+        "example": "dependencies: flutter: sdk: flutter; http: ^1.2.0",
+        "keywords": "pubspec.yaml, dependencies, assets, SDK, package configuration",
+        "tip": "Be prepared to explain dependencies versus dev_dependencies.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is pub.dev?",
+        "a": "pub.dev is the official package repository for Dart and Flutter packages. Developers use it to discover libraries, inspect documentation, review package versions and install dependencies. Package quality, maintenance activity, compatibility and security should be evaluated before adding a dependency.",
+        "explain": "pub.dev is where developers find and use Dart and Flutter packages.",
+        "example": "Adding http: ^1.2.0 under dependencies allows the project to use the HTTP package after dependency resolution.",
+        "keywords": "pub.dev, Dart packages, Flutter packages, dependencies, package versions",
+        "tip": "Mention that package popularity alone does not guarantee quality or security.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is null safety in Dart?",
+        "a": "Null safety is a Dart language feature that helps prevent unintended null access. By default, variables cannot contain null unless their types are marked nullable using ?. The compiler checks nullability and requires developers to handle nullable values safely.",
+        "explain": "Null safety prevents many runtime errors caused by accessing null values.",
+        "example": "String name = 'Rahul'; String? middleName; print(middleName?.length);",
+        "keywords": "null safety, nullable types, non-nullable types, ?, null-aware operator",
+        "tip": "Explain the difference between String and String? with an example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between final and const in Dart?",
+        "a": "Both final and const prevent reassignment. A final variable is assigned only once and can receive its value at runtime. A const variable must have a compile-time constant value. Const objects are canonicalized, and const constructors can create compile-time constant instances when their arguments are constant.",
+        "explain": "final is assigned once, while const represents a compile-time constant.",
+        "example": "final currentTime = DateTime.now(); const appName = 'My Flutter App';",
+        "keywords": "final, const, immutability, compile-time constant, runtime value",
+        "tip": "Use DateTime.now() as an example of a value that cannot be const.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are variables and data types in Dart?",
+        "a": "Variables store data used by a Dart program. Common Dart types include int for integers, double for decimal numbers, String for text, bool for Boolean values, List for ordered collections, Set for unique elements and Map for key-value pairs. Dart also supports dynamic and Object types.",
+        "explain": "Variables store values, and data types describe what kind of values they contain.",
+        "example": "int age = 22; double salary = 25000.50; String city = 'Mumbai'; bool isActive = true;",
+        "keywords": "variables, int, double, String, bool, List, Set, Map",
+        "tip": "Give examples of both primitive-style types and collection types.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are functions in Dart?",
+        "a": "Functions are reusable blocks of code that perform specific operations. Dart functions can accept positional, optional and named parameters and can return values. They can also be represented using anonymous functions and arrow syntax.",
+        "explain": "Functions help organize code into reusable operations.",
+        "example": "int add(int a, int b) { return a + b; }",
+        "keywords": "functions, parameters, return type, named arguments, arrow functions",
+        "tip": "Practise writing functions with required and optional named parameters.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are classes and objects in Dart?",
+        "a": "A class is a blueprint that defines properties and methods. An object is an instance of a class. Dart supports constructors, inheritance, encapsulation, abstraction and polymorphism through its object-oriented programming model.",
+        "explain": "A class defines structure and behavior, while an object is an actual instance.",
+        "example": "class Student { String name; Student(this.name); void display() => print(name); }",
+        "keywords": "class, object, constructor, OOP, methods, properties",
+        "tip": "Use a Student or Employee class to demonstrate object creation.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are constructors in Dart?",
+        "a": "Constructors initialize objects when a class is instantiated. Dart supports generative constructors, named constructors, constant constructors and factory constructors. Constructors can use initializing formals, named parameters and initializer lists.",
+        "explain": "Constructors initialize an object's properties when it is created.",
+        "example": "class User { String name; User({required this.name}); }",
+        "keywords": "constructors, named constructors, factory, const constructor, initialization",
+        "tip": "Understand how required named parameters work in Dart constructors.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is inheritance in Dart?",
+        "a": "Inheritance allows one class to extend another class and reuse or specialize its behavior. Dart uses the extends keyword for class inheritance. A subclass can override inherited methods and access inherited members according to their visibility and library rules.",
+        "explain": "Inheritance allows a class to reuse and extend another class's functionality.",
+        "example": "class Animal { void eat() => print('Eating'); } class Dog extends Animal { void bark() => print('Barking'); }",
+        "keywords": "inheritance, extends, superclass, subclass, method overriding",
+        "tip": "Explain inheritance using a parent class and child class.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is encapsulation in Dart?",
+        "a": "Encapsulation is the practice of grouping data and related behavior inside a class while controlling access to implementation details. Dart uses library-level privacy: identifiers beginning with an underscore are private to their library. Getters and setters can expose controlled access to properties.",
+        "explain": "Encapsulation protects implementation details and controls how data is accessed.",
+        "example": "class Account { double _balance = 0; double get balance => _balance; void deposit(double amount) { if (amount > 0) _balance += amount; } }",
+        "keywords": "encapsulation, private members, getters, setters, data protection",
+        "tip": "Mention that Dart underscore privacy is library-level rather than traditional class-private access.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is polymorphism in Dart?",
+        "a": "Polymorphism allows different classes to provide different implementations of a shared interface or inherited method. It enables code to work with a common parent type while executing behavior specific to the actual object.",
+        "explain": "Polymorphism allows different objects to respond differently to the same method call.",
+        "example": "class Animal { void sound() {} } class Dog extends Animal { @override void sound() => print('Bark'); }",
+        "keywords": "polymorphism, overriding, inheritance, interfaces, abstraction",
+        "tip": "Explain method overriding and runtime polymorphism with an example.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are interfaces in Dart?",
+        "a": "Dart does not have a separate interface declaration keyword. Every class implicitly defines an interface containing its instance members. Another class can implement that interface using implements and must provide implementations for its required members.",
+        "explain": "A Dart class can act as a contract that other classes implement.",
+        "example": "abstract class Payment { void pay(double amount); } class UpiPayment implements Payment { @override void pay(double amount) => print('Paid $amount'); }",
+        "keywords": "interfaces, implements, abstract class, contract, abstraction",
+        "tip": "Mention that Dart uses implements rather than a dedicated interface keyword.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between extends, implements and with in Dart?",
+        "a": "extends establishes class inheritance and reuses a superclass implementation. implements requires a class to implement the interface contract of another type. with applies one or more mixins to reuse behavior without ordinary class inheritance.",
+        "explain": "extends inherits, implements fulfills a contract, and with adds mixin behavior.",
+        "example": "class Dog extends Animal {} class Service implements Repository {} class LoggerUser with Logger {}",
+        "keywords": "extends, implements, mixins, with, inheritance, code reuse",
+        "tip": "Prepare one short code example for each keyword.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are mixins in Dart?",
+        "a": "Mixins are a Dart feature for reusing methods and properties across multiple class hierarchies without requiring conventional inheritance. They are applied using the with keyword and can have constraints using on.",
+        "explain": "Mixins let multiple classes share reusable functionality.",
+        "example": "mixin Logger { void log(String message) => print(message); } class UserService with Logger {}",
+        "keywords": "mixins, with, reusable behavior, on constraint, Dart",
+        "tip": "Explain why mixins are useful when multiple unrelated classes need common behavior.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between List, Set and Map in Dart?",
+        "a": "List is an ordered collection that supports indexed access and can contain duplicate elements. Set stores unique elements without guaranteeing list-style indexed access. Map stores key-value pairs, where keys are unique.",
+        "explain": "List stores ordered items, Set stores unique items, and Map stores key-value pairs.",
+        "example": "List<int> numbers = [1, 2, 2]; Set<int> unique = {1, 2}; Map<String, int> marks = {'Math': 90};",
+        "keywords": "List, Set, Map, collections, duplicate values, key-value pairs",
+        "tip": "Explain which collection you would choose for a unique list of product IDs.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is async and await in Dart?",
+        "a": "async and await simplify asynchronous programming. An async function returns a Future, and await pauses the execution of that function until the awaited Future completes without blocking the entire Dart event loop. They are commonly used for API requests, file operations and database access.",
+        "explain": "async and await make asynchronous operations easier to write and understand.",
+        "example": "Future<String> fetchData() async { await Future.delayed(const Duration(seconds: 1)); return 'Data loaded'; }",
+        "keywords": "async, await, Future, asynchronous programming, event loop",
+        "tip": "Clarify that await suspends the current async function, not the entire application.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Future in Dart?",
+        "a": "A Future represents a result that may become available later or an asynchronous operation that will complete with a value or error. It can be handled using await, then(), catchError() and other Future APIs.",
+        "explain": "Future represents a value that will be available in the future.",
+        "example": "Future<int> getNumber() async => 10;",
+        "keywords": "Future, asynchronous result, await, then, error handling",
+        "tip": "Explain the difference between a synchronous return value and a Future.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Stream in Dart?",
+        "a": "A Stream represents a sequence of asynchronous events delivered over time. Streams are useful for continuous data such as location updates, socket messages, user input events and database changes. A stream can be listened to using listen() or consumed using await for.",
+        "explain": "A Stream delivers multiple asynchronous values over time.",
+        "example": "Stream<int> count() async* { for (int i = 1; i <= 3; i++) { yield i; } }",
+        "keywords": "Stream, asynchronous events, listen, async*, yield",
+        "tip": "Differentiate a Future, which completes once, from a Stream, which can emit multiple events.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is BuildContext in Flutter?",
+        "a": "BuildContext represents the location of a widget within the widget tree. It provides access to inherited information such as Theme, MediaQuery and Navigator. It should be used carefully because context is associated with a particular position in the widget tree and may no longer be valid after asynchronous operations.",
+        "explain": "BuildContext helps a widget access information and services available in its position in the widget tree.",
+        "example": "final theme = Theme.of(context); final size = MediaQuery.sizeOf(context);",
+        "keywords": "BuildContext, widget tree, Theme, MediaQuery, Navigator",
+        "tip": "Explain why using context after an await may require checking mounted.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is setState() in Flutter?",
+        "a": "setState() is a method available in the State class. It marks the associated element as needing a rebuild after updating state. Flutter schedules the widget's build method to run again. It should only be used for synchronous state updates and should not contain expensive operations.",
+        "explain": "setState() tells Flutter that a StatefulWidget's UI needs to update.",
+        "example": "setState(() { counter++; });",
+        "keywords": "setState, StatefulWidget, rebuild, state management, UI update",
+        "tip": "Mention that setState should contain only the state-changing logic.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of initState()?",
+        "a": "initState() is called exactly once when a State object is inserted into the widget tree. It is commonly used for initializing controllers, subscribing to services and preparing initial state. It must call super.initState(), and inherited widget dependencies should generally be accessed in didChangeDependencies() rather than initState().",
+        "explain": "initState() initializes a StatefulWidget before its first build.",
+        "example": "@override void initState() { super.initState(); controller = TextEditingController(); }",
+        "keywords": "initState, lifecycle, initialization, controllers, StatefulWidget",
+        "tip": "Mention that initState runs once for a State object's lifetime.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is dispose() in Flutter?",
+        "a": "dispose() is a lifecycle method used to release resources when a State object is permanently removed from the widget tree. Developers should dispose of controllers, animation objects, focus nodes and other owned resources to avoid leaks. It should call super.dispose() after cleaning up.",
+        "explain": "dispose() cleans up resources when a widget is removed permanently.",
+        "example": "@override void dispose() { controller.dispose(); super.dispose(); }",
+        "keywords": "dispose, lifecycle, memory management, controllers, resource cleanup",
+        "tip": "Always connect dispose() to the controllers initialized by the widget.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What are the basic lifecycle methods of a StatefulWidget?",
+        "a": "A StatefulWidget has an associated State object with lifecycle methods such as initState(), didChangeDependencies(), build(), didUpdateWidget(), deactivate() and dispose(). These methods allow initialization, dependency updates, rendering, configuration changes and resource cleanup.",
+        "explain": "The lifecycle methods manage a StatefulWidget from creation to removal.",
+        "example": "initState() initializes data, build() creates UI, and dispose() releases resources.",
+        "keywords": "StatefulWidget, lifecycle, initState, build, didUpdateWidget, dispose",
+        "tip": "Learn the execution order and purpose of the most important lifecycle methods.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Material Design and Cupertino widgets?",
+        "a": "Material widgets implement Google's Material Design visual conventions, while Cupertino widgets provide iOS-style interface components. Flutter supports both design systems, allowing developers to build platform-specific interfaces or use a consistent design across platforms.",
+        "explain": "Material widgets provide Android-style design, while Cupertino widgets provide iOS-style design.",
+        "example": "ElevatedButton is a Material component, while CupertinoButton is an iOS-style component.",
+        "keywords": "Material Design, Cupertino, Android UI, iOS UI, platform-specific design",
+        "tip": "Explain how you would select widgets based on the application's design requirements.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Navigator in Flutter?",
+        "a": "Navigator manages a stack of routes representing screens or pages in a Flutter application. Developers can use push() to navigate to another route, pop() to return to the previous route and other methods for route replacement and stack management.",
+        "explain": "Navigator helps users move between screens in a Flutter application.",
+        "example": "Navigator.push(context, MaterialPageRoute(builder: (_) => const DetailsPage()));",
+        "keywords": "Navigator, routes, push, pop, screen navigation, route stack",
+        "tip": "Explain how push() and pop() affect the navigation stack.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a TextField in Flutter?",
+        "a": "TextField is a widget that accepts user text input. It supports keyboard configuration, input decoration, validation integration, input formatters, focus management and controllers. A TextEditingController can be used to read, update and listen to the entered text.",
+        "explain": "TextField allows users to enter information such as names, email addresses and passwords.",
+        "example": "final controller = TextEditingController(); TextField(controller: controller, decoration: const InputDecoration(labelText: 'Email'));",
+        "keywords": "TextField, TextEditingController, input, keyboard, InputDecoration",
+        "tip": "Mention controller disposal and the difference between TextField and TextFormField.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between TextField and TextFormField?",
+        "a": "TextField is a basic text input widget. TextFormField integrates with Form and FormField, making it convenient to validate, save and reset form values. TextFormField is commonly preferred for forms requiring centralized validation.",
+        "explain": "TextField handles text input, while TextFormField provides additional form integration.",
+        "example": "TextFormField(validator: (value) => value == null || value.isEmpty ? 'Required' : null)",
+        "keywords": "TextField, TextFormField, Form, validator, form validation",
+        "tip": "Explain how FormState.validate() works with TextFormField.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the Expanded widget?",
+        "a": "Expanded is a Flexible widget configured with FlexFit.tight. It makes a child occupy the available remaining space along the main axis of a Row, Column or Flex, subject to the flex layout constraints.",
+        "explain": "Expanded makes a widget take up available space inside a flex layout.",
+        "example": "Row(children: [Expanded(child: Text('Long product name')), Icon(Icons.shopping_cart)])",
+        "keywords": "Expanded, Flexible, flex, Row, Column, layout constraints",
+        "tip": "Mention that Expanded is mainly used inside Row, Column or Flex.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Expanded and Flexible?",
+        "a": "Expanded forces its child to fill the allocated flex space using FlexFit.tight. Flexible uses FlexFit.loose by default, allowing its child to occupy less than the available allocated space. Both are used within flex layouts.",
+        "explain": "Expanded fills its allocated space, while Flexible allows its child to use less space.",
+        "example": "Row(children: [Flexible(child: Text('Description')), Expanded(child: Container(color: Colors.blue))])",
+        "keywords": "Expanded, Flexible, FlexFit.tight, FlexFit.loose, layout",
+        "tip": "Remember that Expanded is a specialized form of Flexible.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is SafeArea in Flutter?",
+        "a": "SafeArea is a widget that adds padding to avoid system intrusions such as display cutouts, status bars and navigation areas. It helps position application content within a region that is safe for interaction and visibility.",
+        "explain": "SafeArea prevents important content from appearing underneath system UI elements.",
+        "example": "Scaffold(body: SafeArea(child: HomeContent()))",
+        "keywords": "SafeArea, status bar, notch, system padding, responsive UI",
+        "tip": "Explain why SafeArea is useful when supporting different mobile devices.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is MediaQuery in Flutter?",
+        "a": "MediaQuery provides information about the surrounding media environment, including screen size, device pixel ratio, text scaling and system padding. It is useful for adapting UI based on available display information.",
+        "explain": "MediaQuery provides screen and display information for responsive UI development.",
+        "example": "final width = MediaQuery.sizeOf(context).width;",
+        "keywords": "MediaQuery, screen size, responsive design, device pixel ratio, text scaling",
+        "tip": "Mention MediaQuery.sizeOf(context) as a convenient way to access screen dimensions.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between debug mode and release mode?",
+        "a": "Debug mode is optimized for development and supports debugging features, assertions and development tooling. Release mode is optimized for deployment and performance, with development-only checks and debugging facilities removed or reduced. Profile mode is used to measure performance under conditions closer to release mode.",
+        "explain": "Debug mode helps developers test applications, while release mode prepares them for users.",
+        "example": "flutter run starts a debug build by default, while flutter run --release starts a release build.",
+        "keywords": "debug mode, release mode, profile mode, performance, deployment",
+        "tip": "Explain the purpose of all three Flutter build modes.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is Flutter CLI?",
+        "a": "Flutter CLI is the command-line interface used to create, run, test, analyze and build Flutter projects. It also manages devices, dependencies and development diagnostics.",
+        "explain": "Flutter CLI provides terminal commands to manage Flutter applications.",
+        "example": "flutter create my_app; flutter pub get; flutter run; flutter analyze; flutter test",
+        "keywords": "Flutter CLI, flutter create, flutter run, flutter test, flutter analyze",
+        "tip": "Practise the most common commands instead of only memorizing their names.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between hot reload and a full application rebuild?",
+        "a": "Hot reload updates Dart code in an existing running application and generally preserves state. A full rebuild regenerates application artifacts and may be required after changes to native Android or iOS configuration, native dependencies or build settings. The appropriate approach depends on the type of change.",
+        "explain": "Hot reload updates Dart UI code quickly, while a full rebuild applies broader project changes.",
+        "example": "Changing a widget's padding can use hot reload, while adding a native Android plugin may require a fresh build.",
+        "keywords": "hot reload, full rebuild, native configuration, Flutter development",
+        "tip": "Do not claim hot reload can apply every kind of code or configuration change.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a package in Flutter?",
+        "a": "A package is a reusable collection of Dart code and resources distributed for use in other projects. Packages can provide utilities, networking, state management, UI components and other features. Flutter plugins are a type of package that can also expose platform-specific functionality.",
+        "explain": "Packages allow developers to reuse existing functionality instead of writing everything themselves.",
+        "example": "The http package provides APIs for making HTTP requests.",
+        "keywords": "Flutter packages, Dart packages, pub.dev, reusable code, dependencies",
+        "tip": "Differentiate a regular Dart package from a Flutter plugin.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a Flutter plugin?",
+        "a": "A Flutter plugin is a package that exposes platform-specific functionality through a Dart API. It can communicate with native Android, iOS or other platform code using platform channels or other supported interoperability mechanisms.",
+        "explain": "Plugins connect Flutter applications with native device capabilities.",
+        "example": "A camera plugin can expose camera functionality to a Flutter application.",
+        "keywords": "Flutter plugin, native code, Android, iOS, platform channels",
+        "tip": "Use camera, geolocation or device sensors as practical examples.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between a Flutter application and a Flutter package?",
+        "a": "A Flutter application is a complete project intended to run as an app on supported platforms. A Flutter package is reusable functionality that can be added to another Flutter application or package. Applications contain platform-specific project configuration, while packages are primarily designed for reuse.",
+        "explain": "An application is a runnable product, while a package is reusable functionality.",
+        "example": "A shopping application is an app, while a reusable product-card library is a package.",
+        "keywords": "Flutter application, Flutter package, reusable library, project structure",
+        "tip": "Explain when you would extract common widgets into a separate package.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is responsive UI in Flutter?",
+        "a": "Responsive UI adapts to available screen dimensions and layout constraints. Flutter provides LayoutBuilder, MediaQuery, Flexible, Expanded and adaptive layout techniques to support different phone, tablet and desktop sizes.",
+        "explain": "Responsive UI makes an application usable on different screen sizes.",
+        "example": "A product screen can display one column on a phone and two columns on a tablet using LayoutBuilder.",
+        "keywords": "responsive UI, adaptive layout, LayoutBuilder, MediaQuery, screen sizes",
+        "tip": "Mention that responsive design should consider constraints and usability, not only screen width.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is a GestureDetector in Flutter?",
+        "a": "GestureDetector is a widget that detects user interactions such as taps, double taps, long presses, drags and other gestures. Developers attach callback functions to respond to those interactions.",
+        "explain": "GestureDetector allows widgets to respond to user touch gestures.",
+        "example": "GestureDetector(onTap: () => print('Tapped'), child: const Text('Click here'))",
+        "keywords": "GestureDetector, onTap, onLongPress, gestures, user interaction",
+        "tip": "Differentiate GestureDetector from InkWell, which provides Material ripple feedback.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of InkWell in Flutter?",
+        "a": "InkWell is a Material widget that responds to gestures and displays visual ink effects such as ripple feedback. It is commonly used to make cards, list items and other UI elements interactive. Its Material ancestor and clipping configuration affect how the splash is displayed.",
+        "explain": "InkWell makes UI elements clickable and displays a ripple effect.",
+        "example": "InkWell(onTap: () {}, child: const Padding(padding: EdgeInsets.all(16), child: Text('Open')))",
+        "keywords": "InkWell, ripple effect, Material, onTap, gestures",
+        "tip": "Mention the need for an appropriate Material ancestor for ink effects.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the DropdownButton widget?",
+        "a": "DropdownButton displays a menu of selectable options. It accepts a list of DropdownMenuItem widgets and uses a value and onChanged callback to manage selection. For newer designs, Flutter also provides DropdownMenu.",
+        "explain": "DropdownButton allows users to select one option from a list.",
+        "example": "DropdownButton<String>(value: selectedCity, items: ['Mumbai', 'Pune'].map((city) => DropdownMenuItem(value: city, child: Text(city))).toList(), onChanged: (value) { setState(() => selectedCity = value!); })",
+        "keywords": "DropdownButton, DropdownMenuItem, selection, onChanged, forms",
+        "tip": "Explain how selected values are updated using state.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the FloatingActionButton?",
+        "a": "FloatingActionButton is a Material widget that represents a prominent action on a screen. It is commonly placed in Scaffold's floatingActionButton property and responds to user interaction through its onPressed callback.",
+        "explain": "FloatingActionButton highlights an important action such as adding a new item.",
+        "example": "FloatingActionButton(onPressed: () {}, child: const Icon(Icons.add))",
+        "keywords": "FloatingActionButton, Scaffold, onPressed, primary action, Material Design",
+        "tip": "Give practical examples such as adding a task or creating a new record.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the purpose of the BottomNavigationBar?",
+        "a": "BottomNavigationBar provides a bottom navigation interface for switching between a small number of top-level application destinations. It uses items, currentIndex and onTap to display and update the selected destination. NavigationBar is also available for Material 3 designs.",
+        "explain": "BottomNavigationBar helps users switch between the main sections of an application.",
+        "example": "BottomNavigationBar(currentIndex: selectedIndex, onTap: (index) => setState(() => selectedIndex = index), items: const [BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'), BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile')])",
+        "keywords": "BottomNavigationBar, navigation, currentIndex, onTap, NavigationBar",
+        "tip": "Explain how you would preserve each tab's state when switching destinations.",
+        "difficulty": "Beginner"
+      },
+      {
+        "q": "What is the difference between Icon and Image in Flutter?",
+        "a": "Icon displays a glyph from an IconData font or supported icon source, while Image renders image content from assets, memory, network or files. Icons are generally appropriate for interface symbols, whereas images are suitable for photographs, illustrations and complex graphics.",
+        "explain": "Icon displays interface symbols, while Image displays graphical content.",
+        "example": "const Icon(Icons.favorite); Image.asset('assets/images/product.png');",
+        "keywords": "Icon, IconData, Image, assets, UI graphics",
+        "tip": "Discuss when an icon font is more efficient than using a separate image asset.",
+        "difficulty": "Beginner"
+      }
+    ],
+    "2": [
+      {
+        "q": "What is state management in Flutter, and why is it needed?",
+        "a": "State management is the process of managing application data that changes over time and ensuring the UI reflects those changes. Local state can be managed with setState, while shared or complex state can use solutions such as Provider, Riverpod, Bloc or Cubit. A suitable approach depends on application size, complexity, testing requirements and team conventions.",
+        "explain": "State management keeps application data and the displayed UI synchronized.",
+        "example": "In a shopping app, adding a product to the cart updates the cart count and total price across multiple screens.",
+        "keywords": "state management, setState, Provider, Riverpod, Bloc, Cubit",
+        "tip": "Explain the difference between local widget state and shared application state.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Provider in Flutter?",
+        "a": "Provider is a package commonly used for dependency injection and state management. It exposes objects to descendant widgets through the widget tree and supports ChangeNotifier-based reactive updates. Widgets can access provided objects using context.watch, context.read and related APIs.",
+        "explain": "Provider shares application data and services with widgets that need them.",
+        "example": "ChangeNotifierProvider(create: (_) => CounterProvider(), child: const MyApp())",
+        "keywords": "Provider, ChangeNotifier, dependency injection, context.watch, state management",
+        "tip": "Understand the difference between watch(), read() and select().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is ChangeNotifier?",
+        "a": "ChangeNotifier is a Flutter foundation class that provides a notification mechanism. A class can extend ChangeNotifier, update its internal data and call notifyListeners() to inform registered listeners that its state has changed. It is frequently used with Provider.",
+        "explain": "ChangeNotifier notifies listening widgets when application data changes.",
+        "example": "class Counter extends ChangeNotifier { int count = 0; void increment() { count++; notifyListeners(); } }",
+        "keywords": "ChangeNotifier, notifyListeners, listeners, Provider, reactive updates",
+        "tip": "Mention that unnecessary notifications can cause avoidable widget rebuilds.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Provider and Riverpod?",
+        "a": "Provider primarily exposes dependencies through the widget tree and BuildContext. Riverpod is a separate state-management and dependency-injection solution designed to provide compile-time-safe provider references, independent access to providers, better testing patterns and different provider types. Both support reactive state management, but their APIs and architecture differ.",
+        "explain": "Both manage shared state, but Riverpod offers a different and more flexible provider architecture.",
+        "example": "Provider commonly uses context.watch<Counter>(), while Riverpod commonly uses ref.watch(counterProvider).",
+        "keywords": "Provider, Riverpod, dependency injection, ref.watch, context.watch",
+        "tip": "Do not describe Riverpod as simply a newer version of Provider; explain the architectural differences.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is BLoC architecture in Flutter?",
+        "a": "BLoC stands for Business Logic Component. It separates business logic from the UI by receiving events or actions, processing them and exposing states to the presentation layer. The flutter_bloc package provides widgets such as BlocProvider, BlocBuilder, BlocListener and BlocConsumer to integrate BLoC or Cubit with Flutter.",
+        "explain": "BLoC separates business logic from the user interface using events and states.",
+        "example": "A login screen sends LoginSubmitted, the BLoC validates credentials and emits LoginLoading, LoginSuccess or LoginFailure.",
+        "keywords": "BLoC, events, states, flutter_bloc, business logic, separation of concerns",
+        "tip": "Explain the flow from UI event to BLoC processing to UI state.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between BLoC and Cubit?",
+        "a": "Cubit is a simpler state-management component that exposes methods which directly emit new states. BLoC uses events as inputs and emits states after processing those events. Both are supported by the flutter_bloc package and can use similar UI integration widgets.",
+        "explain": "Cubit updates state through methods, while BLoC processes events.",
+        "example": "Cubit: increment() => emit(state + 1). BLoC: IncrementEvent is received and processed to emit the next state.",
+        "keywords": "Cubit, BLoC, emit, events, states, flutter_bloc",
+        "tip": "Explain when Cubit is sufficient and when event-based BLoC is more suitable.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you make an API request in Flutter?",
+        "a": "API requests can be made using packages such as http or Dio. The application sends an HTTP request to a server, receives a response, checks its status code, parses the response body and updates the UI. Requests should include appropriate error handling, timeouts and secure authentication where required.",
+        "explain": "Flutter communicates with backend servers through HTTP requests.",
+        "example": "final response = await http.get(Uri.parse('https://api.example.com/users')); if (response.statusCode == 200) { final data = jsonDecode(response.body); }",
+        "keywords": "REST API, HTTP, Dio, http package, JSON, status code",
+        "tip": "Explain loading, success and error states rather than only showing the request code.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between the http package and Dio?",
+        "a": "The http package provides a relatively lightweight API for sending HTTP requests. Dio offers additional features such as interceptors, request cancellation, configurable timeouts, FormData uploads, custom adapters and more advanced request configuration. Both can be used for REST API integration.",
+        "explain": "http handles common HTTP operations, while Dio provides additional networking features.",
+        "example": "Dio can attach an authentication token through an interceptor before sending each request.",
+        "keywords": "http, Dio, interceptors, timeouts, cancellation, networking",
+        "tip": "Explain why interceptors are useful in applications with authentication.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you parse JSON responses in Flutter?",
+        "a": "Dart provides jsonDecode() from dart:convert to convert JSON strings into Dart objects such as Map and List. For maintainable applications, developers commonly create model classes with factory constructors that convert decoded maps into strongly typed objects.",
+        "explain": "JSON parsing converts server responses into Dart objects that the application can use.",
+        "example": "final data = jsonDecode(response.body) as Map<String, dynamic>; final name = data['name'] as String;",
+        "keywords": "JSON, jsonDecode, dart:convert, model class, serialization",
+        "tip": "Explain why model classes are safer and easier to maintain than repeatedly accessing raw maps.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create a model class for an API response?",
+        "a": "A model class represents structured data returned by an API. Developers define properties corresponding to the JSON fields and use a factory constructor or generated serialization code to create instances. Model classes improve type safety, readability and maintainability.",
+        "explain": "Model classes convert raw API data into structured Dart objects.",
+        "example": "class User { final int id; final String name; User({required this.id, required this.name}); factory User.fromJson(Map<String, dynamic> json) => User(id: json['id'] as int, name: json['name'] as String); }",
+        "keywords": "model class, fromJson, JSON serialization, type safety, factory constructor",
+        "tip": "Discuss nullable API fields and how you handle missing or incorrectly typed values.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is FutureBuilder in Flutter?",
+        "a": "FutureBuilder is a widget that builds its UI based on the latest snapshot of a Future. Its builder receives connection states, data and errors, allowing developers to display loading, success and failure interfaces. The Future should generally be obtained outside the build method to avoid restarting the asynchronous operation on every rebuild.",
+        "explain": "FutureBuilder automatically rebuilds its UI when a Future produces a result.",
+        "example": "FutureBuilder<List<User>>(future: usersFuture, builder: (context, snapshot) { if (snapshot.connectionState == ConnectionState.waiting) return const CircularProgressIndicator(); if (snapshot.hasError) return const Text('Failed to load'); return Text('${snapshot.data?.length ?? 0} users'); })",
+        "keywords": "FutureBuilder, Future, AsyncSnapshot, loading, error handling",
+        "tip": "Explain why creating a new Future directly inside build() can cause repeated requests.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is StreamBuilder in Flutter?",
+        "a": "StreamBuilder listens to a Stream and rebuilds its UI when new events arrive. It receives an AsyncSnapshot containing the current connection state, latest data and possible errors. It is useful for real-time updates such as chat messages and live notifications.",
+        "explain": "StreamBuilder updates the UI whenever a new stream event arrives.",
+        "example": "StreamBuilder<int>(stream: counterStream, builder: (context, snapshot) => Text('${snapshot.data ?? 0}'))",
+        "keywords": "StreamBuilder, Stream, AsyncSnapshot, real-time data, asynchronous UI",
+        "tip": "Explain stream subscription lifecycle and why the stream should not be recreated unnecessarily.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement form validation in Flutter?",
+        "a": "Flutter provides Form and TextFormField for validating user input. Each field can define a validator that returns an error message or null. A GlobalKey<FormState> allows the application to call validate() and save() on the form. Validation should also be performed by the backend for security and data integrity.",
+        "explain": "Form validation checks user input before allowing submission.",
+        "example": "final key = GlobalKey<FormState>(); Form(key: key, child: TextFormField(validator: (value) => value == null || value.isEmpty ? 'Enter your name' : null));",
+        "keywords": "Form, TextFormField, GlobalKey, validator, validation",
+        "tip": "Explain client-side validation and why server-side validation is still necessary.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement login functionality in Flutter?",
+        "a": "A login feature generally collects credentials, validates input, sends them securely to an authentication API, handles loading and error states, and stores authentication credentials securely when appropriate. After successful authentication, the application navigates to the authenticated area. Tokens should not be stored in plain, insecure preferences.",
+        "explain": "Login verifies user credentials and establishes an authenticated application session.",
+        "example": "Email and password are sent through an HTTPS POST request, and the server returns an access token that is stored using a secure-storage solution.",
+        "keywords": "authentication, login API, HTTPS, access token, secure storage, validation",
+        "tip": "Discuss token security, error handling and session expiration.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is SharedPreferences in Flutter?",
+        "a": "shared_preferences is a package that provides persistent storage for simple key-value data such as theme preferences, onboarding completion and small settings. It supports common primitive values and strings. It is not intended for storing sensitive authentication credentials or large structured datasets.",
+        "explain": "SharedPreferences stores simple application settings locally.",
+        "example": "final prefs = await SharedPreferences.getInstance(); await prefs.setBool('isDarkMode', true);",
+        "keywords": "SharedPreferences, local storage, key-value, preferences, persistence",
+        "tip": "Differentiate ordinary preferences from secure credential storage and databases.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is secure storage in Flutter?",
+        "a": "Secure storage refers to storing sensitive information using platform-protected mechanisms. Packages such as flutter_secure_storage provide access to Android Keystore-backed and iOS Keychain-backed storage. It is commonly used for authentication tokens and other sensitive credentials, subject to platform security limitations.",
+        "explain": "Secure storage protects sensitive information such as authentication tokens.",
+        "example": "await storage.write(key: 'access_token', value: token);",
+        "keywords": "flutter_secure_storage, Keychain, Keystore, authentication token, data security",
+        "tip": "Explain why sensitive tokens should not be stored in ordinary SharedPreferences.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you store data locally in a Flutter application?",
+        "a": "Local persistence can be implemented using shared_preferences for simple settings, SQLite for relational data, Hive or Isar for suitable local object storage, and secure storage for sensitive credentials. The choice depends on data structure, querying requirements, security and application complexity.",
+        "explain": "Flutter supports different local storage solutions depending on the type of data.",
+        "example": "Use SharedPreferences for a selected theme, SQLite for offline orders and secure storage for a login token.",
+        "keywords": "local database, SQLite, Hive, Isar, SharedPreferences, secure storage",
+        "tip": "Always connect the storage choice to a practical data requirement.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is SQLite, and how is it used in Flutter?",
+        "a": "SQLite is a lightweight relational database commonly used for local data persistence. Flutter applications can access it through packages such as sqflite. Developers create tables, insert records, query data, update records and delete records using SQL statements.",
+        "explain": "SQLite stores structured application data directly on the device.",
+        "example": "A notes application can save note IDs, titles and descriptions in a local SQLite table.",
+        "keywords": "SQLite, sqflite, SQL, local database, CRUD",
+        "tip": "Understand CRUD operations and the purpose of database tables and indexes.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Firebase in Flutter?",
+        "a": "Firebase is Google's application development platform that provides services such as Authentication, Cloud Firestore, Realtime Database, Cloud Storage, Cloud Messaging, Crashlytics and Analytics. Flutter applications integrate with these services using FlutterFire packages and the Firebase initialization process.",
+        "explain": "Firebase provides backend services that Flutter applications can integrate without building every backend component from scratch.",
+        "example": "Firebase Authentication can handle email login, while Cloud Firestore stores user profile information.",
+        "keywords": "Firebase, FlutterFire, Authentication, Firestore, Cloud Messaging, Crashlytics",
+        "tip": "Know the differences between Firestore and Realtime Database.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Firebase Authentication?",
+        "a": "Firebase Authentication is a service that provides user authentication through supported methods such as email and password, phone authentication and identity providers. It manages authentication sessions and returns user identity information and authentication tokens.",
+        "explain": "Firebase Authentication handles user sign-in and identity management.",
+        "example": "FirebaseAuth.instance.signInWithEmailAndPassword(email: email, password: password);",
+        "keywords": "Firebase Authentication, signInWithEmailAndPassword, user session, identity",
+        "tip": "Mention that authentication and authorization are different concepts.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Cloud Firestore and Realtime Database?",
+        "a": "Cloud Firestore is a document-oriented NoSQL database organized into collections and documents. Realtime Database stores data as a large JSON tree. Firestore offers richer querying and indexing capabilities, while Realtime Database provides low-latency synchronization for suitable real-time use cases. Pricing and scaling characteristics should be evaluated for the application.",
+        "explain": "Both store cloud data, but they use different data models and querying capabilities.",
+        "example": "Firestore can store an orders collection with individual order documents, while Realtime Database can store live presence information.",
+        "keywords": "Cloud Firestore, Realtime Database, NoSQL, documents, JSON tree",
+        "tip": "Explain their data structures and choose based on an actual application requirement.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement image picking in Flutter?",
+        "a": "Image picking is commonly implemented with the image_picker package. The application requests an image from the gallery or camera, receives an XFile and then displays, uploads or processes the selected file. Platform permissions and configuration must be handled appropriately.",
+        "explain": "Image picking allows users to select or capture pictures.",
+        "example": "final picker = ImagePicker(); final image = await picker.pickImage(source: ImageSource.gallery);",
+        "keywords": "image_picker, XFile, gallery, camera, image upload",
+        "tip": "Discuss permission handling, cancellation and file-size validation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you upload an image to a server from Flutter?",
+        "a": "An image can be uploaded using a multipart/form-data HTTP request. The application selects the image, creates a multipart request or FormData object, attaches the file and sends it to an API endpoint. The server should validate file type, size and content before storing it.",
+        "explain": "Image uploading sends a selected image file from the device to a backend server.",
+        "example": "With Dio, create FormData.fromMap({'image': await MultipartFile.fromFile(image.path)}) and send it using post().",
+        "keywords": "multipart upload, Dio, FormData, MultipartFile, image_picker",
+        "tip": "Mention upload progress, validation and handling network interruptions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is navigation using named routes?",
+        "a": "Named routes identify application destinations using route names. They can be registered through MaterialApp routes or another supported routing configuration and accessed using Navigator.pushNamed(). For larger applications, packages such as go_router provide declarative routing and deep-link support.",
+        "explain": "Named routes navigate to screens using predefined route identifiers.",
+        "example": "Navigator.pushNamed(context, '/profile');",
+        "keywords": "named routes, Navigator, pushNamed, routing, go_router",
+        "tip": "Explain route registration and how arguments can be passed between screens.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is go_router in Flutter?",
+        "a": "go_router is a declarative routing package for Flutter. It supports URL-based routing, nested routes, redirection, route parameters, query parameters, deep links and navigation across supported platforms. It is useful for applications with more complex navigation requirements.",
+        "explain": "go_router simplifies application navigation and deep-link handling.",
+        "example": "GoRoute(path: '/profile/:id', builder: (context, state) => ProfilePage(id: state.pathParameters['id']!))",
+        "keywords": "go_router, declarative routing, deep linking, redirect, nested routes",
+        "tip": "Prepare an example of protected routes that redirect unauthenticated users to login.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are keys in Flutter?",
+        "a": "Keys identify widgets, elements or specific stateful instances during reconciliation. They help Flutter determine whether an existing element can be reused or whether a new element should be created. Common types include ValueKey, ObjectKey, UniqueKey and GlobalKey.",
+        "explain": "Keys help Flutter preserve or identify the correct widget state when the widget tree changes.",
+        "example": "ListTile(key: ValueKey(product.id), title: Text(product.name))",
+        "keywords": "Key, ValueKey, ObjectKey, UniqueKey, GlobalKey, reconciliation",
+        "tip": "Explain why stable keys are important when reordering dynamic list items.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between GlobalKey and LocalKey?",
+        "a": "LocalKey identifies a widget among siblings within the same parent and includes keys such as ValueKey and ObjectKey. GlobalKey provides identity that can be accessed across the widget tree and can expose a widget's associated State or BuildContext. GlobalKeys should be used sparingly because they have additional lifecycle and performance implications.",
+        "explain": "LocalKey identifies widgets among siblings, while GlobalKey can identify a widget globally in the tree.",
+        "example": "GlobalKey<FormState> formKey = GlobalKey<FormState>();",
+        "keywords": "GlobalKey, LocalKey, ValueKey, FormState, widget identity",
+        "tip": "Use form validation as a practical GlobalKey example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is LayoutBuilder in Flutter?",
+        "a": "LayoutBuilder provides a builder that receives the constraints imposed by its parent. It allows developers to create layouts based on the available width and height rather than relying only on the overall device screen size.",
+        "explain": "LayoutBuilder adapts UI according to the space available from its parent.",
+        "example": "LayoutBuilder(builder: (context, constraints) => constraints.maxWidth > 600 ? const TabletLayout() : const MobileLayout())",
+        "keywords": "LayoutBuilder, BoxConstraints, responsive design, adaptive layout",
+        "tip": "Differentiate parent constraints from MediaQuery screen dimensions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you prevent a RenderFlex overflow error?",
+        "a": "A RenderFlex overflow occurs when Row or Column children require more space than the available constraints allow. It can be resolved by using Expanded or Flexible, wrapping content in a scrollable widget when appropriate, reducing fixed dimensions, using text overflow handling or adapting the layout to available constraints.",
+        "explain": "A RenderFlex overflow happens when widgets do not fit inside their available layout space.",
+        "example": "Row(children: [Expanded(child: Text(longText, overflow: TextOverflow.ellipsis)), const Icon(Icons.more_vert)])",
+        "keywords": "RenderFlex overflow, Expanded, Flexible, SingleChildScrollView, constraints",
+        "tip": "Explain the actual cause before suggesting a fix; avoid wrapping everything in scrolling widgets.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is SingleChildScrollView?",
+        "a": "SingleChildScrollView provides scrolling for a single child widget that may be larger than the available viewport. It is useful for forms and small content layouts but is not ideal for large lists because it generally lays out its child rather than lazily building individual items.",
+        "explain": "SingleChildScrollView allows oversized content to scroll.",
+        "example": "SingleChildScrollView(child: Column(children: [TextField(), TextField(), ElevatedButton(onPressed: () {}, child: Text('Submit'))]))",
+        "keywords": "SingleChildScrollView, scrolling, viewport, Column, forms",
+        "tip": "Differentiate SingleChildScrollView from ListView.builder for large datasets.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is CustomScrollView in Flutter?",
+        "a": "CustomScrollView combines multiple scrollable slivers into one scrollable viewport. It allows advanced layouts using components such as SliverAppBar, SliverList, SliverGrid and SliverToBoxAdapter.",
+        "explain": "CustomScrollView creates flexible scrolling screens using multiple sliver widgets.",
+        "example": "CustomScrollView(slivers: [SliverAppBar(title: Text('Products')), SliverList(delegate: SliverChildBuilderDelegate((context, index) => ListTile(title: Text('Item $index')), childCount: 20))])",
+        "keywords": "CustomScrollView, slivers, SliverAppBar, SliverList, scrolling",
+        "tip": "Explain when a screen needs multiple coordinated scrolling sections.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are animations in Flutter?",
+        "a": "Flutter animations create visual transitions and movement using animation-related classes and widgets. Implicit animations automatically animate property changes, while explicit animations provide direct control through AnimationController, Animation and Tween. Animations can improve feedback and user experience when used appropriately.",
+        "explain": "Animations add smooth movement and transitions to application interfaces.",
+        "example": "AnimatedContainer(duration: const Duration(milliseconds: 300), width: expanded ? 200 : 100, height: 100, color: Colors.blue)",
+        "keywords": "Flutter animations, AnimatedContainer, Tween, AnimationController, transitions",
+        "tip": "Differentiate implicit and explicit animations.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is AnimationController?",
+        "a": "AnimationController manages an animation's progress over a specified duration. It produces values, usually between 0.0 and 1.0, and supports methods such as forward(), reverse(), repeat() and stop(). It requires a TickerProvider and must be disposed of when no longer needed.",
+        "explain": "AnimationController controls the progress and timing of an animation.",
+        "example": "AnimationController(vsync: this, duration: const Duration(seconds: 1))",
+        "keywords": "AnimationController, TickerProvider, vsync, duration, animation",
+        "tip": "Mention SingleTickerProviderStateMixin and controller disposal.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Hero animation in Flutter?",
+        "a": "Hero animation creates a shared-element transition between two routes. Widgets on both routes use the same Hero tag, allowing Flutter to animate the matching element between their positions and sizes during navigation.",
+        "explain": "Hero animation smoothly transitions a shared widget between two screens.",
+        "example": "Hero(tag: 'product-1', child: Image.network(imageUrl))",
+        "keywords": "Hero, shared element, route transition, tag, navigation animation",
+        "tip": "Explain why matching Hero tags are important on both screens.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of the Form widget?",
+        "a": "Form groups related FormField widgets and provides centralized form operations such as validation, saving and resetting. A GlobalKey<FormState> is commonly used to access the FormState and execute these operations.",
+        "explain": "Form manages multiple input fields as one validated form.",
+        "example": "if (formKey.currentState!.validate()) { formKey.currentState!.save(); }",
+        "keywords": "Form, FormState, GlobalKey, validation, save, reset",
+        "tip": "Be prepared to explain validate(), save() and reset().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle exceptions in Dart?",
+        "a": "Dart provides try, catch, on, finally and throw for exception handling. Developers can catch specific exception types, handle unexpected failures and ensure cleanup logic runs through finally. Asynchronous operations should also handle Future errors properly.",
+        "explain": "Exception handling prevents failures from terminating normal application workflows unexpectedly.",
+        "example": "try { final result = await fetchData(); } on TimeoutException { print('Request timed out'); } catch (e) { print('Unexpected error: $e'); }",
+        "keywords": "try, catch, on, finally, throw, exception handling",
+        "tip": "Use specific error handling and avoid silently swallowing exceptions.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of the mounted property?",
+        "a": "mounted indicates whether a State object is currently associated with an active element in the widget tree. Before calling setState after an asynchronous operation, developers should verify that the State is still mounted to avoid updating a disposed widget.",
+        "explain": "mounted helps prevent UI updates after a widget has been removed.",
+        "example": "final data = await fetchData(); if (!mounted) return; setState(() => result = data);",
+        "keywords": "mounted, State, async, setState, widget lifecycle",
+        "tip": "Use a network request followed by navigation away from the screen as an example.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between Future.wait() and sequential await?",
+        "a": "Sequential await waits for one asynchronous operation to complete before starting the next operation when each call is made after the previous await. Future.wait() waits for multiple already-created Futures together and returns their results when they complete successfully. Its default behavior propagates an error if one of the Futures fails.",
+        "explain": "Future.wait() runs independent asynchronous operations concurrently instead of waiting for each one in sequence.",
+        "example": "final results = await Future.wait([fetchProfile(), fetchOrders(), fetchNotifications()]);",
+        "keywords": "Future.wait, concurrency, async, await, parallel operations",
+        "tip": "Mention that concurrent requests are appropriate only when the operations are independent.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement pagination in Flutter?",
+        "a": "Pagination loads data in smaller pages instead of fetching an entire dataset at once. The application tracks the current page or cursor, detects when the user approaches the end of a list, requests the next page and appends the results. It should prevent duplicate requests and handle loading and end-of-list states.",
+        "explain": "Pagination loads large datasets gradually to improve performance and usability.",
+        "example": "A product screen loads 20 items initially and requests another 20 when the user scrolls near the bottom.",
+        "keywords": "pagination, infinite scrolling, page number, cursor, ScrollController, API",
+        "tip": "Discuss duplicate request prevention and how to identify the last page.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a ScrollController?",
+        "a": "ScrollController controls and observes the scroll position of a scrollable widget. It provides access to scroll metrics and supports methods such as jumpTo() and animateTo(). It can also help implement infinite scrolling by monitoring how close the user is to the bottom.",
+        "explain": "ScrollController lets developers monitor and programmatically control scrolling.",
+        "example": "controller.animateTo(0, duration: const Duration(milliseconds: 300), curve: Curves.easeOut);",
+        "keywords": "ScrollController, scroll position, animateTo, jumpTo, pagination",
+        "tip": "Remember to remove listeners and dispose of owned controllers.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement pull-to-refresh in Flutter?",
+        "a": "RefreshIndicator provides a pull-to-refresh interaction for a vertical scrollable child. Its onRefresh callback returns a Future that completes when refreshing is finished. The callback should fetch fresh data and update the application's state.",
+        "explain": "Pull-to-refresh lets users manually reload screen data by dragging downward.",
+        "example": "RefreshIndicator(onRefresh: fetchLatestProducts, child: ListView.builder(itemCount: products.length, itemBuilder: buildProduct))",
+        "keywords": "RefreshIndicator, onRefresh, API refresh, ListView, asynchronous operations",
+        "tip": "Explain why the refresh callback must return a Future.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is dependency injection in Flutter?",
+        "a": "Dependency injection is a software design technique in which a class receives the services or objects it depends on rather than constructing them internally. It improves modularity, testing and maintainability. Packages such as Provider and get_it can help manage dependencies.",
+        "explain": "Dependency injection provides required objects from outside a class.",
+        "example": "A ProductRepository receives an ApiClient through its constructor instead of creating a new ApiClient internally.",
+        "keywords": "dependency injection, Provider, get_it, repository, loose coupling",
+        "tip": "Use constructor injection to explain how you would mock a service during unit testing.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the repository pattern in Flutter?",
+        "a": "The repository pattern separates data access from business and presentation logic. A repository provides a consistent interface for retrieving and modifying data while hiding whether the data comes from a remote API, local database or cache.",
+        "explain": "The repository pattern keeps data-fetching logic separate from the UI.",
+        "example": "ProductRepository exposes getProducts(), while its implementation combines an API service and a local database.",
+        "keywords": "repository pattern, data layer, API, database, separation of concerns",
+        "tip": "Explain how a repository makes it easier to replace or mock a data source.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is clean architecture in Flutter?",
+        "a": "Clean Architecture separates an application into layers with clearly defined responsibilities and dependency boundaries. A common approach includes presentation, domain and data layers. The domain layer contains business entities and use cases, while the data layer implements repositories and external data sources.",
+        "explain": "Clean Architecture organizes code so UI, business logic and data access remain independent.",
+        "example": "LoginPage → LoginCubit → LoginUseCase → AuthRepository → AuthRemoteDataSource.",
+        "keywords": "Clean Architecture, presentation, domain, data, use cases, repository",
+        "tip": "Explain dependency direction and why business logic should not depend directly on Flutter widgets.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between unit testing and widget testing in Flutter?",
+        "a": "Unit testing verifies individual functions, classes or business logic without rendering a complete widget interface. Widget testing builds widgets in a test environment and checks their appearance and behavior through interactions. Flutter also supports integration testing for end-to-end application flows.",
+        "explain": "Unit tests check isolated logic, while widget tests check UI components and interactions.",
+        "example": "A unit test checks a cart total calculation, while a widget test taps an Add to Cart button and verifies the displayed count.",
+        "keywords": "unit testing, widget testing, integration testing, flutter_test, test coverage",
+        "tip": "Give a practical example of what you would test at each level.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you write a widget test in Flutter?",
+        "a": "Widget tests use flutter_test and WidgetTester to build widgets, simulate user interactions and verify expected UI output. Common methods include pumpWidget(), tap(), enterText(), pump() and expect(). Tests should isolate external dependencies when necessary.",
+        "explain": "Widget tests automatically check whether UI components behave as expected.",
+        "example": "testWidgets('shows title', (tester) async { await tester.pumpWidget(const MaterialApp(home: Text('Welcome'))); expect(find.text('Welcome'), findsOneWidget); });",
+        "keywords": "flutter_test, testWidgets, WidgetTester, pumpWidget, find, expect",
+        "tip": "Understand the difference between pump(), pumpAndSettle() and pumpWidget().",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is Flutter DevTools?",
+        "a": "Flutter DevTools is a collection of development and debugging tools for Flutter and Dart applications. It includes performance inspection, memory analysis, widget inspection, CPU profiling, network inspection in supported configurations and logging tools.",
+        "explain": "Flutter DevTools helps developers inspect, debug and optimize applications.",
+        "example": "Use the Flutter Inspector to understand widget layout and the Performance view to investigate slow frames.",
+        "keywords": "Flutter DevTools, Inspector, memory profiler, CPU profiler, performance",
+        "tip": "Mention one tool you would use for layout debugging and another for memory analysis.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the Flutter Inspector?",
+        "a": "Flutter Inspector is a DevTools feature that visualizes the widget tree and helps developers inspect widget properties, layout constraints and rendering behavior. It can help diagnose unexpected padding, alignment and layout issues.",
+        "explain": "Flutter Inspector helps developers understand how widgets are structured and displayed.",
+        "example": "Use Select Widget Mode to inspect a button that appears incorrectly positioned.",
+        "keywords": "Flutter Inspector, widget tree, layout constraints, debugging, DevTools",
+        "tip": "Explain how the inspector helps identify the parent responsible for a layout issue.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you improve Flutter application performance?",
+        "a": "Performance can be improved by minimizing unnecessary rebuilds, using lazy lists, reducing expensive build operations, optimizing image sizes, avoiding excessive synchronous work, managing resources correctly and profiling in profile mode. Efficient state management and appropriate widget composition also help.",
+        "explain": "Performance optimization makes Flutter applications smoother and more responsive.",
+        "example": "Use ListView.builder for a large product catalog instead of building hundreds of list items eagerly.",
+        "keywords": "performance, lazy loading, rebuilds, profiling, image optimization, DevTools",
+        "tip": "Explain how you would measure a performance issue before changing the code.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is const optimization in Flutter?",
+        "a": "Using const constructors for widgets with compile-time constant configuration allows Flutter to reuse canonicalized widget instances and can reduce unnecessary widget allocations. It is a useful optimization for immutable UI components, although it does not replace proper performance profiling.",
+        "explain": "const widgets can reduce unnecessary object creation.",
+        "example": "const SizedBox(height: 16); const Text('Welcome');",
+        "keywords": "const constructor, immutable widgets, widget allocation, optimization",
+        "tip": "Mention that const is useful where values are compile-time constant.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle network errors in Flutter?",
+        "a": "Network errors should be handled at the networking or repository layer and translated into meaningful application states. Developers should distinguish timeouts, connectivity problems, HTTP errors, authentication failures and unexpected response formats. The UI should show appropriate feedback and provide retry options when useful.",
+        "explain": "Network error handling helps applications respond gracefully when API requests fail.",
+        "example": "If an API returns HTTP 401, refresh the session or redirect to login rather than displaying a generic server error.",
+        "keywords": "network errors, timeout, HTTP status, DioException, retry, error states",
+        "tip": "Discuss user-friendly error messages and logging without exposing sensitive information.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is an interceptor in Dio?",
+        "a": "A Dio interceptor can inspect or modify requests, responses and errors before they are passed to the application. Interceptors are commonly used for authentication headers, request logging, token refresh and centralized error handling.",
+        "explain": "Interceptors allow developers to manage common networking behavior in one place.",
+        "example": "dio.interceptors.add(InterceptorsWrapper(onRequest: (options, handler) { options.headers['Authorization'] = 'Bearer $token'; handler.next(options); }));",
+        "keywords": "Dio, interceptors, Authorization header, token refresh, request middleware",
+        "tip": "Explain how to avoid infinite retry loops during token refresh.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement dark mode in Flutter?",
+        "a": "Dark mode can be implemented using ThemeData.light() and ThemeData.dark(), configured through MaterialApp's theme and darkTheme properties. The themeMode property controls whether the app uses light, dark or system appearance. A state-management solution can persist the user's preference.",
+        "explain": "Dark mode changes application colors and styling according to user preference or system settings.",
+        "example": "MaterialApp(theme: ThemeData.light(), darkTheme: ThemeData.dark(), themeMode: ThemeMode.system)",
+        "keywords": "dark mode, ThemeData, themeMode, ThemeMode.system, SharedPreferences",
+        "tip": "Mention centralized theme management instead of hardcoding colors in individual widgets.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is localization in Flutter?",
+        "a": "Localization adapts an application's language and regional content for different users. Flutter supports localization through packages such as flutter_localizations and generated localization resources. Developers define translations and configure supported locales and delegates.",
+        "explain": "Localization allows an application to display content in different languages and regional formats.",
+        "example": "A shopping app can display English, Hindi and Marathi translations using generated localization classes.",
+        "keywords": "localization, internationalization, locales, flutter_localizations, ARB files",
+        "tip": "Explain the difference between internationalization and localization.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement push notifications in Flutter?",
+        "a": "Push notifications are commonly implemented using Firebase Cloud Messaging. The application initializes Firebase, requests notification permission where required, obtains an FCM token, handles foreground and background messages and configures notification presentation. Backend services can send notifications to registered devices or topics.",
+        "explain": "Push notifications deliver messages from a server to users' devices.",
+        "example": "A delivery app sends an FCM notification when an order changes to Out for Delivery.",
+        "keywords": "FCM, Firebase Cloud Messaging, notification permission, device token, background messages",
+        "tip": "Discuss foreground, background and terminated application notification behavior.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is deep linking in Flutter?",
+        "a": "Deep linking allows an external URL or application link to open a specific location inside an application. Flutter supports platform deep-link configuration and routing packages such as go_router. Developers must configure Android App Links or iOS Universal Links when verified web-to-app linking is required.",
+        "explain": "Deep linking opens a specific application screen directly from a link.",
+        "example": "A URL such as https://example.com/products/25 opens the product details screen for product 25.",
+        "keywords": "deep linking, App Links, Universal Links, URL routing, go_router",
+        "tip": "Mention platform configuration and authentication checks for protected deep links.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a MethodChannel in Flutter?",
+        "a": "MethodChannel is a platform-channel mechanism that allows Dart code to invoke methods implemented in native platform code such as Kotlin or Swift. It enables Flutter applications to access native functionality that is not directly exposed by existing plugins.",
+        "explain": "MethodChannel connects Flutter code with native Android or iOS functionality.",
+        "example": "Dart invokes a method named getBatteryLevel, and Android implements that method using Kotlin.",
+        "keywords": "MethodChannel, platform channels, Kotlin, Swift, native integration",
+        "tip": "Explain how method names and argument data must match between Dart and native code.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between MethodChannel and EventChannel?",
+        "a": "MethodChannel supports request-response communication between Dart and native code. EventChannel supports receiving a stream of events from the platform, making it suitable for continuous updates such as sensor readings or connectivity changes.",
+        "explain": "MethodChannel handles method calls, while EventChannel delivers continuous event streams.",
+        "example": "Use MethodChannel to retrieve the battery level once and EventChannel to receive ongoing accelerometer updates.",
+        "keywords": "MethodChannel, EventChannel, platform channels, asynchronous communication, native code",
+        "tip": "Connect each channel type to an appropriate native feature.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you configure Android permissions in Flutter?",
+        "a": "Android permissions are declared in the Android manifest, usually at android/app/src/main/AndroidManifest.xml. Some permissions also require runtime permission requests depending on the Android version and permission type. Flutter packages may provide helper APIs, but developers remain responsible for correct platform configuration.",
+        "explain": "Android permissions allow an application to request access to protected device capabilities.",
+        "example": "A camera application declares the required camera permission and requests it at runtime where applicable.",
+        "keywords": "AndroidManifest.xml, permissions, runtime permission, camera, location",
+        "tip": "Explain the difference between manifest declaration and runtime permission approval.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you manage different environments in Flutter?",
+        "a": "Different environments such as development, staging and production can be configured using Dart defines, build flavors, environment-specific configuration files and separate backend endpoints. Android product flavors and iOS schemes can be used to generate different native application variants.",
+        "explain": "Environment management allows the same application codebase to connect to different backend systems and configurations.",
+        "example": "flutter run --dart-define=API_BASE_URL=https://staging.example.com",
+        "keywords": "dev, staging, production, flavors, Dart defines, environment configuration",
+        "tip": "Explain how you prevent production credentials and endpoints from being exposed in development builds.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What are Android and iOS build flavors in Flutter?",
+        "a": "Build flavors allow developers to generate different application variants from one codebase. Android commonly uses product flavors, while iOS uses schemes and build configurations. Flavors can control app IDs, names, icons, environment variables and service configurations.",
+        "explain": "Flavors create different versions of the same app for development, testing and production.",
+        "example": "A project can produce MyApp Dev, MyApp Staging and MyApp Production builds with different API endpoints.",
+        "keywords": "Flutter flavors, productFlavors, iOS schemes, build variants, application IDs",
+        "tip": "Mention how flavors help teams test without accidentally connecting to production services.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is a custom widget in Flutter?",
+        "a": "A custom widget is a developer-created widget that encapsulates reusable UI or behavior. It can be implemented using StatelessWidget or StatefulWidget and helps keep screens modular, consistent and easier to maintain.",
+        "explain": "Custom widgets allow developers to reuse application-specific UI components.",
+        "example": "A reusable PrimaryButton widget can accept a label, loading state and onPressed callback.",
+        "keywords": "custom widget, reusable components, StatelessWidget, StatefulWidget, modular UI",
+        "tip": "Explain how you identify repeated UI that should become a reusable widget.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle orientation changes in Flutter?",
+        "a": "Flutter can adapt layouts based on orientation using MediaQuery orientation or LayoutBuilder constraints. If the application must restrict supported orientations, SystemChrome.setPreferredOrientations() can configure them. Layout adaptation is generally preferable when both orientations should be supported.",
+        "explain": "Orientation handling allows an application to adjust its UI when a device rotates.",
+        "example": "if (MediaQuery.orientationOf(context) == Orientation.landscape) return const WideLayout();",
+        "keywords": "orientation, landscape, portrait, MediaQuery, SystemChrome",
+        "tip": "Explain responsive layout adaptation separately from locking device orientation.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you create a reusable custom button?",
+        "a": "Create a StatelessWidget that accepts configuration such as label, onPressed, loading state and styling. Reuse standard Material button components internally instead of recreating accessibility and interaction behavior unnecessarily.",
+        "explain": "A reusable button keeps the appearance and behavior of buttons consistent throughout an application.",
+        "example": "class PrimaryButton extends StatelessWidget { final String title; final VoidCallback? onPressed; const PrimaryButton({super.key, required this.title, this.onPressed}); @override Widget build(BuildContext context) => ElevatedButton(onPressed: onPressed, child: Text(title)); }",
+        "keywords": "custom button, reusable widget, StatelessWidget, callback, UI consistency",
+        "tip": "Discuss optional loading and disabled states when designing reusable components.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the purpose of RepaintBoundary?",
+        "a": "RepaintBoundary creates a separate display list boundary in the rendering layer. It can isolate painting so that changes in one region do not necessarily cause neighboring regions to repaint. It is useful in selected performance-sensitive situations but can add memory and compositing overhead.",
+        "explain": "RepaintBoundary can isolate expensive painting operations.",
+        "example": "A frequently changing animation can be isolated from a large static widget tree when profiling shows repaint problems.",
+        "keywords": "RepaintBoundary, rendering, painting, compositing, performance",
+        "tip": "Mention that it should be introduced based on profiling rather than applied everywhere.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between build(), layout and paint in Flutter?",
+        "a": "Build creates or updates widget configurations. Layout calculates the sizes and positions of render objects based on constraints. Paint draws the visual representation onto the canvas. These are different stages of Flutter's rendering pipeline, and an update may affect one or more stages.",
+        "explain": "Build describes the UI, layout determines positions and sizes, and paint draws the result.",
+        "example": "Changing a Text widget's content may require rebuilding and relayout, while changing a paint-only decoration can sometimes avoid relayout.",
+        "keywords": "build phase, layout, paint, rendering pipeline, RenderObject",
+        "tip": "Explain why excessive layout and paint work can affect frame performance.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you handle an empty API response in Flutter?",
+        "a": "The application should distinguish an empty successful response from an API failure. When a valid list is empty, the UI should display an informative empty state instead of an error or endless loading indicator. Repository and presentation layers should represent these states clearly.",
+        "explain": "An empty state informs users when no records are available.",
+        "example": "if (products.isEmpty) return const Center(child: Text('No products found'));",
+        "keywords": "empty state, API response, List.isEmpty, UI state, error handling",
+        "tip": "Differentiate an empty list, null response and failed HTTP request.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement search functionality in a Flutter list?",
+        "a": "Search can be implemented by collecting user input through a TextField and filtering a local list or requesting matching data from a backend. For remote search, debounce input to reduce unnecessary API calls and handle loading, errors and stale responses.",
+        "explain": "Search filters or retrieves records based on the user's entered text.",
+        "example": "final filtered = products.where((p) => p.name.toLowerCase().contains(query.toLowerCase())).toList();",
+        "keywords": "search, filtering, TextField, debounce, API query, list",
+        "tip": "Explain the difference between local filtering and server-side searching.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is debouncing in Flutter?",
+        "a": "Debouncing delays an operation until a specified period has passed without receiving another input event. It is commonly used in search fields to avoid sending an API request for every keystroke. A timer or reactive stream operator can implement this behavior.",
+        "explain": "Debouncing reduces unnecessary operations when users type quickly.",
+        "example": "Wait approximately 400 milliseconds after the last search input before calling the search API.",
+        "keywords": "debouncing, Timer, search optimization, API calls, input events",
+        "tip": "Explain how debouncing differs from throttling.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "What is the difference between debouncing and throttling?",
+        "a": "Debouncing executes an operation after a quiet period following the latest event. Throttling limits how frequently an operation can execute during a continuous stream of events. Debouncing is useful for search input, while throttling can be useful for scroll or resize events.",
+        "explain": "Debouncing waits for activity to stop, while throttling limits repeated execution frequency.",
+        "example": "Search requests can use debounce, while scroll-position processing can use throttle.",
+        "keywords": "debouncing, throttling, event frequency, search, performance",
+        "tip": "Use a practical UI example to distinguish the two techniques.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement offline support in Flutter?",
+        "a": "Offline support generally requires local persistence, connectivity awareness and synchronization logic. The application can display cached records when the network is unavailable and queue suitable user changes for later synchronization. Conflict resolution and retry policies are important when local and remote data differ.",
+        "explain": "Offline support allows users to access useful features without an internet connection.",
+        "example": "A notes application saves edits locally and synchronizes them with its backend when connectivity returns.",
+        "keywords": "offline-first, SQLite, cache, synchronization, connectivity, conflict resolution",
+        "tip": "Explain how you would handle conflicting edits made on two devices.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you implement biometric authentication in Flutter?",
+        "a": "Biometric authentication can be implemented using a package such as local_auth. The application checks platform support, determines whether biometrics are available, requests authentication and handles success, failure and cancellation. Sensitive server operations should still rely on appropriate server-side authentication and authorization.",
+        "explain": "Biometric authentication allows users to verify themselves using supported device biometrics.",
+        "example": "final authenticated = await auth.authenticate(localizedReason: 'Authenticate to continue');",
+        "keywords": "local_auth, fingerprint, Face ID, biometrics, device authentication",
+        "tip": "Mention device capability checks and a secure fallback authentication method.",
+        "difficulty": "Intermediate"
+      },
+      {
+        "q": "How do you generate an Android APK or App Bundle?",
+        "a": "Flutter can generate an Android APK using flutter build apk and an Android App Bundle using flutter build appbundle. Production builds should use appropriate release signing configuration, version information and environment settings. App Bundles are commonly uploaded to Google Play for distribution.",
+        "explain": "Flutter build commands create Android installation or publishing artifacts.",
+        "example": "flutter build appbundle --release",
+        "keywords": "APK, AAB, flutter build, release, signing, Google Play",
+        "tip": "Explain why release signing and secure keystore management are important.",
+        "difficulty": "Intermediate"
+      }
+    ],
+    "3": [
+      {
+        "q": "Explain the complete Flutter application architecture you would use for a production project.",
+        "a": "A production application can use a layered architecture with presentation, domain and data responsibilities. The presentation layer contains screens, widgets and state-management components. The domain layer contains business rules, entities and use cases. The data layer contains repository implementations, API clients, local databases and data models. Dependency injection connects the layers, while tests verify business rules and critical user flows.",
+        "explain": "A production architecture separates UI, business logic and data access to improve maintainability.",
+        "example": "ProductPage → ProductCubit → GetProductsUseCase → ProductRepository → ProductApiService and ProductLocalDatabase.",
+        "keywords": "Clean Architecture, presentation layer, domain layer, data layer, repository, dependency injection",
+        "tip": "Explain the architecture using one actual feature rather than only listing architectural terms.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "A Flutter application becomes slow when displaying 5,000 products. How would you troubleshoot and optimize it?",
+        "a": "First profile the screen in profile mode using Flutter DevTools to identify whether the problem is caused by excessive widget builds, layout, painting, image decoding or data processing. Use ListView.builder or SliverList for lazy rendering, pagination for remote data, appropriately sized cached images and stable item keys when needed. Avoid expensive calculations inside build methods and optimize state updates so that only affected widgets rebuild.",
+        "explain": "Large lists should load and render items efficiently instead of building everything at once.",
+        "example": "Use ListView.builder(itemCount: products.length, itemBuilder: (context, index) => ProductCard(product: products[index])).",
+        "keywords": "performance profiling, ListView.builder, pagination, lazy rendering, DevTools, image caching",
+        "tip": "Explain how you would measure the bottleneck before applying optimizations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "Your Flutter application crashes after navigating away from a screen while an API request is running. How would you fix it?",
+        "a": "The issue may occur because the asynchronous request completes after the associated State object has been disposed. Check mounted before calling setState or using context after an await. Also consider cancelling requests when the screen is no longer relevant, using request cancellation in the networking layer and managing asynchronous operations through a state-management component with an appropriate lifecycle.",
+        "explain": "An asynchronous operation should not update a screen after that screen has been removed.",
+        "example": "final result = await repository.fetchData(); if (!mounted) return; setState(() => data = result);",
+        "keywords": "mounted, dispose, async, request cancellation, lifecycle, setState",
+        "tip": "Differentiate preventing an invalid UI update from actually cancelling the network request.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement automatic access-token refresh in Flutter?",
+        "a": "Use a centralized networking layer with an interceptor that detects an expired or unauthorized access token. It should use a valid refresh token to request a new access token, update secure storage and retry the original request once. Concurrent unauthorized requests should share a refresh operation rather than initiating multiple simultaneous refresh requests. If refresh fails, clear the session and redirect the user to login.",
+        "explain": "Token refresh allows users to continue their session without repeatedly entering credentials.",
+        "example": "Dio interceptor detects HTTP 401 → refresh token → save new access token → retry original request.",
+        "keywords": "access token, refresh token, Dio interceptor, HTTP 401, secure storage, authentication",
+        "tip": "Discuss concurrency, retry limits and protection against infinite interceptor loops.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a Flutter application that supports thousands of concurrent users?",
+        "a": "The Flutter client should use efficient pagination, caching, request cancellation and lightweight state updates. However, overall concurrency is primarily a backend and infrastructure concern. The backend should use scalable services, efficient database queries, caching, load balancing, rate limiting and observability. The mobile application should handle retries, timeouts and server throttling gracefully.",
+        "explain": "A scalable mobile application needs efficient client behavior and a backend designed for high traffic.",
+        "example": "A marketplace uses cursor-based pagination, CDN-delivered images, cached product details and a scalable API backend.",
+        "keywords": "scalability, pagination, caching, backend, load balancing, rate limiting",
+        "tip": "Clearly distinguish Flutter client optimization from backend scalability.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement offline-first synchronization in a Flutter application?",
+        "a": "An offline-first application treats local storage as an immediately accessible source of application data while synchronizing with a remote backend. Store local changes with identifiers, timestamps and synchronization status. When connectivity becomes available, upload pending operations, reconcile server responses, resolve conflicts and update local records. Use idempotent operations and retry policies to prevent duplicate writes.",
+        "explain": "Offline-first synchronization keeps application data usable offline and updates the server when connectivity returns.",
+        "example": "A field-service application stores completed inspection forms locally and uploads them when the device reconnects.",
+        "keywords": "offline-first, synchronization, local database, conflict resolution, idempotency, retry",
+        "tip": "Explain how you handle duplicate synchronization and simultaneous updates from different devices.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between optimistic and pessimistic UI updates?",
+        "a": "Optimistic updates immediately update the UI before the backend confirms success, then roll back or reconcile the state if the request fails. Pessimistic updates wait for the backend response before showing the confirmed change. Optimistic updates improve perceived responsiveness but require careful error recovery.",
+        "explain": "Optimistic UI shows changes immediately, while pessimistic UI waits for server confirmation.",
+        "example": "A like button can increase its count immediately and revert if the API request fails.",
+        "keywords": "optimistic updates, pessimistic updates, UI responsiveness, rollback, API",
+        "tip": "Explain which operations are suitable for optimistic updates and why financial transactions need stricter confirmation.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent duplicate API requests when several widgets need the same data?",
+        "a": "Centralize data retrieval in a repository or service layer and share the resulting state through a state-management solution. Use request deduplication, cached Futures or a shared in-flight request when appropriate. Define cache expiration and invalidation rules so that stale data is not served indefinitely.",
+        "explain": "Shared data management prevents multiple widgets from unnecessarily requesting identical information.",
+        "example": "A shared UserRepository exposes one in-flight profile request to multiple screens rather than creating a separate request for each widget.",
+        "keywords": "request deduplication, repository, caching, shared Future, state management",
+        "tip": "Discuss cache invalidation and how you avoid returning outdated user data.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate excessive widget rebuilds in a Flutter application?",
+        "a": "Use Flutter DevTools and widget rebuild tracking to identify frequently rebuilt widgets. Inspect the state-management flow, unnecessary broad listeners, mutable shared objects and expensive work in build methods. Reduce rebuild scope using selectors, smaller widgets, const constructors and appropriately separated state. Validate improvements with profiling rather than assuming every rebuild is expensive.",
+        "explain": "Widget rebuild analysis identifies unnecessary UI work that may affect application performance.",
+        "example": "Replace a broad Provider watch with context.select((CartProvider p) => p.itemCount) when only the cart count is needed.",
+        "keywords": "widget rebuilds, DevTools, context.select, selectors, const, performance",
+        "tip": "Mention that rebuilding is not automatically expensive; profile the actual rendering cost.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prevent memory leaks in a long-running Flutter application?",
+        "a": "Dispose owned controllers, animation controllers and focus nodes when their lifecycle ends. Cancel stream subscriptions, timers and listeners, avoid retaining obsolete BuildContext or State references, and manage native resources carefully. Use DevTools memory profiling and heap snapshots to identify objects that remain reachable unexpectedly.",
+        "explain": "Memory leak prevention ensures unused resources and objects can be released.",
+        "example": "In dispose(), cancel a StreamSubscription, remove listeners and dispose a TextEditingController.",
+        "keywords": "memory leaks, dispose, StreamSubscription, timers, DevTools, garbage collection",
+        "tip": "Explain how you would use memory snapshots to compare object retention before and after navigating away from a screen.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How does Flutter's rendering pipeline work?",
+        "a": "Flutter uses a layered rendering architecture. Widgets describe configuration, elements maintain the instantiated widget structure and state, and render objects handle layout, painting and hit testing. During a frame, Flutter processes necessary build, layout, compositing and painting work before the engine submits rendering operations for display.",
+        "explain": "Flutter transforms widget configurations into positioned and painted visual elements.",
+        "example": "Changing a widget's child can trigger a build, while changed constraints can trigger layout and visual changes can require painting.",
+        "keywords": "widget tree, element tree, render tree, build, layout, paint, compositing",
+        "tip": "Be able to explain the roles of widgets, elements and render objects separately.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What causes jank in Flutter, and how would you diagnose it?",
+        "a": "Jank occurs when frames take longer than the available frame budget, causing visible stuttering. Causes include expensive synchronous computation, excessive layout or painting, image decoding, shader compilation and inefficient platform-channel operations. Use profile mode and DevTools performance tools to inspect frame timings and identify whether UI-thread or raster-thread work is responsible.",
+        "explain": "Jank happens when the application cannot produce frames smoothly.",
+        "example": "Moving large JSON parsing operations off the UI isolate can help when profiling shows parsing is blocking frame production.",
+        "keywords": "jank, frame budget, UI thread, raster thread, DevTools, profiling",
+        "tip": "Discuss both UI-thread and raster-thread bottlenecks.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What are isolates in Dart, and when would you use them?",
+        "a": "Isolates are independent units of execution with their own memory and event loops. They communicate by sending messages rather than sharing mutable memory. They are useful for CPU-intensive operations such as parsing large JSON datasets, image processing or computational tasks that could otherwise block the UI isolate.",
+        "explain": "Isolates allow expensive computations to run separately from the UI execution flow.",
+        "example": "Use Isolate.run() for an expensive computation that does not need direct access to Flutter UI state.",
+        "keywords": "Dart isolates, concurrency, Isolate.run, CPU-intensive tasks, message passing",
+        "tip": "Explain that isolates are different from ordinary threads sharing the same mutable memory.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is the difference between compute() and Isolate.run()?",
+        "a": "compute() is a Flutter convenience API for executing a computation in a separate isolate on supported native platforms, with different implementation behavior on web. Isolate.run() is a Dart API that executes a callback in a new isolate and returns its result. Both can move expensive computations away from the current isolate, but their platform behavior and usage constraints differ.",
+        "explain": "Both APIs help execute expensive work outside the current isolate.",
+        "example": "final parsed = await Isolate.run(() => parseLargeJson(jsonString));",
+        "keywords": "compute, Isolate.run, Dart isolates, JSON parsing, concurrency",
+        "tip": "Mention web-platform differences and avoid passing UI-bound objects into isolate computations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimize large JSON parsing in Flutter?",
+        "a": "First measure parsing time and response size. Avoid unnecessary decoding and repeated model conversion, use efficient serialization strategies and move CPU-heavy parsing to a background isolate when justified. Consider pagination, compressed responses and selecting only required fields through the backend API.",
+        "explain": "Large JSON parsing should avoid blocking the UI and processing unnecessary data.",
+        "example": "Use compute(parseUsers, response.body) on supported native configurations when parsing a large user dataset.",
+        "keywords": "JSON parsing, compute, isolates, serialization, pagination, performance",
+        "tip": "Mention measuring response size and parsing time before choosing an optimization.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement secure authentication in a production Flutter application?",
+        "a": "Use HTTPS for all authentication traffic, validate credentials on the backend, store sensitive tokens using platform-backed secure storage and avoid embedding secrets in the application bundle. Implement appropriate access-token expiration, refresh-token rotation or revocation, session logout and server-side authorization. Protect sensitive logs and consider device-level security requirements.",
+        "explain": "Production authentication must protect credentials, sessions and server resources.",
+        "example": "After successful login, store the refresh token securely, keep access-token usage controlled and invalidate the session on logout.",
+        "keywords": "HTTPS, secure storage, JWT, token rotation, authentication, authorization",
+        "tip": "Explain why an API key or secret embedded in a mobile app cannot be treated as confidential.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you protect a Flutter application from reverse engineering?",
+        "a": "Mobile applications can be reverse engineered, so protection should focus on reducing exposure and limiting the impact of compromise. Use release obfuscation where appropriate, avoid hardcoded secrets, apply server-side authorization, minimize sensitive local data, protect network traffic and consider platform integrity checks for high-risk features. Obfuscation is not a substitute for security architecture.",
+        "explain": "Application security reduces the damage that can result from someone inspecting or modifying the app.",
+        "example": "Build an obfuscated release using flutter build appbundle --obfuscate --split-debug-info=build/symbols.",
+        "keywords": "reverse engineering, obfuscation, code protection, secure API, secrets, app security",
+        "tip": "Emphasize that critical business rules and secrets should remain on trusted backend systems.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How do you implement certificate pinning in Flutter?",
+        "a": "Certificate or public-key pinning restricts the certificates or public keys accepted by a client when connecting to a server. It can be implemented through suitable networking configuration or platform-specific integrations. The implementation must include certificate rotation planning, backup pins and careful testing to avoid unintentionally blocking legitimate connections.",
+        "explain": "Certificate pinning adds a restriction on which server certificates an application accepts.",
+        "example": "A production networking client can verify that the server presents an expected public-key pin before trusting the connection.",
+        "keywords": "certificate pinning, TLS, public key, HTTPS, Dio, network security",
+        "tip": "Discuss operational risks, especially certificate rotation and backup pins.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot an application that works on Android but fails on iOS?",
+        "a": "Compare platform-specific configuration, permissions, dependency versions and native build settings. Inspect Xcode logs, iOS crash reports and plugin compatibility. Check Info.plist usage descriptions, deployment target, signing, network security settings and any platform-specific implementation differences. Reproduce the issue on a physical iOS device when required.",
+        "explain": "Platform-specific debugging identifies configuration or native integration problems affecting one operating system.",
+        "example": "A camera feature may work on Android but fail on iOS because the required camera usage description is missing from Info.plist.",
+        "keywords": "iOS debugging, Xcode, Info.plist, permissions, plugins, platform compatibility",
+        "tip": "Describe a systematic comparison instead of immediately blaming Flutter.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate an Android build failure after adding a Flutter plugin?",
+        "a": "Inspect the Gradle build output and identify whether the issue is caused by dependency conflicts, minimum SDK requirements, Android Gradle Plugin compatibility, Kotlin configuration or manifest merging. Check the plugin's supported versions and project configuration, then make the smallest compatible changes and rebuild. Avoid randomly upgrading every dependency.",
+        "explain": "Plugin-related build failures usually involve native Android configuration or dependency compatibility.",
+        "example": "If a plugin requires a higher minSdkVersion, update the application's Android minimum SDK after verifying that the rest of the project supports it.",
+        "keywords": "Gradle, Android Gradle Plugin, minSdkVersion, Kotlin, plugin compatibility",
+        "tip": "Use the first meaningful build error rather than relying only on the final Gradle failure message.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you reduce the size of a Flutter application?",
+        "a": "Inspect build artifacts and remove unused assets, unnecessary dependencies and redundant resources. Use release builds, Android App Bundles, appropriate image formats and resolutions, and platform-specific asset optimization. Dart code obfuscation can also be applied, but it should not be confused with a guaranteed reduction in application size. Use Flutter's size analysis options to identify large components.",
+        "explain": "Application size optimization removes unnecessary code and resources from the final build.",
+        "example": "Use flutter build appbundle --analyze-size to inspect application size contributions.",
+        "keywords": "app size, tree shaking, AAB, asset optimization, release build, size analysis",
+        "tip": "Explain how you would identify the largest contributors before removing resources.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is tree shaking in Flutter?",
+        "a": "Tree shaking is a compilation optimization that removes unreachable or unused code from the compiled output. Flutter's release compilation process uses tree shaking to reduce the amount of code included in the application. It is especially relevant for Dart code and supported tree-shakeable resources.",
+        "explain": "Tree shaking removes code that the application does not need.",
+        "example": "Unused functions that cannot be reached from application entry points can be eliminated during compilation.",
+        "keywords": "tree shaking, release compilation, dead code elimination, app size",
+        "tip": "Differentiate tree shaking from manually deleting unused image assets.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a scalable real-time chat application in Flutter?",
+        "a": "Separate the presentation, messaging domain and data layers. Use WebSockets or a real-time backend such as Firebase for message delivery, store message history in a suitable database, and implement pagination for older messages. Handle delivery status, reconnects, duplicate messages, optimistic sending, timestamps and offline message queues. Backend authorization and message persistence must be reliable.",
+        "explain": "A scalable chat application needs real-time communication, persistent messages and reliable synchronization.",
+        "example": "A chat screen listens to a conversation stream and loads older messages using cursor-based pagination.",
+        "keywords": "chat application, WebSocket, Firebase, real-time streams, pagination, offline messages",
+        "tip": "Explain how you prevent duplicate messages during reconnects.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a scalable e-commerce Flutter application?",
+        "a": "Use feature-based modules for authentication, catalog, cart, checkout, payments, orders and user profiles. Separate presentation, business logic and data access. Implement product pagination, image caching, persistent cart state, secure payment integration and server-side price validation. Include analytics, crash reporting, automated testing and environment-specific release configuration.",
+        "explain": "A scalable e-commerce app organizes business features into independent, maintainable modules.",
+        "example": "The cart module calculates provisional totals, while the backend validates product prices, discounts and stock before checkout.",
+        "keywords": "e-commerce, modular architecture, cart, checkout, payments, caching, testing",
+        "tip": "Highlight that payment amounts and order totals must always be validated by the backend.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you integrate a payment gateway in Flutter?",
+        "a": "Integrate an established payment provider through its supported Flutter SDK or secure payment flow. The backend should create payment orders and verify payment results using provider-side signatures or server-to-server APIs. Do not trust client-side success callbacks as proof of payment. Handle cancellations, failures, duplicate callbacks and refunds appropriately.",
+        "explain": "Payment integration connects the application to a secure payment provider and backend verification process.",
+        "example": "The Flutter app requests an order ID from the backend, opens the payment SDK and sends the result to the backend for verification.",
+        "keywords": "payment gateway, Razorpay, Stripe, backend verification, webhooks, secure transactions",
+        "tip": "Explain why the backend must verify payment status independently.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement role-based access control in Flutter?",
+        "a": "The backend should authenticate users and enforce authorization based on their roles and permissions. Flutter can use the authenticated user's role to show or hide relevant screens and actions, but these UI restrictions are not security boundaries. Every protected API operation must be checked by the backend.",
+        "explain": "Role-based access control ensures users can perform only the operations allowed for their roles.",
+        "example": "An admin dashboard may be displayed only to admin users, while the backend independently verifies admin permissions for every protected request.",
+        "keywords": "RBAC, authorization, authentication, roles, permissions, backend security",
+        "tip": "Emphasize that hiding a button does not prevent unauthorized API access.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement background tasks in Flutter?",
+        "a": "Background processing depends on the task and operating system. Use isolates for CPU-intensive Dart work while the application is running. For scheduled or persistent background operations, use suitable platform APIs or plugins such as workmanager where supported. Account for Android background restrictions, iOS execution limits and lifecycle behavior.",
+        "explain": "Background tasks perform work without requiring the user to keep the current screen open.",
+        "example": "A delivery application can schedule suitable background synchronization using platform-supported background task mechanisms.",
+        "keywords": "background tasks, isolates, WorkManager, iOS background execution, lifecycle",
+        "tip": "Explain that mobile operating systems control and limit background execution.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement location tracking in Flutter?",
+        "a": "Location tracking can be implemented through a location package or platform APIs. The application should request the appropriate permissions, check whether location services are enabled and handle foreground and background access separately. Background tracking requires additional platform configuration and must respect privacy, battery consumption and operating-system restrictions.",
+        "explain": "Location tracking collects device location while respecting permissions and battery constraints.",
+        "example": "A delivery application can obtain foreground location updates while the driver is actively using the navigation screen.",
+        "keywords": "GPS, location, geolocator, permissions, background location, battery optimization",
+        "tip": "Discuss location accuracy, permissions, battery usage and background restrictions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle application lifecycle changes such as backgrounding and resuming?",
+        "a": "Use WidgetsBindingObserver or the appropriate lifecycle APIs to observe application lifecycle states. Pause or resume suitable resources, update session-sensitive information and stop unnecessary activities when the app becomes inactive or paused. On resume, revalidate information that may have become stale while the app was in the background.",
+        "explain": "Lifecycle handling allows the application to respond correctly when users switch apps or return to the application.",
+        "example": "A video screen pauses playback when the application becomes inactive and resumes according to the application's playback policy.",
+        "keywords": "AppLifecycleState, WidgetsBindingObserver, inactive, paused, resumed",
+        "tip": "Understand the differences between resumed, inactive, paused and detached.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement CI/CD for a Flutter application?",
+        "a": "Use a CI/CD platform such as GitHub Actions, GitLab CI or Bitrise to automate dependency installation, formatting checks, static analysis, unit tests and release builds. Secure signing credentials using protected secrets, generate build artifacts and distribute them through internal testing or app stores. Release workflows should include environment selection and approval steps.",
+        "explain": "CI/CD automates Flutter testing and application delivery.",
+        "example": "A GitHub Actions workflow runs flutter analyze and flutter test for every pull request and generates a signed Android release after an approved release trigger.",
+        "keywords": "CI/CD, GitHub Actions, GitLab CI, Bitrise, automated testing, release pipeline",
+        "tip": "Describe the pipeline from code commit through testing to deployment.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement automated deployment to Google Play Store?",
+        "a": "Create a release workflow that checks source code, runs automated tests, generates a signed Android App Bundle and securely uploads it through a supported publishing integration. Manage version codes, release tracks, signing credentials and staged rollout configuration. Verify the release in the Play Console before expanding distribution.",
+        "explain": "Automated deployment publishes tested Android builds to Google Play with minimal manual work.",
+        "example": "A release pipeline creates an AAB and uploads it to the internal testing track before production approval.",
+        "keywords": "Google Play Console, AAB, CI/CD, signing, internal testing, staged rollout",
+        "tip": "Mention version management and staged rollout as important release safeguards.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot an app that crashes only in release mode?",
+        "a": "Reproduce the problem using a release build and inspect native crash logs, Flutter logs and available symbol information. Check release-only configuration, code obfuscation, tree shaking, native plugin behavior, signing, permissions and environment-specific API endpoints. Preserve split-debug-info symbol files for interpreting obfuscated stack traces.",
+        "explain": "Release-only crashes require examining optimizations and configuration differences between debug and release builds.",
+        "example": "If an obfuscated build crashes inside native integration, use retained symbol files and platform crash logs to locate the original code.",
+        "keywords": "release mode, crash logs, obfuscation, symbols, tree shaking, native plugins",
+        "tip": "Explain why keeping symbol files is essential when obfuscation is enabled.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you monitor crashes and production issues in Flutter?",
+        "a": "Integrate crash reporting through tools such as Firebase Crashlytics or another supported monitoring service. Capture stack traces, application versions, device information and non-sensitive contextual metadata. Combine crash reports with analytics, structured logs and performance monitoring to identify recurring production issues.",
+        "explain": "Crash monitoring helps developers detect and investigate failures experienced by real users.",
+        "example": "Crashlytics can group similar crashes and show affected application versions and device configurations.",
+        "keywords": "Firebase Crashlytics, crash reporting, monitoring, stack traces, analytics",
+        "tip": "Mention release version tracking and avoiding sensitive user data in crash logs.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you test a complete login flow in Flutter?",
+        "a": "Use unit tests for authentication logic, repository tests for API interactions and widget tests for input validation and UI states. Use integration tests to verify the complete flow, including entering credentials, submitting the form, handling loading and errors, and reaching the authenticated screen. Mock external dependencies where appropriate and maintain separate controlled test accounts.",
+        "explain": "Login testing verifies the complete user authentication journey.",
+        "example": "An integration test enters valid credentials, taps Login and verifies that the dashboard appears.",
+        "keywords": "unit testing, widget testing, integration_test, authentication, mock API, login",
+        "tip": "Explain what belongs in a unit test versus an integration test.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you mock an API response during Flutter testing?",
+        "a": "Create an abstraction for the API client or repository and inject a fake or mock implementation into the feature being tested. Return deterministic success, empty and error responses. Packages such as mocktail or mockito can be used for mocking, while local fake classes are often sufficient for simpler tests.",
+        "explain": "Mocking allows tests to verify application behavior without depending on a live backend.",
+        "example": "A FakeProductRepository returns a predefined list of products for a ProductCubit unit test.",
+        "keywords": "mocktail, mockito, fake repository, dependency injection, unit testing",
+        "tip": "Mention that deterministic test data makes failures easier to reproduce.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you structure a Flutter project using feature-first architecture?",
+        "a": "Organize the codebase by business features rather than placing all screens, models and services into large global folders. Each feature can contain presentation, domain and data subdirectories. Shared infrastructure, common widgets, networking and dependency injection can remain in separate shared modules.",
+        "explain": "Feature-first architecture keeps related files together and supports independent feature development.",
+        "example": "features/authentication/{data,domain,presentation}, features/products/{data,domain,presentation}, core/{network,theme,utils}.",
+        "keywords": "feature-first architecture, modularity, presentation, domain, data, maintainability",
+        "tip": "Explain how feature boundaries reduce accidental dependencies between unrelated modules.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle database migrations in a Flutter application?",
+        "a": "For a local database such as SQLite, maintain a database schema version and define migration operations between versions. Each migration should preserve existing data, run transactionally where possible and be tested against realistic previous database versions. Backup and recovery considerations are important for critical data.",
+        "explain": "Database migrations update an existing database structure without unnecessarily losing user data.",
+        "example": "When adding a phone_number column to a users table, write a migration that adds the column while preserving existing user records.",
+        "keywords": "database migration, SQLite, schema version, transaction, backward compatibility",
+        "tip": "Discuss testing upgrades from older installed application versions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle API version changes without breaking older Flutter application versions?",
+        "a": "Coordinate API and mobile releases using backward-compatible changes where possible. Add fields without unexpectedly changing existing field meanings, support versioned endpoints when necessary and maintain a deprecation period. The client should handle optional fields and unknown enum values safely, while the backend monitors old application versions.",
+        "explain": "API compatibility ensures older app versions continue working when the backend changes.",
+        "example": "Add an optional profile_image field while preserving existing user response fields and their meanings.",
+        "keywords": "API versioning, backward compatibility, deprecation, schema evolution, optional fields",
+        "tip": "Explain why changing an existing API field's meaning is riskier than adding a new optional field.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle slow or unreliable internet connections in Flutter?",
+        "a": "Configure appropriate request timeouts, display clear loading and connection states, support cancellation and provide retry mechanisms with bounded exponential backoff where suitable. Cache previously retrieved data when appropriate and avoid retrying non-idempotent operations without a safe strategy. Ensure the UI remains responsive during network activity.",
+        "explain": "Reliable networking allows the application to remain usable even when internet connectivity is poor.",
+        "example": "A product page displays cached product details while attempting to refresh them from the server.",
+        "keywords": "network timeout, exponential backoff, caching, retry, idempotency, offline support",
+        "tip": "Discuss why automatically retrying a payment POST request can create duplicate transactions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you optimize image loading in a Flutter application?",
+        "a": "Use appropriately sized and compressed images, responsive image dimensions, caching and placeholders. Consider server-side image resizing, modern image formats where supported and avoiding decoding unnecessarily large images for small UI components. Monitor memory consumption when displaying many images in scrollable lists.",
+        "explain": "Image optimization reduces loading time, memory consumption and network usage.",
+        "example": "A product catalog requests thumbnail images for list cards and higher-resolution images only on the product detail screen.",
+        "keywords": "image caching, resizing, compression, memory, thumbnails, network optimization",
+        "tip": "Mention both download size and decoded image memory usage.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement accessibility in a Flutter application?",
+        "a": "Use semantic labels for meaningful icons and interactive controls, maintain sufficient color contrast, support scalable text, provide logical focus order and make controls usable with screen readers and keyboard navigation where appropriate. Test with platform accessibility tools and Flutter's accessibility-related testing APIs.",
+        "explain": "Accessibility makes an application usable by people with different abilities and interaction needs.",
+        "example": "Add a semantic label such as 'Add product to cart' to an icon-only shopping button.",
+        "keywords": "accessibility, Semantics, screen reader, contrast, text scaling, focus",
+        "tip": "Mention testing with TalkBack on Android and VoiceOver on iOS.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you build a reusable design system in Flutter?",
+        "a": "Create centralized design tokens for colors, typography, spacing, border radii and component dimensions. Define reusable widgets for buttons, input fields, cards and dialogs. Configure ThemeData and component themes to maintain consistency, and document component variants and accessibility behavior.",
+        "explain": "A design system ensures that application screens use consistent styles and reusable UI components.",
+        "example": "Create AppColors, AppTypography, AppSpacing and PrimaryButton classes for use across application features.",
+        "keywords": "design system, ThemeData, design tokens, reusable widgets, typography, consistency",
+        "tip": "Explain how centralized themes make global visual updates easier.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle state restoration after an application is terminated?",
+        "a": "Persist the minimum required application state using suitable storage, and restore it during startup. Flutter provides restoration mechanisms through RestorationMixin and restoration-aware widgets, while business data can be restored from local databases or remote services. Sensitive state must be handled securely and should not be blindly restored without revalidation.",
+        "explain": "State restoration helps users continue where they left off after application interruption.",
+        "example": "A reading application restores the last opened book and page number after reopening.",
+        "keywords": "state restoration, RestorationMixin, persistence, local database, application lifecycle",
+        "tip": "Differentiate temporary in-memory state, persisted business data and Flutter restoration data.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "What is platform-specific code in Flutter, and when is it needed?",
+        "a": "Platform-specific code is native code written for an operating system such as Kotlin or Java for Android and Swift or Objective-C for iOS. It is needed when Flutter does not directly expose a required native capability or when a plugin needs custom platform integration. Platform channels and plugin APIs provide communication between Dart and native code.",
+        "explain": "Platform-specific code allows Flutter applications to access functionality provided by the underlying operating system.",
+        "example": "A custom Android service can expose a native device feature to Dart through a MethodChannel.",
+        "keywords": "native code, Kotlin, Swift, MethodChannel, platform integration, plugins",
+        "tip": "Explain why existing plugins should be evaluated before writing custom native code.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a Flutter application that consumes too much battery?",
+        "a": "Inspect background location tracking, frequent network polling, unnecessary timers, continuous animations and excessive sensor subscriptions. Use platform profiling tools and application logs to identify high-energy activities. Reduce unnecessary wakeups, batch network operations where appropriate and respect lifecycle changes and platform background-execution rules.",
+        "explain": "Battery optimization reduces unnecessary background and foreground device activity.",
+        "example": "Replace frequent location polling with an appropriate location-update strategy based on the required accuracy and movement.",
+        "keywords": "battery optimization, GPS, background tasks, timers, network polling, profiling",
+        "tip": "Discuss the trade-off between update frequency, accuracy and battery consumption.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle app updates when the backend introduces a mandatory minimum version?",
+        "a": "The backend can expose application compatibility information, including minimum supported version and optional latest version. The Flutter application checks this information during startup or session initialization and compares it with its current build version. If the installed version is unsupported, display a mandatory update screen that directs users to the appropriate store.",
+        "explain": "Minimum-version checks prevent incompatible application versions from continuing to use critical services.",
+        "example": "If the backend requires version 2.5.0 and the installed app is 2.3.0, display an update-required message.",
+        "keywords": "minimum version, application versioning, forced update, backend configuration, package_info_plus",
+        "tip": "Discuss what should happen if the version-check API itself is unavailable.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement analytics in a Flutter application?",
+        "a": "Integrate an analytics service such as Firebase Analytics and define meaningful events for important user journeys. Track events such as registration, search, checkout and completed purchases while avoiding unnecessary collection of personally identifiable or sensitive information. Maintain consistent event names and parameters across application versions.",
+        "explain": "Analytics helps product teams understand how users interact with an application.",
+        "example": "Log a purchase_completed event after the backend confirms a successful order.",
+        "keywords": "Firebase Analytics, event tracking, user journey, conversion, analytics",
+        "tip": "Mention that important business events should be tracked using verified server outcomes where possible.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a feature flag system in Flutter?",
+        "a": "Feature flags allow application behavior to be controlled through remote or local configuration without immediately releasing a new application version for every change. A remote configuration service or backend can provide flag values. The application should use safe defaults, handle unavailable configuration and ensure that security-sensitive authorization is still enforced by the backend.",
+        "explain": "Feature flags allow teams to enable or disable application features through configuration.",
+        "example": "A new checkout screen can be enabled for a small test group before being rolled out to all users.",
+        "keywords": "feature flags, Firebase Remote Config, rollout, experimentation, remote configuration",
+        "tip": "Explain the difference between controlling UI availability and enforcing backend permissions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design an application that supports tablets and foldable devices?",
+        "a": "Use constraint-based layouts, LayoutBuilder, responsive breakpoints and adaptive navigation patterns. Consider changing from a single-column phone layout to a master-detail layout on larger screens. Handle window resizing and foldable display features where platform information is available, and avoid depending exclusively on fixed screen dimensions.",
+        "explain": "Adaptive layouts make the application useful on phones, tablets and foldable devices.",
+        "example": "A tablet product screen displays categories in a side panel and product details in the remaining area.",
+        "keywords": "adaptive UI, tablets, foldables, LayoutBuilder, responsive breakpoints, master-detail",
+        "tip": "Discuss layout constraints and user experience rather than simply increasing widget sizes.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle conflicts when multiple users update the same record?",
+        "a": "Conflict resolution should be defined by the business requirements and enforced by the backend. Strategies include optimistic concurrency using version numbers, last-write-wins for suitable data, field-level merging and manual conflict resolution. The Flutter client should display conflicts clearly and reconcile local state with the authoritative server response.",
+        "explain": "Conflict resolution prevents one user's update from silently overwriting another user's changes.",
+        "example": "A document update includes version 5; if the server already stores version 6, it rejects the stale update and returns the latest record.",
+        "keywords": "concurrency, versioning, conflict resolution, optimistic locking, data synchronization",
+        "tip": "Explain why last-write-wins is not suitable for every business workflow.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle real-time data updates using WebSockets in Flutter?",
+        "a": "Create a WebSocket connection through a suitable networking package or dart:io WebSocket APIs on supported platforms. Manage connection lifecycle, authentication, reconnection, heartbeats and message parsing. Convert incoming messages into application state updates and close subscriptions and connections when no longer required. WebSocket support and implementation details should be adapted for web and other platforms.",
+        "explain": "WebSockets allow the server and Flutter application to exchange data over a persistent connection.",
+        "example": "A stock dashboard receives price updates through a WebSocket stream and updates only the relevant display widgets.",
+        "keywords": "WebSocket, real-time communication, streams, reconnection, heartbeat, JSON",
+        "tip": "Discuss reconnect backoff, duplicate events and authentication renewal.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a robust retry mechanism for API requests?",
+        "a": "Implement retries centrally with a maximum attempt count, exponential backoff and optional jitter. Retry transient failures such as selected network errors or server responses, but avoid automatically retrying non-idempotent operations unless they use an idempotency key. Respect server Retry-After instructions where appropriate and provide cancellation support.",
+        "explain": "A retry mechanism automatically repeats suitable failed requests without overwhelming the server.",
+        "example": "Retry a failed idempotent GET request after 1, 2 and 4 seconds, with random jitter and a maximum number of attempts.",
+        "keywords": "retry mechanism, exponential backoff, jitter, idempotency, Retry-After, networking",
+        "tip": "Explain why retrying every error indefinitely can make an outage worse.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you manage a large Flutter team working on the same application?",
+        "a": "Establish coding standards, feature ownership, shared architecture guidelines and reusable components. Organize the codebase into clear modules, use Git branches and pull requests, automate formatting and analysis, and enforce unit and integration testing in CI. Maintain API contracts and documentation so different teams can work independently.",
+        "explain": "Consistent development practices help multiple developers build and maintain one application efficiently.",
+        "example": "Authentication, catalog and checkout can be owned by separate teams using agreed repository interfaces and shared design components.",
+        "keywords": "team collaboration, modular architecture, Git, pull requests, CI, code reviews",
+        "tip": "Discuss how you would prevent inconsistent coding and conflicting architectural decisions.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a Flutter app that freezes during a complex calculation?",
+        "a": "Profile the application to identify synchronous CPU-intensive work on the UI isolate. Move suitable calculations to an isolate using Isolate.run() or compute() where appropriate. Break work into smaller operations if necessary, reduce algorithmic complexity and avoid repeatedly performing the same computation during widget builds.",
+        "explain": "Heavy calculations should not block the isolate responsible for keeping the UI responsive.",
+        "example": "Move the processing of a large report dataset into Isolate.run() and return only the calculated summary to the UI isolate.",
+        "keywords": "UI freeze, isolates, CPU profiling, Isolate.run, compute, algorithm optimization",
+        "tip": "Differentiate CPU-bound problems from network waiting and layout performance problems.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement secure file uploads in Flutter?",
+        "a": "Validate file type and size on both client and server, use HTTPS, and upload files through an authenticated endpoint or appropriately scoped pre-signed URL. Avoid trusting file extensions alone. Provide upload progress, cancellation and retry support, and ensure server-side malware scanning or content validation where the application requires it.",
+        "explain": "Secure file uploading protects the application from invalid files and unauthorized uploads.",
+        "example": "A document-upload feature validates the selected PDF size before sending it to a backend-controlled storage workflow.",
+        "keywords": "secure upload, multipart, HTTPS, file validation, pre-signed URL, upload progress",
+        "tip": "Emphasize that client-side validation improves user experience but server-side validation provides security.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle sensitive information in application logs?",
+        "a": "Avoid logging passwords, access tokens, payment information and unnecessary personal data. Use structured logging with appropriate severity levels and redact sensitive fields before sending diagnostics to external services. Restrict access to production logs and define retention policies according to business and legal requirements.",
+        "explain": "Safe logging helps developers troubleshoot applications without exposing confidential information.",
+        "example": "Log 'Authentication failed for request ID 123' rather than logging the submitted password or complete authorization header.",
+        "keywords": "secure logging, redaction, privacy, access tokens, PII, observability",
+        "tip": "Give an example of how to log a failed request without exposing credentials.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you handle a failed database transaction in a Flutter application?",
+        "a": "Use database transactions for operations that must succeed or fail as one logical unit. Catch database exceptions, allow the transaction to roll back where supported and update the UI only after a successful commit. If remote and local systems are involved, use an explicit synchronization or compensation strategy because a local database transaction cannot automatically roll back a remote API operation.",
+        "explain": "Transactions prevent partially completed database operations from leaving inconsistent local data.",
+        "example": "When transferring funds between two local records, debit and credit operations should be committed together or rolled back.",
+        "keywords": "database transaction, rollback, commit, consistency, SQLite, error handling",
+        "tip": "Explain the difference between a local database transaction and a distributed transaction.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you troubleshoot an application that displays stale data after returning from another screen?",
+        "a": "Inspect the source of truth for the displayed data and determine whether the screen uses a cached object, stale Future or shared state. Refresh the repository when required, invalidate relevant caches after updates and ensure state-management components emit the latest data. Avoid unnecessary API requests if a reliable local update can be applied immediately.",
+        "explain": "Stale data occurs when the screen displays an outdated value instead of the latest application state.",
+        "example": "After editing a product, update or invalidate its cached record before returning to the product details screen.",
+        "keywords": "stale data, cache invalidation, repository, state management, refresh, consistency",
+        "tip": "Explain how navigation results and shared repositories can be used to keep screens synchronized.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you design a Flutter app for poor-network environments such as rural areas?",
+        "a": "Prioritize offline access, lightweight data transfer, local caching and resilient synchronization. Use compressed images, paginated APIs, compact payloads and retry mechanisms with backoff. Clearly communicate synchronization status and avoid blocking essential workflows on unnecessary network requests.",
+        "explain": "A network-resilient application continues providing essential features even when connectivity is weak.",
+        "example": "A rural healthcare application stores patient visit records locally and synchronizes them when an internet connection becomes available.",
+        "keywords": "offline support, low bandwidth, caching, compression, synchronization, resilience",
+        "tip": "Discuss the importance of prioritizing essential features over nonessential background requests.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you approach migrating an existing Flutter application from setState to a scalable state-management solution?",
+        "a": "Identify screens with local state and shared business state, then migrate incrementally rather than rewriting the entire application. Extract business logic into controllers, Cubits, Blocs or Notifiers, introduce repositories and preserve existing behavior through tests. Start with features that have complex asynchronous workflows or shared state.",
+        "explain": "Incremental migration improves maintainability without requiring a complete application rewrite.",
+        "example": "Move cart operations from several StatefulWidgets into a shared CartCubit and keep temporary text-field state local.",
+        "keywords": "state migration, setState, Cubit, Bloc, Riverpod, incremental refactoring",
+        "tip": "Explain why local state should not automatically be moved into global state.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you investigate a Flutter application that works on a simulator but fails on a physical device?",
+        "a": "Check device permissions, operating-system version, architecture compatibility, signing, network configuration and plugin support. Review physical-device logs, reproduce the exact workflow and inspect hardware-dependent behavior such as camera access, GPS and biometric authentication. Simulator behavior does not always represent real device restrictions or capabilities.",
+        "explain": "Physical-device testing reveals hardware and platform issues that simulators may not reproduce.",
+        "example": "A camera feature might work in a simulator with simulated media but fail on a real device because permission configuration is incorrect.",
+        "keywords": "physical device testing, simulator, permissions, hardware, device logs, compatibility",
+        "tip": "Mention testing across different OS versions and real device configurations.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a robust cart system in Flutter?",
+        "a": "Represent cart items using stable product identifiers, quantities and relevant pricing information. Keep cart state in an appropriate state-management layer and persist it locally when needed. Validate stock, current prices, discounts and totals with the backend during checkout. Handle guest and authenticated carts, duplicate items and synchronization between devices.",
+        "explain": "A robust cart manages product selection and quantities consistently while relying on the backend for final pricing.",
+        "example": "When the same product is added twice, update its quantity rather than creating duplicate cart lines, unless the business rules require separate lines.",
+        "keywords": "shopping cart, Cubit, cart state, local persistence, pricing validation, checkout",
+        "tip": "Emphasize that client-calculated totals are provisional and must be verified by the server.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a multi-step registration flow in Flutter?",
+        "a": "Separate the registration flow into steps with a shared state model that preserves validated user input. Validate each step before moving forward, allow users to navigate back without losing data and submit the complete registration to the backend only when required information is available. Handle interrupted sessions and sensitive fields carefully.",
+        "explain": "A multi-step form collects user information in manageable stages while preserving progress.",
+        "example": "Step 1 collects name and email, Step 2 collects contact details, and Step 3 confirms the information before submission.",
+        "keywords": "multi-step form, form validation, shared state, registration, navigation, persistence",
+        "tip": "Discuss validation at each step and final validation on the backend.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you implement a modular notification system in Flutter?",
+        "a": "Separate notification permission management, token registration, message handling, local notification presentation and navigation behavior. Use a centralized notification service and route notification payloads through the application's navigation architecture. Handle foreground, background and terminated states, and avoid performing heavy work directly in background callbacks.",
+        "explain": "A modular notification system keeps notification handling organized across different application states.",
+        "example": "A delivery notification contains an order ID, and the app navigates to the relevant order details after validating the user's session.",
+        "keywords": "FCM, notification service, local notifications, payload, navigation, background handling",
+        "tip": "Explain how notification taps should behave when the application is already open versus terminated.",
+        "difficulty": "Advanced"
+      },
+      {
+        "q": "How would you prepare a Flutter project for handover to another development team?",
+        "a": "Provide clear project setup instructions, architecture documentation, dependency and environment configuration details, build and deployment procedures, API documentation and testing instructions. Remove local secrets, provide secure access to required services and explain known issues, release procedures and ownership of important components.",
+        "explain": "A good handover enables another team to understand, run, maintain and release the application.",
+        "example": "Provide a README containing Flutter SDK requirements, setup commands, environment configuration, test commands and release build steps.",
+        "keywords": "project handover, documentation, README, architecture, CI/CD, environment setup",
+        "tip": "Mention that documentation should be verified by asking another developer to follow it from a clean setup.",
+        "difficulty": "Advanced"
+      }
+    ]
+  }
+}

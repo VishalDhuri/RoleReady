@@ -1,0 +1,1917 @@
+    {
+    "role": "Database Administrator",
+    "sets": {
+    "1": [
+        {
+        "q": "What is a Database Administrator (DBA)?",
+        "a": "A Database Administrator is responsible for managing, maintaining, securing and optimizing databases. A DBA handles database installation, configuration, user permissions, backups, recovery, performance monitoring and troubleshooting. DBAs work with database systems such as MySQL, PostgreSQL, Oracle Database, Microsoft SQL Server and MongoDB.",
+        "explain": "A DBA ensures that databases remain secure, available, reliable and efficient.",
+        "example": "A DBA working for an Indian banking company ensures that customer account information is securely stored, backed up and accessible whenever required.",
+        "keywords": "DBA, database management, database security, performance optimization, backup, recovery",
+        "tip": "Explain the DBA role using its five main responsibilities: installation, security, maintenance, backup and performance.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a database?",
+        "a": "A database is an organized collection of related information stored electronically so that users and applications can easily access, manage, update and retrieve it. Databases can store structured, semi-structured or unstructured information. Examples include customer records, employee details, banking transactions and inventory information.",
+        "explain": "A database stores information in an organized way so it can be accessed and managed efficiently.",
+        "example": "A college database can store student IDs, names, courses, attendance records and examination results.",
+        "keywords": "database, data storage, information management, records, data retrieval",
+        "tip": "Use a familiar example such as a college student database.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a DBMS?",
+        "a": "A Database Management System (DBMS) is software used to create, store, organize, retrieve, update and manage data in databases. It provides an interface between users or applications and the stored data. It also supports security, concurrency, transaction management and data integrity.",
+        "explain": "A DBMS is software that helps users manage databases.",
+        "example": "MySQL, PostgreSQL, Oracle Database and Microsoft SQL Server are examples of DBMS software.",
+        "keywords": "DBMS, database software, data management, SQL, transactions",
+        "tip": "Mention at least three DBMS products and explain what they do.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between DBMS and RDBMS?",
+        "a": "A DBMS manages data in different structures, while an RDBMS stores data primarily in related tables consisting of rows and columns. RDBMS systems support relationships through primary and foreign keys and commonly use SQL. They also provide relational integrity constraints and transaction support. Not every DBMS uses the relational model.",
+        "explain": "An RDBMS organizes data into related tables, while DBMS is the broader category of database management software.",
+        "example": "MySQL and PostgreSQL are relational DBMSs. MongoDB is a document-oriented NoSQL database.",
+        "keywords": "DBMS, RDBMS, relational database, tables, relationships, SQL",
+        "tip": "Explain tables, primary keys and foreign keys when discussing RDBMS.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is SQL?",
+        "a": "Structured Query Language (SQL) is a standard language used to communicate with relational database systems. It allows users to create database objects, insert records, retrieve information, update existing data, delete records and manage permissions. SQL also supports transaction management and analytical operations.",
+        "explain": "SQL is the language used to work with relational databases.",
+        "example": "SELECT * FROM employees; retrieves all columns and rows from the employees table.",
+        "keywords": "SQL, queries, SELECT, INSERT, UPDATE, DELETE, relational database",
+        "tip": "Practise SELECT, INSERT, UPDATE and DELETE statements before an interview.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What are the main types of SQL commands?",
+        "a": "SQL commands are commonly classified into five categories. DDL (Data Definition Language) defines database structures, DML (Data Manipulation Language) changes data, DQL (Data Query Language) retrieves data, DCL (Data Control Language) manages permissions and TCL (Transaction Control Language) manages transactions.",
+        "explain": "SQL commands are grouped according to whether they define structures, manipulate data, retrieve information, control access or manage transactions.",
+        "example": "DDL: CREATE, ALTER, DROP. DML: INSERT, UPDATE, DELETE. DQL: SELECT. DCL: GRANT, REVOKE. TCL: COMMIT, ROLLBACK, SAVEPOINT.",
+        "keywords": "DDL, DML, DQL, DCL, TCL, SQL commands",
+        "tip": "Memorize the five categories with at least two examples from each category.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a table in a relational database?",
+        "a": "A table is a database object that stores related information in rows and columns. Each column represents an attribute with a defined data type, while each row represents an individual record. Tables can be connected using primary keys and foreign keys.",
+        "explain": "A table organizes related records into rows and columns.",
+        "example": "An employees table may contain employee_id, employee_name, department and salary columns.",
+        "keywords": "table, rows, columns, records, attributes, relational database",
+        "tip": "Explain the difference between a row and a column clearly.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a primary key?",
+        "a": "A primary key is a column or combination of columns that uniquely identifies every record in a table. It must contain unique values and cannot contain NULL values. A table can have only one primary key constraint, although that key may consist of multiple columns.",
+        "explain": "A primary key provides a unique identity for each row in a table.",
+        "example": "CREATE TABLE students (student_id INT PRIMARY KEY, name VARCHAR(100));",
+        "keywords": "primary key, unique identifier, uniqueness, NOT NULL, constraints",
+        "tip": "Remember that a primary key can be a single column or a composite key.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a foreign key?",
+        "a": "A foreign key is a column or group of columns that references a candidate key, usually the primary key, in another table or sometimes the same table. It maintains referential integrity by preventing references to nonexistent parent records, subject to the configured foreign-key actions.",
+        "explain": "A foreign key connects related tables and helps maintain valid relationships.",
+        "example": "CREATE TABLE orders (order_id INT PRIMARY KEY, student_id INT, FOREIGN KEY (student_id) REFERENCES students(student_id));",
+        "keywords": "foreign key, referential integrity, relationships, parent table, child table",
+        "tip": "Use a customers and orders example to explain parent-child relationships.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a candidate key?",
+        "a": "A candidate key is a minimal set of one or more attributes that uniquely identifies each record in a table. A table can have multiple candidate keys, and one is selected as the primary key. Other candidate keys can be implemented as alternate keys using unique constraints.",
+        "explain": "Candidate keys are all minimal options that can uniquely identify a record.",
+        "example": "In an employee table, employee_id and a unique company_email may both be candidate keys.",
+        "keywords": "candidate key, primary key, alternate key, uniqueness, minimal attributes",
+        "tip": "Explain that a primary key is selected from the available candidate keys.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a composite key?",
+        "a": "A composite key consists of two or more columns that together uniquely identify a record. It is useful when no single column can uniquely identify the data. Every component contributes to the uniqueness of the combined key.",
+        "explain": "A composite key uses multiple columns to uniquely identify a row.",
+        "example": "In an enrollment table, student_id and course_id can form a composite primary key.",
+        "keywords": "composite key, multiple columns, primary key, uniqueness",
+        "tip": "Use a student-course enrollment example rather than only giving a definition.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a unique constraint?",
+        "a": "A UNIQUE constraint ensures that duplicate values are not allowed in a column or combination of columns. Unlike a primary key, a table can have multiple UNIQUE constraints. NULL handling depends on the database system, so the exact number of permitted NULL values may differ.",
+        "explain": "A unique constraint prevents duplicate values in specified columns.",
+        "example": "CREATE TABLE users (id INT PRIMARY KEY, email VARCHAR(150) UNIQUE);",
+        "keywords": "UNIQUE, constraint, duplicate values, data integrity",
+        "tip": "Explain how UNIQUE differs from PRIMARY KEY, particularly regarding NULL values and the number of constraints.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a NULL value in SQL?",
+        "a": "NULL represents missing, unknown or unavailable information. It is not equivalent to zero, an empty string or a normal value. SQL uses three-valued logic, so comparisons with NULL generally produce UNKNOWN. IS NULL and IS NOT NULL should be used to check NULL values.",
+        "explain": "NULL indicates that a value is missing or unknown.",
+        "example": "SELECT * FROM employees WHERE manager_id IS NULL;",
+        "keywords": "NULL, missing data, IS NULL, SQL conditions, three-valued logic",
+        "tip": "Never use column = NULL. Use column IS NULL instead.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What are SQL data types?",
+        "a": "Data types define what kind of values a database column can store. Common categories include integers, decimal numbers, character strings, dates, timestamps, Boolean values and binary data. Choosing appropriate data types improves data validation, storage efficiency and query behavior.",
+        "explain": "Data types specify the allowed format and type of information stored in a column.",
+        "example": "employee_id INT, employee_name VARCHAR(100), salary DECIMAL(10,2), joining_date DATE.",
+        "keywords": "data types, INT, VARCHAR, DECIMAL, DATE, TIMESTAMP",
+        "tip": "Know the difference between VARCHAR, CHAR, INT and DECIMAL.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is normalization in databases?",
+        "a": "Normalization is the process of organizing relational database tables to reduce unnecessary duplication and prevent insertion, update and deletion anomalies. It involves dividing data into related tables and establishing appropriate relationships using keys.",
+        "explain": "Normalization organizes data to reduce duplication and improve consistency.",
+        "example": "Instead of storing department_name repeatedly in every employee record, create a departments table and reference it using department_id.",
+        "keywords": "normalization, data redundancy, anomalies, relational design, database structure",
+        "tip": "Explain normalization using a simple employee and department example.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is First Normal Form (1NF)?",
+        "a": "A relation is in First Normal Form when each attribute contains a single value from its defined domain and there are no repeating groups or multivalued cells. Each row must be identifiable within the relational design. Atomicity is interpreted according to the chosen data domain.",
+        "explain": "1NF requires each cell to contain one value rather than a list of values.",
+        "example": "Instead of storing phone numbers as '9876543210, 9988776655' in one cell, store separate phone records in a related table.",
+        "keywords": "1NF, first normal form, atomic values, repeating groups",
+        "tip": "Remember the phrase one value per cell.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is Second Normal Form (2NF)?",
+        "a": "A relation is in Second Normal Form if it is already in 1NF and every non-prime attribute is fully functionally dependent on each candidate key. It removes partial dependencies on only part of a composite candidate key.",
+        "explain": "2NF eliminates partial dependencies on a composite key.",
+        "example": "In an enrollment table with student_id and course_id as a composite key, student_name should be stored in the student table rather than depending only on student_id.",
+        "keywords": "2NF, partial dependency, composite key, functional dependency",
+        "tip": "Explain 2NF specifically in relation to composite candidate keys.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is Third Normal Form (3NF)?",
+        "a": "A relation is in Third Normal Form if it is in 2NF and every non-prime attribute satisfies the 3NF dependency condition. In practical terms, it removes problematic transitive dependencies of non-key attributes on candidate keys.",
+        "explain": "3NF helps prevent non-key information from depending indirectly on another non-key attribute.",
+        "example": "Store department_name in a departments table instead of repeating it for every employee when department_id determines the department name.",
+        "keywords": "3NF, transitive dependency, normalization, non-key attributes",
+        "tip": "Use employee, department_id and department_name to explain transitive dependency.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is denormalization?",
+        "a": "Denormalization is the intentional introduction of controlled redundancy into a database to improve read performance or simplify reporting. It may involve duplicated attributes, summary tables or precomputed results. It requires additional care to keep duplicated information consistent.",
+        "explain": "Denormalization sometimes duplicates data to make frequently used queries faster.",
+        "example": "A reporting database may store monthly sales totals in a summary table instead of calculating them from millions of transaction records every time.",
+        "keywords": "denormalization, read performance, redundancy, summary tables, reporting",
+        "tip": "Mention that denormalization trades simpler or faster reads for additional storage and consistency requirements.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is an SQL JOIN?",
+        "a": "A JOIN combines rows from two or more tables based on a related column or join condition. Common types include INNER JOIN, LEFT JOIN, RIGHT JOIN and FULL OUTER JOIN. Joins allow databases to retrieve related information without storing all information in one table.",
+        "explain": "JOIN is used to retrieve related information from multiple tables.",
+        "example": "SELECT s.name, d.department_name FROM students s INNER JOIN departments d ON s.department_id = d.department_id;",
+        "keywords": "SQL JOIN, INNER JOIN, LEFT JOIN, RIGHT JOIN, relational tables",
+        "tip": "Practise writing joins using employees and departments tables.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between INNER JOIN and LEFT JOIN?",
+        "a": "INNER JOIN returns only records with matching values in both tables. LEFT JOIN returns every record from the left table and matching records from the right table. When no matching right-side record exists, the right-side columns contain NULL.",
+        "explain": "INNER JOIN returns matching rows, while LEFT JOIN also preserves unmatched left-table rows.",
+        "example": "SELECT e.name, d.department_name FROM employees e LEFT JOIN departments d ON e.department_id = d.department_id;",
+        "keywords": "INNER JOIN, LEFT JOIN, matching rows, unmatched records, SQL",
+        "tip": "Explain LEFT JOIN with an employee who has no assigned department.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is an index in a database?",
+        "a": "An index is a database structure that helps locate records without scanning every row in a table. Common relational database indexes use B-tree or B+ tree structures, while some systems also support hash, bitmap or specialized indexes. Indexes improve suitable read queries but consume storage and add overhead to data modifications.",
+        "explain": "An index helps the database find required records faster.",
+        "example": "CREATE INDEX idx_employee_email ON employees(email);",
+        "keywords": "database index, B-tree, query performance, index scan, storage",
+        "tip": "Always mention that indexes improve some reads but can slow down INSERT, UPDATE and DELETE operations.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between clustered and non-clustered indexes?",
+        "a": "In SQL Server, a clustered index determines the logical ordering of table rows by its key, and the table data is stored in the clustered index structure. A non-clustered index is a separate structure containing indexed keys and row locators. Other database systems implement physical organization and index access differently, so these terms are system-specific.",
+        "explain": "A clustered index organizes the table's data structure, while a non-clustered index provides a separate lookup structure.",
+        "example": "CREATE CLUSTERED INDEX IX_Employees_ID ON Employees(EmployeeID); CREATE NONCLUSTERED INDEX IX_Employees_Email ON Employees(Email);",
+        "keywords": "clustered index, non-clustered index, SQL Server, index structure, row locator",
+        "tip": "Clarify that clustered and non-clustered index terminology differs across database products.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a view in SQL?",
+        "a": "A view is a named database query that presents data from one or more underlying tables as a virtual table. A standard view generally stores its definition rather than a separate copy of the result. Some databases also support materialized views that physically store query results.",
+        "explain": "A view provides a reusable way to display selected database information.",
+        "example": "CREATE VIEW active_employees AS SELECT employee_id, name FROM employees WHERE status = 'Active';",
+        "keywords": "SQL view, virtual table, query, data abstraction, materialized view",
+        "tip": "Explain how views can simplify queries and restrict access to selected columns.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a stored procedure?",
+        "a": "A stored procedure is a named routine stored in a database that can execute SQL statements and supported procedural logic. Depending on the DBMS, it may accept input parameters, return output parameters or result sets, and handle transactions and exceptions.",
+        "explain": "A stored procedure saves reusable database operations inside the database.",
+        "example": "In SQL Server: CREATE PROCEDURE GetEmployees AS SELECT * FROM Employees; EXEC GetEmployees;",
+        "keywords": "stored procedure, SQL routine, parameters, reusable logic, database programming",
+        "tip": "Mention that stored procedure syntax and features vary by database system.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a database trigger?",
+        "a": "A trigger is a database routine that automatically executes when a specified event occurs, such as INSERT, UPDATE or DELETE. Triggers can enforce business rules, maintain audit records or update related data. Their execution behavior and supported event types depend on the DBMS.",
+        "explain": "A trigger automatically executes database logic when a configured event happens.",
+        "example": "An AFTER UPDATE trigger can insert the previous and new employee salary into an audit table.",
+        "keywords": "database trigger, INSERT, UPDATE, DELETE, auditing, automatic execution",
+        "tip": "Give an audit-log example and mention that excessive triggers can make debugging difficult.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a transaction in a database?",
+        "a": "A transaction is a logical unit of database work consisting of one or more operations. A transaction is completed using COMMIT or cancelled using ROLLBACK, depending on the database and transaction state. Transactions help maintain consistency when multiple related operations must succeed or fail together.",
+        "explain": "A transaction groups database operations into one logical unit of work.",
+        "example": "Transferring money between two accounts requires subtracting money from one account and adding it to another within the same transaction.",
+        "keywords": "transaction, COMMIT, ROLLBACK, atomic operations, consistency",
+        "tip": "Use a bank transfer to explain why related SQL operations should be transactional.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What are ACID properties?",
+        "a": "ACID stands for Atomicity, Consistency, Isolation and Durability. Atomicity means a transaction succeeds completely or is rolled back. Consistency means valid database rules are preserved. Isolation controls interference between concurrent transactions. Durability means committed changes survive failures according to the database's durability guarantees.",
+        "explain": "ACID properties help make database transactions reliable.",
+        "example": "During a bank transfer, both the debit and credit must be completed successfully, and the committed transfer must survive a server restart.",
+        "keywords": "ACID, atomicity, consistency, isolation, durability, transactions",
+        "tip": "Memorize one practical example for each ACID property.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between DELETE, TRUNCATE and DROP?",
+        "a": "DELETE removes selected rows and can use a WHERE clause. TRUNCATE removes all rows from a table using a more direct operation, subject to database-specific restrictions and transaction behavior. DROP removes the database object itself, including its definition. Logging, identity reset behavior and rollback support vary between DBMS products.",
+        "explain": "DELETE removes rows, TRUNCATE empties a table, and DROP removes the table structure.",
+        "example": "DELETE FROM employees WHERE employee_id = 10; TRUNCATE TABLE employees; DROP TABLE employees;",
+        "keywords": "DELETE, TRUNCATE, DROP, SQL commands, table structure",
+        "tip": "Do not claim TRUNCATE is always non-rollbackable. Explain that behavior depends on the database.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between WHERE and HAVING?",
+        "a": "WHERE filters individual rows before grouping and aggregation. HAVING filters groups after GROUP BY has produced aggregate results. WHERE generally cannot directly filter using an aggregate function in the same query block, whereas HAVING is designed for aggregate conditions.",
+        "explain": "WHERE filters rows, while HAVING filters grouped results.",
+        "example": "SELECT department_id, COUNT(*) FROM employees WHERE status = 'Active' GROUP BY department_id HAVING COUNT(*) > 5;",
+        "keywords": "WHERE, HAVING, GROUP BY, aggregate functions, SQL filtering",
+        "tip": "Explain the logical query processing difference using COUNT or SUM.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the GROUP BY clause?",
+        "a": "GROUP BY combines rows with the same values in specified columns into groups. It is commonly used with aggregate functions such as COUNT, SUM, AVG, MIN and MAX to calculate summaries for each group.",
+        "explain": "GROUP BY summarizes records based on common column values.",
+        "example": "SELECT department_id, COUNT(*) AS employee_count FROM employees GROUP BY department_id;",
+        "keywords": "GROUP BY, aggregate functions, COUNT, SUM, SQL reports",
+        "tip": "Practise grouping sales by month, department or product category.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What are aggregate functions in SQL?",
+        "a": "Aggregate functions calculate a single result from multiple rows. Common functions include COUNT, SUM, AVG, MIN and MAX. Most aggregate functions ignore NULL values, although COUNT(*) counts rows regardless of NULL values in individual columns.",
+        "explain": "Aggregate functions calculate summaries from multiple records.",
+        "example": "SELECT AVG(salary), MAX(salary), MIN(salary), COUNT(*) FROM employees;",
+        "keywords": "aggregate functions, COUNT, SUM, AVG, MIN, MAX",
+        "tip": "Know the difference between COUNT(*) and COUNT(column_name).",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a subquery?",
+        "a": "A subquery is a query written inside another SQL statement. It can appear in SELECT, FROM, WHERE or other supported clauses. Subqueries may return a single value, one or more columns, or multiple rows, depending on their structure.",
+        "explain": "A subquery uses the result of one query inside another query.",
+        "example": "SELECT name FROM employees WHERE salary > (SELECT AVG(salary) FROM employees);",
+        "keywords": "subquery, nested query, SQL, correlated query, SELECT",
+        "tip": "Practise finding employees whose salaries are above the company average.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between UNION and UNION ALL?",
+        "a": "UNION combines the results of compatible SELECT statements and removes duplicate rows. UNION ALL combines the results without removing duplicates. Both queries must return the same number of columns with compatible data types in corresponding positions.",
+        "explain": "UNION removes duplicate results, while UNION ALL keeps them.",
+        "example": "SELECT city FROM customers UNION ALL SELECT city FROM suppliers;",
+        "keywords": "UNION, UNION ALL, duplicate rows, result sets, SQL",
+        "tip": "Mention that UNION ALL is usually faster when duplicate removal is unnecessary.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a database schema?",
+        "a": "A database schema describes the logical organization of database objects, including tables, columns, relationships, views, constraints and other objects. In some DBMS products, schema also represents a named namespace used to organize and control database objects.",
+        "explain": "A schema defines how database objects are organized and related.",
+        "example": "A company database may contain HR, Finance and Sales schemas to separate business objects.",
+        "keywords": "database schema, tables, relationships, database objects, namespace",
+        "tip": "Differentiate between the logical database design and a schema namespace in systems such as PostgreSQL.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a database instance?",
+        "a": "A database instance generally refers to the running database environment and its associated memory structures and background processes. The exact definition varies by DBMS. For example, an Oracle instance includes memory structures such as the SGA and background processes, while the database refers to the stored physical files.",
+        "explain": "A database instance is the running environment that manages database operations.",
+        "example": "An Oracle database instance uses memory and background processes to access and manage database files.",
+        "keywords": "database instance, database files, memory structures, background processes, Oracle",
+        "tip": "Use Oracle as an example and explain that instance and database are not always interchangeable terms.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is database backup?",
+        "a": "A database backup is a recoverable copy of database information and, depending on the backup type, transaction logs or other recovery information. Backups protect against accidental deletion, hardware failure, corruption, ransomware and operational mistakes.",
+        "explain": "A backup provides a way to restore database information after data loss.",
+        "example": "A company can schedule daily database backups and retain transaction logs to support recovery to a specific point in time.",
+        "keywords": "database backup, recovery, full backup, incremental backup, data protection",
+        "tip": "Explain why backups must be tested through actual restoration exercises.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is database recovery?",
+        "a": "Database recovery is the process of bringing a database back to a consistent and usable state after a failure. It may involve restoring backups, replaying transaction logs, rolling back incomplete transactions and applying committed changes.",
+        "explain": "Recovery restores database availability and consistency after a failure.",
+        "example": "After a server failure, a DBA restores the latest full backup and applies available transaction logs to recover recent changes.",
+        "keywords": "database recovery, restore, transaction logs, consistency, failure recovery",
+        "tip": "Distinguish between restoring backup files and recovering transactions.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between a full backup and an incremental backup?",
+        "a": "A full backup captures the selected database data at a particular backup point. An incremental backup captures changes since a defined previous backup, commonly the last backup of any relevant type. Incremental strategies can reduce storage and backup time but may require a chain of backups during restoration.",
+        "explain": "A full backup copies the selected data, while an incremental backup captures changes since a previous backup.",
+        "example": "A company takes a full backup on Sunday and incremental backups from Monday to Saturday.",
+        "keywords": "full backup, incremental backup, backup strategy, restoration, storage",
+        "tip": "Explain the restoration dependency associated with incremental backups.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is database replication?",
+        "a": "Database replication copies data from one database server to another. It can improve availability, support read scaling and help maintain geographically distributed copies. Replication may be synchronous or asynchronous and may use different architectures depending on the database platform.",
+        "explain": "Replication keeps another database server updated with data from a source server.",
+        "example": "An e-commerce company may use a primary database for writes and replicas for read-heavy product searches.",
+        "keywords": "database replication, primary, replica, availability, read scaling",
+        "tip": "Explain the difference between replication and backup. A replica can also reproduce accidental deletions.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is database security?",
+        "a": "Database security refers to protecting stored information against unauthorized access, modification, disclosure and destruction. It includes authentication, authorization, encryption, auditing, patch management, network security and appropriate backup protection.",
+        "explain": "Database security protects sensitive information and controls who can access it.",
+        "example": "A banking database grants customer-service employees read-only access to customer details while restricting access to transaction administration.",
+        "keywords": "database security, authentication, authorization, encryption, auditing",
+        "tip": "Mention the principle of least privilege.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is authentication and authorization in database management?",
+        "a": "Authentication verifies the identity of a user or service attempting to connect to a database. Authorization determines what that authenticated identity is permitted to do. Authentication may use passwords, certificates or integrated identity systems, while authorization uses roles and permissions.",
+        "explain": "Authentication checks who you are; authorization checks what you can do.",
+        "example": "A database verifies an employee's login and then permits that employee to read the reporting tables but not delete records.",
+        "keywords": "authentication, authorization, database users, roles, permissions",
+        "tip": "Remember the distinction: identity verification versus access control.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a database constraint?",
+        "a": "A constraint is a rule applied to a database column or table to maintain data integrity. Common constraints include PRIMARY KEY, FOREIGN KEY, UNIQUE, NOT NULL and CHECK. Constraints help prevent invalid records from being stored.",
+        "explain": "Constraints enforce rules that keep database information valid.",
+        "example": "CREATE TABLE products (id INT PRIMARY KEY, price DECIMAL(10,2) CHECK (price >= 0));",
+        "keywords": "constraints, PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, NOT NULL",
+        "tip": "Prepare one simple example for each major constraint.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between CHAR and VARCHAR?",
+        "a": "CHAR is a fixed-length character type, while VARCHAR is a variable-length character type with a defined maximum length. CHAR is suitable for consistently sized values, whereas VARCHAR is commonly used for names, email addresses and descriptions. Storage behavior varies by DBMS and character encoding.",
+        "explain": "CHAR uses a fixed declared length, while VARCHAR stores variable-length text.",
+        "example": "gender_code CHAR(1) and employee_name VARCHAR(100).",
+        "keywords": "CHAR, VARCHAR, string data types, fixed length, variable length",
+        "tip": "Use employee names and fixed-length codes as contrasting examples.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between OLTP and OLAP?",
+        "a": "OLTP systems support frequent operational transactions such as inserting orders, updating account balances and processing payments. OLAP systems support analytical workloads involving large-scale aggregations, historical analysis and reporting. They differ in query patterns, data organization and performance requirements.",
+        "explain": "OLTP handles daily transactions, while OLAP supports analysis and reporting.",
+        "example": "A UPI payment processing system is an OLTP workload, while a monthly banking transaction analysis warehouse is an OLAP workload.",
+        "keywords": "OLTP, OLAP, transactions, analytics, data warehouse",
+        "tip": "Compare their typical users, queries and data volumes.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is a deadlock in a database?",
+        "a": "A deadlock occurs when two or more transactions wait indefinitely for resources held by each other, creating a cycle of dependencies. Database engines typically detect deadlocks and terminate one transaction as a victim so that the others can proceed.",
+        "explain": "A deadlock happens when transactions block each other in a circular waiting situation.",
+        "example": "Transaction A locks account 1 and waits for account 2, while transaction B locks account 2 and waits for account 1.",
+        "keywords": "deadlock, locking, transactions, blocking, concurrency",
+        "tip": "Explain a two-transaction example and mention consistent lock ordering as a prevention technique.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is database monitoring?",
+        "a": "Database monitoring is the continuous observation of database health, performance, availability, storage utilization, connections, locks, replication lag and error conditions. Monitoring helps administrators identify problems before they significantly affect applications.",
+        "explain": "Monitoring helps a DBA detect database problems and maintain reliable operations.",
+        "example": "A DBA monitors CPU utilization, database connections, disk space and slow queries using database monitoring dashboards.",
+        "keywords": "database monitoring, CPU, memory, storage, connections, performance",
+        "tip": "Mention both system-level and database-level monitoring metrics.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is MySQL?",
+        "a": "MySQL is an open-source relational database management system commonly used for web applications, business systems and content management platforms. It supports SQL, transactions through storage engines such as InnoDB, indexes, replication and database administration through command-line and graphical tools.",
+        "explain": "MySQL is a popular relational database used to store and manage application data.",
+        "example": "A WordPress website commonly uses MySQL or a compatible database to store posts, user accounts and settings.",
+        "keywords": "MySQL, RDBMS, InnoDB, SQL, database administration",
+        "tip": "Know how to create a database, create a table and execute basic queries in MySQL.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is PostgreSQL?",
+        "a": "PostgreSQL is an open-source object-relational database management system known for standards-oriented SQL support, reliability, extensibility and advanced data types. It supports transactions, MVCC, indexes, JSON/JSONB, replication and sophisticated query processing.",
+        "explain": "PostgreSQL is a feature-rich relational database used for reliable applications and complex data workloads.",
+        "example": "A financial reporting application can use PostgreSQL to store transactions, customer records and analytical information.",
+        "keywords": "PostgreSQL, open-source database, MVCC, JSONB, SQL",
+        "tip": "Be prepared to explain PostgreSQL's strengths compared with a simpler relational database.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is Oracle Database?",
+        "a": "Oracle Database is an enterprise relational database management system used for mission-critical applications. It provides transaction management, backup and recovery, security, high availability, partitioning and performance-management capabilities. Administrators use tools such as SQL*Plus, Oracle Enterprise Manager and RMAN.",
+        "explain": "Oracle Database is an enterprise platform for managing large and business-critical databases.",
+        "example": "A large organization may use Oracle Database to manage financial transactions and enterprise applications.",
+        "keywords": "Oracle Database, enterprise database, RMAN, SQL*Plus, high availability",
+        "tip": "Learn the difference between an Oracle database, an instance and an Oracle schema.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is Microsoft SQL Server?",
+        "a": "Microsoft SQL Server is a relational database management system developed by Microsoft. It uses Transact-SQL (T-SQL) and provides tools for database administration, security, backup, recovery, performance tuning and high availability. SQL Server Management Studio is commonly used to manage it.",
+        "explain": "SQL Server is Microsoft's relational database platform for business applications and enterprise workloads.",
+        "example": "A company can use SQL Server to maintain employee records, payroll information and operational reports.",
+        "keywords": "SQL Server, T-SQL, SSMS, relational database, administration",
+        "tip": "Understand the purpose of SQL Server Management Studio and basic T-SQL commands.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the role of a database administrator in backup scheduling?",
+        "a": "A DBA defines backup schedules based on recovery objectives, database size, business requirements and available infrastructure. The schedule may include full, differential or incremental backups and transaction-log backups. The administrator also monitors failures, retention policies, encryption and restoration tests.",
+        "explain": "A DBA plans and verifies backups so important business data can be recovered.",
+        "example": "A company might schedule a full backup every Sunday, differential backups daily and transaction-log backups every 15 minutes, depending on its recovery requirements and DBMS.",
+        "keywords": "backup scheduling, RPO, RTO, retention, transaction logs, restoration",
+        "tip": "Mention that the schedule must be designed around business recovery requirements.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is data integrity?",
+        "a": "Data integrity means maintaining the accuracy, validity and consistency of information throughout its lifecycle. It is supported through constraints, appropriate data types, transactions, validation rules, access controls and reliable backup and recovery procedures.",
+        "explain": "Data integrity ensures that stored information remains correct and consistent.",
+        "example": "A foreign key prevents an order from referencing a customer who does not exist.",
+        "keywords": "data integrity, consistency, constraints, validation, referential integrity",
+        "tip": "Explain entity integrity, referential integrity and domain integrity.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the difference between a database administrator and a database developer?",
+        "a": "A DBA primarily manages database infrastructure, security, availability, backups, recovery, monitoring and performance. A database developer focuses more on database schema design, SQL queries, stored procedures, functions and application data requirements. In smaller organizations, these responsibilities may overlap.",
+        "explain": "A DBA manages database operations, while a database developer builds database-related functionality.",
+        "example": "A developer creates an order-processing procedure, while the DBA ensures that the database is backed up, secure and performing well.",
+        "keywords": "DBA, database developer, database operations, SQL development, administration",
+        "tip": "Explain that both roles work together to deliver reliable database systems.",
+        "difficulty": "Beginner"
+        },
+        {
+        "q": "What is the purpose of the EXPLAIN command in SQL?",
+        "a": "EXPLAIN displays the database optimizer's execution plan for a SQL statement. It can show operations such as table scans, index scans, joins and estimated costs. Some systems also support EXPLAIN ANALYZE or equivalent functionality that executes the query and reports actual execution statistics.",
+        "explain": "EXPLAIN helps administrators understand how the database plans to execute a query.",
+        "example": "EXPLAIN SELECT * FROM employees WHERE employee_id = 100;",
+        "keywords": "EXPLAIN, execution plan, query optimizer, table scan, index scan",
+        "tip": "Know that estimated execution plans and actual execution statistics are not the same.",
+        "difficulty": "Beginner"
+        }
+    ],
+    "2": [
+        {
+        "q": "How do you install and configure MySQL Server?",
+        "a": "First, verify operating system compatibility and system requirements. Install the appropriate MySQL Server package, configure the data directory, network port, authentication settings, service startup and memory-related parameters. Start the service, verify connectivity, secure the installation, create administrative accounts and test database operations. Configuration should follow the organization's security and infrastructure standards.",
+        "explain": "MySQL installation involves setting up the server, configuring its settings and verifying that it works securely.",
+        "example": "On Ubuntu, typical commands include: sudo apt update; sudo apt install mysql-server; sudo systemctl status mysql; sudo mysql_secure_installation, where supported by the installed package.",
+        "keywords": "MySQL installation, Linux, systemctl, configuration, server security",
+        "tip": "Practise installation on a virtual machine and explain how you verify that the service is running.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you create a database and user in MySQL?",
+        "a": "A DBA can create a database, create a dedicated user and grant only the permissions required by that user. Application accounts should not normally use the root account. Access should be restricted by host and permissions should be reviewed periodically.",
+        "explain": "Create separate databases and users, then grant only the required permissions.",
+        "example": "CREATE DATABASE company_db; CREATE USER 'app_user'@'localhost' IDENTIFIED BY 'StrongPasswordHere'; GRANT SELECT, INSERT, UPDATE, DELETE ON company_db.* TO 'app_user'@'localhost';",
+        "keywords": "CREATE DATABASE, CREATE USER, GRANT, MySQL privileges, least privilege",
+        "tip": "Never recommend using the root account for normal application connections.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you check active connections in MySQL?",
+        "a": "MySQL administrators can inspect the process list to identify active connections, executing queries, connection states and long-running operations. They can also inspect performance_schema tables and status variables to investigate connection usage. The process list may expose sensitive query information, so access should be controlled.",
+        "explain": "Active connection monitoring helps identify overloaded servers and problematic queries.",
+        "example": "SHOW FULL PROCESSLIST; SHOW GLOBAL STATUS LIKE 'Threads_connected'; SHOW GLOBAL VARIABLES LIKE 'max_connections';",
+        "keywords": "MySQL connections, PROCESSLIST, Threads_connected, max_connections, monitoring",
+        "tip": "Understand the difference between current connections and the configured maximum.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you identify slow queries in MySQL?",
+        "a": "Enable and configure the MySQL slow query log with an appropriate long_query_time threshold. Review the log for queries that execute slowly or examine many rows. Use EXPLAIN, EXPLAIN ANALYZE where supported, and Performance Schema to investigate query plans, indexing and execution behavior.",
+        "explain": "The slow query log identifies SQL statements that may need performance optimization.",
+        "example": "SET GLOBAL slow_query_log = 'ON'; SET GLOBAL long_query_time = 2; SHOW VARIABLES LIKE 'slow_query_log_file';",
+        "keywords": "slow query log, MySQL, EXPLAIN, query optimization, Performance Schema",
+        "tip": "Mention that changing global settings may require appropriate privileges and persistent configuration for survival across restarts.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you create and manage indexes in MySQL?",
+        "a": "Indexes can be created on columns frequently used in filtering, joins and ordering. A DBA should examine query patterns, selectivity, index size and write overhead before creating indexes. Composite indexes should be designed around actual query predicates and their leftmost-prefix behavior.",
+        "explain": "Indexes improve suitable queries by reducing the amount of data the database must examine.",
+        "example": "CREATE INDEX idx_orders_customer_date ON orders(customer_id, order_date);",
+        "keywords": "MySQL indexes, composite index, index selectivity, B-tree, query tuning",
+        "tip": "Do not suggest indexing every column. Explain the cost of maintaining unnecessary indexes.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you take a MySQL database backup using mysqldump?",
+        "a": "mysqldump is a logical backup utility that exports database definitions and data as SQL statements. It can be used for selected databases or tables. For transactional InnoDB tables, --single-transaction can provide a consistent snapshot without locking all tables for the entire dump, subject to operational limitations.",
+        "explain": "mysqldump creates a logical export that can be used to recreate database objects and records.",
+        "example": "mysqldump -u backup_user -p --single-transaction company_db > company_db_backup.sql",
+        "keywords": "mysqldump, MySQL backup, logical backup, single-transaction, SQL export",
+        "tip": "Explain how you would restore the resulting SQL file and test its integrity.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you restore a MySQL database from a backup?",
+        "a": "First verify the backup file, target server version, available disk space and database permissions. Create the target database if necessary and execute the SQL dump using the MySQL client. After restoration, check table counts, constraints, application connectivity and important records.",
+        "explain": "Restoration imports previously backed-up database structures and information into a database server.",
+        "example": "mysql -u restore_user -p company_db < company_db_backup.sql",
+        "keywords": "MySQL restore, SQL dump, mysql client, backup validation, recovery",
+        "tip": "Never claim a backup is reliable until you have successfully tested its restoration.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is MySQL replication and how do you configure it?",
+        "a": "MySQL replication transfers binary log events from a source server to one or more replica servers. Configuration generally involves enabling binary logging, assigning unique server IDs, creating an appropriately privileged replication account, configuring the replica connection and starting replication. Monitor replication status and lag after setup.",
+        "explain": "Replication maintains copies of source database changes on other database servers.",
+        "example": "SHOW REPLICA STATUSG; can be used on supported modern MySQL versions to inspect replica status.",
+        "keywords": "MySQL replication, binary logs, source, replica, server_id, replication lag",
+        "tip": "Understand the distinction between source-replica replication and a backup.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the MySQL binary log?",
+        "a": "The binary log records database changes that can be used for replication and point-in-time recovery. Depending on the configured logging format, it records statements or row changes. Administrators must manage binary log retention, disk space, backup procedures and access carefully.",
+        "explain": "The binary log records changes made to a MySQL database.",
+        "example": "SHOW BINARY LOGS; SHOW VARIABLES LIKE 'log_bin';",
+        "keywords": "binary log, MySQL, replication, point-in-time recovery, binlog_format",
+        "tip": "Explain how binary logs help recover changes made after a full backup.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is point-in-time recovery (PITR)?",
+        "a": "Point-in-time recovery restores a database to a specific moment by restoring an appropriate backup and applying available transaction logs or binary logs up to the desired recovery point. It is useful when accidental changes or deletion occur and a recovery point before the incident is required.",
+        "explain": "PITR allows a DBA to recover database information to a selected time rather than only to the latest full backup.",
+        "example": "Restore a MySQL full backup and apply binary logs until just before an accidental DELETE statement.",
+        "keywords": "PITR, point-in-time recovery, binary logs, transaction logs, restore",
+        "tip": "Mention that a valid base backup and continuous log availability are necessary.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you troubleshoot a MySQL server that is not starting?",
+        "a": "Check the service status, error logs, configuration syntax, data directory permissions, available disk space, port conflicts and recent configuration changes. Review storage engine recovery messages and system resource availability. Avoid repeatedly restarting the server without understanding the error because this can complicate recovery.",
+        "explain": "Database startup problems should be investigated through logs, configuration and system resources.",
+        "example": "sudo systemctl status mysql; sudo journalctl -u mysql -n 100; df -h; sudo ss -lntp | grep 3306",
+        "keywords": "MySQL troubleshooting, service status, error logs, disk space, port conflict",
+        "tip": "Describe a systematic diagnostic process rather than immediately reinstalling MySQL.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you troubleshoot a database running out of disk space?",
+        "a": "Check filesystem utilization, database data-directory growth, binary logs, transaction logs, temporary files and backup storage. Identify which objects are consuming space and determine whether growth is normal or caused by an operational issue. Apply an approved retention or storage expansion plan, taking care not to delete required recovery logs.",
+        "explain": "A DBA identifies the source of disk usage and safely restores sufficient storage capacity.",
+        "example": "Use df -h on Linux, du -sh on database directories and database-specific metadata queries to locate large tables.",
+        "keywords": "disk space, storage monitoring, binary logs, database growth, Linux",
+        "tip": "Never recommend manually deleting active database files or recovery logs.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the MySQL InnoDB storage engine?",
+        "a": "InnoDB is MySQL's default general-purpose transactional storage engine. It supports ACID transactions, row-level locking, crash recovery, foreign keys, MVCC and clustered primary-key indexes. It is commonly used for applications requiring transaction reliability and concurrent access.",
+        "explain": "InnoDB is a transactional storage engine that provides reliability and concurrency features.",
+        "example": "SHOW TABLE STATUS FROM company_db; can help inspect storage engine information for tables.",
+        "keywords": "InnoDB, storage engine, ACID, row-level locking, MVCC, foreign keys",
+        "tip": "Understand how InnoDB differs from older non-transactional MyISAM tables.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is MVCC in database systems?",
+        "a": "Multi-Version Concurrency Control maintains multiple versions of records so transactions can read an appropriate consistent version without necessarily blocking concurrent writers. PostgreSQL and InnoDB use MVCC-based mechanisms. The exact visibility rules and cleanup behavior vary between systems.",
+        "explain": "MVCC allows concurrent database operations while maintaining consistent reads.",
+        "example": "A reporting query can read an earlier committed version of a record while another transaction updates that record.",
+        "keywords": "MVCC, concurrency, snapshots, transaction isolation, database versions",
+        "tip": "Connect MVCC with consistent reads and transaction isolation.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What are transaction isolation levels?",
+        "a": "Isolation levels determine how transactions interact when accessing shared data. Common SQL isolation levels include READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ and SERIALIZABLE. They differ in their guarantees concerning dirty reads, non-repeatable reads and phantom reads, with actual behavior depending on the DBMS implementation.",
+        "explain": "Isolation levels control how much one transaction can observe changes made by another.",
+        "example": "SET TRANSACTION ISOLATION LEVEL READ COMMITTED; is a supported SQL Server example when executed in the appropriate transaction context.",
+        "keywords": "transaction isolation, READ COMMITTED, REPEATABLE READ, SERIALIZABLE, dirty reads",
+        "tip": "Know the three common anomalies and how higher isolation can affect concurrency.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is connection pooling?",
+        "a": "Connection pooling maintains a reusable collection of database connections for applications. Instead of creating a new connection for every request, the application borrows an existing connection and returns it after use. Pool settings should account for database connection limits, application concurrency and query duration.",
+        "explain": "Connection pooling reduces the overhead of repeatedly opening database connections.",
+        "example": "A Java application can use HikariCP to manage reusable connections to PostgreSQL.",
+        "keywords": "connection pooling, database connections, HikariCP, application performance, connection limits",
+        "tip": "Mention pool size, connection timeout and the need to return connections properly.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you monitor database CPU and memory utilization?",
+        "a": "Monitor operating system metrics alongside database-specific statistics. On Linux, tools such as top, htop, vmstat and free can identify CPU and memory pressure. Database tools can show active sessions, query execution, buffer-cache behavior and memory allocation. Correlate spikes with application activity and scheduled jobs.",
+        "explain": "Combining operating-system and database metrics helps identify resource bottlenecks.",
+        "example": "Linux commands: top; free -h; vmstat 1 5. In MySQL, inspect Performance Schema and relevant status variables.",
+        "keywords": "CPU monitoring, memory utilization, Linux, top, vmstat, Performance Schema",
+        "tip": "Do not assume that high CPU always indicates a database problem. Check other processes too.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is query optimization?",
+        "a": "Query optimization is the process of improving SQL execution efficiency by examining query structure, execution plans, indexes, statistics, join methods and data access patterns. A DBA should measure performance before and after making changes and verify that the optimized query returns the correct results.",
+        "explain": "Query optimization reduces unnecessary database work and improves response times.",
+        "example": "Replace SELECT * with only the required columns and create an appropriate index for frequently filtered fields after reviewing the execution plan.",
+        "keywords": "query optimization, execution plan, indexing, SQL tuning, query performance",
+        "tip": "Explain how you measure improvement rather than simply saying you added an index.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you identify missing indexes?",
+        "a": "Review slow queries, execution plans, table scans, rows examined and frequently used filter or join columns. Database-specific index recommendations and workload statistics can provide useful evidence, but they are not automatic instructions. Validate proposed indexes through testing because overlapping or unused indexes increase maintenance costs.",
+        "explain": "Missing-index analysis identifies queries that may benefit from additional indexing.",
+        "example": "A query filtering orders by customer_id and order_date may benefit from an index on (customer_id, order_date), depending on its workload.",
+        "keywords": "missing indexes, execution plan, query workload, composite index, performance",
+        "tip": "Mention that index recommendations must be evaluated against actual application workloads.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a table scan?",
+        "a": "A table scan is an execution operation that examines table rows to find records matching a query. It may be appropriate for small tables or queries returning a large percentage of rows. For selective queries on large tables, a suitable index may be more efficient.",
+        "explain": "A table scan examines table records to find matching information.",
+        "example": "EXPLAIN SELECT * FROM employees WHERE department_id = 20;",
+        "keywords": "table scan, full scan, execution plan, index scan, SQL performance",
+        "tip": "Avoid saying that every table scan is bad. Explain when it is reasonable.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you find duplicate records in a database?",
+        "a": "Use GROUP BY on the columns that define duplication and HAVING COUNT(*) greater than one to identify repeated combinations. Before deleting duplicates, determine which record should be retained, check foreign-key dependencies and take an appropriate backup.",
+        "explain": "GROUP BY and HAVING can identify repeated values in a table.",
+        "example": "SELECT email, COUNT(*) FROM employees GROUP BY email HAVING COUNT(*) > 1;",
+        "keywords": "duplicate records, GROUP BY, HAVING, data cleansing, SQL",
+        "tip": "Explain how you would validate and safely remove duplicates rather than deleting records immediately.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you identify tables with the largest storage usage?",
+        "a": "Use database metadata and system catalog views to compare table data size, index size and total allocated storage. The exact queries depend on the DBMS. Also distinguish allocated space from actual used space and investigate unusually fast growth.",
+        "explain": "Database metadata helps identify tables and indexes consuming the most storage.",
+        "example": "In MySQL, query information_schema.tables for table_schema, table_name, data_length and index_length.",
+        "keywords": "table size, information_schema, storage utilization, index size, database capacity",
+        "tip": "Know one method of finding large tables in your preferred database platform.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you create a scheduled database backup?",
+        "a": "Create a backup script using the appropriate database utility, configure secure credentials, set the backup destination and define a retention policy. Schedule the script using a tool such as cron on Linux or SQL Server Agent on supported SQL Server editions. Monitor job results and periodically verify restoration.",
+        "explain": "Scheduled backups automate data protection at defined intervals.",
+        "example": "A Linux cron entry can schedule a backup script at 2 AM daily: 0 2 * * * /usr/local/bin/backup_database.sh",
+        "keywords": "cron, scheduled backup, SQL Server Agent, automation, retention",
+        "tip": "Mention alerting for failed backup jobs and restoration testing.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the purpose of MySQL Workbench?",
+        "a": "MySQL Workbench is a graphical tool used for database design, SQL development, administration and monitoring. It supports visual schema modeling, query execution, server administration and data import or export. It can simplify common DBA tasks, although command-line skills remain important.",
+        "explain": "MySQL Workbench provides a graphical environment for working with MySQL databases.",
+        "example": "Use MySQL Workbench to connect to a MySQL server, create an employee table, execute queries and inspect schema relationships.",
+        "keywords": "MySQL Workbench, GUI, SQL editor, schema design, database administration",
+        "tip": "Practise creating connections, tables, relationships and SQL queries in Workbench.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is pgAdmin?",
+        "a": "pgAdmin is a graphical administration and development platform for PostgreSQL. It supports server connections, database and schema management, SQL query execution, user management, backup and restore workflows, and object inspection.",
+        "explain": "pgAdmin helps administrators manage PostgreSQL databases through a graphical interface.",
+        "example": "Use pgAdmin to create a PostgreSQL database, inspect tables and run SELECT queries in its Query Tool.",
+        "keywords": "pgAdmin, PostgreSQL, Query Tool, database administration, backup",
+        "tip": "Be prepared to demonstrate a basic PostgreSQL connection and SQL query.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you create a database user and assign permissions in PostgreSQL?",
+        "a": "Create a role with LOGIN when it needs to authenticate, then grant the necessary database, schema, table and sequence privileges. PostgreSQL separates CONNECT, schema USAGE and object-level privileges. Default privileges can be configured for future objects when appropriate.",
+        "explain": "PostgreSQL roles control who can connect to databases and access database objects.",
+        "example": "CREATE ROLE report_user LOGIN PASSWORD 'StrongPasswordHere'; GRANT CONNECT ON DATABASE company_db TO report_user; GRANT USAGE ON SCHEMA public TO report_user; GRANT SELECT ON ALL TABLES IN SCHEMA public TO report_user;",
+        "keywords": "PostgreSQL roles, CREATE ROLE, GRANT, schema privileges, access control",
+        "tip": "Remember that database CONNECT permission alone does not grant access to tables.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the PostgreSQL VACUUM command?",
+        "a": "VACUUM reclaims or makes reusable space occupied by obsolete row versions created through updates and deletes. It also helps maintain transaction ID safety and visibility information. VACUUM ANALYZE additionally updates planner statistics. Autovacuum normally performs much of this maintenance automatically.",
+        "explain": "VACUUM maintains PostgreSQL tables by handling obsolete row versions and supporting efficient operation.",
+        "example": "VACUUM ANALYZE employees;",
+        "keywords": "PostgreSQL VACUUM, autovacuum, dead tuples, ANALYZE, maintenance",
+        "tip": "Explain why regular vacuum maintenance matters in an MVCC database.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the ANALYZE command in PostgreSQL?",
+        "a": "ANALYZE collects statistics about table contents and column distributions for the PostgreSQL query planner. These statistics help the optimizer estimate row counts and select efficient execution plans. Statistics should be refreshed after substantial data changes.",
+        "explain": "ANALYZE helps PostgreSQL choose better query execution plans using current data statistics.",
+        "example": "ANALYZE employees; EXPLAIN SELECT * FROM employees WHERE department_id = 10;",
+        "keywords": "PostgreSQL ANALYZE, query planner, statistics, execution plan",
+        "tip": "Differentiate ANALYZE from EXPLAIN and VACUUM.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you inspect running queries in PostgreSQL?",
+        "a": "PostgreSQL provides the pg_stat_activity system view, which contains information about database sessions, users, query states, wait events and currently executing queries. Appropriate permissions are needed to see complete details for other users' sessions.",
+        "explain": "pg_stat_activity helps DBAs identify active, idle and long-running database sessions.",
+        "example": "SELECT pid, usename, state, wait_event_type, query_start, query FROM pg_stat_activity WHERE state = 'active';",
+        "keywords": "pg_stat_activity, PostgreSQL sessions, running queries, wait events, monitoring",
+        "tip": "Understand the difference between active sessions and idle connections.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database lock?",
+        "a": "A database lock is a concurrency-control mechanism that coordinates access to shared database resources. Locks may apply to rows, tables, pages or other objects, depending on the DBMS. They prevent incompatible operations from interfering with each other and can cause blocking when transactions wait for access.",
+        "explain": "Locks control simultaneous access to database resources.",
+        "example": "A transaction updating an employee record may hold a row-level lock until its transaction completes.",
+        "keywords": "database locks, concurrency, row lock, table lock, blocking",
+        "tip": "Explain how long-running transactions can hold locks and delay other users.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you troubleshoot blocking sessions in SQL Server?",
+        "a": "Identify the blocked session, blocking session, wait type, SQL statement and transaction age. Use Dynamic Management Views such as sys.dm_exec_requests and sys.dm_exec_sessions, and inspect execution plans and application behavior. Resolve the underlying cause before deciding whether a session should be terminated.",
+        "explain": "Blocking investigation identifies which transaction is preventing another transaction from proceeding.",
+        "example": "SELECT session_id, blocking_session_id, wait_type, wait_time, status FROM sys.dm_exec_requests WHERE blocking_session_id <> 0;",
+        "keywords": "SQL Server blocking, DMV, blocking_session_id, wait types, troubleshooting",
+        "tip": "Do not immediately run KILL on a blocking session without checking its transaction and rollback impact.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is SQL Server Management Studio (SSMS)?",
+        "a": "SSMS is Microsoft's graphical management environment for SQL Server and supported related services. It provides tools for executing T-SQL, managing databases, configuring security, creating backups, viewing execution plans and monitoring server activity.",
+        "explain": "SSMS is a graphical tool used to administer and develop SQL Server databases.",
+        "example": "Connect to a SQL Server instance through SSMS, create a database, execute SELECT statements and manage backup jobs.",
+        "keywords": "SSMS, SQL Server, T-SQL, database management, execution plans",
+        "tip": "Practise connecting to a local SQL Server instance and using Object Explorer.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you create a backup in SQL Server?",
+        "a": "SQL Server supports full, differential and transaction-log backups. A DBA chooses a backup strategy based on recovery requirements and the recovery model. The administrator should also verify backup completion, maintain backup copies securely and regularly test restoration.",
+        "explain": "SQL Server backups protect databases and support recovery after failures.",
+        "example": "BACKUP DATABASE CompanyDB TO DISK = 'D:BackupsCompanyDB.bak' WITH INIT, CHECKSUM;",
+        "keywords": "SQL Server backup, full backup, differential backup, transaction log, CHECKSUM",
+        "tip": "Understand how the recovery model affects transaction-log backups.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the difference between full, differential and transaction-log backups in SQL Server?",
+        "a": "A full backup contains the selected database data. A differential backup contains changes made since the latest full backup. A transaction-log backup captures log records since the previous log backup and supports point-in-time recovery in suitable recovery models. Restoration order must follow the backup chain.",
+        "explain": "These backup types capture different amounts of data and work together to support recovery.",
+        "example": "Restore a full backup, then the latest differential backup, followed by the required transaction-log backups.",
+        "keywords": "SQL Server, full backup, differential backup, log backup, restore sequence",
+        "tip": "Be able to explain the restoration sequence clearly.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the SQL Server recovery model?",
+        "a": "SQL Server provides SIMPLE, FULL and BULK_LOGGED recovery models. SIMPLE allows automatic log truncation after checkpoints and does not support transaction-log backups. FULL supports log backups and point-in-time recovery when the required backup chain exists. BULK_LOGGED can reduce logging for certain bulk operations while imposing recovery limitations.",
+        "explain": "The recovery model determines how SQL Server manages transaction-log backups and recovery options.",
+        "example": "SELECT name, recovery_model_desc FROM sys.databases;",
+        "keywords": "SIMPLE, FULL, BULK_LOGGED, recovery model, transaction log",
+        "tip": "Understand why switching recovery models can affect the transaction-log backup chain.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is SQL Server Agent?",
+        "a": "SQL Server Agent is a scheduling and automation service available in supported SQL Server editions. It runs jobs containing steps such as T-SQL commands, PowerShell scripts and other supported tasks. DBAs use it for backups, maintenance, monitoring and scheduled data-processing operations.",
+        "explain": "SQL Server Agent automates recurring database administration tasks.",
+        "example": "Create a daily SQL Server Agent job that executes a backup script at 1 AM.",
+        "keywords": "SQL Server Agent, jobs, schedules, automation, maintenance",
+        "tip": "Mention job history, notifications and failure handling.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a SQL Server execution plan?",
+        "a": "An execution plan describes the operations selected by the SQL Server query optimizer to execute a query. It may contain index seeks, scans, joins, sorts and aggregate operations. Estimated and actual execution plans can help identify expensive operations and incorrect row estimates.",
+        "explain": "An execution plan shows how SQL Server intends to execute or actually executed a query.",
+        "example": "In SSMS, enable Include Actual Execution Plan before executing a SELECT statement.",
+        "keywords": "execution plan, SQL Server optimizer, index seek, index scan, query tuning",
+        "tip": "Learn how to identify expensive scans, sorts and key lookups.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database deadlock graph?",
+        "a": "A deadlock graph is a diagnostic representation of the transactions and resources involved in a deadlock. In SQL Server, Extended Events and the system_health session can capture deadlock information. DBAs use it to understand lock ownership, waiting requests and the deadlock victim.",
+        "explain": "A deadlock graph helps identify the transactions that are blocking each other.",
+        "example": "Use the system_health Extended Events session to inspect captured xml_deadlock_report events.",
+        "keywords": "deadlock graph, Extended Events, SQL Server, locks, deadlock victim",
+        "tip": "Explain how a deadlock graph can reveal inconsistent lock ordering.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you monitor database growth?",
+        "a": "Monitor allocated data-file and log-file space, actual usage, table and index growth, filesystem capacity and historical growth trends. Use DBMS catalog views and operating-system monitoring to forecast future storage requirements. Establish alerts before the database reaches critical capacity.",
+        "explain": "Database growth monitoring helps prevent unexpected storage shortages.",
+        "example": "Track database file sizes weekly and calculate the average monthly growth rate to estimate when additional storage will be required.",
+        "keywords": "database growth, capacity planning, storage monitoring, data files, log files",
+        "tip": "Mention trend analysis and storage alerts rather than only checking current free space.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database connection timeout?",
+        "a": "A connection timeout occurs when a client cannot establish a database connection within the configured time limit. Causes may include network problems, an unavailable server, incorrect connection details, firewall restrictions, overloaded servers or connection exhaustion.",
+        "explain": "A connection timeout means the application could not establish a connection quickly enough.",
+        "example": "Check the database hostname, port, network route and server status when an application reports a connection timeout.",
+        "keywords": "connection timeout, database connectivity, network, firewall, connection pool",
+        "tip": "Separate connection-establishment timeouts from query-execution timeouts.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you troubleshoot database authentication failures?",
+        "a": "Verify the username, authentication method, password validity, account status, connection source, host restrictions and required privileges. Inspect database logs and authentication configuration. Check whether an account has been locked or whether password rotation has not been applied to an application.",
+        "explain": "Authentication troubleshooting verifies credentials, account settings and access policies.",
+        "example": "In MySQL, inspect user and host definitions using an appropriately privileged account and review the server error log.",
+        "keywords": "authentication failure, database users, credentials, privileges, access control",
+        "tip": "Do not expose passwords in scripts, logs or interview examples.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is database encryption at rest?",
+        "a": "Encryption at rest protects database files, backups or storage media by encrypting information while it is stored. Implementations may include transparent data encryption, encrypted storage volumes or encrypted backup files. Encryption keys must be protected and recoverable through a secure key-management process.",
+        "explain": "Encryption at rest protects stored database information if the underlying storage is accessed without authorization.",
+        "example": "An organization can use SQL Server Transparent Data Encryption to protect supported database files and backups.",
+        "keywords": "encryption at rest, TDE, database security, encryption keys, backups",
+        "tip": "Mention key management and explain that encryption at rest does not replace access control.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is encryption in transit?",
+        "a": "Encryption in transit protects information moving between database clients and database servers. TLS is commonly used to encrypt network communication and authenticate the server through certificates. DBAs should configure supported TLS versions and verify certificate validity.",
+        "explain": "Encryption in transit protects database communication from unauthorized network observation.",
+        "example": "Configure a PostgreSQL client connection with sslmode=verify-full and an appropriate trusted certificate.",
+        "keywords": "TLS, SSL, encryption in transit, certificates, secure database connection",
+        "tip": "Distinguish encryption in transit from encryption at rest.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the principle of least privilege in database security?",
+        "a": "The principle of least privilege means providing each user, service or application only the permissions needed to perform its assigned responsibilities. DBAs should use role-based access, separate administrative and application accounts, review permissions and remove unnecessary privileges.",
+        "explain": "Users should receive only the database access necessary for their work.",
+        "example": "A reporting account receives SELECT access to reporting tables but does not receive DROP, ALTER or DELETE permissions.",
+        "keywords": "least privilege, RBAC, database roles, permissions, security",
+        "tip": "Give an example of separating application access from DBA access.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you audit database activity?",
+        "a": "Database auditing records selected events such as logins, permission changes, schema modifications and access to sensitive objects. DBAs configure native audit features or approved auditing tools, define retention and access policies, and review suspicious activities. Auditing must be designed to avoid excessive performance and storage overhead.",
+        "explain": "Auditing creates a record of important database activities for security and accountability.",
+        "example": "Record failed login attempts, changes to privileged accounts and updates to sensitive financial tables.",
+        "keywords": "database auditing, audit logs, login events, compliance, security monitoring",
+        "tip": "Mention what should be audited, who reviews the logs and how they are protected.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database schema migration?",
+        "a": "A schema migration is a controlled change to database structures, such as adding columns, creating indexes, changing constraints or modifying tables. Migrations should be version-controlled, reviewed, tested and deployed with a rollback or recovery plan. Production changes must consider locking and application compatibility.",
+        "explain": "Schema migrations update database structures in a controlled and repeatable way.",
+        "example": "A deployment migration adds a nullable customer_reference column before the application begins using it.",
+        "keywords": "schema migration, version control, database deployment, DDL, rollback",
+        "tip": "Mention tools such as Flyway or Liquibase and the importance of backward-compatible changes.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the purpose of Flyway in database administration?",
+        "a": "Flyway is a database migration tool that manages schema changes through versioned migration scripts. It records which migrations have been applied and helps maintain consistent database structures across development, testing and production environments.",
+        "explain": "Flyway automates and tracks database schema changes.",
+        "example": "A versioned script named V2__create_orders_table.sql can create an orders table during a Flyway migration.",
+        "keywords": "Flyway, database migrations, version control, schema deployment, SQL scripts",
+        "tip": "Understand how migration history helps prevent inconsistent database environments.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is Liquibase?",
+        "a": "Liquibase is a database schema change management tool that defines changes through changelogs. Changelogs can be written in formats such as XML, YAML, JSON or SQL. It tracks applied changes and supports controlled deployment across environments.",
+        "explain": "Liquibase manages and tracks database changes through structured changelogs.",
+        "example": "A Liquibase changeset can create a new customer table and record that the change has been applied.",
+        "keywords": "Liquibase, changelog, changeset, database deployment, schema management",
+        "tip": "Compare its changelog-based workflow with Flyway's commonly used versioned migration approach.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you import CSV data into MySQL?",
+        "a": "Validate the CSV structure, column types, encoding, delimiters and data quality before importing. Use LOAD DATA INFILE or an approved import utility. Ensure that file access permissions and server settings allow the operation, and validate record counts and rejected rows afterward.",
+        "explain": "CSV imports transfer structured file data into database tables.",
+        "keywords": "CSV import, LOAD DATA INFILE, MySQL, data validation, bulk loading",
+        "tip": "Mention validation of dates, NULL values, duplicate keys and character encoding.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you export data from a database?",
+        "a": "Database export creates a copy of selected information in a file or another supported format. Export methods include SQL dump utilities, CSV export, database-native backup tools and application-based extraction. The DBA must protect sensitive data and ensure that exported records are complete and correctly formatted.",
+        "explain": "Exporting allows database information to be transferred to another system or file.",
+        "keywords": "database export, CSV, SQL dump, data transfer, MySQL",
+        "tip": "Explain the difference between a logical data export and a full database backup.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database connection string?",
+        "a": "A connection string contains the information an application needs to connect to a database. It commonly includes the server address, port, database name, username and connection options. Passwords and other secrets should be stored securely rather than hardcoded in source code.",
+        "explain": "A connection string tells an application where and how to connect to a database.",
+        "example": "PostgreSQL URL format: postgresql://app_user:password@localhost:5432/company_db",
+        "keywords": "connection string, hostname, port, database name, credentials, application connectivity",
+        "tip": "Mention environment variables or a secrets manager for protecting credentials.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database maintenance plan?",
+        "a": "A database maintenance plan defines recurring activities that preserve database health and reliability. Activities may include backups, integrity checks, index maintenance, statistics updates, storage monitoring, log management and alert reviews. The tasks should be tailored to the database engine and workload.",
+        "explain": "A maintenance plan ensures important database administration tasks happen regularly.",
+        "example": "A weekly maintenance schedule may include backup verification, integrity checks and review of database growth.",
+        "keywords": "database maintenance, integrity checks, backups, indexes, statistics",
+        "tip": "Explain why maintenance jobs should be monitored and tested.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is DBCC CHECKDB in SQL Server?",
+        "a": "DBCC CHECKDB checks the logical and physical integrity of database objects in SQL Server. It can detect corruption in database pages, allocation structures and related metadata. It should be run according to an appropriate maintenance schedule, and detected corruption requires careful recovery planning.",
+        "explain": "DBCC CHECKDB checks whether SQL Server database structures are consistent and free from detectable corruption.",
+        "example": "DBCC CHECKDB ('CompanyDB') WITH NO_INFOMSGS;",
+        "keywords": "DBCC CHECKDB, SQL Server, database integrity, corruption, maintenance",
+        "tip": "Mention that restoring a known-good backup is generally preferable to emergency repair when possible.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is database fragmentation?",
+        "a": "Index fragmentation refers to the physical organization of index pages and can affect page density and read efficiency in some workloads. It is different from free space in the database files. Maintenance decisions should consider index size, fragmentation level, workload and actual performance rather than relying on a fixed percentage alone.",
+        "explain": "Index fragmentation can make some database reads less efficient due to how index pages are organized.",
+        "example": "In SQL Server, inspect index information through sys.dm_db_index_physical_stats.",
+        "keywords": "index fragmentation, page density, SQL Server, index maintenance, performance",
+        "tip": "Explain that reorganizing or rebuilding indexes should be based on workload and measured impact.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you monitor replication lag?",
+        "a": "Replication lag measures how far a replica is behind the source database. Monitor log positions, timestamps, replay delay, replication worker status and application read consistency requirements. Investigate network delays, slow replica storage, long-running transactions and heavy workloads when lag increases.",
+        "explain": "Replication lag indicates how delayed a replica is compared with its source.",
+        "example": "In MySQL, inspect SHOW REPLICA STATUSG and review available lag and applier status information.",
+        "keywords": "replication lag, source replica, monitoring, network latency, replication status",
+        "tip": "Explain why lag matters when applications read recently updated records from replicas.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a read replica?",
+        "a": "A read replica is a secondary database server that receives changes from a source and is primarily used to serve read queries. It can distribute read workload and improve scalability. Replica data may be delayed, so applications must account for eventual consistency when using asynchronous replication.",
+        "explain": "A read replica handles read traffic so the primary database has less work.",
+        "example": "An e-commerce website sends product catalogue searches to replicas while sending order updates to the primary database.",
+        "keywords": "read replica, read scaling, replication, primary database, eventual consistency",
+        "tip": "Mention that read replicas are not automatically suitable for every consistency-sensitive query.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is high availability in database systems?",
+        "a": "High availability is the ability of a database service to remain accessible despite certain component or server failures. It can be achieved through clustering, failover mechanisms, replication, redundant infrastructure, health monitoring and tested operational procedures. High availability does not eliminate the need for backups.",
+        "explain": "High availability reduces database downtime when failures occur.",
+        "example": "A database cluster can promote a healthy standby server when the current primary becomes unavailable.",
+        "keywords": "high availability, HA, failover, clustering, redundancy, uptime",
+        "tip": "Distinguish high availability from disaster recovery and backup.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is failover in database administration?",
+        "a": "Failover is the process of switching database service from a failed or unhealthy primary system to an available secondary system. It may be automatic or manual. The DBA must consider data synchronization, client reconnection, split-brain prevention and the possibility of data loss.",
+        "explain": "Failover moves database operations to another server when the primary server fails.",
+        "example": "A high-availability configuration promotes a synchronized standby PostgreSQL server after primary failure.",
+        "keywords": "failover, primary, standby, high availability, data synchronization",
+        "tip": "Mention that failover should be tested and that asynchronous replication can involve data loss.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database maintenance window?",
+        "a": "A maintenance window is an approved time period during which planned database activities can be performed. It may include upgrades, patching, configuration changes, index maintenance and infrastructure work. The DBA coordinates the work with application teams and defines communication and rollback procedures.",
+        "explain": "A maintenance window provides an agreed time for database work that could affect services.",
+        "example": "An organization schedules a database security patch on Sunday from 1 AM to 3 AM after notifying application owners.",
+        "keywords": "maintenance window, patching, downtime, database upgrade, change management",
+        "tip": "Mention pre-maintenance backups, stakeholder communication and post-change verification.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you upgrade a database server safely?",
+        "a": "Review compatibility, vendor release notes, supported upgrade paths, application dependencies and hardware requirements. Take verified backups, test the upgrade in a non-production environment, assess downtime and rollback options, and execute the approved production plan. Validate database integrity and application functionality afterward.",
+        "explain": "A safe upgrade requires preparation, testing, backups and post-upgrade verification.",
+        "example": "Test a PostgreSQL major-version upgrade on a staging copy before scheduling the production migration.",
+        "keywords": "database upgrade, compatibility, staging, rollback, version migration",
+        "tip": "Emphasize testing with realistic data and checking application compatibility.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database patch?",
+        "a": "A database patch is a software update that addresses defects, vulnerabilities or stability issues. Patches may contain security fixes, bug fixes and minor improvements. DBAs should review vendor guidance, test compatibility, schedule deployment and verify that the database operates correctly afterward.",
+        "explain": "Patching updates database software to improve security and reliability.",
+        "example": "Apply a vendor security update to a test SQL Server environment before deploying it to production.",
+        "keywords": "database patching, security updates, bug fixes, maintenance, compatibility",
+        "tip": "Mention the importance of checking vendor release notes and rollback procedures.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database connection limit?",
+        "a": "A connection limit is the maximum number of concurrent database connections permitted by a database server or configured resource policy. Limits protect resources such as memory and worker processes. Administrators should monitor actual usage and use connection pooling to prevent connection exhaustion.",
+        "explain": "A connection limit controls how many clients can connect simultaneously.",
+        "example": "SHOW VARIABLES LIKE 'max_connections'; in MySQL displays the configured connection limit.",
+        "keywords": "connection limit, max_connections, database sessions, pooling, resource management",
+        "tip": "Explain why increasing the connection limit without checking memory and workload can make problems worse.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database checkpoint?",
+        "a": "A checkpoint is a database operation that establishes a recovery point by ensuring certain modified data pages and associated recovery information are handled according to the DBMS's durability and recovery mechanism. Checkpoints reduce the amount of recovery work needed after a crash, but they do not replace backups.",
+        "explain": "A checkpoint helps a database recover more efficiently after a failure.",
+        "example": "PostgreSQL periodically writes dirty buffers and records checkpoint information in its WAL-based recovery process.",
+        "keywords": "checkpoint, dirty pages, crash recovery, WAL, database recovery",
+        "tip": "Connect checkpoints with recovery time and transaction-log management.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is Write-Ahead Logging (WAL)?",
+        "a": "Write-Ahead Logging is a recovery mechanism in which log records are written to durable storage before the corresponding data pages are written. It supports crash recovery and can also support replication and point-in-time recovery in systems such as PostgreSQL.",
+        "explain": "WAL records changes before the database writes the corresponding data pages.",
+        "example": "PostgreSQL uses WAL segments to recover committed changes after a crash.",
+        "keywords": "WAL, write-ahead logging, PostgreSQL, crash recovery, transaction durability",
+        "tip": "Remember the rule: required log information must be safely written before affected data pages.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you troubleshoot an application reporting slow database queries?",
+        "a": "Identify the affected query, time period, database server and user impact. Check query duration, execution plans, indexes, blocking, resource utilization and recent changes. Compare current behavior with historical metrics and test improvements in a safe environment before applying them in production.",
+        "explain": "Slow-query troubleshooting combines query analysis, server monitoring and investigation of recent changes.",
+        "example": "Capture the slow SQL statement, run EXPLAIN ANALYZE in a suitable test environment and compare actual execution behavior before and after an index change.",
+        "keywords": "slow queries, troubleshooting, execution plan, blocking, resource monitoring",
+        "tip": "Explain your investigation step by step and avoid making unverified production changes.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you handle a failed scheduled backup job?",
+        "a": "Check the job execution history, database error logs, script output, permissions, available disk space, backup destination and network connectivity. Determine whether the previous valid backup remains usable, resolve the cause and rerun the job under an approved procedure. Escalate immediately if recovery coverage is at risk.",
+        "explain": "A failed backup requires investigation, correction and confirmation of a valid replacement backup.",
+        "example": "A cron backup fails because the destination filesystem is full. Confirm the latest successful backup, free or expand storage and execute a new backup.",
+        "keywords": "backup failure, job history, cron, storage, recovery coverage, alerting",
+        "tip": "Always discuss recovery-point risk and communication with the responsible team.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database consistency check?",
+        "a": "A consistency check examines database structures and relationships for logical or physical inconsistencies. Depending on the DBMS, checks may validate indexes, allocation metadata, constraints, checksums and table structures. The DBA should investigate reported problems and follow supported recovery procedures.",
+        "explain": "Consistency checks help detect corruption or structural problems in a database.",
+        "example": "DBCC CHECKDB in SQL Server and appropriate PostgreSQL integrity and catalog checks are examples of database maintenance practices.",
+        "keywords": "database consistency, integrity check, corruption, DBCC CHECKDB, validation",
+        "tip": "Explain that consistency checks complement backups and monitoring.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the purpose of a database staging environment?",
+        "a": "A staging environment is a non-production system used to test database changes, application deployments, upgrades, migration scripts and performance behavior before production release. It should resemble production sufficiently to reveal relevant compatibility and operational issues.",
+        "explain": "Staging provides a safer environment to test database changes before they reach production.",
+        "example": "Test a new employee-table index and application release on a staging database before deploying them to the live HR system.",
+        "keywords": "staging environment, database testing, deployment, migration, production",
+        "tip": "Mention data masking when staging environments use copies of production information.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database connection pool exhaustion issue?",
+        "a": "Connection pool exhaustion occurs when all available pooled connections are occupied and new application requests cannot obtain one. Causes include long-running queries, leaked connections, an undersized pool or excessive application concurrency. Investigate pool metrics, database sessions and application connection handling before increasing the pool size.",
+        "explain": "Pool exhaustion occurs when an application has no free database connections available.",
+        "example": "A Java application fails to obtain a HikariCP connection because requests are holding connections for too long.",
+        "keywords": "connection pool, exhaustion, HikariCP, connection leak, application performance",
+        "tip": "Mention connection leaks and proper closing of database resources.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you protect database credentials?",
+        "a": "Use a secrets manager or protected environment configuration instead of embedding passwords in source code. Apply restricted file permissions, credential rotation, separate accounts, encrypted connections and audit logging. Avoid displaying credentials in command history, application logs or error messages.",
+        "explain": "Database credentials must be stored securely and exposed only to authorized services.",
+        "example": "An application retrieves its database password from AWS Secrets Manager at runtime using an authorized IAM role.",
+        "keywords": "database credentials, secrets manager, password rotation, IAM, secure configuration",
+        "tip": "Mention that database passwords should never be committed to Git repositories.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is database capacity planning?",
+        "a": "Capacity planning estimates future database resource requirements based on data growth, transactions, query workload, concurrency, retention and business expansion. It considers CPU, memory, storage, network throughput and connection capacity. Historical monitoring data helps forecast when upgrades will be required.",
+        "explain": "Capacity planning ensures that database resources can handle future workloads.",
+        "example": "If an application adds 100 GB of database data each month, the DBA estimates future storage requirements while accounting for indexes, backups and retention.",
+        "keywords": "capacity planning, resource utilization, storage growth, CPU, memory",
+        "tip": "Explain how historical trends help make realistic infrastructure forecasts.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database SLA?",
+        "a": "A database Service Level Agreement defines measurable service expectations such as availability, response time, recovery time and support responsibilities. DBAs monitor performance against the agreed targets and report incidents and service trends.",
+        "explain": "An SLA establishes the expected reliability and performance of a database service.",
+        "example": "An organization may define a 99.9% monthly database availability target and a four-hour recovery time objective.",
+        "keywords": "SLA, availability, response time, RTO, RPO, service monitoring",
+        "tip": "Distinguish an SLA from internal operational targets or SLOs.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you document database administration activities?",
+        "a": "Maintain documentation for database architecture, server configurations, users and roles, backup schedules, recovery procedures, maintenance jobs, dependencies and incident resolutions. Use controlled documentation systems and keep records updated after approved changes.",
+        "explain": "Documentation helps DBAs maintain consistent operations and respond to incidents.",
+        "example": "Maintain a database operations document containing server details, backup locations, escalation contacts and restoration instructions without including plaintext passwords.",
+        "keywords": "DBA documentation, runbooks, procedures, configuration, incident management",
+        "tip": "Mention runbooks and version-controlled configuration documentation.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database runbook?",
+        "a": "A database runbook is a documented sequence of operational instructions for common administration activities and incidents. It may cover backup verification, service restart procedures, failover, user creation, monitoring checks and recovery workflows. A good runbook includes prerequisites, safety checks, escalation steps and verification.",
+        "explain": "A runbook gives DBAs repeatable instructions for managing database operations.",
+        "example": "A production database outage runbook may contain health checks, log locations, escalation contacts and approved recovery steps.",
+        "keywords": "runbook, DBA operations, incident response, recovery, operational procedures",
+        "tip": "Explain why runbooks should be tested and updated after incidents.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the difference between logical and physical database backups?",
+        "a": "Logical backups export database objects and records into a portable representation, such as SQL statements. Physical backups copy database files or storage-level representations. Logical backups can support selective object migration, while physical backups are often more efficient for large database restoration on compatible systems.",
+        "explain": "Logical backups export database contents, while physical backups copy database storage structures.",
+        "example": "mysqldump creates a logical backup, while an appropriate MySQL physical backup utility copies database files consistently.",
+        "keywords": "logical backup, physical backup, SQL dump, database files, recovery",
+        "tip": "Discuss portability, backup speed and restoration requirements.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "How do you validate data after a database migration?",
+        "a": "Compare source and target row counts, key constraints, aggregate totals, selected checksums or hashes and important business records. Verify data types, indexes, relationships, NULL handling, encoding and application behavior. Investigate discrepancies and obtain business-owner approval before completing the migration.",
+        "explain": "Migration validation confirms that the destination database contains correct and complete information.",
+        "example": "Compare the total number of customers and the sum of order amounts between the source and destination databases.",
+        "keywords": "data migration, validation, row counts, checksums, reconciliation, integrity",
+        "tip": "Explain both technical validation and business-level reconciliation.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is the purpose of database monitoring tools such as Prometheus and Grafana?",
+        "a": "Prometheus collects and stores time-series monitoring metrics, often through exporters. Grafana displays these metrics through dashboards and supports alert visualization. Database exporters can expose metrics such as connections, query activity, storage and replication status. Sensitive metric endpoints must be secured.",
+        "explain": "Prometheus collects database metrics, while Grafana helps visualize and monitor them.",
+        "example": "Use postgres_exporter with Prometheus and Grafana to monitor PostgreSQL connections, database size and replication metrics.",
+        "keywords": "Prometheus, Grafana, exporters, monitoring dashboards, database metrics",
+        "tip": "Explain the role of each component rather than treating them as the same tool.",
+        "difficulty": "Intermediate"
+        },
+        {
+        "q": "What is a database incident management process?",
+        "a": "A database incident management process includes detecting an issue, assessing its impact, communicating with stakeholders, investigating the cause, restoring service, validating recovery and documenting lessons learned. Critical incidents should follow established escalation and change-control procedures.",
+        "explain": "Incident management provides a structured approach to resolving database outages and failures.",
+        "example": "For a production database outage, the DBA confirms the impact, alerts the application team, investigates server health and coordinates recovery.",
+        "keywords": "incident management, outage, root cause, escalation, recovery, communication",
+        "tip": "Emphasize service restoration, clear communication and root-cause analysis.",
+        "difficulty": "Intermediate"
+        }
+    ],
+    "3": [
+        {
+        "q": "A production database suddenly becomes very slow. How would you investigate it?",
+        "a": "First establish the incident start time, affected applications and business impact. Check CPU, memory, disk I/O, network utilization and connection counts. Inspect active sessions, blocking chains, deadlocks, slow-query logs and execution plans. Compare the current workload with historical baselines and review recent deployments or configuration changes. Apply the least disruptive corrective action, monitor the outcome and document the root cause.",
+        "explain": "A DBA investigates database slowness by correlating system metrics, active queries, blocking and recent changes.",
+        "example": "If CPU usage rises after a release, identify newly introduced expensive queries, inspect their execution plans and test an index or query rewrite before deploying the correction.",
+        "keywords": "production troubleshooting, performance bottleneck, slow queries, CPU, blocking, execution plan",
+        "tip": "Present a structured investigation process and prioritize business impact before making changes.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "A critical production database server has crashed. What steps would you take?",
+        "a": "Confirm the server and database service status, determine the failure scope and notify the incident team. Preserve relevant logs and identify whether the cause is hardware, operating system, storage, database corruption or resource exhaustion. Follow the approved recovery procedure, restore service using the appropriate backup or standby system, verify data consistency and application connectivity, and document the incident.",
+        "explain": "The priority is to restore database service safely while protecting recoverable data.",
+        "example": "If the primary server fails and a healthy synchronized standby exists, follow the approved failover procedure and verify that applications reconnect successfully.",
+        "keywords": "database crash, disaster recovery, failover, recovery, incident response",
+        "tip": "Mention escalation, RTO, RPO and avoiding unplanned recovery actions.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "An employee accidentally deletes important production records. How would you recover them?",
+        "a": "Stop or restrict further destructive activity if necessary and preserve the current database state. Determine the exact affected records and deletion time. Identify the recovery point using transaction logs, binary logs, audit records or database-native recovery features. Restore a backup to an isolated environment, recover the records to the required point, validate them and perform an approved selective restoration.",
+        "explain": "Accidental deletion recovery requires identifying the incident time and restoring the correct records without unnecessarily overwriting current data.",
+        "example": "Restore a SQL Server backup to a separate database, apply transaction logs until immediately before the accidental DELETE and extract the missing records.",
+        "keywords": "accidental deletion, PITR, transaction logs, selective recovery, database restore",
+        "tip": "Do not immediately restore over production. Explain how you would recover selected records safely.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you recover a database after a ransomware attack?",
+        "a": "Isolate affected systems according to the organization's incident-response plan and notify security and infrastructure teams. Preserve forensic evidence and identify the scope of compromise. Do not assume existing backups are safe. Validate isolated, immutable or offline backups, rebuild compromised infrastructure from trusted sources, restore data and verify integrity before reconnecting applications. Rotate credentials and investigate the entry point.",
+        "explain": "Ransomware recovery requires containment, trusted backups, clean infrastructure and security validation.",
+        "example": "Restore an affected database from an isolated backup into a newly secured server and validate its integrity before reconnecting it to business applications.",
+        "keywords": "ransomware, immutable backups, incident response, database recovery, security",
+        "tip": "Emphasize coordination with cybersecurity teams and verification of backup integrity.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design a database backup and disaster recovery strategy for a banking application?",
+        "a": "Start by identifying business-critical data, recovery point objectives, recovery time objectives, regulatory obligations and geographical failure risks. Design a combination of full and incremental or differential backups, transaction-log protection, encrypted off-site copies and tested recovery environments. Use suitable replication and high-availability mechanisms for service continuity. Regularly conduct restoration and disaster recovery exercises.",
+        "explain": "A banking recovery strategy combines secure backups, transaction recovery, high availability and tested disaster recovery.",
+        "example": "Use a primary database, a geographically separate disaster recovery replica and encrypted backups with a documented point-in-time recovery procedure.",
+        "keywords": "banking database, disaster recovery, RPO, RTO, encryption, high availability",
+        "tip": "Discuss data confidentiality, integrity, availability and regulatory requirements together.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is the difference between RPO and RTO?",
+        "a": "Recovery Point Objective (RPO) defines the maximum acceptable amount of data loss measured in time. Recovery Time Objective (RTO) defines the maximum acceptable time to restore a service after disruption. Backup frequency, log shipping, replication and failover architecture influence whether these objectives can be achieved.",
+        "explain": "RPO measures acceptable data loss, while RTO measures acceptable downtime.",
+        "example": "An RPO of 15 minutes means the organization aims to lose no more than 15 minutes of data, while an RTO of one hour means it aims to restore service within one hour.",
+        "keywords": "RPO, RTO, disaster recovery, downtime, data loss",
+        "tip": "Use a timeline example to explain the difference accurately.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "A database replica is significantly behind the primary server. How would you troubleshoot it?",
+        "a": "Check replication status, source log generation rate, replica apply rate, network latency, disk throughput, long-running transactions and replication errors. Identify whether the bottleneck is log transfer, processing or storage. Review parallel replication configuration where supported and assess whether the replica is overloaded by read traffic. Monitor lag after applying a corrective change.",
+        "explain": "Replication lag is investigated by identifying whether log generation, transfer or replay is the bottleneck.",
+        "example": "For MySQL, inspect SHOW REPLICA STATUSG and review receiver and applier errors, replication workers and available lag information.",
+        "keywords": "replication lag, source, replica, applier, network latency, troubleshooting",
+        "tip": "Distinguish between replication transport delay and transaction application delay.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design a highly available database architecture?",
+        "a": "Define availability requirements, consistency needs, recovery objectives and failure scenarios. Select a supported clustering, replication or managed database architecture. Include redundant compute, storage and networking, automated or controlled failover, health monitoring, connection management and tested recovery procedures. Prevent split-brain conditions and ensure backups are independent of the high-availability system.",
+        "explain": "A highly available design uses redundancy and failover to reduce database service interruptions.",
+        "example": "Deploy a primary PostgreSQL server with a synchronized standby, a failover manager, monitoring and an independent backup system.",
+        "keywords": "high availability, clustering, failover, redundancy, split brain, PostgreSQL",
+        "tip": "Discuss failure detection, data consistency, failover testing and backup independence.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is split-brain in a database cluster?",
+        "a": "Split-brain occurs when multiple nodes incorrectly believe they are the authoritative primary and independently accept writes. This can create conflicting data and difficult reconciliation problems. Prevention mechanisms include quorum, fencing, reliable membership management and carefully designed failover procedures.",
+        "explain": "Split-brain happens when more than one cluster node behaves as the primary simultaneously.",
+        "example": "During a network partition, two database nodes independently accept updates because the cluster cannot correctly establish which node should be primary.",
+        "keywords": "split brain, database clustering, quorum, fencing, failover",
+        "tip": "Explain why network partitions and incorrect failover decisions can create split-brain conditions.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you tune a database handling millions of daily transactions?",
+        "a": "Establish performance baselines and identify the most expensive queries and transaction paths. Review indexing, query plans, data types, partitioning opportunities, connection pooling, transaction duration, lock contention and storage performance. Evaluate caching and read replicas where appropriate. Load-test proposed changes and measure throughput, latency, resource consumption and consistency.",
+        "explain": "High-volume database tuning focuses on reducing unnecessary work while maintaining transaction correctness.",
+        "example": "A payment system may benefit from optimized indexes on transaction reference and account identifiers, connection pooling and efficient batch-processing workflows.",
+        "keywords": "high-volume transactions, performance tuning, indexing, partitioning, throughput, latency",
+        "tip": "Discuss measurable performance metrics instead of claiming that one optimization solves every workload.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you optimize a query that takes several minutes to execute?",
+        "a": "Capture the exact SQL statement, parameters and execution context. Examine the actual execution plan, row estimates, join operations, table scans, sorts, spills and waits. Verify current statistics, appropriate indexes and predicate selectivity. Rewrite inefficient expressions or joins when justified and test alternatives against realistic data.",
+        "explain": "Query tuning identifies the operations consuming the most time and reduces unnecessary processing.",
+        "example": "If a query repeatedly scans a large orders table while filtering by customer_id and order_date, evaluate a composite index on those columns and compare actual execution plans.",
+        "keywords": "query tuning, actual execution plan, statistics, composite index, SQL performance",
+        "tip": "Explain the before-and-after measurement process and confirm that query results remain identical.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a sudden increase in database CPU utilization?",
+        "a": "Check operating-system CPU metrics and database workload statistics. Identify top SQL statements, execution frequency, parallel operations, execution-plan changes, background jobs and unexpected connection growth. Compare the incident period with historical patterns and review recent application deployments. Determine whether the bottleneck is query inefficiency, excessive concurrency or infrastructure capacity.",
+        "explain": "CPU investigation identifies which database or system activities are consuming additional processing resources.",
+        "example": "In SQL Server, examine Query Store and relevant Dynamic Management Views to identify high-CPU queries.",
+        "keywords": "CPU utilization, SQL workload, Query Store, execution plan, resource bottleneck",
+        "tip": "Differentiate CPU saturation from I/O waiting and application-side processing.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you troubleshoot database memory pressure?",
+        "a": "Inspect available operating-system memory, database memory allocation, buffer-cache behavior, connection count, temporary operations and memory-intensive query plans. Determine whether pressure is caused by excessive concurrency, configuration, inefficient queries or insufficient infrastructure. Change memory settings only after considering the operating system and other services sharing the server.",
+        "explain": "Memory troubleshooting identifies whether database demand or system configuration is causing resource pressure.",
+        "example": "Use Linux free -h and vmstat alongside database-specific memory metrics to correlate application activity with memory pressure.",
+        "keywords": "memory pressure, buffer cache, memory allocation, Linux, database monitoring",
+        "tip": "Do not recommend allocating all available physical memory to the database.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate slow database storage or high disk I/O latency?",
+        "a": "Measure read and write latency, throughput, queue depth and utilization at the operating-system and storage layers. Correlate the results with database data files, transaction logs, checkpoints, temporary files and backup operations. Check for storage saturation, inefficient queries and unusual background activity before proposing infrastructure or workload changes.",
+        "explain": "Disk I/O troubleshooting identifies whether slow storage operations are delaying database work.",
+        "example": "On Linux, use iostat -xz 1 5 to inspect storage utilization and latency, then correlate the results with database wait information.",
+        "keywords": "disk I/O, storage latency, iostat, database waits, throughput",
+        "tip": "Explain the difference between high I/O utilization and high I/O latency.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is database partitioning, and when would you use it?",
+        "a": "Partitioning divides a large logical table into smaller physical or storage-managed partitions according to a partition key. It can improve manageability, retention operations and query performance when queries can eliminate irrelevant partitions. Partitioning does not automatically make every query faster and requires suitable design.",
+        "explain": "Partitioning divides large tables into smaller manageable sections.",
+        "example": "A transaction table may be partitioned by transaction month so queries for a specific month can access fewer partitions.",
+        "keywords": "database partitioning, range partitioning, hash partitioning, partition pruning, large tables",
+        "tip": "Discuss partition-key selection, pruning and retention management.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is database sharding?",
+        "a": "Sharding distributes data across multiple independent database servers based on a shard key. Each shard stores a subset of the overall dataset. It can improve horizontal scalability but introduces complexity in routing, transactions, joins, rebalancing, backups and cross-shard operations.",
+        "explain": "Sharding divides a database across multiple servers to distribute data and workload.",
+        "example": "A customer platform might distribute customers by customer_id ranges or hash values across multiple database servers.",
+        "keywords": "database sharding, horizontal scaling, shard key, distributed database, data distribution",
+        "tip": "Differentiate sharding from partitioning, which may operate within a single database system.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you choose an appropriate partition key for a large transaction table?",
+        "a": "Study common query filters, retention requirements, data distribution and write patterns. Select a key that supports partition pruning, manageable partition sizes and efficient archival or deletion. Avoid keys that create severe skew or make important queries access too many partitions.",
+        "explain": "A good partition key aligns data organization with actual query and maintenance requirements.",
+        "example": "If most reports filter transactions by transaction_date and historical data is archived monthly, range partitioning by date may be suitable.",
+        "keywords": "partition key, range partitioning, data distribution, partition pruning, retention",
+        "tip": "Explain why query patterns and maintenance requirements should guide the partition key.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is database connection saturation, and how would you resolve it?",
+        "a": "Connection saturation occurs when the database reaches its connection or worker capacity, preventing additional clients from connecting or executing work. Investigate connection growth, pool configuration, long-running transactions, leaked connections and application concurrency. Correct resource leaks, optimize pooling and evaluate database capacity without blindly increasing limits.",
+        "explain": "Connection saturation means the database cannot efficiently accept more client sessions.",
+        "example": "A web application creates a new connection for every request. Implementing a properly sized connection pool and closing unused connections can reduce saturation.",
+        "keywords": "connection saturation, connection pool, max_connections, connection leaks, concurrency",
+        "tip": "Explain why simply increasing max_connections can increase memory pressure.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How do you investigate a database deadlock occurring repeatedly in production?",
+        "a": "Collect deadlock graphs or database deadlock logs and identify the participating transactions, statements and locked resources. Compare their execution order and determine why they acquire resources in conflicting sequences. Consider consistent access ordering, shorter transactions, appropriate indexes and reduced transaction scope. Test changes under concurrent load.",
+        "explain": "Repeated deadlocks are resolved by understanding conflicting transaction patterns and correcting their locking behavior.",
+        "example": "If two transactions update customer and account records in opposite orders, modify the application so both access the records in the same order.",
+        "keywords": "deadlock analysis, deadlock graph, transaction ordering, locking, concurrency",
+        "tip": "Mention that retrying deadlock victims can be appropriate, but does not replace fixing the underlying design.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is lock escalation, and how can it affect performance?",
+        "a": "Lock escalation occurs when a database system replaces many fine-grained locks with a coarser lock, often at the table level, to reduce lock-management overhead. It can reduce concurrency because other transactions may be blocked from accessing a larger portion of the data. Behavior and thresholds vary by DBMS.",
+        "explain": "Lock escalation replaces many smaller locks with a larger lock that may block more operations.",
+        "example": "A large SQL Server UPDATE affecting many rows may trigger lock escalation and block other sessions accessing the table.",
+        "keywords": "lock escalation, SQL Server, table locks, row locks, concurrency",
+        "tip": "Explain that batching large modifications and reducing transaction duration may help, depending on the workload.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you recover a corrupted database page?",
+        "a": "Identify the database engine, corruption scope and affected objects using supported integrity-checking and diagnostic tools. Preserve logs and backups before attempting repair. Prefer restoring affected data or the database from a verified backup using the DBMS's supported page-level or object-level recovery capabilities. If necessary, follow vendor guidance and escalate to specialist support.",
+        "explain": "Page corruption recovery requires identifying affected data and using supported backup or repair procedures.",
+        "example": "In a supported SQL Server configuration, page-level restore may be possible for certain page types and recovery conditions.",
+        "keywords": "database corruption, page corruption, page restore, integrity check, backup recovery",
+        "tip": "Never suggest manually editing database files or using unsupported repair utilities.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you migrate a 2 TB production database to a new server with minimal downtime?",
+        "a": "Assess source and target compatibility, network capacity, data growth, dependencies and recovery requirements. Perform an initial bulk copy or backup restore, establish ongoing change synchronization using supported replication or log-based methods, validate schema and data, and plan a short final cutover. Stop or restrict writes during the final synchronization, switch application connections and monitor the destination closely.",
+        "explain": "A large low-downtime migration copies the initial data first and synchronizes subsequent changes before cutover.",
+        "example": "Restore an initial PostgreSQL backup to the target, configure logical replication for ongoing changes and perform a controlled application cutover after validating replication completion.",
+        "keywords": "large database migration, 2 TB, replication, cutover, data validation, downtime",
+        "tip": "Discuss rehearsals, rollback planning and measurable migration validation.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you plan a cross-database migration from MySQL to PostgreSQL?",
+        "a": "Inventory schemas, data types, indexes, constraints, stored routines, triggers, SQL syntax and application dependencies. Map incompatible data types and functions, convert schema definitions, transfer data in controlled batches and validate row counts and business totals. Update application drivers and SQL, test performance and conduct a controlled cutover.",
+        "explain": "Cross-database migration requires converting structures, transferring records and validating application compatibility.",
+        "example": "Map MySQL AUTO_INCREMENT columns to PostgreSQL identity columns and review differences in JSON handling, date functions and case sensitivity.",
+        "keywords": "MySQL to PostgreSQL, database migration, data type mapping, schema conversion, compatibility",
+        "tip": "Mention that schema conversion alone is insufficient because application SQL may also need modification.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is a zero-downtime database migration?",
+        "a": "A zero-downtime migration is designed to move database workloads without a noticeable interruption to application services. It commonly uses backward-compatible schema changes, initial data copying, ongoing change synchronization and carefully managed application releases. Strictly zero downtime is difficult to guarantee, so define the service objective and acceptable cutover behavior.",
+        "explain": "A zero-downtime migration keeps application services available while database changes are introduced.",
+        "example": "Use an expand-and-contract approach: add a compatible new column, deploy application code that supports both schemas, migrate data, then remove the old column in a later release.",
+        "keywords": "zero downtime, expand and contract, schema migration, replication, application compatibility",
+        "tip": "Explain the expand-and-contract migration pattern and its rollback advantages.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you secure a database containing Indian customer personal information?",
+        "a": "Classify sensitive information, restrict access using least privilege, encrypt network traffic and stored data, protect backups and credentials, maintain audit logs and implement retention and deletion procedures. Apply applicable Indian legal and regulatory requirements, including the Digital Personal Data Protection Act, 2023 and relevant rules and notifications in force. Coordinate with legal and security teams for compliance interpretation.",
+        "explain": "Protecting customer information requires access control, encryption, auditing and appropriate privacy practices.",
+        "example": "Restrict access to customer contact information by role, encrypt database connections and maintain audited access to sensitive records.",
+        "keywords": "database security, Indian data protection, DPDP Act, encryption, access control, auditing",
+        "tip": "Avoid making unsupported claims about legal compliance. Mention that current applicable rules must be verified.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is database masking, and why is it important?",
+        "a": "Data masking replaces or hides sensitive values while preserving the data characteristics needed for development, testing or reporting. Static masking changes a copied dataset, while dynamic masking controls how values are displayed at query time. Masking must prevent realistic identification and unauthorized reconstruction of sensitive data.",
+        "explain": "Data masking protects sensitive information when full real values are not required.",
+        "example": "Replace customer mobile numbers in a testing database with synthetic numbers while preserving the expected format.",
+        "keywords": "data masking, sensitive data, static masking, dynamic masking, test environment",
+        "tip": "Distinguish masking from encryption and explain where each is useful.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate unauthorized access to a database?",
+        "a": "Preserve audit logs, authentication records, network information and relevant system evidence. Identify affected accounts, access times, source addresses and accessed or modified objects. Follow the incident-response process to contain unauthorized access, revoke or rotate compromised credentials and assess data exposure. Coordinate with security and legal teams before making changes that could affect evidence.",
+        "explain": "Unauthorized-access investigations identify who accessed the database, what they did and how to contain the incident.",
+        "example": "Review database audit records for unexpected privileged logins and correlate them with operating-system and identity-provider logs.",
+        "keywords": "unauthorized access, audit logs, forensic investigation, credentials, incident response",
+        "tip": "Prioritize evidence preservation and coordinated containment.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is SQL injection, and how can a DBA help prevent it?",
+        "a": "SQL injection occurs when untrusted input is incorporated into SQL statements in a way that changes the intended query structure. Prevention primarily requires parameterized queries, safe application coding, input validation and appropriate database permissions. A DBA can reduce impact through least privilege, monitoring, auditing and secure database configuration.",
+        "explain": "SQL injection allows malicious input to manipulate database queries.",
+        "example": "Use SELECT * FROM users WHERE email = ? with a parameterized database API rather than building a query by concatenating user input.",
+        "keywords": "SQL injection, parameterized queries, least privilege, application security, database security",
+        "tip": "Explain that input validation alone is not a substitute for parameterized queries.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design database access for multiple departments in a large company?",
+        "a": "Identify each department's information requirements and define roles based on job responsibilities. Use separate schemas or carefully designed table permissions where appropriate, restrict sensitive columns and records, and enforce least privilege. Apply centralized identity management, periodic access reviews, audit logging and controlled administrative access.",
+        "explain": "Department-based database access gives each team the information and permissions required for its work.",
+        "example": "The HR team can access employee salary records, while the operations team can access operational records without receiving unnecessary HR permissions.",
+        "keywords": "role-based access control, RBAC, schemas, database roles, department permissions",
+        "tip": "Mention centralized role management and periodic permission reviews.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is a database performance baseline?",
+        "a": "A performance baseline is a historical reference of normal database behavior under representative workloads. It can include CPU, memory, disk latency, query duration, throughput, connection count, waits and replication lag. DBAs use baselines to identify abnormal changes and evaluate the effect of tuning or infrastructure upgrades.",
+        "explain": "A baseline describes normal database performance so abnormal behavior can be detected.",
+        "example": "Record normal weekday transaction throughput and query latency, then compare them with measurements during a performance incident.",
+        "keywords": "performance baseline, database monitoring, throughput, latency, workload analysis",
+        "tip": "Explain why comparing current metrics with historical behavior is more useful than looking at isolated numbers.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you perform database load testing before a major application launch?",
+        "a": "Define expected transaction rates, concurrent users, response-time targets and peak workload scenarios. Prepare representative test data, use realistic SQL and application request patterns, and execute controlled tests using appropriate tools. Monitor CPU, memory, storage, connections, locks and query latency. Identify bottlenecks, optimize and repeat the test.",
+        "explain": "Load testing checks whether a database can handle the expected application workload.",
+        "example": "Use Apache JMeter to simulate concurrent application users performing login, product searches and order creation against a test database.",
+        "keywords": "database load testing, JMeter, concurrent users, throughput, latency, capacity",
+        "tip": "Mention realistic test data and avoid running uncontrolled load tests against production.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is database benchmarking?",
+        "a": "Database benchmarking measures system performance under defined and repeatable workloads. It may evaluate transactions per second, query latency, throughput, concurrency and resource usage. Results are meaningful only when hardware, software, data volume, configuration and test conditions are documented.",
+        "explain": "Benchmarking measures how effectively a database performs under controlled workloads.",
+        "example": "Use pgbench to benchmark PostgreSQL transaction performance under different concurrency settings.",
+        "keywords": "database benchmarking, pgbench, TPS, throughput, performance measurement",
+        "tip": "Explain why benchmark results must include the test environment and workload.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you handle a database server that reaches 95% storage utilization?",
+        "a": "Treat it as a capacity risk and determine which files and workloads are consuming space. Check data growth, transaction logs, binary logs, temporary files and backups. Confirm which files can be safely managed through database-supported procedures, expand storage if necessary and establish alerts. Avoid deleting active files or logs needed for recovery.",
+        "explain": "A nearly full database server requires immediate investigation and safe capacity management.",
+        "example": "If transaction logs are growing because log backups are failing, restore the backup process and verify log-space recovery before considering further changes.",
+        "keywords": "storage utilization, 95% disk, transaction logs, capacity management, database monitoring",
+        "tip": "Discuss immediate risk reduction and the longer-term cause of storage growth.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a database corruption alert?",
+        "a": "Confirm the alert using database integrity checks and error logs. Identify affected files, objects, timestamps and storage errors. Preserve available evidence, verify backup health and determine whether the problem is isolated or systemic. Follow the DBMS vendor's supported recovery process and validate restored data before returning the database to service.",
+        "explain": "Database corruption investigation identifies damaged structures and determines the safest recovery method.",
+        "example": "A SQL Server corruption alert should be investigated using error logs and DBCC CHECKDB, followed by an appropriate backup-based recovery plan.",
+        "keywords": "database corruption, integrity checks, error logs, DBCC CHECKDB, recovery",
+        "tip": "Explain why unsupported repair attempts can cause additional data loss.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is Query Store in SQL Server, and how does it help a DBA?",
+        "a": "Query Store captures query, plan and runtime statistics over time in SQL Server. It helps administrators identify performance regressions, compare execution plans and investigate changes in query behavior. Depending on the SQL Server version and configuration, it can also support plan forcing and additional performance troubleshooting.",
+        "explain": "Query Store helps track SQL query performance and execution-plan changes over time.",
+        "example": "Use Query Store reports in SSMS to compare the duration and execution plans of a query before and after an application release.",
+        "keywords": "Query Store, SQL Server, execution plans, query regression, performance history",
+        "tip": "Explain how a query can become slower even when its SQL text has not changed.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What are database wait statistics?",
+        "a": "Wait statistics describe time spent by database tasks waiting for resources or events such as locks, storage operations, memory grants and network communication. They help identify workload bottlenecks, but must be interpreted alongside query-level and system-level evidence because cumulative wait values can be misleading.",
+        "explain": "Wait statistics show where database tasks spend time waiting rather than actively processing.",
+        "example": "In SQL Server, inspect sys.dm_os_wait_stats and correlate important waits with active requests and execution plans.",
+        "keywords": "wait statistics, SQL Server, blocking, I/O waits, memory waits, performance",
+        "tip": "Avoid diagnosing a database using a single wait statistic without considering the workload.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you configure monitoring and alerting for a production database?",
+        "a": "Identify service-level indicators and critical failure conditions. Monitor availability, CPU, memory, storage, connection usage, query latency, replication lag, backup success, error logs and transaction-log growth. Set thresholds based on historical behavior and business objectives, route alerts to responsible teams and periodically test notification delivery.",
+        "explain": "Monitoring and alerting detect database problems early and notify the appropriate administrators.",
+        "example": "Configure alerts for low disk space, failed backups, database unavailability and replication lag exceeding an agreed threshold.",
+        "keywords": "database monitoring, alerting, Prometheus, Grafana, availability, backup monitoring",
+        "tip": "Mention actionable alerts and reducing unnecessary alert noise.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you automate repetitive DBA tasks using Python?",
+        "a": "Use Python to automate approved operational tasks such as database health checks, backup verification, storage reports, scheduled data exports and monitoring notifications. Use supported database drivers, secure credentials, structured logging, exception handling and timeouts. Include safeguards and test automation outside production before deployment.",
+        "explain": "Python can reduce repetitive administration work through controlled database automation.",
+        "example": "A Python script using psycopg can connect to PostgreSQL, execute a read-only health query, record the result and send an alert when a defined condition is detected.",
+        "keywords": "Python, database automation, psycopg, monitoring, exception handling, scripting",
+        "tip": "Explain a practical automation task and how you would protect production systems.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you use Bash scripting to automate database backups?",
+        "a": "Create a script that validates required configuration, uses a protected credential mechanism, executes the database backup utility, records output and exit status, verifies the resulting file and triggers an alert on failure. Schedule it with cron or an approved job scheduler and implement retention using safe, controlled procedures.",
+        "explain": "Bash scripts can automate database backup execution and verification on Linux.",
+        "example": "A script can execute pg_dump, check its exit code, verify that the output file is non-empty and log the backup result.",
+        "keywords": "Bash, Linux, pg_dump, cron, backup automation, shell scripting",
+        "tip": "Mention error handling and secure credential management rather than only showing a backup command.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you manage database configuration across development, testing and production?",
+        "a": "Use environment-specific configuration with consistent version-controlled templates and controlled deployment processes. Separate credentials and secrets, validate configuration changes, review resource settings for each environment and maintain a record of approved modifications. Configuration-management tools can reduce manual differences.",
+        "explain": "Configuration management keeps database environments consistent while allowing appropriate environment-specific settings.",
+        "example": "Use Ansible to deploy approved PostgreSQL configuration templates to development, staging and production servers.",
+        "keywords": "configuration management, Ansible, environments, DevOps, database deployment",
+        "tip": "Mention version control, peer review and secret separation.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is infrastructure as code in database administration?",
+        "a": "Infrastructure as Code (IaC) defines infrastructure through machine-readable configuration files instead of relying entirely on manual setup. Tools such as Terraform and Ansible can provision database infrastructure, configure servers and manage supporting resources. Database schema migrations remain a separate but related deployment concern.",
+        "explain": "IaC makes infrastructure setup repeatable, reviewable and automatable.",
+        "example": "Terraform can provision an AWS RDS PostgreSQL instance with defined networking, storage and backup settings.",
+        "keywords": "Infrastructure as Code, Terraform, Ansible, automation, cloud database",
+        "tip": "Distinguish infrastructure provisioning from database schema migration.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you manage a database on AWS RDS?",
+        "a": "Select an appropriate engine, instance class, storage configuration and availability design. Configure VPC networking, security groups, IAM integration where supported, encryption, backups, monitoring and maintenance windows. Review automated backups, parameter groups, performance metrics and failover behavior. RDS automates many infrastructure tasks but does not eliminate DBA responsibilities.",
+        "explain": "AWS RDS provides managed relational database services while the DBA manages configuration, security and performance.",
+        "example": "Create a PostgreSQL RDS instance in private subnets, enable encryption and automated backups, and configure CloudWatch monitoring.",
+        "keywords": "AWS RDS, PostgreSQL, cloud database, VPC, CloudWatch, automated backups",
+        "tip": "Explain which tasks AWS manages and which responsibilities remain with the database administrator.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is Amazon Aurora, and how is it different from standard RDS databases?",
+        "a": "Amazon Aurora is a managed relational database engine compatible with MySQL and PostgreSQL. It uses a distributed storage architecture designed for high availability and scalability. Standard RDS also provides managed database engines, but their storage and replication architectures vary by engine and configuration.",
+        "explain": "Aurora is an AWS relational database engine with a distributed storage architecture.",
+        "example": "An organization can use Aurora PostgreSQL-compatible clusters with writer and reader instances for suitable application workloads.",
+        "keywords": "Amazon Aurora, AWS RDS, distributed storage, MySQL compatibility, PostgreSQL compatibility",
+        "tip": "Avoid describing Aurora as simply a renamed standard MySQL or PostgreSQL server.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you migrate an on-premises database to AWS?",
+        "a": "Assess the source database, dependencies, data volume, network connectivity, compatibility and downtime requirements. Choose an appropriate AWS target, design secure networking and establish an initial migration plus ongoing change replication where required. AWS Database Migration Service can support supported migration scenarios. Validate data, performance, security and recovery procedures before cutover.",
+        "explain": "Cloud migration transfers database workloads to AWS while maintaining data correctness and service continuity.",
+        "example": "Use AWS DMS with an initial full load and change data capture to migrate a supported on-premises database to an AWS database service.",
+        "keywords": "AWS migration, AWS DMS, CDC, on-premises, cloud database, cutover",
+        "tip": "Discuss compatibility assessment, data validation and a tested rollback plan.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is a database performance regression after a software deployment?",
+        "a": "A performance regression occurs when a change causes previously acceptable database operations to become slower or consume more resources. Investigate new SQL statements, changed query parameters, execution-plan changes, schema migrations, statistics and connection behavior. Compare pre-deployment and post-deployment measurements and coordinate a rollback or corrective release if required.",
+        "explain": "A performance regression means a recent change has made database operations less efficient.",
+        "example": "An application release introduces an unindexed filter on a large transaction table, causing full scans and increased response time.",
+        "keywords": "performance regression, deployment, query plans, schema changes, rollback",
+        "tip": "Mention comparing workload metrics before and after the release.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you handle a failed database schema migration in production?",
+        "a": "Stop further migration steps and determine which changes were successfully applied. Review migration logs, transaction behavior, database state and application compatibility. Follow the migration tool's recovery procedure and use an approved corrective migration or rollback strategy. Validate the schema and data before allowing the deployment to continue.",
+        "explain": "A failed migration must be assessed carefully so the database and application do not remain in an inconsistent state.",
+        "example": "If a migration creates an index successfully but fails during a later constraint change, inspect the actual schema before rerunning or correcting the migration.",
+        "keywords": "failed migration, schema version, Flyway, Liquibase, rollback, production deployment",
+        "tip": "Never assume a migration either completed entirely or made no changes.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design an audit system for financial transactions?",
+        "a": "Define the required audit events, retention period, access controls and integrity requirements. Record transaction identifiers, timestamps, actor identities, operation types and relevant before-and-after information without exposing unnecessary sensitive data. Protect audit records against unauthorized modification, monitor access and test the auditing mechanism under realistic workloads.",
+        "explain": "A transaction audit system provides traceable records of important financial database operations.",
+        "example": "For an account balance update, record the transaction reference, account identifier, previous and new balance, timestamp and authorized service identity.",
+        "keywords": "financial auditing, audit trail, transaction history, data integrity, access control",
+        "tip": "Mention reliable timestamps, traceability, retention and protection against tampering.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you prevent data loss during a database failover?",
+        "a": "Choose a replication and failover design that meets the required RPO, such as synchronous replication where supported and operationally appropriate. Monitor replication health and confirm the candidate standby has received the required committed data before promotion. Use quorum or fencing to prevent multiple writable primaries and validate data consistency after failover.",
+        "explain": "Preventing data loss requires controlling replication lag and promoting an appropriate standby.",
+        "example": "A PostgreSQL high-availability design may use synchronous replication for workloads that require stronger commit durability guarantees.",
+        "keywords": "failover, synchronous replication, RPO, data loss, fencing, consistency",
+        "tip": "Explain the trade-off between stronger replication guarantees and write latency or availability.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is the difference between synchronous and asynchronous replication?",
+        "a": "With synchronous replication, the source waits for acknowledgment from one or more replicas according to the configured commit rules before confirming a transaction. Asynchronous replication allows the source to commit without waiting for replica confirmation, which can reduce latency but may allow data loss during certain failures. Exact durability guarantees differ by product and configuration.",
+        "explain": "Synchronous replication waits for replica acknowledgment, while asynchronous replication does not require that acknowledgment before source commit.",
+        "example": "A financial workload may choose synchronous replication for selected high-value transactions, while a reporting replica may use asynchronous replication.",
+        "keywords": "synchronous replication, asynchronous replication, durability, latency, RPO",
+        "tip": "Discuss the availability and performance trade-offs rather than saying synchronous replication is always better.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a database that frequently reaches its maximum connection count?",
+        "a": "Examine current and historical session counts, connection creation rates, idle sessions, application pool metrics and long-running transactions. Identify services opening unnecessary connections or failing to release them. Optimize connection pooling and request handling, then assess whether the configured connection limit matches available resources and expected concurrency.",
+        "explain": "Frequent connection exhaustion is investigated by identifying connection leaks, excessive concurrency or unsuitable pool settings.",
+        "example": "A Java application may create connections for every request without closing them. Correct resource handling and configure HikariCP pooling.",
+        "keywords": "maximum connections, connection leak, connection pooling, application concurrency, database capacity",
+        "tip": "Mention application-side connection management as well as database configuration.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate and resolve PostgreSQL database bloat?",
+        "a": "Review table and index growth, dead tuple statistics, autovacuum activity, long-running transactions and replication slots that may retain old row versions or WAL. Identify affected objects and determine whether normal vacuuming, VACUUM FULL, index rebuilding or other maintenance is appropriate. Consider the locking, disk-space and downtime implications of each operation.",
+        "explain": "PostgreSQL bloat can occur when obsolete storage is not effectively reclaimed or reused.",
+        "example": "Inspect pg_stat_user_tables for dead tuple counts and vacuum timestamps, then investigate autovacuum behavior and long-running transactions.",
+        "keywords": "PostgreSQL bloat, dead tuples, autovacuum, VACUUM FULL, replication slots",
+        "tip": "Explain that VACUUM FULL has stronger locking and space requirements than ordinary VACUUM.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is the importance of statistics in database query optimization?",
+        "a": "The query optimizer uses statistics to estimate row counts, data distribution and selectivity. These estimates influence join order, index selection and other execution-plan decisions. Outdated or insufficient statistics can lead to poor plans, so administrators should understand automatic statistics collection and refresh statistics when appropriate.",
+        "explain": "Accurate statistics help the optimizer choose efficient execution plans.",
+        "example": "In PostgreSQL, ANALYZE employees; updates planner statistics for the employees table.",
+        "keywords": "query optimizer, statistics, selectivity, cardinality estimation, ANALYZE",
+        "tip": "Connect incorrect row estimates with inefficient join or scan decisions.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate an inefficient join between two large tables?",
+        "a": "Review the join condition, data types, indexes, row estimates, join algorithm and actual execution statistics. Check whether functions or implicit conversions prevent efficient index use. Evaluate data distribution and filter selectivity. Test appropriate indexes, query rewrites or partitioning when justified by the workload.",
+        "explain": "Large-table join optimization focuses on reducing unnecessary rows and improving data access.",
+        "example": "A join between orders.customer_id and customers.customer_id may benefit from suitable indexes and selective filters, depending on the execution plan.",
+        "keywords": "large table join, hash join, nested loop, merge join, indexing, execution plan",
+        "tip": "Understand common join algorithms and when each may be efficient.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you maintain a database with very large historical transaction records?",
+        "a": "Establish data retention requirements and classify current versus historical records. Consider date-based partitioning, archival databases, compression where supported and controlled deletion or archival jobs. Ensure historical reports remain accurate and validate backups and recovery procedures for both active and archived data.",
+        "explain": "Historical-data management keeps active databases manageable while preserving required business information.",
+        "example": "Keep recent transactions in monthly partitions and move older eligible records to a separate archival database according to approved retention rules.",
+        "keywords": "historical data, archival, partitioning, retention, large databases",
+        "tip": "Mention legal retention requirements and how archived records can still be retrieved.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a database query that is fast in development but slow in production?",
+        "a": "Compare data volume, distribution, indexes, database version, configuration, statistics, execution plans and concurrent workload. Check whether production uses different parameters, execution plans or resource limits. Reproduce the problem with representative non-sensitive data and test possible corrections without exposing production customer information.",
+        "explain": "Differences in data, workload and configuration can cause a query to behave differently across environments.",
+        "example": "A development database contains 5,000 orders, while production contains 50 million. An execution plan that works for the smaller dataset may perform poorly at production scale.",
+        "keywords": "production performance, development environment, data volume, query plan, parameter sensitivity",
+        "tip": "Mention parameter sensitivity and differences in data distribution.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you handle a database outage during peak business hours?",
+        "a": "Activate the incident process, confirm customer and service impact, and notify relevant stakeholders. Identify whether the cause is database failure, infrastructure, network, capacity or a recent deployment. Prioritize safe service restoration using approved failover or recovery procedures. Validate critical business transactions, monitor stability and provide timely status updates.",
+        "explain": "During a peak-hour outage, restoring essential service safely and communicating clearly are the priorities.",
+        "example": "If an e-commerce database becomes unavailable during a major sale, coordinate with application and infrastructure teams to restore service through the approved standby or recovery plan.",
+        "keywords": "production outage, incident response, peak traffic, failover, business continuity",
+        "tip": "Demonstrate calm prioritization, teamwork and clear communication.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What would you do if a database backup completed successfully but the restore failed?",
+        "a": "Preserve the failed backup and restore logs, identify the exact failure stage and verify file integrity, permissions, version compatibility and required backup-chain dependencies. Check whether encryption keys, transaction logs or external dependencies are missing. Use another verified backup if necessary and investigate the backup process to prevent recurrence.",
+        "explain": "A successful backup job does not guarantee that the backup can be restored.",
+        "example": "A SQL Server restore may fail because the required differential backup does not match the selected full backup or the log chain is incomplete.",
+        "keywords": "backup validation, restore failure, backup chain, recovery, encryption keys",
+        "tip": "Stress the importance of routine restoration tests, not just backup success notifications.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design a database backup retention policy?",
+        "a": "Base retention on business requirements, applicable legal obligations, recovery objectives, storage capacity and backup frequency. Define daily, weekly, monthly and long-term copies where appropriate. Include off-site or immutable storage, encryption, access restrictions, expiration procedures and regular restore testing.",
+        "explain": "A retention policy determines how long different database backups must be stored.",
+        "example": "An organization may retain daily backups for 30 days, monthly backups for one year and selected annual archives for a longer approved period.",
+        "keywords": "backup retention, backup lifecycle, immutable storage, compliance, recovery objectives",
+        "tip": "Clarify that retention periods must be determined by business and legal requirements rather than assumed universal values.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you perform a database disaster recovery drill?",
+        "a": "Define the recovery scenario, scope, RTO and RPO before the exercise. Use an isolated recovery environment, restore the required backups and logs, bring up database services and validate application connectivity and business records. Record actual recovery time and data loss, document failures and update the disaster recovery plan.",
+        "explain": "A disaster recovery drill verifies that the organization can restore database services under simulated failure conditions.",
+        "example": "Simulate loss of the primary data centre and restore a database in a separate recovery region using documented procedures.",
+        "keywords": "DR drill, disaster recovery, RTO, RPO, restoration testing, business continuity",
+        "tip": "Explain how you measure the results against the recovery objectives.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a database server with high network latency?",
+        "a": "Measure network latency, packet loss, bandwidth utilization and connection behavior between clients and the database. Compare network metrics with query duration and database wait information. Check routing, firewall rules, DNS resolution, cross-region traffic and connection pooling. Coordinate with network engineers before changing database settings.",
+        "explain": "Network investigation identifies delays between database clients and database servers.",
+        "example": "Use ping where permitted, traceroute or tracepath, and database connection timing to investigate delays between an application server and a remote PostgreSQL instance.",
+        "keywords": "network latency, packet loss, DNS, firewall, database connectivity, troubleshooting",
+        "tip": "Separate network connection latency from SQL execution time.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you manage database indexes during a major bulk data load?",
+        "a": "Evaluate whether existing indexes are needed during the load and whether the DBMS provides safe bulk-loading or index-maintenance options. Consider transaction logging, available storage, locking, replication impact and application availability. Dropping and rebuilding indexes may be beneficial in some controlled scenarios but can create significant risks and downtime.",
+        "explain": "Bulk-load index management balances data-loading speed with availability and query performance.",
+        "example": "For a planned large historical import, test a staging load and compare inserting with existing indexes against a controlled index-rebuild strategy.",
+        "keywords": "bulk loading, index maintenance, database import, transaction logs, performance",
+        "tip": "Do not recommend dropping production indexes without checking application dependencies and recovery plans.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you troubleshoot a transaction-log file that keeps growing?",
+        "a": "Check the DBMS recovery model, log backup history, long-running transactions, replication or availability features, active transactions and log-reuse wait reasons. Determine whether the log cannot be reused because of a backup issue, an open transaction or another dependency. Resolve the cause before considering file resizing or controlled shrinking.",
+        "explain": "A continuously growing transaction log often indicates that log space cannot be reused or that the workload generates more log data than expected.",
+        "example": "In SQL Server, inspect sys.databases.log_reuse_wait_desc and verify that transaction-log backups are completing in FULL recovery mode.",
+        "keywords": "transaction log growth, log reuse, SQL Server, recovery model, long-running transaction",
+        "tip": "Never treat repeated log shrinking as a permanent solution.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What is a long-running transaction, and why can it be harmful?",
+        "a": "A long-running transaction remains open for an extended period, potentially retaining locks, preventing cleanup of old row versions, increasing log usage and delaying other transactions. DBAs should identify its session, start time, statement and business purpose before deciding whether it can be safely completed or terminated.",
+        "explain": "Long-running transactions can block other work and prevent database maintenance from progressing.",
+        "example": "An application starts a transaction before generating a lengthy report and leaves it open while processing results, retaining database resources unnecessarily.",
+        "keywords": "long-running transaction, blocking, locks, MVCC, transaction log",
+        "tip": "Mention short transaction design and application resource handling.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate a sudden increase in database dead tuples in PostgreSQL?",
+        "a": "Inspect pg_stat_user_tables, autovacuum activity, long-running transactions, replication slots and transaction ID horizons. Determine whether updates and deletes are generating obsolete row versions faster than vacuum can process them. Review vacuum thresholds and resource constraints, then address the underlying workload or configuration issue.",
+        "explain": "A rise in dead tuples may indicate that PostgreSQL cleanup is not keeping pace with data modifications.",
+        "example": "Query pg_stat_user_tables to compare n_dead_tup, last_autovacuum and last_vacuum for affected tables.",
+        "keywords": "PostgreSQL dead tuples, autovacuum, MVCC, transaction horizon, vacuum",
+        "tip": "Explain how long-running transactions can prevent removal of old row versions.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you prevent a database administrator account from becoming a security risk?",
+        "a": "Use named individual administrator accounts, multifactor authentication where supported, privileged access management, limited administrative access and separate routine and elevated accounts. Monitor privileged actions, rotate credentials, review permissions and maintain emergency-access procedures. Avoid sharing administrator passwords among employees.",
+        "explain": "Privileged database access should be tightly controlled, individually accountable and monitored.",
+        "example": "Require administrators to use individual accounts with audited elevation rather than sharing a permanent root or sysadmin login.",
+        "keywords": "privileged access management, DBA security, MFA, audit logging, administrator accounts",
+        "tip": "Mention individual accountability and emergency-access controls.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you troubleshoot an application that receives duplicate records after retrying database requests?",
+        "a": "Check whether the application retries requests after uncertain transaction outcomes and whether database operations are idempotent. Use unique constraints, transaction identifiers, idempotency keys or appropriate conflict-handling logic to prevent duplicate business operations. Review application logs and transaction boundaries to determine whether the original request actually committed.",
+        "explain": "Duplicate records can occur when retries repeat an operation that may already have succeeded.",
+        "example": "A payment API can use a unique payment_reference and reject or safely return the result of an already-processed request.",
+        "keywords": "duplicate records, idempotency, unique constraints, retries, transactions",
+        "tip": "Explain why a network timeout does not necessarily mean the original database transaction failed.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate inconsistent financial totals between an application and its database?",
+        "a": "Trace the calculation from source transactions through SQL queries, application transformations and reporting logic. Check transaction isolation, duplicate records, missing records, currency conversions, rounding rules, timezone boundaries and aggregation filters. Reconcile totals using controlled queries and identify the authoritative source of truth before correcting data.",
+        "explain": "Financial discrepancies require tracing data and calculations across all processing layers.",
+        "example": "Compare SUM(amount) grouped by transaction date and currency against application reports, then investigate differences caused by timezone or rounding rules.",
+        "keywords": "financial reconciliation, SQL aggregation, data consistency, rounding, transaction validation",
+        "tip": "Use exact monetary data types and avoid floating-point arithmetic for financial calculations.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design a database for an online banking transaction system?",
+        "a": "Identify entities such as customers, accounts, transactions, beneficiaries and audit events. Define primary and foreign keys, appropriate constraints, transaction boundaries, indexes and secure access controls. Ensure monetary operations are atomic, maintain auditable transaction history and design backup, replication and recovery around financial availability and consistency requirements.",
+        "explain": "A banking database requires reliable transactions, strong integrity, security and recoverability.",
+        "example": "A transfer transaction debits one account and credits another within a single database transaction, with appropriate validation and concurrency control.",
+        "keywords": "banking database, transaction processing, ACID, data integrity, security, audit trail",
+        "tip": "Explain how concurrent transfers and insufficient-balance checks must be handled safely.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you design a database for a high-traffic e-commerce application?",
+        "a": "Model customers, products, inventory, orders, payments and shipment information using appropriate relationships and constraints. Design indexes around common searches, transaction patterns and reporting needs. Use caching and read replicas where suitable, maintain accurate inventory updates through transactions and prepare for backup, scaling and monitoring requirements.",
+        "explain": "An e-commerce database must support product searches, orders, inventory and payment-related transactions reliably.",
+        "example": "Use an orders table linked to customers and order_items, while inventory updates are performed using transaction-safe logic.",
+        "keywords": "e-commerce database, schema design, inventory, indexing, transactions, scalability",
+        "tip": "Focus on preventing overselling and maintaining accurate order and inventory information.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you investigate an application error caused by a database schema mismatch?",
+        "a": "Compare the application's expected schema with the actual database definition. Inspect migration history, deployment versions, missing columns, data types, constraints and permissions. Determine whether the migration failed, was applied to the wrong environment or was deployed out of sequence. Coordinate a backward-compatible correction and verify application behavior.",
+        "explain": "Schema mismatch troubleshooting compares application expectations with the actual database structure.",
+        "example": "An application expects customer_status, but the production migration adding that column was not executed.",
+        "keywords": "schema mismatch, database migration, deployment, column error, application compatibility",
+        "tip": "Mention migration tracking and deployment-order validation.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you build a database monitoring project as a fresher?",
+        "a": "Set up a local MySQL or PostgreSQL instance and create sample databases with representative tables. Use Python or SQL scripts to collect connection counts, database size, active queries and basic health metrics. Export metrics to a monitoring tool or store them in a reporting table, build dashboards and configure threshold-based alerts. Document the setup and limitations.",
+        "explain": "A database monitoring project demonstrates practical DBA skills through metric collection, visualization and alerting.",
+        "example": "Build a PostgreSQL monitoring dashboard using Python, psycopg, Prometheus and Grafana to display database availability and connection usage.",
+        "keywords": "DBA project, PostgreSQL, Python, Prometheus, Grafana, monitoring",
+        "tip": "Show screenshots, sample metrics, project documentation and the problems your monitoring detects.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you build an automated backup and restore project?",
+        "a": "Install MySQL or PostgreSQL locally, create a sample database and write scripts to perform scheduled logical backups. Add timestamped filenames, secure credentials, error handling, backup verification and retention management. Build a separate restore procedure and test recovery by comparing table counts and important records.",
+        "explain": "This project demonstrates backup automation and practical recovery validation.",
+        "example": "Create a Bash script that runs pg_dump, verifies the output file and logs the result, then use pg_restore or psql for a tested restoration workflow.",
+        "keywords": "DBA portfolio project, backup automation, restore testing, Bash, PostgreSQL, recovery",
+        "tip": "Demonstrate a successful restore, not just a backup file being generated.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you demonstrate database performance tuning in a portfolio project?",
+        "a": "Create a sample database with a sufficiently large dataset and define representative queries. Measure execution plans and timings before optimization. Add appropriate indexes, improve query structure and update statistics where necessary. Repeat the same tests under consistent conditions and document the performance changes and trade-offs.",
+        "explain": "A performance-tuning project demonstrates how measured database changes improve query efficiency.",
+        "example": "Compare a customer-order report before and after creating a composite index on customer_id and order_date.",
+        "keywords": "database performance project, SQL tuning, indexing, EXPLAIN ANALYZE, benchmarking",
+        "tip": "Present actual before-and-after measurements and explain any additional storage or write costs.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you migrate a college management database from an old server to a new server?",
+        "a": "Inventory the databases, users, dependencies, application versions and available backup mechanisms. Take a verified backup, prepare the new server and migrate the schema and data. Validate student records, attendance, fee information, examination results and relationships. Test the college application, schedule cutover and retain a rollback option until the migration is accepted.",
+        "explain": "A college database migration transfers academic and administrative records while preserving their accuracy and availability.",
+        "example": "Compare student counts, fee totals and attendance records between the old and new database before allowing staff to use the new server.",
+        "keywords": "college database migration, student records, data validation, backup, cutover",
+        "tip": "Use a real-world education management scenario to demonstrate careful data handling.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What would you do if your manager requested an immediate production database change without proper approval?",
+        "a": "Assess the urgency and potential impact, clarify the requested change and explain the organization's change-control and risk requirements. For an emergency, follow the approved emergency change process, ensure backups or recovery safeguards are available, document the work and obtain required authorization. Avoid making risky untracked changes simply because they are requested informally.",
+        "explain": "Production database changes must be controlled, documented and appropriately authorized.",
+        "example": "If an urgent index change is needed to restore service, document the incident, assess locking and resource impact, obtain emergency approval and monitor the deployment.",
+        "keywords": "change management, production database, approval, emergency change, risk management",
+        "tip": "Demonstrate that you can balance urgency with operational safety and professional communication.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you explain a complex database incident to a non-technical manager?",
+        "a": "Explain what happened, which business services were affected, the current impact, what actions are being taken and the estimated recovery status when known. Avoid unexplained technical terminology. Provide accurate updates, distinguish confirmed facts from ongoing investigation and summarize preventive actions after resolution.",
+        "explain": "Effective incident communication translates technical problems into clear business impact and action.",
+        "example": "Instead of saying that database replication stopped because of a WAL receiver failure, explain that the backup database stopped receiving recent updates and that the team is restoring synchronization.",
+        "keywords": "incident communication, stakeholder management, business impact, DBA, reporting",
+        "tip": "Be concise, factual and transparent. Never promise a recovery time without evidence.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you prioritize multiple database incidents occurring simultaneously?",
+        "a": "Prioritize according to business impact, affected users, data-loss risk, security implications, service criticality and available workarounds. Handle critical outages and security incidents first, delegate investigation where possible and communicate priorities to stakeholders. Track each incident and ensure that lower-priority issues are not forgotten.",
+        "explain": "Database incidents should be prioritized by business risk and operational impact.",
+        "example": "A complete payment database outage should generally receive higher priority than a slow internal reporting query.",
+        "keywords": "incident prioritization, business impact, database outage, escalation, risk assessment",
+        "tip": "Use a severity-based approach and demonstrate clear communication and coordination.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "How would you keep your database administration skills updated?",
+        "a": "Follow official database documentation, security advisories, release notes and technical learning resources. Practise administration in virtual machines or cloud environments, build projects, study query plans and participate in technical communities. Learn automation, Linux, networking and cloud database management alongside SQL.",
+        "explain": "A DBA must continuously learn because database technologies, security practices and operational tools change.",
+        "example": "Build a PostgreSQL replication lab, practise point-in-time recovery and study new PostgreSQL release documentation.",
+        "keywords": "continuous learning, PostgreSQL, MySQL, cloud databases, Linux, database certifications",
+        "tip": "Mention specific hands-on activities rather than saying only that you read technical articles.",
+        "difficulty": "Advanced"
+        },
+        {
+        "q": "What database administration skills would you demonstrate during your first 90 days as a junior DBA?",
+        "a": "In the first month, learn the organization's database architecture, access policies, monitoring tools and operational procedures. During the second month, practise approved backups, restoration checks, user management, SQL diagnostics and incident documentation under supervision. By the third month, aim to independently complete assigned routine tasks, contribute to monitoring and identify opportunities for safe automation.",
+        "explain": "A junior DBA should first understand the environment, then perform routine operations safely and gradually take ownership.",
+        "example": "Learn to check database health, verify scheduled backup jobs, investigate basic connection errors and prepare storage utilization reports.",
+        "keywords": "junior DBA, onboarding, operational procedures, monitoring, backup verification, SQL",
+        "tip": "Show willingness to learn, follow procedures and ask for review before performing risky production changes.",
+        "difficulty": "Advanced"
+        }
+    ]
+    }
+    }
